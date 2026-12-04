@@ -1,0 +1,55 @@
+# Allowlist .gitignore for the Cognitive Science vault.
+# Everything is ignored unless a "!" line below lets it through.
+# Rule of thumb: a "!" line can only re-include a file if every folder above it
+# is also re-included, which is why folders get their own "!dir/" lines.
+
+# ---- 1. Ignore everything at the top level --------------------------------
+/*
+!/.gitignore
+
+# ---- 2. Courses: hub pages and lecture study guides only -----------------
+# Not included: slides, videos, transcripts (.srt/.md), quizzes, exams and
+# practice sets, projects, syllabi, readings, assignments, manifests,
+# exam notes, _progress.md files.
+!/courses/
+/courses/*
+!/courses/*/
+/courses/*/*
+
+# Course hub pages (courses/<COURSE>/<COURSE>.md). Gitignore can't say "a file
+# named like its folder", so each course is listed. Add a line for a new course.
+!/courses/COGS 1/COGS 1.md
+!/courses/COGS 13/COGS 13.md
+!/courses/COGS 14A/COGS 14A.md
+!/courses/COGS 14B/COGS 14B.md
+!/courses/COGS 17/COGS 17.md
+!/courses/COGS 101A/COGS 101A.md
+!/courses/COGS 101B/COGS 101B.md
+!/courses/COGS 101C/COGS 101C.md
+!/courses/COGS 107A/COGS 107A.md
+!/courses/COGS 108/COGS 108.md
+!/courses/COGS 109/COGS 109.md
+!/courses/COGS 118A/COGS 118A.md
+!/courses/COGS 118B/COGS 118B.md
+!/courses/COGS 150/COGS 150.md
+!/courses/CSE 21/CSE 21.md
+!/courses/MATH 20E/MATH 20E.md
+!/courses/MATH 180A/MATH 180A.md
+
+# Study guides anywhere under a course's Lectures/ folder.
+!/courses/*/Lectures/
+/courses/*/Lectures/**
+!/courses/*/Lectures/**/
+!/courses/*/Lectures/**/*Study Guide*.md
+
+# ---- 3. Never commit, wherever they appear ---------------------------------
+# (Everything outside courses/ is already excluded by step 1.)
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.env.*
+*.key
+*.pem
+.obsidian/
