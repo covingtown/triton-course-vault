@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Triton Course Vault">
+  <rect width="64" height="64" rx="14" fill="#5b3fc4"/>
+  <!-- an open book -->
+  <path d="M12 19c7-2.6 13.5-2 20 2v27c-6.5-4-13-4.6-20-2z" fill="#fff"/>
+  <path d="M52 19c-7-2.6-13.5-2-20 2v27c6.5-4 13-4.6 20-2z" fill="#e4dcff"/>
+  <path d="M17 26c4-1 7.5-.6 11 1M17 32c4-1 7.5-.6 11 1M17 38c4-1 7.5-.6 11 1" stroke="#5b3fc4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".55"/>
+  <path d="M36 27l3 3 6-7" stroke="#5b3fc4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
