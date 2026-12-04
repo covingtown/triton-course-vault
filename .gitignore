@@ -6,6 +6,10 @@
 # ---- 1. Ignore everything at the top level --------------------------------
 /*
 !/.gitignore
+!/README.md
+
+# Contributor drop folder: everything inside goes in, until it's processed.
+!/course-inbox/
 
 # ---- 2. Courses: hub pages and lecture study guides only -----------------
 # Not included: slides, videos, transcripts (.srt/.md), quizzes, exams and
