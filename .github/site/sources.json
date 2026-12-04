@@ -1,0 +1,843 @@
+{
+ "courses/COGS 1/Lectures/Lecture 01/COGS 1 Lecture 01 Study Guide.md": [
+  "COGS 1 Lecture 01 Slides - Intro & What is CogSci (Deák)"
+ ],
+ "courses/COGS 1/Lectures/Lecture 02/COGS 1 Lecture 02 Study Guide.md": [
+  "COGS 1 Lecture 02 Slides - Brain Tour (Deák)",
+  "Society for Neuroscience (2012) - Brain Facts A Primer on the Brain and Nervous System (Chapter 1)"
+ ],
+ "courses/COGS 1/Lectures/Lecture 03/COGS 1 Lecture 03 Study Guide.md": [
+  "COGS 1 Lecture 03 Slides - Lateralization of the Brain",
+  "Calvin & Ojemann (1994) - Conversations with Neils Brain (Chapter 3)"
+ ],
+ "courses/COGS 1/Lectures/Lecture 04/COGS 1 Lecture 04 Study Guide.md": [
+  "COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez)",
+  "Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There"
+ ],
+ "courses/COGS 1/Lectures/Lecture 05/COGS 1 Lecture 05 Study Guide.md": [
+  "COGS 1 Lecture 05 Slides - AI: Past, Present, and Future (Deák & Tu)",
+  "Sarker (2022) - AI-Based Modeling Techniques Applications and Research Issues"
+ ],
+ "courses/COGS 1/Lectures/Lecture 06/COGS 1 Lecture 06 Study Guide.md": [
+  "COGS 1 Lecture 06 Slides - Swearing (Coulson)",
+  "Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective"
+ ],
+ "courses/COGS 1/Lectures/Lecture 07/COGS 1 Lecture 07 Study Guide.md": [
+  "COGS 1 Lecture 07 Slides - Learning Language",
+  "Kiderra (2017) - Mandarin Makes You More Musical"
+ ],
+ "courses/COGS 1/Lectures/Lecture 08/COGS 1 Lecture 08 Study Guide.md": [
+  "Voytek (2022) - The Data Science Future of Neuroscience Theory"
+ ],
+ "courses/COGS 1/Lectures/Lecture 09/COGS 1 Lecture 09 Study Guide.md": [
+  "COGS 1 Lecture 09 Slides - Student Professional Development (Cronan)"
+ ],
+ "courses/COGS 1/Lectures/Lecture 10/COGS 1 Lecture 10 Study Guide.md": [
+  "COGS 1 Lecture 10 Slides - Social Agents and Social Learners (Deák)",
+  "OpenStax (2022) - Social Development in Infants and Toddlers"
+ ],
+ "courses/COGS 1/Lectures/Lecture 11/COGS 1 Lecture 11 Study Guide.md": [
+  "COGS 1 Lecture 11 Slides - Decision Making & Reinforcement Learning (Lai)",
+  "MSU OpenBooks (2022) - Motivated Behavior Reward Pathway"
+ ],
+ "courses/COGS 1/Lectures/Lecture 12/COGS 1 Lecture 12 Study Guide.md": [
+  "COGS 1 Lecture 12 Slides - Fear: Neural Circuits (Chiba)"
+ ],
+ "courses/COGS 1/Lectures/Lecture 13/COGS 1 Lecture 13 Study Guide.md": [
+  "COGS 1 Lecture 13 Slides - Tech in the Age of AI Disruption (Guo)",
+  "Toscos (2026) - Healthcare Data Sharing Standards"
+ ],
+ "courses/COGS 1/Lectures/Lecture 14/COGS 1 Lecture 14 Study Guide.md": [
+  "COGS 1 Lecture 14 Slides - What's Human? (Terwilliger)",
+  "van Schaik (2006) - Why Are Some Animals So Smart"
+ ],
+ "courses/COGS 1/Lectures/Lecture 15/COGS 1 Lecture 15 Study Guide.md": [
+  "COGS 1 Lecture 15 Slides - Bridging Cognitive Neuroscience (Cazares)"
+ ],
+ "courses/COGS 1/Lectures/Lecture 16/COGS 1 Lecture 16 Study Guide.md": [
+  "Stanford Seminar - Generative, Malleable, and Personal User Interfaces (transcript)"
+ ],
+ "courses/COGS 1/Lectures/Lecture 17/COGS 1 Lecture 17 Study Guide.md": [
+  "Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof"
+ ],
+ "courses/COGS 1/Lectures/Lecture 18/COGS 1 Lecture 18 Study Guide.md": [
+  "COGS 1 Lecture 18 Slides - Future of Cognitive Science (Deák)"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 01/COGS 101A Lecture 01 Study Guide.md": [
+  "COGS 101A Lecture 01 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 02/COGS 101A Lecture 02 Study Guide.md": [
+  "COGS 101A Lecture 02 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 03/COGS 101A Lecture 03 Study Guide.md": [
+  "COGS 101A Lecture 03 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 04/COGS 101A Lecture 04 Study Guide.md": [
+  "COGS 101A Lecture 04 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 05/COGS 101A Lecture 05 Study Guide.md": [
+  "COGS 101A Lecture 05 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 06/COGS 101A Lecture 06 Study Guide.md": [
+  "COGS 101A Lecture 06 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 07/COGS 101A Lecture 07 Study Guide.md": [
+  "COGS 101A Lecture 07 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 08/COGS 101A Lecture 08 Study Guide.md": [
+  "COGS 101A Lecture 08 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 09/COGS 101A Lecture 09 Study Guide.md": [
+  "COGS 101A Lecture 09 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 10/COGS 101A Lecture 10 Study Guide.md": [
+  "COGS 101A Lecture 10 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 11/COGS 101A Lecture 11 Study Guide.md": [
+  "COGS 101A Lecture 11 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 12/COGS 101A Lecture 12 Study Guide.md": [
+  "COGS 101A Lecture 12 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 13/COGS 101A Lecture 13 Study Guide.md": [
+  "COGS 101A Lecture 13 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 14/COGS 101A Lecture 14 Study Guide.md": [
+  "COGS 101A Lecture 14 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 15/COGS 101A Lecture 15 Study Guide.md": [
+  "COGS 101A Lecture 15 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 16/COGS 101A Lecture 16 Study Guide.md": [
+  "COGS 101A Lecture 16 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 17/COGS 101A Lecture 17 Study Guide.md": [
+  "COGS 101A Lecture 17 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 18/COGS 101A Lecture 18 Study Guide.md": [
+  "COGS 101A Lecture 18 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 19/COGS 101A Lecture 19 Study Guide.md": [
+  "COGS 101A Lecture 19 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 20/COGS 101A Lecture 20 Study Guide.md": [
+  "COGS 101A Lecture 20 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 21/COGS 101A Lecture 21 Study Guide.md": [
+  "COGS 101A Lecture 21 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 22/COGS 101A Lecture 22 Study Guide.md": [
+  "COGS 101A Lecture 22 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 23/COGS 101A Lecture 23 Study Guide.md": [
+  "COGS 101A Lecture 23 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 24/COGS 101A Lecture 24 Study Guide.md": [
+  "COGS 101A Lecture 24 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 25/COGS 101A Lecture 25 Study Guide.md": [
+  "COGS 101A Lecture 25 Slides"
+ ],
+ "courses/COGS 101A/Lectures/Lecture 26/COGS 101A Lecture 26 Study Guide.md": [
+  "COGS 101A Lecture 26 Slides"
+ ],
+ "courses/COGS 101B/Lectures/Lecture 02/COGS 101B Lecture 02 Study Guide.md": [
+  "COGS 101B Lecture 02 OneNote Notes",
+  "COGS 101B Lecture 02 Slides"
+ ],
+ "courses/COGS 101B/Lectures/Lecture 03/COGS 101B Lecture 03 Study Guide.md": [
+  "COGS 101B Lecture 03 OneNote Notes",
+  "COGS 101B Lecture 03 Slides"
+ ],
+ "courses/COGS 101B/Lectures/Lecture 04/COGS 101B Lecture 04 Study Guide.md": [
+  "COGS 101B Lecture 04 OneNote Notes",
+  "COGS 101B Lecture 04 Slides"
+ ],
+ "courses/COGS 101B/Lectures/Lecture 05/COGS 101B Lecture 05 Study Guide.md": [
+  "COGS 101B Lecture 05 OneNote Notes",
+  "COGS 101B Lecture 05 Slides"
+ ],
+ "courses/COGS 101B/Lectures/Lecture 06/COGS 101B Lecture 06 Study Guide.md": [
+  "COGS 101B Lecture 06 OneNote Notes",
+  "COGS 101B Lecture 06 Slides"
+ ],
+ "courses/COGS 101B/Lectures/Lecture 07/COGS 101B Lecture 07 Study Guide.md": [
+  "COGS 101B Lecture 07 OneNote Notes",
+  "COGS 101B Lecture 07 Slides"
+ ],
+ "courses/COGS 101B/Lectures/Lecture 08/COGS 101B Lecture 08 Study Guide.md": [
+  "COGS 101B Lecture 08 OneNote Notes",
+  "COGS 101B Lecture 08 Slides"
+ ],
+ "courses/COGS 101B/Lectures/Lecture 09/COGS 101B Lecture 09 Study Guide.md": [
+  "COGS 101B Lecture 09 OneNote Notes",
+  "COGS 101B Lecture 09 Slides"
+ ],
+ "courses/COGS 101B/Lectures/Lecture 10/COGS 101B Lecture 10 Study Guide.md": [
+  "COGS 101B Lecture 10 OneNote Notes",
+  "COGS 101B Lecture 10 Slides"
+ ],
+ "courses/COGS 101B/Lectures/Lecture 11/COGS 101B Lecture 11 Study Guide.md": [
+  "COGS 101B Lecture 11 OneNote Notes",
+  "COGS 101B Lecture 11 Slides"
+ ],
+ "courses/COGS 101B/Lectures/Lecture 12/COGS 101B Lecture 12 Study Guide.md": [
+  "COGS 101B Lecture 12 OneNote Notes",
+  "COGS 101B Lecture 12 Slides"
+ ],
+ "courses/COGS 101B/Lectures/Lecture 13/COGS 101B Lecture 13 Study Guide.md": [
+  "COGS 101B Lecture 13 Slides"
+ ],
+ "courses/COGS 101B/Lectures/Lecture 14/COGS 101B Lecture 14 Study Guide.md": [
+  "COGS 101B Lecture 14 Slides"
+ ],
+ "courses/COGS 101C/Lectures/Lecture 01/COGS 101C Lecture 01 Study Guide.md": [
+  "COGS 101C Lecture 01 Slides",
+  "COGS 101C Lecture 01 Welcome Slides"
+ ],
+ "courses/COGS 101C/Lectures/Lecture 02/COGS 101C Lecture 02 Study Guide.md": [
+  "COGS 101C Lecture 02 Slides"
+ ],
+ "courses/COGS 101C/Lectures/Lecture 03/COGS 101C Lecture 03 Study Guide.md": [
+  "COGS 101C Lecture 03 Slides"
+ ],
+ "courses/COGS 101C/Lectures/Lecture 04/COGS 101C Lecture 04 Study Guide.md": [
+  "COGS 101C Lecture 04 Slides"
+ ],
+ "courses/COGS 101C/Lectures/Lecture 05/COGS 101C Lecture 05 Study Guide.md": [
+  "COGS 101C Lecture 05 Slides"
+ ],
+ "courses/COGS 101C/Lectures/Lecture 06/COGS 101C Lecture 06 Study Guide.md": [
+  "COGS 101C Lecture 06 Slides"
+ ],
+ "courses/COGS 101C/Lectures/Lecture 07/COGS 101C Lecture 07 Study Guide.md": [
+  "COGS 101C Lecture 07 Slides"
+ ],
+ "courses/COGS 101C/Lectures/Lecture 08/COGS 101C Lecture 08 Study Guide.md": [
+  "COGS 101C Lecture 08 Slides"
+ ],
+ "courses/COGS 101C/Lectures/Lecture 09/COGS 101C Lecture 09 Study Guide.md": [
+  "COGS 101C Lecture 09 Slides"
+ ],
+ "courses/COGS 101C/Lectures/Lecture 10/COGS 101C Lecture 10 Study Guide.md": [
+  "COGS 101C Lecture 10 Slides"
+ ],
+ "courses/COGS 101C/Lectures/Lecture 11/COGS 101C Lecture 11 Study Guide.md": [
+  "COGS 101C Lecture 11 Slides"
+ ],
+ "courses/COGS 101C/Lectures/Lecture 12/COGS 101C Lecture 12 Study Guide.md": [
+  "COGS 101C Lecture 12 Slides"
+ ],
+ "courses/COGS 101C/Lectures/Lecture 13/COGS 101C Lecture 13 Study Guide.md": [
+  "COGS 101C Lecture 13 Slides"
+ ],
+ "courses/COGS 101C/Lectures/Lecture 14/COGS 101C Lecture 14 Study Guide.md": [
+  "COGS 101C Lecture 14 Slides"
+ ],
+ "courses/COGS 101C/Lectures/Lecture 15/COGS 101C Lecture 15 Study Guide.md": [
+  "COGS 101C Lecture 15 Slides"
+ ],
+ "courses/COGS 108/Lectures/Lecture 01/COGS 108 Lecture 01 Study Guide.md": [
+  "COGS 108 Lecture 01 Slides - Git and GitHub Part 1",
+  "COGS 108 Lecture 01 Slides - Git and GitHub Part 2"
+ ],
+ "courses/COGS 108/Lectures/Lecture 02/COGS 108 Lecture 02 Study Guide.md": [
+  "COGS 108 Lecture 02 Slides - Data Structures"
+ ],
+ "courses/COGS 108/Lectures/Lecture 03/COGS 108 Lecture 03 Study Guide.md": [
+  "COGS 108 Lecture 03 Slides - Data Intuition"
+ ],
+ "courses/COGS 108/Lectures/Lecture 04/COGS 108 Lecture 04 Study Guide.md": [
+  "COGS 108 Lecture 04 Slides - Data Ethics"
+ ],
+ "courses/COGS 108/Lectures/Lecture 05/COGS 108 Lecture 05 Study Guide.md": [
+  "COGS 108 Lecture 05 Slides - Analytical Approaches",
+  "COGS 108 Lecture 05 Slides - DS Process"
+ ],
+ "courses/COGS 108/Lectures/Lecture 06/COGS 108 Lecture 06 Study Guide.md": [
+  "COGS 108 Lecture 06 Slides - Data Collection and Sampling"
+ ],
+ "courses/COGS 108/Lectures/Lecture 07/COGS 108 Lecture 07 Study Guide.md": [
+  "COGS 108 Lecture 07 Slides - EDA and Cleaning"
+ ],
+ "courses/COGS 108/Lectures/Lecture 08/COGS 108 Lecture 08 Study Guide.md": [
+  "COGS 108 Lecture 08 Slides - Correlation and Regression"
+ ],
+ "courses/COGS 108/Lectures/Lecture 09/COGS 108 Lecture 09 Study Guide.md": [
+  "COGS 108 Lecture 09 Slides - Inferential Stats and ANOVA"
+ ],
+ "courses/COGS 108/Lectures/Lecture 10/COGS 108 Lecture 10 Study Guide.md": [
+  "COGS 108 Lecture 10 Slides - Dimensionality Reduction PCA"
+ ],
+ "courses/COGS 108/Lectures/Lecture 11/COGS 108 Lecture 11 Study Guide.md": [
+  "COGS 108 Lecture 11 Slides - ML Overview"
+ ],
+ "courses/COGS 108/Lectures/Lecture 12/COGS 108 Lecture 12 Study Guide.md": [
+  "COGS 108 Lecture 12 Slides - Classification Algorithms"
+ ],
+ "courses/COGS 108/Lectures/Lecture 13/COGS 108 Lecture 13 Study Guide.md": [
+  "COGS 108 Lecture 13 Slides - Model Assessment Metrics"
+ ],
+ "courses/COGS 108/Lectures/Lecture 14/COGS 108 Lecture 14 Study Guide.md": [
+  "COGS 108 Lecture 14 Slides - NLP Text Analysis"
+ ],
+ "courses/COGS 108/Lectures/Lecture 15/COGS 108 Lecture 15 Study Guide.md": [
+  "COGS 108 Lecture 15 Slides - Measurement Errors and Bias"
+ ],
+ "courses/COGS 108/Lectures/Lecture 16/COGS 108 Lecture 16 Study Guide.md": [
+  "COGS 108 Lecture 16 Slides - P-Hacking and Reproducibility"
+ ],
+ "courses/COGS 108/Lectures/Lecture 17/COGS 108 Lecture 17 Study Guide.md": [
+  "COGS 108 Lecture 17 Slides - Communication and Errors",
+  "COGS 108 Lecture 17 Slides - Final Projects and Challenger Case"
+ ],
+ "courses/COGS 109/Lectures/Lecture 00/COGS 109 Lecture 00 Study Guide.md": [
+  "COGS 109 Lecture 00 Slides - Course Intro and Modeling Foundations",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 109/Lectures/Lecture 01/COGS 109 Lecture 01 Study Guide.md": [
+  "COGS 109 Lecture 01 Slides - What is Statistical Learning",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 109/Lectures/Lecture 02/COGS 109 Lecture 02 Study Guide.md": [
+  "COGS 109 Lecture 02 Slides - Assessing Model Accuracy",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 109/Lectures/Lecture 03/COGS 109 Lecture 03 Study Guide.md": [
+  "COGS 109 Lecture 03 Slides - Data Exploration and EDA",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 109/Lectures/Lecture 04/COGS 109 Lecture 04 Study Guide.md": [
+  "COGS 109 Lecture 04 Slides",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 109/Lectures/Lecture 05/COGS 109 Lecture 05 Study Guide.md": [
+  "COGS 109 Lecture 05 Slides",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 109/Lectures/Lecture 06/COGS 109 Lecture 06 Study Guide.md": [
+  "COGS 109 Lecture 06 Slides",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 109/Lectures/Lecture 07/COGS 109 Lecture 07 Study Guide.md": [
+  "COGS 109 Lecture 07 Slides",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 109/Lectures/Lecture 08/COGS 109 Lecture 08 Study Guide.md": [
+  "COGS 109 Lecture 08 Slides",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 109/Lectures/Lecture 09/COGS 109 Lecture 09 Study Guide.md": [
+  "COGS 109 Lecture 09 Slides",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 109/Lectures/Lecture 10/COGS 109 Lecture 10 Study Guide.md": [
+  "COGS 109 Lecture 10 Slides",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 109/Lectures/Lecture 11/COGS 109 Lecture 11 Study Guide.md": [
+  "COGS 109 Lecture 11 Slides",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 109/Lectures/Lecture 12/COGS 109 Lecture 12 Study Guide.md": [
+  "COGS 109 Lecture 12 Slides",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 109/Lectures/Lecture 13/COGS 109 Lecture 13 Study Guide.md": [
+  "COGS 109 Lecture 13 Slides",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 109/Lectures/Lecture 14/COGS 109 Lecture 14 Study Guide.md": [
+  "COGS 109 Lecture 14 Slides",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 109/Lectures/Lecture 15/COGS 109 Lecture 15 Study Guide.md": [
+  "COGS 109 Lecture 15 Slides",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 109/Lectures/Lecture 16/COGS 109 Lecture 16 Study Guide.md": [
+  "COGS 109 Lecture 16 Slides",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 109/Lectures/Lecture 17/COGS 109 Lecture 17 Study Guide.md": [
+  "COGS 109 Lecture 17 Slides",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 109/Lectures/Lecture 18/COGS 109 Lecture 18 Study Guide.md": [
+  "COGS 109 Lecture 18 Slides",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 109/Lectures/Lecture 19/COGS 109 Lecture 19 Study Guide.md": [
+  "COGS 109 Lecture 19 Slides",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 109/Lectures/Lecture 20/COGS 109 Lecture 20 Study Guide.md": [
+  "COGS 109 Lecture 20 Slides",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 109/Lectures/Lecture 21/COGS 109 Lecture 21 Study Guide.md": [
+  "COGS 109 Lecture 21 Slides",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 109/Lectures/Lecture 22/COGS 109 Lecture 22 Study Guide.md": [
+  "COGS 109 Lecture 22 Slides",
+  "James et. al (2023) - An Introduction to Statistical Learning with Applications in Python"
+ ],
+ "courses/COGS 118A/Lectures/Lecture 01/COGS 118A Lecture 01 Study Guide.md": [
+  "COGS118A_2026_Intro",
+  "Bishop (2006) - Pattern Recognition and Machine Learning",
+  "Duda et. al (2001) - Pattern Classification",
+  "Goodfellow et. al (2016) - Deep Learning",
+  "Murphy (2012) - Machine Learning A Probabilistic Perspective"
+ ],
+ "courses/COGS 118A/Lectures/Lecture 02/COGS 118A Lecture 02 Study Guide.md": [
+  "COGS118A_2026_Lecture_02_Basics",
+  "Bishop (2006) - Pattern Recognition and Machine Learning",
+  "Duda et. al (2001) - Pattern Classification",
+  "Goodfellow et. al (2016) - Deep Learning",
+  "Murphy (2012) - Machine Learning A Probabilistic Perspective"
+ ],
+ "courses/COGS 118A/Lectures/Lecture 03/COGS 118A Lecture 03 Study Guide.md": [
+  "COGS 118A Lecture 3 Slides",
+  "Bishop (2006) - Pattern Recognition and Machine Learning",
+  "Duda et. al (2001) - Pattern Classification",
+  "Goodfellow et. al (2016) - Deep Learning",
+  "Murphy (2012) - Machine Learning A Probabilistic Perspective"
+ ],
+ "courses/COGS 118A/Lectures/Lecture 04/COGS 118A Lecture 04 Study Guide.md": [
+  "COGS118A_2026_Lecture_04_DecisionBoundary_DecisionStump",
+  "Bishop (2006) - Pattern Recognition and Machine Learning",
+  "Duda et. al (2001) - Pattern Classification",
+  "Goodfellow et. al (2016) - Deep Learning",
+  "Murphy (2012) - Machine Learning A Probabilistic Perspective"
+ ],
+ "courses/COGS 118A/Lectures/Lecture 05/COGS 118A Lecture 05 Study Guide.md": [
+  "COGS118A_2026_Lecture_05_TrainTest_DecisionStump",
+  "Bishop (2006) - Pattern Recognition and Machine Learning",
+  "Duda et. al (2001) - Pattern Classification",
+  "Goodfellow et. al (2016) - Deep Learning",
+  "Murphy (2012) - Machine Learning A Probabilistic Perspective"
+ ],
+ "courses/COGS 118A/Lectures/Lecture 06/COGS 118A Lecture 06 Study Guide.md": [
+  "COGS 118A Lecture 06 Slides",
+  "Bishop (2006) - Pattern Recognition and Machine Learning",
+  "Duda et. al (2001) - Pattern Classification",
+  "Goodfellow et. al (2016) - Deep Learning",
+  "Murphy (2012) - Machine Learning A Probabilistic Perspective"
+ ],
+ "courses/COGS 118A/Lectures/Lecture 07/COGS 118A Lecture 07 Study Guide.md": [
+  "COGS 118A Lecture 07 Slides",
+  "Bishop (2006) - Pattern Recognition and Machine Learning",
+  "Duda et. al (2001) - Pattern Classification",
+  "Goodfellow et. al (2016) - Deep Learning",
+  "Murphy (2012) - Machine Learning A Probabilistic Perspective"
+ ],
+ "courses/COGS 118A/Lectures/Lecture 08/COGS 118A Lecture 08 Study Guide.md": [
+  "COGS 118A Lecture 08 Slides",
+  "Bishop (2006) - Pattern Recognition and Machine Learning",
+  "Duda et. al (2001) - Pattern Classification",
+  "Goodfellow et. al (2016) - Deep Learning",
+  "Murphy (2012) - Machine Learning A Probabilistic Perspective"
+ ],
+ "courses/COGS 118A/Lectures/Lecture 09/COGS 118A Lecture 09 Study Guide.md": [
+  "COGS 118A Lecture 09 Slides",
+  "Bishop (2006) - Pattern Recognition and Machine Learning",
+  "Duda et. al (2001) - Pattern Classification",
+  "Goodfellow et. al (2016) - Deep Learning",
+  "Murphy (2012) - Machine Learning A Probabilistic Perspective"
+ ],
+ "courses/COGS 118A/Lectures/Lecture 10/COGS 118A Lecture 10 Study Guide.md": [
+  "COGS 118A Lecture 10 Slides",
+  "Bishop (2006) - Pattern Recognition and Machine Learning",
+  "Duda et. al (2001) - Pattern Classification",
+  "Goodfellow et. al (2016) - Deep Learning",
+  "Murphy (2012) - Machine Learning A Probabilistic Perspective"
+ ],
+ "courses/COGS 118A/Lectures/Lecture 11/COGS 118A Lecture 11 Study Guide.md": [
+  "COGS 118A Lecture 11 Slides",
+  "Bishop (2006) - Pattern Recognition and Machine Learning",
+  "Duda et. al (2001) - Pattern Classification",
+  "Goodfellow et. al (2016) - Deep Learning",
+  "Murphy (2012) - Machine Learning A Probabilistic Perspective"
+ ],
+ "courses/COGS 118A/Lectures/Lecture 12/COGS 118A Lecture 12 Study Guide.md": [
+  "COGS 118A Lecture 12 Slides",
+  "Bishop (2006) - Pattern Recognition and Machine Learning",
+  "Duda et. al (2001) - Pattern Classification",
+  "Goodfellow et. al (2016) - Deep Learning",
+  "Murphy (2012) - Machine Learning A Probabilistic Perspective"
+ ],
+ "courses/COGS 118A/Lectures/Lecture 13/COGS 118A Lecture 13 Study Guide.md": [
+  "COGS 118A Lecture 13 Slides",
+  "Bishop (2006) - Pattern Recognition and Machine Learning",
+  "Duda et. al (2001) - Pattern Classification",
+  "Goodfellow et. al (2016) - Deep Learning",
+  "Murphy (2012) - Machine Learning A Probabilistic Perspective"
+ ],
+ "courses/COGS 118A/Lectures/Lecture 14/COGS 118A Lecture 14 Study Guide.md": [
+  "COGS 118A Lecture 14 Slides",
+  "Bishop (2006) - Pattern Recognition and Machine Learning",
+  "Duda et. al (2001) - Pattern Classification",
+  "Goodfellow et. al (2016) - Deep Learning",
+  "Murphy (2012) - Machine Learning A Probabilistic Perspective"
+ ],
+ "courses/COGS 118A/Lectures/Lecture 15/COGS 118A Lecture 15 Study Guide.md": [
+  "COGS 118A Lecture 15 Slides",
+  "Bishop (2006) - Pattern Recognition and Machine Learning",
+  "Duda et. al (2001) - Pattern Classification",
+  "Goodfellow et. al (2016) - Deep Learning",
+  "Murphy (2012) - Machine Learning A Probabilistic Perspective"
+ ],
+ "courses/COGS 118A/Lectures/Lecture 16/COGS 118A Lecture 16 Study Guide.md": [
+  "COGS 118A Lecture 16 Slides",
+  "Bishop (2006) - Pattern Recognition and Machine Learning",
+  "Duda et. al (2001) - Pattern Classification",
+  "Goodfellow et. al (2016) - Deep Learning",
+  "Murphy (2012) - Machine Learning A Probabilistic Perspective"
+ ],
+ "courses/COGS 118B/Lectures/Lecture 01/COGS 118B Lecture 01 Study Guide.md": [
+  "COGS 118B Lecture 01 Slides - Intro to ML"
+ ],
+ "courses/COGS 118B/Lectures/Lecture 02/COGS 118B Lecture 02 Study Guide.md": [
+  "COGS 118B Lecture 02 Slides - Probability and Stats"
+ ],
+ "courses/COGS 118B/Lectures/Lecture 03/COGS 118B Lecture 03 Study Guide.md": [
+  "COGS 118B Lecture 03 Slides - Linear Algebra"
+ ],
+ "courses/COGS 118B/Lectures/Lecture 04/COGS 118B Lecture 04 Study Guide.md": [
+  "COGS 118B Lecture 04 Slides - Principal Component Analysis"
+ ],
+ "courses/COGS 118B/Lectures/Lecture 05/COGS 118B Lecture 05 Study Guide.md": [
+  "COGS 118B Lecture 05 Slides - Clustering and K-Means"
+ ],
+ "courses/COGS 118B/Lectures/Lecture 06/COGS 118B Lecture 06 Study Guide.md": [
+  "COGS 118B Lecture 06 Slides - Hierarchical Clustering"
+ ],
+ "courses/COGS 118B/Lectures/Lecture 07/COGS 118B Lecture 07 Study Guide.md": [
+  "COGS 118B Lecture 07 Slides - MLE and EM Algorithm"
+ ],
+ "courses/COGS 13/Lectures/Lecture 01/COGS 13 Lecture 01 Study Guide.md": [
+  "COGS 13 Lecture 01 Slides"
+ ],
+ "courses/COGS 13/Lectures/Lecture 02/COGS 13 Lecture 02 Study Guide.md": [
+  "COGS 13 Lecture 02 Slides"
+ ],
+ "courses/COGS 13/Lectures/Lecture 03/COGS 13 Lecture 03 Study Guide.md": [
+  "COGS 13 Lecture 03 Slides"
+ ],
+ "courses/COGS 13/Lectures/Lecture 04/COGS 13 Lecture 04 Study Guide (Kaufhold).md": [
+  "COGS 13 Lecture 04 Slides"
+ ],
+ "courses/COGS 13/Lectures/Lecture 05/COGS 13 Lecture 05 Study Guide (Badihi).md": [
+  "COGS 13 Lecture 05 Slides"
+ ],
+ "courses/COGS 13/Lectures/Lecture 06/COGS 13 Lecture 06 Study Guide.md": [
+  "COGS 13 Lecture 06 Slides"
+ ],
+ "courses/COGS 13/Lectures/Lecture 08/COGS 13 Lecture 08 Part 1 Study Guide (Deak).md": [
+  "COGS 13 Lecture 08 Slides (Part 1 - Deak)",
+  "COGS 13 Lecture 08 Slides (Part 2 - Terwilliger)"
+ ],
+ "courses/COGS 13/Lectures/Lecture 08/COGS 13 Lecture 08 Part 2 Study Guide (Terwilliger).md": [
+  "COGS 13 Lecture 08 Slides (Part 1 - Deak)",
+  "COGS 13 Lecture 08 Slides (Part 2 - Terwilliger)"
+ ],
+ "courses/COGS 13/Lectures/Lecture 08/COGS 13 Lecture 08 Study Guide.md": [
+  "COGS 13 Lecture 08 Slides (Part 1 - Deak)",
+  "COGS 13 Lecture 08 Slides (Part 2 - Terwilliger)"
+ ],
+ "courses/COGS 13/Lectures/Lecture 09/COGS 13 Lecture 09 Study Guide.md": [
+  "COGS 13 Lecture 09 Slides"
+ ],
+ "courses/COGS 13/Lectures/Lecture 10/COGS 13 Lecture 10 Study Guide.md": [
+  "COGS 13 Lecture 10 Slides"
+ ],
+ "courses/COGS 13/Lectures/Lecture 11/COGS 13 Lecture 11 Study Guide.md": [
+  "COGS 13 Lecture 11 Slides"
+ ],
+ "courses/COGS 13/Lectures/Lecture 12/COGS 13 Lecture 12 Study Guide.md": [
+  "COGS 13 Lecture 12 Slides"
+ ],
+ "courses/COGS 13/Lectures/Lecture 13/COGS 13 Lecture 13 Study Guide (Rosselli).md": [
+  "COGS 13 Lecture 13 Slides"
+ ],
+ "courses/COGS 13/Lectures/Lecture 14/COGS 13 Lecture 14 Study Guide (Leonardis).md": [
+  "COGS 13 Lecture 14 Slides"
+ ],
+ "courses/COGS 13/Lectures/Lecture 15/COGS 13 Lecture 15 Study Guide.md": [
+  "COGS 13 Lecture 15 Slides"
+ ],
+ "courses/COGS 13/Lectures/Lecture 16/COGS 13 Lecture 16 Study Guide.md": [
+  "COGS 13 Lecture 16 Slides"
+ ],
+ "courses/COGS 13/Lectures/Lecture 18/COGS 13 Lecture 18 Part 1 Study Guide (Kross Interviews).md": [
+  "COGS 13 Lecture 18 Slides (Part 1 - Kross Interviews)",
+  "COGS 13 Lecture 18 Slides (Part 2 - Kross Surveys)",
+  "COGS 13 Lecture 18 Slides (Part 3 - Rossano)"
+ ],
+ "courses/COGS 13/Lectures/Lecture 18/COGS 13 Lecture 18 Part 2 Study Guide (Kross Surveys).md": [
+  "COGS 13 Lecture 18 Slides (Part 1 - Kross Interviews)",
+  "COGS 13 Lecture 18 Slides (Part 2 - Kross Surveys)",
+  "COGS 13 Lecture 18 Slides (Part 3 - Rossano)"
+ ],
+ "courses/COGS 13/Lectures/Lecture 18/COGS 13 Lecture 18 Part 3 Study Guide (Rossano).md": [
+  "COGS 13 Lecture 18 Slides (Part 1 - Kross Interviews)",
+  "COGS 13 Lecture 18 Slides (Part 2 - Kross Surveys)",
+  "COGS 13 Lecture 18 Slides (Part 3 - Rossano)"
+ ],
+ "courses/COGS 13/Lectures/Lecture 18/COGS 13 Lecture 18 Study Guide.md": [
+  "COGS 13 Lecture 18 Slides (Part 1 - Kross Interviews)",
+  "COGS 13 Lecture 18 Slides (Part 2 - Kross Surveys)",
+  "COGS 13 Lecture 18 Slides (Part 3 - Rossano)"
+ ],
+ "courses/COGS 13/Lectures/Lecture 19/COGS 13 Lecture 19 Part 1 Study Guide (White).md": [
+  "COGS 13 Lecture 19 Slides (Part 1 - White)",
+  "COGS 13 Lecture 19 Slides (Part 2 - Rossano)"
+ ],
+ "courses/COGS 13/Lectures/Lecture 19/COGS 13 Lecture 19 Part 2 Study Guide (Rossano).md": [
+  "COGS 13 Lecture 19 Slides (Part 1 - White)",
+  "COGS 13 Lecture 19 Slides (Part 2 - Rossano)"
+ ],
+ "courses/COGS 13/Lectures/Lecture 19/COGS 13 Lecture 19 Study Guide.md": [
+  "COGS 13 Lecture 19 Slides (Part 1 - White)",
+  "COGS 13 Lecture 19 Slides (Part 2 - Rossano)"
+ ],
+ "courses/COGS 13/Lectures/Lecture 20/COGS 13 Lecture 20 Study Guide.md": [
+  "COGS 13 Lecture 20 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 01/COGS 14A Lecture 01 Study Guide.md": [
+  "COGS 14A Lecture 01 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 02/COGS 14A Lecture 02 Study Guide.md": [
+  "COGS 14A Lecture 02 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 03/COGS 14A Lecture 03 Study Guide.md": [
+  "COGS 14A Lecture 03 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 04/COGS 14A Lecture 04 Study Guide.md": [
+  "COGS 14A Lecture 04 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 05/COGS 14A Lecture 05 Study Guide.md": [
+  "COGS 14A Lecture 05 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 06/COGS 14A Lecture 06 Study Guide.md": [
+  "COGS 14A Lecture 06 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 07/COGS 14A Lecture 07 Study Guide.md": [
+  "COGS 14A Lecture 07 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 08/COGS 14A Lecture 08 Study Guide.md": [
+  "COGS 14A Lecture 08 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 09/COGS 14A Lecture 09 Study Guide.md": [
+  "COGS 14A Lecture 09 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 10/COGS 14A Lecture 10 Study Guide.md": [
+  "COGS 14A Lecture 10 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 11/COGS 14A Lecture 11 Study Guide.md": [
+  "COGS 14A Lecture 11 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 12/COGS 14A Lecture 12 Study Guide.md": [
+  "COGS 14A Lecture 12 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 13/COGS 14A Lecture 13 Study Guide.md": [
+  "COGS 14A Lecture 13 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 14/COGS 14A Lecture 14 Study Guide.md": [
+  "COGS 14A Lecture 14 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 15/COGS 14A Lecture 15 Study Guide.md": [
+  "COGS 14A Lecture 15 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 16/COGS 14A Lecture 16 Study Guide.md": [
+  "COGS 14A Lecture 16 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 17/COGS 14A Lecture 17 Study Guide.md": [
+  "COGS 14A Lecture 17 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 18/COGS 14A Lecture 18 Study Guide.md": [
+  "COGS 14A Lecture 18 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 19/COGS 14A Lecture 19 Study Guide.md": [
+  "COGS 14A Lecture 19 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 20/COGS 14A Lecture 20 Study Guide.md": [
+  "COGS 14A Lecture 20 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 21/COGS 14A Lecture 21 Study Guide.md": [
+  "COGS 14A Lecture 21 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 22/COGS 14A Lecture 22 Study Guide.md": [
+  "COGS 14A Lecture 22 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 23/COGS 14A Lecture 23 Study Guide.md": [
+  "COGS 14A Lecture 23 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 24/COGS 14A Lecture 24 Study Guide.md": [
+  "COGS 14A Lecture 24 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 25/COGS 14A Lecture 25 Study Guide.md": [
+  "COGS 14A Lecture 25 Slides"
+ ],
+ "courses/COGS 14A/Lectures/Lecture 26/COGS 14A Lecture 26 Study Guide.md": [
+  "COGS 14A Lecture 26 Slides"
+ ],
+ "courses/COGS 14B/Lectures/Lecture 01/COGS 14B Lecture 01 Study Guide.md": [
+  "COGS 14B Lecture 01 Slides - Research Methods"
+ ],
+ "courses/COGS 14B/Lectures/Lecture 02/COGS 14B Lecture 02 Study Guide.md": [
+  "COGS 14B Lecture 02 Slides - Frequency Distributions",
+  "COGS 14B Lecture 02 Slides - Visual Displays"
+ ],
+ "courses/COGS 14B/Lectures/Lecture 03/COGS 14B Lecture 03 Study Guide.md": [
+  "COGS 14B Lecture 03 Slides - Shape and Skew"
+ ],
+ "courses/COGS 14B/Lectures/Lecture 04/COGS 14B Lecture 04 Study Guide.md": [
+  "COGS 14B Lecture 04 Slides - Central Tendency"
+ ],
+ "courses/COGS 14B/Lectures/Lecture 05/COGS 14B Lecture 05 Study Guide.md": [
+  "COGS 14B Lecture 05 Slides - Measures of Variability"
+ ],
+ "courses/COGS 14B/Lectures/Lecture 06/COGS 14B Lecture 06 Study Guide.md": [
+  "COGS 14B Lecture 06 Slides - Probability"
+ ],
+ "courses/COGS 14B/Lectures/Lecture 07/COGS 14B Lecture 07 Study Guide.md": [
+  "COGS 14B Lecture 07 Slides - Normal Distribution",
+  "COGS 14B Lecture 07 Slides - Z-Score Exercises",
+  "COGS 14B Lecture 07 Slides - Z-Scores Practice"
+ ],
+ "courses/COGS 14B/Lectures/Lecture 08/COGS 14B Lecture 08 Study Guide.md": [
+  "COGS 14B Lecture 08 Slides - Distribution of Sample Means",
+  "COGS 14B Lecture 08 Slides - Z-Test Logic"
+ ],
+ "courses/COGS 14B/Lectures/Lecture 09/COGS 14B Lecture 09 Study Guide.md": [
+  "COGS 14B Lecture 09 Slides - Hypothesis Testing Framework"
+ ],
+ "courses/COGS 14B/Lectures/Lecture 10/COGS 14B Lecture 10 Study Guide.md": [
+  "COGS 14B Lecture 10 Slides - Hypothesis Testing using t",
+  "COGS 14B Lecture 10 Slides - Intro to t-Statistic Part 1",
+  "COGS 14B Lecture 10 Slides - Intro to t-Statistic Part 2",
+  "COGS 14B Lecture 10 Slides - Intro to t-Statistic Part 3",
+  "COGS 14B Lecture 10 Slides - Intro to t-Statistic Part 4",
+  "COGS 14B Lecture 10 Slides - Master t-Distribution Deck",
+  "COGS 14B Lecture 10 Slides - P-values"
+ ],
+ "courses/COGS 14B/Lectures/Lecture 11/COGS 14B Lecture 11 Study Guide.md": [
+  "COGS 14B Lecture 11 Slides - Independent t-Test Part 1",
+  "COGS 14B Lecture 11 Slides - Independent t-Test Part 2",
+  "COGS 14B Lecture 11 Slides - Independent t-Test Part 3"
+ ],
+ "courses/COGS 14B/Lectures/Lecture 12/COGS 14B Lecture 12 Study Guide.md": [
+  "COGS 14B Lecture 12 Slides - Dependent t-Test"
+ ],
+ "courses/COGS 150/Lectures/Lecture 01/COGS 150 Lecture 01 Study Guide.md": [
+  "COGS 150 Lecture 01 Slides - LLMs and Cognitive Science",
+  "Krogh (2008) - What are Artificial Neural networks (Reading 1)"
+ ],
+ "courses/COGS 150/Lectures/Lecture 02/COGS 150 Lecture 02 Study Guide.md": [
+  "COGS 150 Lecture 02 Slides - Language Modeling",
+  "Jurafsky & Martin (2026) Ch 3 N-Grams"
+ ],
+ "courses/COGS 150/Lectures/Lecture 03/COGS 150 Lecture 03 Study Guide.md": [
+  "COGS 150 Lecture 03 Slides - Embeddings to Transformers",
+  "Timothy B. Lee (2026) LLMs Explained"
+ ],
+ "courses/COGS 150/Lectures/Lecture 04/COGS 150 Lecture 04 Study Guide.md": [
+  "COGS 150 Lecture 04 Slides - Pre- and Post-Training",
+  "Jurafsky & Martin (2026) Ch 9 Embeddings"
+ ],
+ "courses/COGS 150/Lectures/Lecture 05/COGS 150 Lecture 05 Study Guide.md": [
+  "COGS 150 Lecture 05 Slides - What LLMs Understand",
+  "Jones et al. (2026) Distributional Semantics & Affordances"
+ ],
+ "courses/COGS 150/Lectures/Lecture 06/COGS 150 Lecture 06 Study Guide.md": [
+  "Binz & Schulz (2023) Cognitive Psychology of GPT-3",
+  "COGS 150 Lecture 06 Slides - LLMs Understanding and Reasoning"
+ ],
+ "courses/COGS 150/Lectures/Lecture 07/COGS 150 Lecture 07 Study Guide.md": [
+  "COGS 150 Lecture 07 Slides - Probing and Interpretability",
+  "Sean Trott (2024) Mechanistic Interpretability Explained"
+ ],
+ "courses/COGS 150/Lectures/Lecture 08/COGS 150 Lecture 08 Study Guide.md": [
+  "COGS 150 Lecture 08 Slides - Philosophical Issues in AI",
+  "Jones & Bergen (2026) Three-Party Turing Test"
+ ],
+ "courses/COGS 150/Lectures/Lecture 09/COGS 150 Lecture 09 Study Guide.md": [
+  "COGS 150 Lecture 09 Slides - Human-LLM Interactions",
+  "Jacobs et al. (2023) Mind Perception & ChatGPT"
+ ],
+ "courses/COGS 150/Lectures/Lecture 10/COGS 150 Lecture 10 Study Guide.md": [
+  "Bender et al. (2021) Dangers of Stochastic Parrots",
+  "COGS 150 Lecture 10 Slides - Risks and the Future"
+ ],
+ "courses/COGS 17/Lectures/Lecture 01/COGS 17 Lecture 01 Study Guide.md": [
+  "COGS 17 Lecture 01 Notes",
+  "COGS 17 Lecture 01 Slides",
+  "COGS 17 Lecture 01B Notes",
+  "COGS 17 Lecture 01B Slides"
+ ],
+ "courses/COGS 17/Lectures/Lecture 02/COGS 17 Lecture 02 Study Guide.md": [
+  "COGS 17 Lecture 02 Notes",
+  "COGS 17 Lecture 02 Slides",
+  "COGS 17 Lecture 02B Notes",
+  "COGS 17 Lecture 02B Slides"
+ ],
+ "courses/COGS 17/Lectures/Lecture 03/COGS 17 Lecture 03 Study Guide.md": [
+  "COGS 17 Lecture 03 Notes",
+  "COGS 17 Lecture 03 Slides"
+ ],
+ "courses/COGS 17/Lectures/Lecture 04/COGS 17 Lecture 04 Study Guide.md": [
+  "COGS 17 Lecture 04 Notes",
+  "COGS 17 Lecture 04 Slides",
+  "COGS 17 Lecture 04B Notes",
+  "COGS 17 Lecture 04B Slides"
+ ],
+ "courses/COGS 17/Lectures/Lecture 05/COGS 17 Lecture 05 Study Guide.md": [
+  "COGS 17 Lecture 05 Notes",
+  "COGS 17 Lecture 05 Slides"
+ ],
+ "courses/COGS 17/Lectures/Lecture 06/COGS 17 Lecture 06 Study Guide.md": [
+  "COGS 17 Lecture 06 Notes",
+  "COGS 17 Lecture 06 Slides"
+ ],
+ "courses/COGS 17/Lectures/Lecture 07/COGS 17 Lecture 07 Study Guide.md": [
+  "COGS 17 Lecture 07 Notes",
+  "COGS 17 Lecture 07 Slides"
+ ],
+ "courses/COGS 17/Lectures/Lecture 08/COGS 17 Lecture 08 Study Guide.md": [
+  "COGS 17 Lecture 08 Notes",
+  "COGS 17 Lecture 08 Slides"
+ ],
+ "courses/COGS 17/Lectures/Lecture 09/COGS 17 Lecture 09 Study Guide.md": [
+  "COGS 17 Lecture 09 Notes",
+  "COGS 17 Lecture 09 Slides"
+ ],
+ "courses/COGS 17/Lectures/Lecture 10/COGS 17 Lecture 10 Study Guide.md": [
+  "COGS 17 Lecture 10 Notes",
+  "COGS 17 Lecture 10 Slides"
+ ],
+ "courses/COGS 17/Lectures/Lecture 11/COGS 17 Lecture 11 Study Guide.md": [
+  "COGS 17 Lecture 11 Notes",
+  "COGS 17 Lecture 11 Slides"
+ ],
+ "courses/COGS 17/Lectures/Lecture 12/COGS 17 Lecture 12 Study Guide.md": [
+  "COGS 17 Lecture 12 Notes",
+  "COGS 17 Lecture 12 Slides"
+ ],
+ "courses/CSE 21/Lectures/Lecture 01/CSE 21 Lecture 01 Study Guide.md": [
+  "CSE21 1 Iterative Algorithms"
+ ],
+ "courses/CSE 21/Lectures/Lecture 02/CSE 21 Lecture 02 Study Guide.md": [
+  "CSE21 2 Recursive Algorithms"
+ ],
+ "courses/CSE 21/Lectures/Lecture 03/CSE 21 Lecture 03 Study Guide.md": [
+  "CSE21 3 Counting"
+ ],
+ "courses/CSE 21/Lectures/Lecture 04/CSE 21 Lecture 04 Study Guide.md": [
+  "CSE21 4 Probability"
+ ],
+ "courses/CSE 21/Lectures/Lecture 05/CSE 21 Lecture 05 Study Guide.md": [
+  "CSE21 5 Graph Algorithms"
+ ]
+}

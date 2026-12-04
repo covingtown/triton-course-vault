@@ -16,7 +16,7 @@ Needs Python 3 (standard library) and pandoc. Search is added afterwards by Page
 (`npx pagefind --site _site`), which the GitHub Action runs. Links to files that are not
 in the repo (slides, quizzes, readings) become plain text; slide citations become tags.
 """
-import collections, html, os, re, shutil, subprocess, sys
+import collections, html, json, os, re, shutil, subprocess, sys
 from urllib.parse import quote, unquote
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -93,7 +93,65 @@ WIKI = re.compile(r"(!?)\[\[([^\]|#\\]+)(#[^\]|\\]*)?(?:\\?\|([^\]]*))?\]\]")
 MDLINK = re.compile(r"(?<!!)\[([^\]]*)\]\(([^)\s]+?)(#[^)\s]*)?\)")
 
 
-def prepare(rel, text, pages):
+SOURCES = os.path.join(HERE, "sources.json")
+
+
+def source_index(pages):
+    """File names (not files) of each guide's slides, notes and readings, so a plain-text
+    citation like "Krogh 2008" can say which work it means. The PDFs aren't in the repo:
+    a local build lists them from the vault and saves the list to sources.json, which is
+    committed; the GitHub build reads that file."""
+    found = {}
+    for g in pages:
+        if not is_guide(g):
+            continue
+        lec, course = os.path.dirname(g), "/".join(g.split("/")[:2])
+        names = []
+        for d in (lec, course + "/Readings"):
+            full = os.path.join(ROOT, d)
+            if os.path.isdir(full):
+                names += sorted(os.path.splitext(f)[0] for f in os.listdir(full) if f.lower().endswith(".pdf"))
+        if names:
+            found[g] = names
+    if found:
+        old = open(SOURCES, encoding="utf-8").read() if os.path.exists(SOURCES) else ""
+        new = json.dumps(found, indent=1, ensure_ascii=False, sort_keys=True) + "\n"
+        if new != old:
+            open(SOURCES, "w", encoding="utf-8").write(new)
+        return found
+    return json.load(open(SOURCES, encoding="utf-8")) if os.path.exists(SOURCES) else {}
+
+
+def find_source(x, names):
+    """The file a citation piece names: "Notes p. 3", "Krogh 2008", "SfN Ch. 2, p. 5"."""
+    if not names:
+        return None
+    if re.match(r"Slides?\b", x):
+        decks = [n for n in names if "Slides" in n]
+        return decks[0] if len(decks) == 1 else None
+    if x.startswith("Notes"):
+        notes = [n for n in names if re.search(r"\bNotes\b", n)]
+        part = re.search(r"\[(\d+)([A-Z])\]", x)  # "[1B]": the notes of lecture 01B
+        if part:
+            notes = [n for n in notes if re.search(rf"\b0*{part.group(1)}{part.group(2)} Notes\b", n)]
+        elif len(notes) > 1:
+            notes = [n for n in notes if not re.search(r"\d[A-Z] Notes\b", n)]
+        return notes[0] if len(notes) == 1 else None
+    year = re.search(r"\b(19|20)\d\d\b", x)
+    word = re.match(r"([A-Za-z][\w&.' -]*?)(?=\s+(?:et al|\(|\d|Ch\b|Chapter\b|pp?\.)|,|$)", x)
+    if not word:
+        return None
+    key = word.group(1).strip().lower()
+    hits = []
+    for n in names:
+        author = n.split("(")[0].strip()
+        initials = "".join(w[0] for w in author.split() if w[0].isalpha()).lower()
+        if (author.lower().startswith(key) or initials == key) and (not year or year.group(0) in n):
+            hits.append(n)
+    return hits[0] if len(hits) == 1 or (hits and year) else None
+
+
+def prepare(rel, text, pages, sources=None):
     """Obsidian Markdown -> pandoc Markdown: drop frontmatter and %% comments, resolve
     links. Links to published pages point at their .html; other links become text."""
     me, here = out_path(rel), os.path.dirname(rel)
@@ -134,14 +192,24 @@ def prepare(rel, text, pages):
     # Show those as tags too (outside fenced code, where diagrams live).
     # A citation can name several sources, "(Slides 44–52; Krogh 2008)" or "(Slide 3, Notes p. 2)":
     # each gets its own tag, and only slide tags say "slide deck".
+    names = (sources or {}).get(rel, [])
     def old_cite(m):
         pieces = [x.strip() for x in re.split(r";|,(?=\s*(?!(?:Part|Lecture)\b|pp?\.)[A-Za-z])", m.group(1)) if x.strip()]
         tags = []
         for x in pieces:
-            if re.match(r"Slides?\b", x):
-                tip = f"{x} of this lecture's slide deck. Not included here: use your own course copy."
+            src = find_source(x, names)
+            slide = re.match(r"Slides?\b", x)
+            if src and slide:
+                tip = f"{x} of {src}."
+            elif slide:
+                tip = f"{x} of this lecture's slide deck."
+            elif src and re.search(r"\b(?:pp?\.|Ch\.?|Chapter)\s", x):
+                tip = f"{x} in {src}."
+            elif src:
+                tip = f"{src}." + ("" if "Slides" in src else " Assigned for this lecture.")
             else:
-                tip = f"{x}: from this lecture's assigned reading or notes. Not included here: use your own copy."
+                tip = f"{x}: from this lecture's assigned reading or notes."
+            tip += " Not included here: use your own course copy."
             tags.append(f'<span class="cite" tabindex="0" data-tip="{html.escape(tip, quote=True)}">{html.escape(x)}</span>')
         return " ".join(tags)
     parts = re.split(r"(^```.*?^```[ \t]*$|\$\$.*?\$\$|\$[^$\n]+\$)", text, flags=re.S | re.M)
@@ -503,11 +571,12 @@ def main():
     pages = {f for f in files if f == "README.md" or f == CONTRIB or is_hub(f) or is_guide(f)}
     pages = {f for f in pages if os.path.isfile(os.path.join(ROOT, f))}
     courses, texts = course_data(sorted(pages))
+    sources = source_index(pages)
     dates = last_updated(pages)
     for c in courses.values():  # render every guide once; the course page uses its summary and length
         for g in c["guides"]:
             g["course"] = c["code"]
-            g["body"] = render(prepare(g["rel"], texts[g["rel"]], pages))
+            g["body"] = render(prepare(g["rel"], texts[g["rel"]], pages, sources))
             g["preview"] = preview(g["body"])
             words = len(re.findall(r"\w+", strip_tags(g["body"])))
             g["minutes"] = max(1, round(words / 230))
