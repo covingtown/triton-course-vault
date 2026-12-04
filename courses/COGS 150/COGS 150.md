@@ -15,28 +15,28 @@
 
 | Lecture Slot | Topic Title | Slides | Readings | Transcript / Notes |
 |---|---|---|---|---|
-| **Lecture 01** | LLMs and Cognitive Science & History of Neural Networks | [[Lectures/Lecture 01/COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf\|Slides]] | [[Lectures/Lecture 01/Krogh (2008) - What are Artificial Neural networks (Reading 1).pdf\|Reading]] | [[Lectures/Lecture 01/COGS 150 Lecture 01 Study Guide.md\|Study Guide]] |
-| **Lecture 02** | Language Modeling | [[Lectures/Lecture 02/COGS 150 Lecture 02 Slides - Language Modeling.pdf\|Slides]] | [[Lectures/Lecture 02/Jurafsky & Martin (2026) Ch 3 N-Grams.pdf\|Reading]] | [[Lectures/Lecture 02/COGS 150 Lecture 02 Study Guide.md\|Study Guide]] |
-| **Lecture 03** | From Embeddings to Transformers | [[Lectures/Lecture 03/COGS 150 Lecture 03 Slides - Embeddings to Transformers.pdf\|Slides]] | [[Lectures/Lecture 03/Timothy B. Lee (2026) LLMs Explained.pdf\|Reading]] | [[Lectures/Lecture 03/COGS 150 Lecture 03 Study Guide.md\|Study Guide]] |
-| **Lecture 04** | Pre- and Post-Training | [[Lectures/Lecture 04/COGS 150 Lecture 04 Slides - Pre- and Post-Training.pdf\|Slides]] | [[Lectures/Lecture 04/Jurafsky & Martin (2026) Ch 9 Embeddings.pdf\|Reading]] | [[Lectures/Lecture 04/COGS 150 Lecture 04 Study Guide.md\|Study Guide]] |
-| **Lecture 05** | What LLMs Understand | [[Lectures/Lecture 05/COGS 150 Lecture 05 Slides - What LLMs Understand.pdf\|Slides]] | [[Lectures/Lecture 05/Jones et al. (2026) Distributional Semantics & Affordances.pdf\|Reading]] | [[Lectures/Lecture 05/COGS 150 Lecture 05 Study Guide.md\|Study Guide]] |
-| **Lecture 06** | LLMs Understanding and Reasoning | [[Lectures/Lecture 06/COGS 150 Lecture 06 Slides - LLMs Understanding and Reasoning.pdf\|Slides]] | [[Lectures/Lecture 06/Binz & Schulz (2023) Cognitive Psychology of GPT-3.pdf\|Reading]] | [[Lectures/Lecture 06/COGS 150 Lecture 06 Study Guide.md\|Study Guide]] |
-| **Lecture 07** | Probing and Interpretability | [[Lectures/Lecture 07/COGS 150 Lecture 07 Slides - Probing and Interpretability.pdf\|Slides]] | [[Lectures/Lecture 07/Sean Trott (2024) Mechanistic Interpretability Explained.pdf\|Reading]] | [[Lectures/Lecture 07/COGS 150 Lecture 07 Study Guide.md\|Study Guide]] |
-| **Lecture 08** | Philosophical Issues in AI & Empirical Turing Testing | [[Lectures/Lecture 08/COGS 150 Lecture 08 Slides - Philosophical Issues in AI.pdf\|Slides]] | [[Lectures/Lecture 08/Jones & Bergen (2026) Three-Party Turing Test.pdf\|Reading]] | [[Lectures/Lecture 08/COGS 150 Lecture 08 Study Guide.md\|Study Guide]] |
-| **Lecture 09** | Human-LLM Interactions | [[Lectures/Lecture 09/COGS 150 Lecture 09 Slides - Human-LLM Interactions.pdf\|Slides]] | [[Lectures/Lecture 09/Jacobs et al. (2023) Mind Perception & ChatGPT.pdf\|Reading]] | [[Lectures/Lecture 09/COGS 150 Lecture 09 Study Guide.md\|Study Guide]] |
-| **Lecture 10** | Risks and the Future of Large Language Models | [[Lectures/Lecture 10/COGS 150 Lecture 10 Slides - Risks and the Future.pdf\|Slides]] | [[Lectures/Lecture 10/Bender et al. (2021) Dangers of Stochastic Parrots.pdf\|Reading]] | [[Lectures/Lecture 10/COGS 150 Lecture 10 Study Guide.md\|Study Guide]] |
+| **Lecture 01** | LLMs and Cognitive Science & History of Neural Networks | [Slides](Lectures/Lecture%2001/COGS%20150%20Lecture%2001%20Slides%20-%20LLMs%20and%20Cognitive%20Science.pdf) | [Reading](Lectures/Lecture%2001/Krogh%20%282008%29%20-%20What%20are%20Artificial%20Neural%20networks%20%28Reading%201%29.pdf) | [Study Guide](Lectures/Lecture%2001/COGS%20150%20Lecture%2001%20Study%20Guide.md) |
+| **Lecture 02** | Language Modeling | [Slides](Lectures/Lecture%2002/COGS%20150%20Lecture%2002%20Slides%20-%20Language%20Modeling.pdf) | [Reading](Lectures/Lecture%2002/Jurafsky%20%26%20Martin%20%282026%29%20Ch%203%20N-Grams.pdf) | [Study Guide](Lectures/Lecture%2002/COGS%20150%20Lecture%2002%20Study%20Guide.md) |
+| **Lecture 03** | From Embeddings to Transformers | [Slides](Lectures/Lecture%2003/COGS%20150%20Lecture%2003%20Slides%20-%20Embeddings%20to%20Transformers.pdf) | [Reading](Lectures/Lecture%2003/Timothy%20B.%20Lee%20%282026%29%20LLMs%20Explained.pdf) | [Study Guide](Lectures/Lecture%2003/COGS%20150%20Lecture%2003%20Study%20Guide.md) |
+| **Lecture 04** | Pre- and Post-Training | [Slides](Lectures/Lecture%2004/COGS%20150%20Lecture%2004%20Slides%20-%20Pre-%20and%20Post-Training.pdf) | [Reading](Lectures/Lecture%2004/Jurafsky%20%26%20Martin%20%282026%29%20Ch%209%20Embeddings.pdf) | [Study Guide](Lectures/Lecture%2004/COGS%20150%20Lecture%2004%20Study%20Guide.md) |
+| **Lecture 05** | What LLMs Understand | [Slides](Lectures/Lecture%2005/COGS%20150%20Lecture%2005%20Slides%20-%20What%20LLMs%20Understand.pdf) | [Reading](Lectures/Lecture%2005/Jones%20et%20al.%20%282026%29%20Distributional%20Semantics%20%26%20Affordances.pdf) | [Study Guide](Lectures/Lecture%2005/COGS%20150%20Lecture%2005%20Study%20Guide.md) |
+| **Lecture 06** | LLMs Understanding and Reasoning | [Slides](Lectures/Lecture%2006/COGS%20150%20Lecture%2006%20Slides%20-%20LLMs%20Understanding%20and%20Reasoning.pdf) | [Reading](Lectures/Lecture%2006/Binz%20%26%20Schulz%20%282023%29%20Cognitive%20Psychology%20of%20GPT-3.pdf) | [Study Guide](Lectures/Lecture%2006/COGS%20150%20Lecture%2006%20Study%20Guide.md) |
+| **Lecture 07** | Probing and Interpretability | [Slides](Lectures/Lecture%2007/COGS%20150%20Lecture%2007%20Slides%20-%20Probing%20and%20Interpretability.pdf) | [Reading](Lectures/Lecture%2007/Sean%20Trott%20%282024%29%20Mechanistic%20Interpretability%20Explained.pdf) | [Study Guide](Lectures/Lecture%2007/COGS%20150%20Lecture%2007%20Study%20Guide.md) |
+| **Lecture 08** | Philosophical Issues in AI & Empirical Turing Testing | [Slides](Lectures/Lecture%2008/COGS%20150%20Lecture%2008%20Slides%20-%20Philosophical%20Issues%20in%20AI.pdf) | [Reading](Lectures/Lecture%2008/Jones%20%26%20Bergen%20%282026%29%20Three-Party%20Turing%20Test.pdf) | [Study Guide](Lectures/Lecture%2008/COGS%20150%20Lecture%2008%20Study%20Guide.md) |
+| **Lecture 09** | Human-LLM Interactions | [Slides](Lectures/Lecture%2009/COGS%20150%20Lecture%2009%20Slides%20-%20Human-LLM%20Interactions.pdf) | [Reading](Lectures/Lecture%2009/Jacobs%20et%20al.%20%282023%29%20Mind%20Perception%20%26%20ChatGPT.pdf) | [Study Guide](Lectures/Lecture%2009/COGS%20150%20Lecture%2009%20Study%20Guide.md) |
+| **Lecture 10** | Risks and the Future of Large Language Models | [Slides](Lectures/Lecture%2010/COGS%20150%20Lecture%2010%20Slides%20-%20Risks%20and%20the%20Future.pdf) | [Reading](Lectures/Lecture%2010/Bender%20et%20al.%20%282021%29%20Dangers%20of%20Stochastic%20Parrots.pdf) | [Study Guide](Lectures/Lecture%2010/COGS%20150%20Lecture%2010%20Study%20Guide.md) |
 
 ---
 
 ## Assigned Primary Literature & Textbook Readings
 
-- [[Lectures/Lecture 01/Krogh (2008) - What are Artificial Neural networks (Reading 1).pdf]]
-- [[Lectures/Lecture 02/Jurafsky & Martin (2026) Ch 3 N-Grams.pdf]]
-- [[Lectures/Lecture 03/Timothy B. Lee (2026) LLMs Explained.pdf]]
-- [[Lectures/Lecture 04/Jurafsky & Martin (2026) Ch 9 Embeddings.pdf]]
-- [[Lectures/Lecture 05/Jones et al. (2026) Distributional Semantics & Affordances.pdf]]
-- [[Lectures/Lecture 06/Binz & Schulz (2023) Cognitive Psychology of GPT-3.pdf]]
-- [[Lectures/Lecture 07/Sean Trott (2024) Mechanistic Interpretability Explained.pdf]]
-- [[Lectures/Lecture 08/Jones & Bergen (2026) Three-Party Turing Test.pdf]]
-- [[Lectures/Lecture 09/Jacobs et al. (2023) Mind Perception & ChatGPT.pdf]]
-- [[Lectures/Lecture 10/Bender et al. (2021) Dangers of Stochastic Parrots.pdf]]
+- [Krogh (2008) - What are Artificial Neural networks (Reading 1)](Lectures/Lecture%2001/Krogh%20%282008%29%20-%20What%20are%20Artificial%20Neural%20networks%20%28Reading%201%29.pdf)
+- [Jurafsky & Martin (2026) Ch 3 N-Grams](Lectures/Lecture%2002/Jurafsky%20%26%20Martin%20%282026%29%20Ch%203%20N-Grams.pdf)
+- [Timothy B. Lee (2026) LLMs Explained](Lectures/Lecture%2003/Timothy%20B.%20Lee%20%282026%29%20LLMs%20Explained.pdf)
+- [Jurafsky & Martin (2026) Ch 9 Embeddings](Lectures/Lecture%2004/Jurafsky%20%26%20Martin%20%282026%29%20Ch%209%20Embeddings.pdf)
+- [Jones et al. (2026) Distributional Semantics & Affordances](Lectures/Lecture%2005/Jones%20et%20al.%20%282026%29%20Distributional%20Semantics%20%26%20Affordances.pdf)
+- [Binz & Schulz (2023) Cognitive Psychology of GPT-3](Lectures/Lecture%2006/Binz%20%26%20Schulz%20%282023%29%20Cognitive%20Psychology%20of%20GPT-3.pdf)
+- [Sean Trott (2024) Mechanistic Interpretability Explained](Lectures/Lecture%2007/Sean%20Trott%20%282024%29%20Mechanistic%20Interpretability%20Explained.pdf)
+- [Jones & Bergen (2026) Three-Party Turing Test](Lectures/Lecture%2008/Jones%20%26%20Bergen%20%282026%29%20Three-Party%20Turing%20Test.pdf)
+- [Jacobs et al. (2023) Mind Perception & ChatGPT](Lectures/Lecture%2009/Jacobs%20et%20al.%20%282023%29%20Mind%20Perception%20%26%20ChatGPT.pdf)
+- [Bender et al. (2021) Dangers of Stochastic Parrots](Lectures/Lecture%2010/Bender%20et%20al.%20%282021%29%20Dangers%20of%20Stochastic%20Parrots.pdf)

@@ -15,8 +15,8 @@
 
 | Lecture Slot | Topic Title | Slides | Readings | Transcript / Notes |
 |---|---|---|---|---|
-| **Lecture 1** | Probability Axioms & Combinatorics | [[Lectures/Lecture 1/MATH 180A Lecture 01 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 1/MATH 180A Lecture 01 Study Guide.md\|Study Guide]] |
-| **Lecture 2** | Conditional Probability & Bayes' Theorem | [[Lectures/Lecture 2/MATH 180A Lecture 02 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 2/MATH 180A Lecture 02 Study Guide.md\|Study Guide]] |
+| **Lecture 1** | Probability Axioms & Combinatorics | [Slides](Lectures/Lecture%201/MATH%20180A%20Lecture%2001%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%201/MATH%20180A%20Lecture%2001%20Study%20Guide.md) |
+| **Lecture 2** | Conditional Probability & Bayes' Theorem | [Slides](Lectures/Lecture%202/MATH%20180A%20Lecture%2002%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%202/MATH%20180A%20Lecture%2002%20Study%20Guide.md) |
 
 ---
 

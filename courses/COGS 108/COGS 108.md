@@ -7,7 +7,7 @@
 
 ## Course Metadata & Syllabus
 
-- **Course Info**: [[COGS 108 Syllabus & Course Overview.pdf]]
+- **Course Info**: [COGS 108 Syllabus & Course Overview](Course%20Info/COGS%20108%20Syllabus%20%26%20Course%20Overview.pdf)
 
 ---
 
@@ -15,23 +15,23 @@
 
 | Lecture Slot | Topic Title | Slides | Readings | Transcript / Notes |
 |---|---|---|---|---|
-| **Lecture 01** | Git and GitHub Parts 1 & 2 | [[Lectures/Lecture 01/COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf\|Slides]] | — | [[Lectures/Lecture 01/COGS 108 Lecture 01 Study Guide.md\|Study Guide]] |
-| **Lecture 02** | Data Structures | [[Lectures/Lecture 02/COGS 108 Lecture 02 Slides - Data Structures.pdf\|Slides]] | — | [[Lectures/Lecture 02/COGS 108 Lecture 02 Study Guide.md\|Study Guide]] |
-| **Lecture 03** | Data Intuition | [[Lectures/Lecture 03/COGS 108 Lecture 03 Slides - Data Intuition.pdf\|Slides]] | — | [[Lectures/Lecture 03/COGS 108 Lecture 03 Study Guide.md\|Study Guide]] |
-| **Lecture 04** | Data Ethics | [[Lectures/Lecture 04/COGS 108 Lecture 04 Slides - Data Ethics.pdf\|Slides]] | — | [[Lectures/Lecture 04/COGS 108 Lecture 04 Study Guide.md\|Study Guide]] |
-| **Lecture 05** | Analytical Approaches & The Data Science Process | [[Lectures/Lecture 05/COGS 108 Lecture 05 Slides - DS Process.pdf\|Slides]] | — | [[Lectures/Lecture 05/COGS 108 Lecture 05 Study Guide.md\|Study Guide]] |
-| **Lecture 06** | Data Collection and Sampling | [[Lectures/Lecture 06/COGS 108 Lecture 06 Slides - Data Collection and Sampling.pdf\|Slides]] | — | [[Lectures/Lecture 06/COGS 108 Lecture 06 Study Guide.md\|Study Guide]] |
-| **Lecture 07** | Statistical Inference 1 | [[Lectures/Lecture 07/COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf\|Slides]] | — | [[Lectures/Lecture 07/COGS 108 Lecture 07 Study Guide.md\|Study Guide]] |
-| **Lecture 08** | Correlation and Regression | [[Lectures/Lecture 08/COGS 108 Lecture 08 Slides - Correlation and Regression.pdf\|Slides]] | — | [[Lectures/Lecture 08/COGS 108 Lecture 08 Study Guide.md\|Study Guide]] |
-| **Lecture 09** | Statistical Inference III (Non-Parametric Tests & Geospatial Statistics) | [[Lectures/Lecture 09/COGS 108 Lecture 09 Slides - Inferential Stats and ANOVA.pdf\|Slides]] | — | [[Lectures/Lecture 09/COGS 108 Lecture 09 Study Guide.md\|Study Guide]] |
-| **Lecture 10** | Dimensionality Reduction & PCA | [[Lectures/Lecture 10/COGS 108 Lecture 10 Slides - Dimensionality Reduction PCA.pdf\|Slides]] | — | [[Lectures/Lecture 10/COGS 108 Lecture 10 Study Guide.md\|Study Guide]] |
-| **Lecture 11** | Machine Learning Overview | [[Lectures/Lecture 11/COGS 108 Lecture 11 Slides - ML Overview.pdf\|Slides]] | — | [[Lectures/Lecture 11/COGS 108 Lecture 11 Study Guide.md\|Study Guide]] |
-| **Lecture 12** | Classification Algorithms | [[Lectures/Lecture 12/COGS 108 Lecture 12 Slides - Classification Algorithms.pdf\|Slides]] | — | [[Lectures/Lecture 12/COGS 108 Lecture 12 Study Guide.md\|Study Guide]] |
-| **Lecture 13** | Model Assessment Metrics | [[Lectures/Lecture 13/COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf\|Slides]] | — | [[Lectures/Lecture 13/COGS 108 Lecture 13 Study Guide.md\|Study Guide]] |
-| **Lecture 14** | Natural Language Processing (NLP) & Text Analysis | [[Lectures/Lecture 14/COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf\|Slides]] | — | [[Lectures/Lecture 14/COGS 108 Lecture 14 Study Guide.md\|Study Guide]] |
-| **Lecture 15** | Measurement Errors and Bias | [[Lectures/Lecture 15/COGS 108 Lecture 15 Slides - Measurement Errors and Bias.pdf\|Slides]] | — | [[Lectures/Lecture 15/COGS 108 Lecture 15 Study Guide.md\|Study Guide]] |
-| **Lecture 16** | P-Hacking and Reproducibility | [[Lectures/Lecture 16/COGS 108 Lecture 16 Slides - P-Hacking and Reproducibility.pdf\|Slides]] | — | [[Lectures/Lecture 16/COGS 108 Lecture 16 Study Guide.md\|Study Guide]] |
-| **Lecture 17** | Communication, Errors, Final Projects, and the Challenger / Shoemaker Case Studies | [[Lectures/Lecture 17/COGS 108 Lecture 17 Slides - Final Projects and Challenger Case.pdf\|Slides]] | — | [[Lectures/Lecture 17/COGS 108 Lecture 17 Study Guide.md\|Study Guide]] |
+| **Lecture 01** | Git and GitHub Parts 1 & 2 | [Slides](Lectures/Lecture%2001/COGS%20108%20Lecture%2001%20Slides%20-%20Git%20and%20GitHub%20Part%202.pdf) | — | [Study Guide](Lectures/Lecture%2001/COGS%20108%20Lecture%2001%20Study%20Guide.md) |
+| **Lecture 02** | Data Structures | [Slides](Lectures/Lecture%2002/COGS%20108%20Lecture%2002%20Slides%20-%20Data%20Structures.pdf) | — | [Study Guide](Lectures/Lecture%2002/COGS%20108%20Lecture%2002%20Study%20Guide.md) |
+| **Lecture 03** | Data Intuition | [Slides](Lectures/Lecture%2003/COGS%20108%20Lecture%2003%20Slides%20-%20Data%20Intuition.pdf) | — | [Study Guide](Lectures/Lecture%2003/COGS%20108%20Lecture%2003%20Study%20Guide.md) |
+| **Lecture 04** | Data Ethics | [Slides](Lectures/Lecture%2004/COGS%20108%20Lecture%2004%20Slides%20-%20Data%20Ethics.pdf) | — | [Study Guide](Lectures/Lecture%2004/COGS%20108%20Lecture%2004%20Study%20Guide.md) |
+| **Lecture 05** | Analytical Approaches & The Data Science Process | [Slides](Lectures/Lecture%2005/COGS%20108%20Lecture%2005%20Slides%20-%20DS%20Process.pdf) | — | [Study Guide](Lectures/Lecture%2005/COGS%20108%20Lecture%2005%20Study%20Guide.md) |
+| **Lecture 06** | Data Collection and Sampling | [Slides](Lectures/Lecture%2006/COGS%20108%20Lecture%2006%20Slides%20-%20Data%20Collection%20and%20Sampling.pdf) | — | [Study Guide](Lectures/Lecture%2006/COGS%20108%20Lecture%2006%20Study%20Guide.md) |
+| **Lecture 07** | Statistical Inference 1 | [Slides](Lectures/Lecture%2007/COGS%20108%20Lecture%2007%20Slides%20-%20EDA%20and%20Cleaning.pdf) | — | [Study Guide](Lectures/Lecture%2007/COGS%20108%20Lecture%2007%20Study%20Guide.md) |
+| **Lecture 08** | Correlation and Regression | [Slides](Lectures/Lecture%2008/COGS%20108%20Lecture%2008%20Slides%20-%20Correlation%20and%20Regression.pdf) | — | [Study Guide](Lectures/Lecture%2008/COGS%20108%20Lecture%2008%20Study%20Guide.md) |
+| **Lecture 09** | Statistical Inference III (Non-Parametric Tests & Geospatial Statistics) | [Slides](Lectures/Lecture%2009/COGS%20108%20Lecture%2009%20Slides%20-%20Inferential%20Stats%20and%20ANOVA.pdf) | — | [Study Guide](Lectures/Lecture%2009/COGS%20108%20Lecture%2009%20Study%20Guide.md) |
+| **Lecture 10** | Dimensionality Reduction & PCA | [Slides](Lectures/Lecture%2010/COGS%20108%20Lecture%2010%20Slides%20-%20Dimensionality%20Reduction%20PCA.pdf) | — | [Study Guide](Lectures/Lecture%2010/COGS%20108%20Lecture%2010%20Study%20Guide.md) |
+| **Lecture 11** | Machine Learning Overview | [Slides](Lectures/Lecture%2011/COGS%20108%20Lecture%2011%20Slides%20-%20ML%20Overview.pdf) | — | [Study Guide](Lectures/Lecture%2011/COGS%20108%20Lecture%2011%20Study%20Guide.md) |
+| **Lecture 12** | Classification Algorithms | [Slides](Lectures/Lecture%2012/COGS%20108%20Lecture%2012%20Slides%20-%20Classification%20Algorithms.pdf) | — | [Study Guide](Lectures/Lecture%2012/COGS%20108%20Lecture%2012%20Study%20Guide.md) |
+| **Lecture 13** | Model Assessment Metrics | [Slides](Lectures/Lecture%2013/COGS%20108%20Lecture%2013%20Slides%20-%20Model%20Assessment%20Metrics.pdf) | — | [Study Guide](Lectures/Lecture%2013/COGS%20108%20Lecture%2013%20Study%20Guide.md) |
+| **Lecture 14** | Natural Language Processing (NLP) & Text Analysis | [Slides](Lectures/Lecture%2014/COGS%20108%20Lecture%2014%20Slides%20-%20NLP%20Text%20Analysis.pdf) | — | [Study Guide](Lectures/Lecture%2014/COGS%20108%20Lecture%2014%20Study%20Guide.md) |
+| **Lecture 15** | Measurement Errors and Bias | [Slides](Lectures/Lecture%2015/COGS%20108%20Lecture%2015%20Slides%20-%20Measurement%20Errors%20and%20Bias.pdf) | — | [Study Guide](Lectures/Lecture%2015/COGS%20108%20Lecture%2015%20Study%20Guide.md) |
+| **Lecture 16** | P-Hacking and Reproducibility | [Slides](Lectures/Lecture%2016/COGS%20108%20Lecture%2016%20Slides%20-%20P-Hacking%20and%20Reproducibility.pdf) | — | [Study Guide](Lectures/Lecture%2016/COGS%20108%20Lecture%2016%20Study%20Guide.md) |
+| **Lecture 17** | Communication, Errors, Final Projects, and the Challenger / Shoemaker Case Studies | [Slides](Lectures/Lecture%2017/COGS%20108%20Lecture%2017%20Slides%20-%20Final%20Projects%20and%20Challenger%20Case.pdf) | — | [Study Guide](Lectures/Lecture%2017/COGS%20108%20Lecture%2017%20Study%20Guide.md) |
 | **Course Info** | — | — | — | — |
 
 ---

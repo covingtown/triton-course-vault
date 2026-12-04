@@ -15,32 +15,32 @@
 
 | Lecture Slot | Topic Title | Slides | Readings | Transcript / Notes |
 |---|---|---|---|---|
-| **Lecture 01** | Introduction to Research Methods | [[Lectures/Lecture 01/COGS 14A Lecture 01 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 01/COGS 14A Lecture 01 Study Guide.md\|Study Guide]] |
-| **Lecture 02** | Ways of Knowing: Introduction to the Scientific Method(s) | [[Lectures/Lecture 02/COGS 14A Lecture 02 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 02/COGS 14A Lecture 02 Study Guide.md\|Study Guide]] |
-| **Lecture 03** | Ways of Knowing (cont.) & Theories in Science | [[Lectures/Lecture 03/COGS 14A Lecture 03 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 03/COGS 14A Lecture 03 Study Guide.md\|Study Guide]] |
-| **Lecture 04** | The Research Process: Asking Scientific Questions | [[Lectures/Lecture 04/COGS 14A Lecture 04 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 04/COGS 14A Lecture 04 Study Guide.md\|Study Guide]] |
-| **Lecture 05** | Operationalizing & measuring | [[Lectures/Lecture 05/COGS 14A Lecture 05 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 05/COGS 14A Lecture 05 Study Guide.md\|Study Guide]] |
-| **Lecture 06** | Measurement Requirements & Hypotheses | [[Lectures/Lecture 06/COGS 14A Lecture 06 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 06/COGS 14A Lecture 06 Study Guide.md\|Study Guide]] |
-| **Lecture 07** | Hypothesis Testing & the Research Process | [[Lectures/Lecture 07/COGS 14A Lecture 07 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 07/COGS 14A Lecture 07 Study Guide.md\|Study Guide]] |
-| **Lecture 08** | The Research Process: The Practice of Cognitive Science | [[Lectures/Lecture 08/COGS 14A Lecture 08 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 08/COGS 14A Lecture 08 Study Guide.md\|Study Guide]] |
-| **Lecture 09** | The Research Process (Part 2) & Research Methods and Measures in Cognitive Science | [[Lectures/Lecture 09/COGS 14A Lecture 09 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 09/COGS 14A Lecture 09 Study Guide.md\|Study Guide]] |
-| **Lecture 10** | Research Methods and Measures in Cognitive Science | [[Lectures/Lecture 10/COGS 14A Lecture 10 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 10/COGS 14A Lecture 10 Study Guide.md\|Study Guide]] |
-| **Lecture 11** | More Measures & Ethics in Research | [[Lectures/Lecture 11/COGS 14A Lecture 11 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 11/COGS 14A Lecture 11 Study Guide.md\|Study Guide]] |
-| **Lecture 12** | Research Ethics | [[Lectures/Lecture 12/COGS 14A Lecture 12 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 12/COGS 14A Lecture 12 Study Guide.md\|Study Guide]] |
-| **Lecture 13** | Research Ethics, Misconduct, Funding, and Literature Searches | [[Lectures/Lecture 13/COGS 14A Lecture 13 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 13/COGS 14A Lecture 13 Study Guide.md\|Study Guide]] |
-| **Lecture 14** | Measurements and the role of statistics in research | [[Lectures/Lecture 14/COGS 14A Lecture 14 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 14/COGS 14A Lecture 14 Study Guide.md\|Study Guide]] |
-| **Lecture 15** | Measures for Comparing Groups & Scales of Measurement | [[Lectures/Lecture 15/COGS 14A Lecture 15 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 15/COGS 14A Lecture 15 Study Guide.md\|Study Guide]] |
-| **Lecture 16** | More Measures & Correlational Data | [[Lectures/Lecture 16/COGS 14A Lecture 16 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 16/COGS 14A Lecture 16 Study Guide.md\|Study Guide]] |
-| **Lecture 17** | Correlations vs. Controlled Between-Groups Designs | [[Lectures/Lecture 17/COGS 14A Lecture 17 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 17/COGS 14A Lecture 17 Study Guide.md\|Study Guide]] |
-| **Lecture 18** | Between-groups Designs & Experimental Control | [[Lectures/Lecture 18/COGS 14A Lecture 18 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 18/COGS 14A Lecture 18 Study Guide.md\|Study Guide]] |
-| **Lecture 19** | Within-Groups Designs | [[Lectures/Lecture 19/COGS 14A Lecture 19 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 19/COGS 14A Lecture 19 Study Guide.md\|Study Guide]] |
-| **Lecture 20** | Quasi-Experiments & Within-Subject Challenges | [[Lectures/Lecture 20/COGS 14A Lecture 20 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 20/COGS 14A Lecture 20 Study Guide.md\|Study Guide]] |
-| **Lecture 21** | Finishing Quasi-experiments; Factorial Designs | [[Lectures/Lecture 21/COGS 14A Lecture 21 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 21/COGS 14A Lecture 21 Study Guide.md\|Study Guide]] |
-| **Lecture 22** | Factorial Designs; Studying Change and Difference Due to Time | [[Lectures/Lecture 22/COGS 14A Lecture 22 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 22/COGS 14A Lecture 22 Study Guide.md\|Study Guide]] |
-| **Lecture 23** | Using Natural Settings | [[Lectures/Lecture 23/COGS 14A Lecture 23 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 23/COGS 14A Lecture 23 Study Guide.md\|Study Guide]] |
-| **Lecture 24** | Natural Settings & Nonreactive Measurement Techniques | [[Lectures/Lecture 24/COGS 14A Lecture 24 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 24/COGS 14A Lecture 24 Study Guide.md\|Study Guide]] |
-| **Lecture 25** | Single-Subject Designs | [[Lectures/Lecture 25/COGS 14A Lecture 25 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 25/COGS 14A Lecture 25 Study Guide.md\|Study Guide]] |
-| **Lecture 26** | Wrap-up & Review | [[Lectures/Lecture 26/COGS 14A Lecture 26 Slides.pdf\|Slides]] | — | [[Lectures/Lecture 26/COGS 14A Lecture 26 Study Guide.md\|Study Guide]] |
+| **Lecture 01** | Introduction to Research Methods | [Slides](Lectures/Lecture%2001/COGS%2014A%20Lecture%2001%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2001/COGS%2014A%20Lecture%2001%20Study%20Guide.md) |
+| **Lecture 02** | Ways of Knowing: Introduction to the Scientific Method(s) | [Slides](Lectures/Lecture%2002/COGS%2014A%20Lecture%2002%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2002/COGS%2014A%20Lecture%2002%20Study%20Guide.md) |
+| **Lecture 03** | Ways of Knowing (cont.) & Theories in Science | [Slides](Lectures/Lecture%2003/COGS%2014A%20Lecture%2003%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2003/COGS%2014A%20Lecture%2003%20Study%20Guide.md) |
+| **Lecture 04** | The Research Process: Asking Scientific Questions | [Slides](Lectures/Lecture%2004/COGS%2014A%20Lecture%2004%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2004/COGS%2014A%20Lecture%2004%20Study%20Guide.md) |
+| **Lecture 05** | Operationalizing & measuring | [Slides](Lectures/Lecture%2005/COGS%2014A%20Lecture%2005%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2005/COGS%2014A%20Lecture%2005%20Study%20Guide.md) |
+| **Lecture 06** | Measurement Requirements & Hypotheses | [Slides](Lectures/Lecture%2006/COGS%2014A%20Lecture%2006%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2006/COGS%2014A%20Lecture%2006%20Study%20Guide.md) |
+| **Lecture 07** | Hypothesis Testing & the Research Process | [Slides](Lectures/Lecture%2007/COGS%2014A%20Lecture%2007%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2007/COGS%2014A%20Lecture%2007%20Study%20Guide.md) |
+| **Lecture 08** | The Research Process: The Practice of Cognitive Science | [Slides](Lectures/Lecture%2008/COGS%2014A%20Lecture%2008%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2008/COGS%2014A%20Lecture%2008%20Study%20Guide.md) |
+| **Lecture 09** | The Research Process (Part 2) & Research Methods and Measures in Cognitive Science | [Slides](Lectures/Lecture%2009/COGS%2014A%20Lecture%2009%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2009/COGS%2014A%20Lecture%2009%20Study%20Guide.md) |
+| **Lecture 10** | Research Methods and Measures in Cognitive Science | [Slides](Lectures/Lecture%2010/COGS%2014A%20Lecture%2010%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2010/COGS%2014A%20Lecture%2010%20Study%20Guide.md) |
+| **Lecture 11** | More Measures & Ethics in Research | [Slides](Lectures/Lecture%2011/COGS%2014A%20Lecture%2011%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2011/COGS%2014A%20Lecture%2011%20Study%20Guide.md) |
+| **Lecture 12** | Research Ethics | [Slides](Lectures/Lecture%2012/COGS%2014A%20Lecture%2012%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2012/COGS%2014A%20Lecture%2012%20Study%20Guide.md) |
+| **Lecture 13** | Research Ethics, Misconduct, Funding, and Literature Searches | [Slides](Lectures/Lecture%2013/COGS%2014A%20Lecture%2013%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2013/COGS%2014A%20Lecture%2013%20Study%20Guide.md) |
+| **Lecture 14** | Measurements and the role of statistics in research | [Slides](Lectures/Lecture%2014/COGS%2014A%20Lecture%2014%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2014/COGS%2014A%20Lecture%2014%20Study%20Guide.md) |
+| **Lecture 15** | Measures for Comparing Groups & Scales of Measurement | [Slides](Lectures/Lecture%2015/COGS%2014A%20Lecture%2015%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2015/COGS%2014A%20Lecture%2015%20Study%20Guide.md) |
+| **Lecture 16** | More Measures & Correlational Data | [Slides](Lectures/Lecture%2016/COGS%2014A%20Lecture%2016%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2016/COGS%2014A%20Lecture%2016%20Study%20Guide.md) |
+| **Lecture 17** | Correlations vs. Controlled Between-Groups Designs | [Slides](Lectures/Lecture%2017/COGS%2014A%20Lecture%2017%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2017/COGS%2014A%20Lecture%2017%20Study%20Guide.md) |
+| **Lecture 18** | Between-groups Designs & Experimental Control | [Slides](Lectures/Lecture%2018/COGS%2014A%20Lecture%2018%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2018/COGS%2014A%20Lecture%2018%20Study%20Guide.md) |
+| **Lecture 19** | Within-Groups Designs | [Slides](Lectures/Lecture%2019/COGS%2014A%20Lecture%2019%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2019/COGS%2014A%20Lecture%2019%20Study%20Guide.md) |
+| **Lecture 20** | Quasi-Experiments & Within-Subject Challenges | [Slides](Lectures/Lecture%2020/COGS%2014A%20Lecture%2020%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2020/COGS%2014A%20Lecture%2020%20Study%20Guide.md) |
+| **Lecture 21** | Finishing Quasi-experiments; Factorial Designs | [Slides](Lectures/Lecture%2021/COGS%2014A%20Lecture%2021%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2021/COGS%2014A%20Lecture%2021%20Study%20Guide.md) |
+| **Lecture 22** | Factorial Designs; Studying Change and Difference Due to Time | [Slides](Lectures/Lecture%2022/COGS%2014A%20Lecture%2022%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2022/COGS%2014A%20Lecture%2022%20Study%20Guide.md) |
+| **Lecture 23** | Using Natural Settings | [Slides](Lectures/Lecture%2023/COGS%2014A%20Lecture%2023%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2023/COGS%2014A%20Lecture%2023%20Study%20Guide.md) |
+| **Lecture 24** | Natural Settings & Nonreactive Measurement Techniques | [Slides](Lectures/Lecture%2024/COGS%2014A%20Lecture%2024%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2024/COGS%2014A%20Lecture%2024%20Study%20Guide.md) |
+| **Lecture 25** | Single-Subject Designs | [Slides](Lectures/Lecture%2025/COGS%2014A%20Lecture%2025%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2025/COGS%2014A%20Lecture%2025%20Study%20Guide.md) |
+| **Lecture 26** | Wrap-up & Review | [Slides](Lectures/Lecture%2026/COGS%2014A%20Lecture%2026%20Slides.pdf) | — | [Study Guide](Lectures/Lecture%2026/COGS%2014A%20Lecture%2026%20Study%20Guide.md) |
 
 ---
 

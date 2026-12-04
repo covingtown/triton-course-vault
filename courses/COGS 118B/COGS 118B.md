@@ -15,13 +15,13 @@
 
 | Lecture Slot | Topic Title | Slides | Readings | Transcript / Notes |
 |---|---|---|---|---|
-| **Lecture 01** | Introduction to Machine Learning | [[Lectures/Lecture 01/COGS 118B Lecture 01 Slides - Intro to ML.pdf\|Slides]] | — | [[Lectures/Lecture 01/COGS 118B Lecture 01 Study Guide.md\|Study Guide]] |
-| **Lecture 02** | Probability and Stats | [[Lectures/Lecture 02/COGS 118B Lecture 02 Slides - Probability and Stats.pdf\|Slides]] | — | [[Lectures/Lecture 02/COGS 118B Lecture 02 Study Guide.md\|Study Guide]] |
-| **Lecture 03** | Linear Algebra | [[Lectures/Lecture 03/COGS 118B Lecture 03 Slides - Linear Algebra.pdf\|Slides]] | — | [[Lectures/Lecture 03/COGS 118B Lecture 03 Study Guide.md\|Study Guide]] |
-| **Lecture 04** | Principal Component Analysis | [[Lectures/Lecture 04/COGS 118B Lecture 04 Slides - Principal Component Analysis.pdf\|Slides]] | — | [[Lectures/Lecture 04/COGS 118B Lecture 04 Study Guide.md\|Study Guide]] |
-| **Lecture 05** | Clustering and K-Means | [[Lectures/Lecture 05/COGS 118B Lecture 05 Slides - Clustering and K-Means.pdf\|Slides]] | — | [[Lectures/Lecture 05/COGS 118B Lecture 05 Study Guide.md\|Study Guide]] |
-| **Lecture 06** | Hierarchical Clustering | [[Lectures/Lecture 06/COGS 118B Lecture 06 Slides - Hierarchical Clustering.pdf\|Slides]] | — | [[Lectures/Lecture 06/COGS 118B Lecture 06 Study Guide.md\|Study Guide]] |
-| **Lecture 07** | Maximum Likelihood Estimates (MLE) and the Expectation-Maximization (EM) Algorithm | [[Lectures/Lecture 07/COGS 118B Lecture 07 Slides - MLE and EM Algorithm.pdf\|Slides]] | — | [[Lectures/Lecture 07/COGS 118B Lecture 07 Study Guide.md\|Study Guide]] |
+| **Lecture 01** | Introduction to Machine Learning | [Slides](Lectures/Lecture%2001/COGS%20118B%20Lecture%2001%20Slides%20-%20Intro%20to%20ML.pdf) | — | [Study Guide](Lectures/Lecture%2001/COGS%20118B%20Lecture%2001%20Study%20Guide.md) |
+| **Lecture 02** | Probability and Stats | [Slides](Lectures/Lecture%2002/COGS%20118B%20Lecture%2002%20Slides%20-%20Probability%20and%20Stats.pdf) | — | [Study Guide](Lectures/Lecture%2002/COGS%20118B%20Lecture%2002%20Study%20Guide.md) |
+| **Lecture 03** | Linear Algebra | [Slides](Lectures/Lecture%2003/COGS%20118B%20Lecture%2003%20Slides%20-%20Linear%20Algebra.pdf) | — | [Study Guide](Lectures/Lecture%2003/COGS%20118B%20Lecture%2003%20Study%20Guide.md) |
+| **Lecture 04** | Principal Component Analysis | [Slides](Lectures/Lecture%2004/COGS%20118B%20Lecture%2004%20Slides%20-%20Principal%20Component%20Analysis.pdf) | — | [Study Guide](Lectures/Lecture%2004/COGS%20118B%20Lecture%2004%20Study%20Guide.md) |
+| **Lecture 05** | Clustering and K-Means | [Slides](Lectures/Lecture%2005/COGS%20118B%20Lecture%2005%20Slides%20-%20Clustering%20and%20K-Means.pdf) | — | [Study Guide](Lectures/Lecture%2005/COGS%20118B%20Lecture%2005%20Study%20Guide.md) |
+| **Lecture 06** | Hierarchical Clustering | [Slides](Lectures/Lecture%2006/COGS%20118B%20Lecture%2006%20Slides%20-%20Hierarchical%20Clustering.pdf) | — | [Study Guide](Lectures/Lecture%2006/COGS%20118B%20Lecture%2006%20Study%20Guide.md) |
+| **Lecture 07** | Maximum Likelihood Estimates (MLE) and the Expectation-Maximization (EM) Algorithm | [Slides](Lectures/Lecture%2007/COGS%20118B%20Lecture%2007%20Slides%20-%20MLE%20and%20EM%20Algorithm.pdf) | — | [Study Guide](Lectures/Lecture%2007/COGS%20118B%20Lecture%2007%20Study%20Guide.md) |
 
 ---
 

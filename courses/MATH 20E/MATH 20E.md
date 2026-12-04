@@ -15,7 +15,7 @@
 
 | Lecture Slot | Topic Title | Slides | Readings | Transcript / Notes |
 |---|---|---|---|---|
-| **Lecture 1** | Vector Fields, Line Integrals & Green's Theorem | — | — | [[Lectures/Lecture 1/MATH 20E Lecture 01 Study Guide.md\|Study Guide]] |
+| **Lecture 1** | Vector Fields, Line Integrals & Green's Theorem | — | — | [Study Guide](Lectures/Lecture%201/MATH%2020E%20Lecture%2001%20Study%20Guide.md) |
 
 ---
 

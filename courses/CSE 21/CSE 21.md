@@ -15,11 +15,11 @@
 
 | Lecture Slot | Topic Title | Slides | Readings | Transcript / Notes |
 |---|---|---|---|---|
-| **Lecture 01** | Iterative Algorithms & Correctness | — | — | [[Lectures/Lecture 01/CSE 21 Lecture 01 Study Guide.md\|Study Guide]] |
-| **Lecture 02** | Recursive Algorithms & Recurrence Relations | — | — | [[Lectures/Lecture 02/CSE 21 Lecture 02 Study Guide.md\|Study Guide]] |
-| **Lecture 03** | Combinatorics & Basic Proof Techniques | — | — | [[Lectures/Lecture 03/CSE 21 Lecture 03 Study Guide.md\|Study Guide]] |
-| **Lecture 04** | Probability & Random Variables | — | — | [[Lectures/Lecture 04/CSE 21 Lecture 04 Study Guide.md\|Study Guide]] |
-| **Lecture 05** | Graph Algorithms & Shortest Paths | — | — | [[Lectures/Lecture 05/CSE 21 Lecture 05 Study Guide.md\|Study Guide]] |
+| **Lecture 01** | Iterative Algorithms & Correctness | — | — | [Study Guide](Lectures/Lecture%2001/CSE%2021%20Lecture%2001%20Study%20Guide.md) |
+| **Lecture 02** | Recursive Algorithms & Recurrence Relations | — | — | [Study Guide](Lectures/Lecture%2002/CSE%2021%20Lecture%2002%20Study%20Guide.md) |
+| **Lecture 03** | Combinatorics & Basic Proof Techniques | — | — | [Study Guide](Lectures/Lecture%2003/CSE%2021%20Lecture%2003%20Study%20Guide.md) |
+| **Lecture 04** | Probability & Random Variables | — | — | [Study Guide](Lectures/Lecture%2004/CSE%2021%20Lecture%2004%20Study%20Guide.md) |
+| **Lecture 05** | Graph Algorithms & Shortest Paths | — | — | [Study Guide](Lectures/Lecture%2005/CSE%2021%20Lecture%2005%20Study%20Guide.md) |
 
 ---
 
