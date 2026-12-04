@@ -72,7 +72,7 @@
 ```mermaid
 graph TD
     A["Input Vector v"] --> B["Linear Transformation M"]
-    B --> C{"{"Transformation Type"}}
+    B --> C{"Transformation Type"}
     C -->|"Identity Matrix I"| D["Unchanged Vector v' = v"]
     C -->|"Scalar Multiplication"| E["Uniform Magnitude Scaling v' = cv"]
     C -->|"Rotation Matrix"| F["Angular Coordinate Rotation v' = Mv"]

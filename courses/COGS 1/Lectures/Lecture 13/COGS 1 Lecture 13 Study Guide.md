@@ -63,14 +63,14 @@
 
 ```mermaid
 graph TD
-    A["Formal Curriculum" \n "Acquire high GPA & technical skills"] --> B["The Last-Mile Problem" \n "Gap between raw project & job market asset"]
-    C["Hidden Curriculum" \n "Tacit knowledge of networking & interviewing"] --> B
-    B --> D["Pedagogical Interventions" \n "COGS 127 & Student-Led Guides"]
-    D --> E["Portfolio & Case Study Construction" \n "Visual polish + analytical reasoning"]
-    E --> F["Professional Outreach & Connections" \n "Cold emailing via .edu + Alumni networks"]
-    F --> G["Recruiter & AI Filter" \n "Optimized 1-page PDF resumes & referrals"]
-    G --> H["Experiential Milestones" \n "Internships, Contract Work & Freelancing"]
-    H --> I["Full-Time Industry Employment" \n "Product Designer / UX Researcher / PM"]
+    A["Formal Curriculum<br>Acquire high GPA & technical skills"] --> B["The Last-Mile Problem<br>Gap between raw project & job market asset"]
+    C["Hidden Curriculum<br>Tacit knowledge of networking & interviewing"] --> B
+    B --> D["Pedagogical Interventions<br>COGS 127 & Student-Led Guides"]
+    D --> E["Portfolio & Case Study Construction<br>Visual polish + analytical reasoning"]
+    E --> F["Professional Outreach & Connections<br>Cold emailing via .edu + Alumni networks"]
+    F --> G["Recruiter & AI Filter<br>Optimized 1-page PDF resumes & referrals"]
+    G --> H["Experiential Milestones<br>Internships, Contract Work & Freelancing"]
+    H --> I["Full-Time Industry Employment<br>Product Designer / UX Researcher / PM"]
 ```
 
 ---

@@ -47,7 +47,7 @@
 graph TD
     A["Observed Data Distribution"] --> B["Initialize Parameters (Theta: Means, Variances, Priors)"]
     B --> C["E-Step: Expectation"]
-    C -->|"Compute Posterior Probabilities P(Ck"| xi)"| D["Soft Assignment Weights for All Data Points"]
+    C -->|"Compute Posterior Probabilities P(Ck #124; xi)"| D["Soft Assignment Weights for All Data Points"]
     D --> E["M-Step: Maximization"]
     E -->|"Recalculate Parameters via Weighted Aggregation"| F["Updated Parameter Estimates"]
     F -->|"Check Convergence"| G{"Converged?"}

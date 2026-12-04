@@ -55,7 +55,7 @@ The operational goals of the research question dictate the dependent variables a
 ### Psychometric Reliability & Validity in Natural Settings
 * **Internal Validity:** The degree to which an observational procedure genuinely measures the theoretical construct it purports to measure within its natural environment `(Slide 22)`.
 * **Interobserver Reliability:** The mathematical consistency obtained between independent observers, calculated via the percentage agreement formula `(Slide 22)`:
-  $$\text{Percent Agreement} = \left( \frac{\text{# of agreements}}{\text{# of opportunities for agreement}} \right) \times 100$$
+  $$\text{Percent Agreement} = \left( \frac{\text{\# of agreements}}{\text{\# of opportunities for agreement}} \right) \times 100$$
 
 ### Behavioral Sampling Strategies
 Because researchers in natural settings face spatial and temporal constraints, systematic sampling strategies are required to avoid biased samples `(Slide 30)`:

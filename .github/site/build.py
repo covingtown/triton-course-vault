@@ -130,6 +130,15 @@ def prepare(rel, text, pages):
             return f"[{disp}]({rel_url(me, out_path(hit))})"
         return f'<span class="missing" title="Not in this repository">{disp}</span>'
 
+    # Older guides cite slides in plain text, often in code spans: `(Slides 16–20)`.
+    # Show those as tags too (outside fenced code, where diagrams live).
+    def old_cite(m):
+        inner = m.group(1).strip()
+        tip = f"{inner} of this lecture's slide deck. Not included here: use your own course copy."
+        return f'<span class="cite" tabindex="0" data-tip="{html.escape(tip, quote=True)}">{html.escape(inner)}</span>'
+    parts = re.split(r"(^```.*?^```[ \t]*$|\$\$.*?\$\$|\$[^$\n]+\$)", text, flags=re.S | re.M)
+    text = "".join(pt if pt.startswith(("```", "$")) else
+                   re.sub(r"`?\(((?:Slides?)\s+\d[^()`\n]{0,60})\)`?", old_cite, pt) for pt in parts)
     return MDLINK.sub(md, WIKI.sub(wiki, text))
 
 

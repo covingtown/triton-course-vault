@@ -95,14 +95,14 @@
 
 ```mermaid
 graph TD
-    A["Population Parameters &lt;br&gt; μ and σ known"] -->|"Draw Random Sample of Size n"| B["Obtain Sample Data &lt;br&gt; X-bar and s"]
-    B --> C["Establish Statistical Hypotheses &lt;br&gt; H0 and H1"]
-    C --> D["Set Alpha Level &lt;br&gt; Alpha = 0.05 & Critical Regions"]
-    D --> E["Apply Central Limit Theorem &lt;br&gt; Compute Standard Error sigma_x-bar = sigma / sqrt(n)"]
-    E --> F["Calculate Z-Test Statistic &lt;br&gt; z = (X-bar - mu) / sigma_x-bar"]
-    F --> G{"Compare |z_obtained| vs z_critical (1.96)"}
-    G -->|"'"|z_obtained| >= 1.96 (In Critical Region)"| H["Reject H0 &lt;br&gt; Conclude Statistically Significant Effect (p < 0.05)"]
-    G -->|"'"|z_obtained| < 1.96 (In High Probability Region)"| I["Retain / Fail to Reject H0 &lt;br&gt; Conclude Effect Not Significant"]
+    A["Population Parameters <br> μ and σ known"] -->|"Draw Random Sample of Size n"| B["Obtain Sample Data <br> X-bar and s"]
+    B --> C["Establish Statistical Hypotheses <br> H0 and H1"]
+    C --> D["Set Alpha Level <br> Alpha = 0.05 & Critical Regions"]
+    D --> E["Apply Central Limit Theorem <br> Compute Standard Error sigma_x-bar = sigma / sqrt(n)"]
+    E --> F["Calculate Z-Test Statistic <br> z = (X-bar - mu) / sigma_x-bar"]
+    F --> G{"Compare #124;z_obtained#124; vs z_critical (1.96)"}
+    G -->|"#124;z_obtained#124; ≥ 1.96 (In Critical Region)"| H["Reject H0 <br> Conclude Statistically Significant Effect (p #lt; 0.05)"]
+    G -->|"#124;z_obtained#124; #lt; 1.96 (In High Probability Region)"| I["Retain / Fail to Reject H0 <br> Conclude Effect Not Significant"]
 ```
 
 ---

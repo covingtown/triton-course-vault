@@ -171,12 +171,12 @@ Raw quantity of speech is subordinate to **input quality** and **referential tra
 
 ```mermaid
 flowchart TD
-    subgraph Prelinguistic["Foundations ["Prelinguistic Foundations (0–9 Months)"]
+    subgraph Prelinguistic["Prelinguistic Foundations (0–9 Months)"]
         A["Bio-Ecological Environment"] --> B["Vocal & Manual Babbling (6–9 mo)<br/><i>Rule-based phonological structure</i>"]
         A --> C["Gaze Following (~6 mo)<br/><i>Tracking adult visual axis</i>"]
     end
 
-    subgraph Preverbal["Intentionality ["Preverbal Intentionality (9–12 Months)"]
+    subgraph Preverbal["Preverbal Intentionality (9–12 Months)"]
         C --> D["Joint Attention (12 mo)<br/><i>Knowingly shared attention</i>"]
         B --> E["Deictic Pointing Gestures"]
         D --> E
@@ -184,7 +184,7 @@ flowchart TD
         E --> F2["Imperative Preverbal Speech Act<br/><i>'I want THAT'</i>"]
     end
 
-    subgraph Early["Linguistic Emergence ["Linguistic Emergence (12–24 Months)"]
+    subgraph Early["Linguistic Emergence (12–24 Months)"]
         F1 --> G["First Spoken Words (~12 mo)"]
         F2 --> G
         E --> H["Point + Noun Combinations"]
@@ -192,8 +192,8 @@ flowchart TD
         G --> I
     end
 
-    subgraph Dynamic["Feedback Loop ["Interactive Quality & Learning Loop"]
-        I <--> J["Conversational Turn-Taking<br/><i>Contingent back-and-forth (< 5s)</i>"]
+    subgraph Dynamic["Interactive Quality & Learning Loop"]
+        I <--> J["Conversational Turn-Taking<br/><i>Contingent back-and-forth (#lt; 5s)</i>"]
         J <--> K["Referential Transparency<br/><i>High context clarity (Human Sim)</i>"]
         J <--> L["Interactive Repair<br/><i>Negative feedback mechanism</i>"]
     end

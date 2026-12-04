@@ -29,7 +29,7 @@
 
 ### Mathematical Formalism of Eigen-Decomposition
 * Let $\{a_{11}, a_{12}, \dots, a_{1k}\}$ represent the 1st eigenvector of the correlation or covariance matrix, serving as the coefficients of the first principal component (Slide 25).
-* Let $\{a_{21}, a_{22}, \dots, a_{2k}\}$ represent the 2nd eigenvector, and so forth up to $\{ak_1, ak_2, \dots, akk\}$ for the $k$-th eigenvector (Slide 25).
+* Let $\{a_{21}, a_{22}, \dots, a_{2k}\}$ represent the 2nd eigenvector, and so forth up to $\{a_{k1}, a_{k2}, \dots, a_{kk}\}$ for the $k$-th eigenvector (Slide 25).
 
 ### Subspace Classification and Dimensionality Reduction
 * **Classification Mechanics**: Converting original coordinates $x$ into subspace coordinates $(v_1, v_2)$ (Slides 28–29).
@@ -80,11 +80,11 @@
 
 ```mermaid
 graph TD
-    A["Raw Multivariate Dataset ($X_1, \dots, X_p$)"] -->|"Step 1: Subtract Mean"| B["Zero-Mean Centered Data"]
+    A["Raw Multivariate Dataset (X₁, …, Xₚ)"] -->|"Step 1: Subtract Mean"| B["Zero-Mean Centered Data"]
     B -->|"Step 2: Calculate Covariance / Correlation"| C["Variance-Covariance Matrix"]
-    C -->|"Step 3: Eigen-Decomposition"| D["Eigenvalues ($\lambda$) & Eigenvectors"]
-    D -->|"Step 4: Sort & Select Top $p$ Components"| E["PCAxis Feature Vector"]
-    E -->|"Step 5: Matrix Multiplication ($\text{"RowPCAxis"} \times \text{"RowZeroMean"}$)"| F["Final Projected Subspace Data"]
+    C -->|"Step 3: Eigen-Decomposition"| D["Eigenvalues (λ) & Eigenvectors"]
+    D -->|"Step 4: Sort & Select Top p Components"| E["PCAxis Feature Vector"]
+    E -->|"Step 5: Matrix Multiplication (RowPCAxis × RowZeroMean)"| F["Final Projected Subspace Data"]
     F -->|"Optional Step: Reconstruction"| G["Low-Dimensional Reconstructed Data"]
 ```
 

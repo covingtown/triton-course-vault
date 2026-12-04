@@ -107,7 +107,7 @@ graph TD
     C -->|"Mutually Exclusive Environments"| E["Complementary Distribution"]
     
     D --> F["Separate Phonemes <br> (e.g., /t/ vs /d/)"]
-    E --> G["Allophones of Same Phoneme <br> (e.g., [p"] vs["pʰ"])"]
+    E --> G["Allophones of Same Phoneme <br> (e.g., [p] vs [pʰ])"]
     
     H["Voice Onset Time (VOT) Continuum"] --> I["Categorical Perception Mechanism"]
     I --> J["Perceptual Boundary Threshold"]
@@ -116,7 +116,7 @@ graph TD
     
     M["Phonotactic Constraints"] --> N["Syllable Structure Rules"]
     N --> O["Onset Rules <br> (CC, CCC restrictions)"]
-    N --> P["Coda Rules <br> (e.g., [ŋ"] restriction)"]
+    N --> P["Coda Rules <br> (e.g., [ŋ] restriction)"]
 ```
 
 ---

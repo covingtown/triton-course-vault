@@ -31,7 +31,7 @@
   - In a resting, non-signaling neuron, the interior is maintained at approximately **$-70\text{ mV}$** relative to the extracellular fluid, making the cell **highly polarized** (more positive charges outside than inside) `(Slides 24–28)`.
   - **Sodium-Potassium Pump ($3\text{Na}^+/2\text{K}^+$ Pump):** An active, energy-requiring transport mechanism that continuously pumps **$3\text{ Na}^+$ ions out** of the cell for every **$2\text{ K}^+$ ions pumped in** `(Slides 25, 61)`.
   - **Ionic Conditions at Rest:** Extracellular fluid resembles seawater rich in $\text{NaCl}$. $\text{Na}^+$ gates are closed, trapping high concentrations of $\text{Na}^+$ outside ($10:1$ outside-to-inside ratio). $\text{K}^+$ gates remain semi-open, allowing some $\text{K}^+$ to leak out, establishing a $1:10$ outside-to-inside ratio `(Slide 1)`. Negatively charged protein molecules remain trapped inside `(Slide 1)`.
-  - **Mnemonic:** The resting cell is like a **salted banana**: $3\text{ Na}^+$ (from sodium chloride) outside, and $2\text{ K}^$ (from potassium chloride) inside `(Slide 61)`.
+  - **Mnemonic:** The resting cell is like a **salted banana**: $3\text{ Na}^+$ (from sodium chloride) outside, and $2\text{ K}^+$ (from potassium chloride) inside `(Slide 61)`.
 
 ### The Action Potential & Neural Conduction `(Slides 31–70, Lecture 2a)`
 - **Initiation & Depolarization:** Triggered by neurotransmitters, electrical stimulation, or sensory transduction beginning at the axon hillock `(Slides 1, 31–32)`:

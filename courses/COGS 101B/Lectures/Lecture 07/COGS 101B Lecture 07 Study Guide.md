@@ -82,7 +82,7 @@ Long-term memory (LTM) underpins the capacity to store vast amounts of informati
 ```mermaid
 graph TD
     %% Environmental Input & Sensory Memory
-    Env["Environmental Perceptual Input"] --> Sensory["Sensory Memory Stores < 1 sec"]
+    Env["Environmental Perceptual Input"] --> Sensory["Sensory Memory Stores #lt; 1 sec"]
     Sensory -->|"Unattended Info"| Loss1["Rapid Decay / Lost"]
     
     %% Attention Gate & Short-Term / Working Memory
