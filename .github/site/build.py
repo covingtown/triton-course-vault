@@ -25,7 +25,8 @@ OUT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "
 SITE = "Triton Course Vault"
 REPO = "https://github.com/covingtown/triton-course-vault"
 URL = "https://covingtown.github.io/triton-course-vault/"
-BLURB = "Lecture-by-lecture study guides for UC San Diego cognitive science, computer science and math courses."
+BLURB = "Lecture-by-lecture study guides for UC San Diego courses."  # home and course pages name the subjects
+SUBJECT = {"COGS": "cognitive science", "CSE": "computer science", "MATH": "math"}
 DEPTS = [("COGS", "Cognitive Science"), ("CSE", "Computer Science and Engineering"), ("MATH", "Mathematics")]
 CONTRIB = "course-inbox/README.md"
 
@@ -291,9 +292,11 @@ def home(courses, texts, pages, dates):
     guides = [g for c in courses.values() for g in c["guides"]]
     cs = sorted(courses.values(), key=lambda c: natural(c["code"]))
     depts = {c["dept"] for c in cs}
+    subj = [v for k, v in SUBJECT.items() if any(c["code"].startswith(k + " ") for c in cs)]
+    subjects = subj[0] if len(subj) == 1 else ", ".join(subj[:-1]) + " and " + subj[-1] if subj else "many subjects"
     hero = f"""<section class="hero">
 <h1>{SITE}</h1>
-<p class="tagline">Lecture-by-lecture study guides for UC San Diego courses in cognitive science, computer science and math.</p>
+<p class="tagline">Lecture-by-lecture study guides for UC San Diego courses in {subjects}.</p>
 <div class="stats"><span><b>{len(cs)}</b> courses</span><span><b>{len(guides)}</b> study guides</span><span><b>{len(depts)}</b> departments</span></div>
 <div class="sourcing">
 <p><b>How these guides are sourced.</b> Each guide is written from a single lecture's own slides and the readings assigned

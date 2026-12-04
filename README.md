@@ -2,7 +2,7 @@
 
 **Read the guides on the website: [covingtown.github.io/triton-course-vault](https://covingtown.github.io/triton-course-vault/)**. It shows the collapsible answers, math and diagrams the way they are meant to look, and is rebuilt on every push.
 
-Lecture study guides for UC San Diego cognitive science, computer science and math courses, written from each lecture's own slides and assigned readings.
+Lecture study guides for UC San Diego cognitive science and computer science courses, written from each lecture's own slides and assigned readings.
 
 Each course page lists its lectures and links to their study guides. Slides, readings, quizzes and other course materials are not in this repository, so those links work only in the original Obsidian vault.
 
