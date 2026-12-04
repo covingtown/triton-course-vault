@@ -10,25 +10,25 @@ The study guides read best as a website, which shows the collapsible answers, ma
 
 17 courses, 243 study guides.
 
-| Course | Title | Study guides |
-| --- | --- | ---: |
-| [COGS 1](courses/COGS%201/COGS%201.md) | Introduction to Cognitive Science | 18 |
-| [COGS 13](courses/COGS%2013/COGS%2013.md) | Issues in Cognitive Science | 25 |
-| [COGS 14A](courses/COGS%2014A/COGS%2014A.md) | Research Methods in Cognitive Science I | 26 |
-| [COGS 14B](courses/COGS%2014B/COGS%2014B.md) | Research Methods in Cognitive Science II (Statistics) | 12 |
-| [COGS 17](courses/COGS%2017/COGS%2017.md) | Neurobiology of Behavior | 12 |
-| [COGS 101A](courses/COGS%20101A/COGS%20101A.md) | Sensation and Perception | 26 |
-| [COGS 101B](courses/COGS%20101B/COGS%20101B.md) | Learning, Memory, and Attention | 13 |
-| [COGS 101C](courses/COGS%20101C/COGS%20101C.md) | Language and Cognition | 15 |
-| [COGS 107A](courses/COGS%20107A/COGS%20107A.md) | Neurobiological Foundations of Cognition (Neuroanatomy & Neurophysiology) | 15 |
-| [COGS 108](courses/COGS%20108/COGS%20108.md) | Data Science in Practice | 17 |
-| [COGS 109](courses/COGS%20109/COGS%20109.md) | Modeling and Data Analysis | 23 |
-| [COGS 118A](courses/COGS%20118A/COGS%20118A.md) | Supervised Machine Learning Algorithms | 16 |
-| [COGS 118B](courses/COGS%20118B/COGS%20118B.md) | Introduction to Machine Learning II (Unsupervised Learning) | 7 |
-| [COGS 150](courses/COGS%20150/COGS%20150.md) | Large Language Models & Cognitive Science (Neuronal Networks) | 10 |
-| [CSE 21](courses/CSE%2021/CSE%2021.md) | Mathematics for Computer Science (Discrete Math) | 5 |
-| [MATH 20E](courses/MATH%2020E/MATH%2020E.md) | Vector Calculus | 1 |
-| [MATH 180A](courses/MATH%20180A/MATH%20180A.md) | Introduction to Probability | 2 |
+| Course | Title | Quarter | Study guides |
+| --- | --- | --- | ---: |
+| [COGS 1](courses/COGS%201/COGS%201.md) | Introduction to Cognitive Science | Spring 2026 | 18 |
+| [COGS 13](courses/COGS%2013/COGS%2013.md) | Issues in Cognitive Science | Winter 2026 | 25 |
+| [COGS 14A](courses/COGS%2014A/COGS%2014A.md) | Research Methods in Cognitive Science I | Winter 2026 | 26 |
+| [COGS 14B](courses/COGS%2014B/COGS%2014B.md) | Research Methods in Cognitive Science II (Statistics) | Spring 2026 | 12 |
+| [COGS 17](courses/COGS%2017/COGS%2017.md) | Neurobiology of Behavior | Winter 2026 | 12 |
+| [COGS 101A](courses/COGS%20101A/COGS%20101A.md) | Sensation and Perception | Winter 2026 | 26 |
+| [COGS 101B](courses/COGS%20101B/COGS%20101B.md) | Learning, Memory, and Attention | Summer II 2026 | 13 |
+| [COGS 101C](courses/COGS%20101C/COGS%20101C.md) | Language and Cognition | Summer I 2026 | 15 |
+| [COGS 107A](courses/COGS%20107A/COGS%20107A.md) | Neurobiological Foundations of Cognition (Neuroanatomy & Neurophysiology) | Fall 2026 | 15 |
+| [COGS 108](courses/COGS%20108/COGS%20108.md) | Data Science in Practice | Winter 2026 | 17 |
+| [COGS 109](courses/COGS%20109/COGS%20109.md) | Modeling and Data Analysis | Fall 2026 | 23 |
+| [COGS 118A](courses/COGS%20118A/COGS%20118A.md) | Supervised Machine Learning Algorithms | Fall 2026 | 16 |
+| [COGS 118B](courses/COGS%20118B/COGS%20118B.md) | Introduction to Machine Learning II (Unsupervised Learning) | Summer I 2026 | 7 |
+| [COGS 150](courses/COGS%20150/COGS%20150.md) | Large Language Models & Cognitive Science (Neuronal Networks) | Summer II 2026 | 10 |
+| [CSE 21](courses/CSE%2021/CSE%2021.md) | Mathematics for Computer Science (Discrete Math) | Summer II 2026 | 5 |
+| [MATH 20E](courses/MATH%2020E/MATH%2020E.md) | Vector Calculus | Spring 2026 | 1 |
+| [MATH 180A](courses/MATH%20180A/MATH%20180A.md) | Introduction to Probability | Winter 2026 | 2 |
 
 ## Contributing a course
 

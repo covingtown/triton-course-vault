@@ -1,3 +1,6 @@
+---
+quarter: "Summer II 2026"
+---
 # COGS 101B — Learning, Memory, and Attention
 
 > [!abstract] Course Workspace Overview

@@ -1,3 +1,6 @@
+---
+quarter: "Summer II 2026"
+---
 # CSE 21 — Mathematics for Computer Science (Discrete Math)
 
 > [!abstract] Course Workspace Overview

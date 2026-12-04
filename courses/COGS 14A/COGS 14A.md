@@ -1,3 +1,6 @@
+---
+quarter: "Winter 2026"
+---
 # COGS 14A — Research Methods in Cognitive Science I
 
 > [!abstract] Course Workspace Overview

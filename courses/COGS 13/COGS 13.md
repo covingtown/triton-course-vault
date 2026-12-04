@@ -1,3 +1,6 @@
+---
+quarter: "Winter 2026"
+---
 # COGS 13 — Issues in Cognitive Science
 
 > [!abstract] Course Workspace Overview

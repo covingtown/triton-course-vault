@@ -1,3 +1,6 @@
+---
+quarter: "Winter 2026"
+---
 # COGS 101A: Sensation and Perception
 
 > Generated from `COGS 101A Manifest.md` by `python3 _tools/manifest.py page "COGS 101A"`. Don't edit by hand; rerun it after adding files.

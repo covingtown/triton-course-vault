@@ -1,3 +1,6 @@
+---
+quarter: "Summer I 2026"
+---
 # COGS 118B — Introduction to Machine Learning II (Unsupervised Learning)
 
 > [!abstract] Course Workspace Overview

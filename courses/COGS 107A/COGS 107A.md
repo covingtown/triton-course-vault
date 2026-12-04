@@ -1,3 +1,6 @@
+---
+quarter: "Fall 2026"
+---
 # COGS 107A — Neurobiological Foundations of Cognition (Neuroanatomy & Neurophysiology)
 
 > [!abstract] Course Workspace Overview

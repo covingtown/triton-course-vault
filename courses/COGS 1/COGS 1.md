@@ -1,3 +1,6 @@
+---
+quarter: "Spring 2026"
+---
 # COGS 1 — Introduction to Cognitive Science
 
 > [!abstract] Course Workspace Overview

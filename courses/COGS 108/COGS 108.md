@@ -1,3 +1,6 @@
+---
+quarter: "Winter 2026"
+---
 # COGS 108 — Data Science in Practice
 
 > [!abstract] Course Workspace Overview

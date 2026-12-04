@@ -1,3 +1,6 @@
+---
+quarter: "Summer II 2026"
+---
 # COGS 150 — Large Language Models & Cognitive Science (Neuronal Networks)
 
 > [!abstract] Course Workspace Overview

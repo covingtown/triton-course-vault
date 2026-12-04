@@ -1,3 +1,6 @@
+---
+quarter: "Spring 2026"
+---
 # MATH 20E — Vector Calculus
 
 > [!abstract] Course Workspace Overview

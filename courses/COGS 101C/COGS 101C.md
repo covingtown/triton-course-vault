@@ -1,3 +1,6 @@
+---
+quarter: "Summer I 2026"
+---
 # COGS 101C — Language and Cognition
 
 > [!abstract] Course Workspace Overview

@@ -1,3 +1,6 @@
+---
+quarter: "Winter 2026"
+---
 # COGS 17 — Neurobiology of Behavior
 
 > [!abstract] Course Workspace Overview

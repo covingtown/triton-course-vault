@@ -1,3 +1,6 @@
+---
+quarter: "Fall 2026"
+---
 # COGS 118A: Supervised Machine Learning Algorithms
 
 > Generated from `COGS 118A Manifest.md` by `python3 _tools/manifest.py page "COGS 118A"`. Don't edit by hand; rerun it after adding files.

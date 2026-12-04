@@ -1,3 +1,6 @@
+---
+quarter: "Spring 2026"
+---
 # COGS 14B — Research Methods in Cognitive Science II (Statistics)
 
 > [!abstract] Course Workspace Overview

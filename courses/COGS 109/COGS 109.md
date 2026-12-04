@@ -1,3 +1,6 @@
+---
+quarter: "Fall 2026"
+---
 # COGS 109: Modeling and Data Analysis
 
 > Generated from `COGS 109 Manifest.md` by `python3 _tools/manifest.py page "COGS 109"`. Don't edit by hand; rerun it after adding files.

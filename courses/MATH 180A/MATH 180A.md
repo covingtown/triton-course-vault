@@ -1,3 +1,6 @@
+---
+quarter: "Winter 2026"
+---
 # MATH 180A — Introduction to Probability
 
 > [!abstract] Course Workspace Overview
