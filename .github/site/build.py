@@ -414,19 +414,28 @@ def guide_page(c, i, texts, pages, dates):
     if i + 1 < len(c["guides"]):
         q = c["guides"][i + 1]
         nav.append(f'<a class="next" href="{rel_url(dest, out_path(q["rel"]))}"><small>Next →</small>{esc(q["label"])}: {esc(q["title"])}</a>')
-    tools = (f'<div class="tools"><span class="rt">{g["minutes"]} min read</span><span class="spacer"></span>'
+    tools = ('<div class="tools">'
              '<button type="button" id="answers" hidden>Show all answers</button>'
              '<button type="button" id="smaller" title="Smaller text" aria-label="Smaller text">A−</button>'
              '<button type="button" id="larger" title="Larger text" aria-label="Larger text">A+</button>'
              '<button type="button" id="serif" title="Switch between serif and sans-serif text">Serif</button>'
              '<button type="button" onclick="print()">Print</button></div>')
+    # The guide's own "# COGS X — Lecture N: Topic" heading is replaced by a designed header:
+    # course and lecture as a small line above, the topic as the title, then course name and length.
+    body = re.sub(r"<h1[^>]*>.*?</h1>", "", body, count=1, flags=re.S)
+    course_url = rel_url(dest, out_path(c["hub"]))
+    meta = " · ".join(x for x in (esc(c["title"]), f'{g["minutes"]} min read') if x)
+    head = (f'<header class="guide-head"><p class="eyebrow"><a href="{course_url}">{esc(c["code"])}</a>'
+            f'<span class="sep" aria-hidden="true">/</span><span>{esc(g["label"])}</span></p>'
+            f'<h1>{esc(g["title"] or strip_tags(g["h1"]))}</h1><p class="gmeta">{meta}</p></header>')
+    crumbs = (f'<nav class="crumbs side-crumbs" aria-label="Breadcrumb"><a href="{rel_url(dest, "index.html")}">Courses</a>'
+              f'<span aria-hidden="true">›</span><a href="{course_url}">{esc(c["code"])}</a>'
+              f'<span aria-hidden="true">›</span><span>{esc(g["label"])}</span></nav>')
     content = (f'<div class="progress" aria-hidden="true"><div id="bar"></div></div>'
-               f'<div class="guide-wrap"><aside>{toc(body)}</aside>'
+               f'<div class="guide-wrap"><aside><div class="side">{crumbs}{toc(body)}</div></aside>'
                f'<main class="guide" data-pagefind-body data-pagefind-filter="course:{esc(c["code"])}">'
-               f'{tools}{CITE_NOTE}{body}<nav class="pager">{"".join(nav)}</nav></main></div>')
-    crumbs = (f'<a href="{rel_url(dest, "index.html")}">Courses</a> / '
-              f'<a href="{rel_url(dest, out_path(c["hub"]))}">{esc(c["code"])}</a> / <span>{esc(g["label"])}</span>')
-    page(dest, strip_tags(g["h1"]), content, "guide", crumbs, MATH_HEAD, dates.get(g["rel"]) or "",
+               f'{head}{tools}{CITE_NOTE}{body}<nav class="pager">{"".join(nav)}</nav></main></div>')
+    page(dest, strip_tags(g["h1"]), content, "guide", "", MATH_HEAD, dates.get(g["rel"]) or "",
          desc=g.get("preview") or BLURB)
 
 
