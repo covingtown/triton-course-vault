@@ -125,21 +125,44 @@
     h.appendChild(a);
   });
 
-  // Text size and serif, remembered in this browser.
-  var size = parseFloat(localStorage.getItem("tcv-size") || "1");
-  function applyText() {
-    root.style.setProperty("--text-scale", size);
-    root.classList.toggle("serif", localStorage.getItem("tcv-serif") === "1");
+  // Settings page: theme, text size and font, saved in this browser (the <head> script applies them on every page).
+  var form = document.querySelector("main.settings");
+  if (form) {
+    var ls = localStorage;
+    var get = { theme: function () { return ls.getItem("tcv-theme") || ""; },
+                size: function () { return ls.getItem("tcv-size") || "1"; },
+                serif: function () { return ls.getItem("tcv-serif") === "1" ? "1" : "0"; } };
+    var apply = function () {
+      var t = get.theme();
+      if (t) root.dataset.theme = t; else delete root.dataset.theme;
+      root.style.setProperty("--text-scale", get.size());
+      root.classList.toggle("serif", get.serif() === "1");
+      ["theme", "size", "serif"].forEach(function (n) {
+        form.querySelectorAll("input[name=" + n + "]").forEach(function (r) { r.checked = r.value === get[n](); });
+      });
+      var n = 0;
+      for (var i = 0; i < ls.length; i++) if (ls.key(i).indexOf("tcv-checks:") === 0) n++;
+      document.getElementById("checks-count").textContent =
+        n ? "Saved for " + n + " guide" + (n === 1 ? "" : "s") + "." : "Nothing saved yet.";
+    };
+    form.addEventListener("change", function (e) {
+      var r = e.target, key = { theme: "tcv-theme", size: "tcv-size", serif: "tcv-serif" }[r.name];
+      if (!key) return;
+      if (r.value === "" || (r.name === "size" && r.value === "1") || (r.name === "serif" && r.value === "0")) ls.removeItem(key);
+      else ls.setItem(key, r.value);
+      apply();
+    });
+    document.getElementById("clear-checks").addEventListener("click", function () {
+      if (!confirm("Clear the ticked checklist items in every guide?")) return;
+      Object.keys(ls).forEach(function (k) { if (k.indexOf("tcv-checks:") === 0) ls.removeItem(k); });
+      apply();
+    });
+    document.getElementById("reset-settings").addEventListener("click", function () {
+      ["tcv-theme", "tcv-size", "tcv-serif"].forEach(function (k) { ls.removeItem(k); });
+      apply();
+    });
+    apply();
   }
-  applyText();
-  function bump(d) { size = Math.min(1.4, Math.max(0.85, Math.round((size + d) * 100) / 100));
-                     localStorage.setItem("tcv-size", size); applyText(); }
-  var sm = document.getElementById("smaller"), lg = document.getElementById("larger"), sf = document.getElementById("serif");
-  if (sm) sm.addEventListener("click", function () { bump(-0.08); });
-  if (lg) lg.addEventListener("click", function () { bump(0.08); });
-  if (sf) sf.addEventListener("click", function () {
-    localStorage.setItem("tcv-serif", localStorage.getItem("tcv-serif") === "1" ? "0" : "1"); applyText();
-  });
 
   // Search (home page only): Pagefind's index is built by the GitHub Action.
   if (document.getElementById("pagefind") && window.PagefindUI) {

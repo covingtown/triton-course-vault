@@ -245,7 +245,7 @@ HEAD = """<!DOCTYPE html>
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script>(function(){{var t=localStorage.getItem("tcv-theme");if(t)document.documentElement.dataset.theme=t;}})();</script>
+<script>(function(){{var d=document.documentElement,l=localStorage,t=l.getItem("tcv-theme"),z=l.getItem("tcv-size");if(t)d.dataset.theme=t;if(z)d.style.setProperty("--text-scale",z);if(l.getItem("tcv-serif")==="1")d.classList.add("serif");}})();</script>
 <link rel="stylesheet" href="{root}style.css">
 {extra_head}
 </head>
@@ -256,6 +256,7 @@ HEAD = """<!DOCTYPE html>
     <a href="{root}index.html#courses">Courses</a>
     <a href="{root}index.html#search">Search</a>
     <a href="{root}contribute.html">Contribute</a>
+    <a href="{root}settings.html">Settings</a>
     <button id="theme" type="button" aria-label="Switch light or dark theme" title="Switch light or dark theme">◐</button>
   </nav>
 </header>
@@ -416,9 +417,6 @@ def guide_page(c, i, texts, pages, dates):
         nav.append(f'<a class="next" href="{rel_url(dest, out_path(q["rel"]))}"><small>Next →</small>{esc(q["label"])}: {esc(q["title"])}</a>')
     tools = ('<div class="tools">'
              '<button type="button" id="answers" hidden>Show all answers</button>'
-             '<button type="button" id="smaller" title="Smaller text" aria-label="Smaller text">A−</button>'
-             '<button type="button" id="larger" title="Larger text" aria-label="Larger text">A+</button>'
-             '<button type="button" id="serif" title="Switch between serif and sans-serif text">Serif</button>'
              '<button type="button" onclick="print()">Print</button></div>')
     # The guide's own "# COGS X — Lecture N: Topic" heading is replaced by a designed header:
     # course and lecture as a small line above, the topic as the title, then course name and length.
@@ -437,6 +435,32 @@ def guide_page(c, i, texts, pages, dates):
                f'{head}{tools}{CITE_NOTE}{body}<nav class="pager">{"".join(nav)}</nav></main></div>')
     page(dest, strip_tags(g["h1"]), content, "guide", "", MATH_HEAD, dates.get(g["rel"]) or "",
          desc=g.get("preview") or BLURB)
+
+
+def settings_page():
+    """Reading settings, saved in this browser only (localStorage). A later home for
+    other per-reader settings and saved progress."""
+    sizes = [("0.92", "Small"), ("1", "Default"), ("1.08", "Large"), ("1.16", "Larger"), ("1.24", "Largest")]
+    size_opts = "".join(f'<label><input type="radio" name="size" value="{v}"> {n}</label>' for v, n in sizes)
+    body = f"""<h1>Settings</h1>
+<p class="meta">Saved in this browser only. Nothing is sent anywhere, and they apply to every page on this device.</p>
+<section class="setting"><h2>Theme</h2><div class="choices">
+<label><input type="radio" name="theme" value=""> Match my device</label>
+<label><input type="radio" name="theme" value="light"> Light</label>
+<label><input type="radio" name="theme" value="dark"> Dark</label></div></section>
+<section class="setting"><h2>Text size</h2><p class="hint">For study guides.</p><div class="choices">{size_opts}</div></section>
+<section class="setting"><h2>Font</h2><p class="hint">For study guides.</p><div class="choices">
+<label><input type="radio" name="serif" value="0"> Sans-serif</label>
+<label><input type="radio" name="serif" value="1"> Serif</label></div></section>
+<section class="setting"><h2>Preview</h2>
+<div class="guide sample"><p>Principal component analysis rotates the original axes onto the directions of greatest variance.
+The first component captures the most variance, and each later one captures the most of what remains.</p></div></section>
+<section class="setting"><h2>Saved data</h2>
+<p class="hint">Ticked items in the guides' "Know for the exam" checklists are remembered per guide. <span id="checks-count"></span></p>
+<div class="choices"><button type="button" id="clear-checks">Clear saved checklists</button>
+<button type="button" id="reset-settings">Reset all settings</button></div></section>"""
+    page("settings.html", "Settings", f'<main class="doc settings">{body}</main>', "doc",
+         '<a href="index.html">Courses</a> / <span>Settings</span>')
 
 
 def contribute_page(texts, pages):
@@ -467,7 +491,8 @@ def main():
         shutil.copy(os.path.join(HERE, f), os.path.join(OUT, f))
     home(courses, texts, pages, dates)
     contribute_page(texts, pages)
-    count = 2
+    settings_page()
+    count = 3
     for c in courses.values():
         course_page(c)
         count += 1

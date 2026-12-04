@@ -24,8 +24,8 @@
 html { scroll-padding-top: 4.5rem; }
 body { margin: 0; background: var(--bg); color: var(--fg);
        font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; }
-main.guide { font-size: calc(1rem * var(--text-scale, 1)); }
-html.serif main.guide { font-family: Charter, "Iowan Old Style", Georgia, "Times New Roman", serif; }
+main.guide, .guide.sample { font-size: calc(1rem * var(--text-scale, 1)); }
+html.serif main.guide, html.serif .guide.sample { font-family: Charter, "Iowan Old Style", Georgia, "Times New Roman", serif; }
 a { color: var(--accent); }
 h1 { font-size: 1.9rem; line-height: 1.25; margin-top: .6rem; }
 h2 { border-bottom: 1px solid var(--border); padding-bottom: .25rem; margin-top: 2.2rem; }
@@ -52,7 +52,7 @@ header.top { position: sticky; top: 0; z-index: 10; display: flex; align-items: 
              backdrop-filter: blur(6px); border-bottom: 1px solid var(--border); }
 .brand { font-weight: 700; text-decoration: none; color: var(--fg); white-space: nowrap; display: inline-flex; align-items: center; gap: .5rem; }
 .brand img { border-radius: 6px; }
-@media (max-width: 520px) { header nav { gap: .6rem; font-size: .85rem; } header nav a[href$="#search"] { display: none; } }
+@media (max-width: 520px) { header nav { gap: .6rem; font-size: .85rem; } header nav a[href$="#search"], header nav a[href$="contribute.html"] { display: none; } .brand { font-size: .95rem; } }
 header nav { display: flex; align-items: center; gap: 1rem; font-size: .92rem; }
 header nav a { color: var(--muted); text-decoration: none; }
 header nav a:hover { color: var(--accent); }
@@ -206,3 +206,14 @@ h2:hover .anchor, h3:hover .anchor, .anchor:focus { opacity: 1; }
   details.callout > summary::after { content: ""; }
   h2, h3 { break-after: avoid; }
 }
+
+/* ---------- settings ---------- */
+.settings .setting { padding: 1rem 0; border-top: 1px solid var(--border); }
+.settings .setting h2 { font-size: 1.05rem; margin: 0 0 .5rem; border: 0; }
+.settings .hint { margin: -.3rem 0 .6rem; color: var(--muted); font-size: .9rem; }
+.settings .choices { display: flex; flex-wrap: wrap; gap: .5rem; }
+.settings .choices label { display: inline-flex; align-items: center; gap: .4rem; padding: .35rem .8rem; cursor: pointer;
+                           border: 1px solid var(--border); border-radius: 999px; background: var(--bg2); font-size: .92rem; }
+.settings .choices label:has(input:checked) { border-color: var(--accent); color: var(--accent); }
+.settings .sample { padding: .8rem 1rem; border: 1px solid var(--border); border-radius: 8px; background: var(--bg2); }
+.settings .sample p { margin: 0; }
