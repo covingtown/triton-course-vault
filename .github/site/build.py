@@ -466,6 +466,58 @@ def preview(body):
     return t if len(t) <= 220 else t[:217].rsplit(" ", 1)[0] + "…"
 
 
+READINGS = os.path.join(HERE, "readings.json")
+
+
+def apa_html(ref):
+    """An APA reference as HTML: *italics* and links."""
+    t = esc(ref)
+    t = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", t)
+    return re.sub(r"(https?://[^\s<]+[^\s<.,])", r'<a href="\1" rel="noopener">\1</a>', t)
+
+
+def course_readings(courses, texts, sources):
+    """Each course's assigned readings (those with an APA entry in readings.json) and the
+    lectures that use them. A file every guide of the course lists sits in the course's
+    Readings/ folder, so it counts for the lectures whose guides cite it by name."""
+    apa = json.load(open(READINGS, encoding="utf-8")) if os.path.exists(READINGS) else {}
+    for c in courses.values():
+        lists = [sources.get(g["rel"], []) for g in c["guides"]]
+        found = collections.OrderedDict()
+        for g, names in zip(c["guides"], lists):
+            for n in names:
+                if n not in apa:
+                    continue
+                shared = len(c["guides"]) > 1 and all(n in l for l in lists)
+                surname = re.split(r"[\s(]", n)[0]
+                if shared and n not in texts[g["rel"]] and not re.search(
+                        rf"\b{re.escape(surname)}\b[^\n]{{0,25}}\bpp?\.", texts[g["rel"]]):
+                    if n not in found:
+                        found[n] = []
+                    continue
+                found.setdefault(n, [])
+                if g["label"] not in found[n]:
+                    found[n].append(g["label"])
+        order = {g["label"]: i for i, g in enumerate(c["guides"])}
+        items = sorted(found.items(), key=lambda kv: min((order[l] for l in kv[1]), default=len(order)))
+        c["readings"] = [(apa[n], lecture_list(labels)) for n, labels in items]
+
+
+def lecture_list(labels):
+    """["Lecture 01", "Lecture 02", "Lecture 03", "Lecture 05"] -> ["Lectures 01–03, 05"]."""
+    nums = [re.fullmatch(r"Lecture (\d+)", l) for l in labels]
+    if not labels or not all(nums):
+        return labels
+    ns = sorted(int(m.group(1)) for m in nums)
+    w = len(nums[0].group(1))
+    runs, start = [], ns[0]
+    for a, b in zip(ns, ns[1:] + [None]):
+        if b != a + 1:
+            runs.append(f"{start:0{w}d}" if start == a else f"{start:0{w}d}–{a:0{w}d}")
+            start = b
+    return [("Lecture " if len(ns) == 1 else "Lectures ") + ", ".join(runs)]
+
+
 def course_page(c):
     dest = out_path(c["hub"])
     n = len(c["guides"])
@@ -479,6 +531,13 @@ def course_page(c):
                    f'<span class="lbody"><span class="ltitle">{esc(g["title"])}</span>{pv}</span>'
                    f'<span class="rt">{g.get("minutes", "")} min</span></a></li>')
     out.append("</ol>")
+    if c.get("readings"):
+        out.append('<section class="readings"><h2>Assigned readings</h2>'
+                   '<p class="hint">Not included here: use your own course copy.</p><ul>')
+        for apa, labels in c["readings"]:
+            used = f'<span class="rlec">{esc(", ".join(labels))}</span>' if labels else ""
+            out.append(f'<li><p class="apa">{apa_html(apa)}</p>{used}</li>')
+        out.append("</ul></section>")
     crumbs = [("Courses", "index.html"), (c["code"], None)]
     page(dest, f'{c["code"]}: {c["title"]}', f'<main class="course">{"".join(out)}</main>', "course", crumbs,
          desc=f'{n} lecture study guides for {c["code"]} {c["title"]} at UC San Diego.')
@@ -582,6 +641,7 @@ def main():
             g["preview"] = preview(g["body"])
             words = len(re.findall(r"\w+", strip_tags(g["body"])))
             g["minutes"] = max(1, round(words / 230))
+    course_readings(courses, texts, sources)
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
     os.makedirs(OUT)
