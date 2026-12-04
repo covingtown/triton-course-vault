@@ -527,6 +527,8 @@ def guide_page(c, i, texts, pages, dates):
     content = (f'<div class="progress" aria-hidden="true"><div id="bar"></div></div>'
                f'<div class="guide-wrap"><aside><div class="side">{crumbs}{toc(body)}</div></aside>'
                f'<main class="guide" data-pagefind-body data-pagefind-filter="course:{esc(c["code"])}">'
+               # Search results show this title (course, lecture, topic), not the page's bare topic heading.
+               f'<span data-pagefind-meta="title" hidden>{esc(c["code"] + " " + g["label"] + ": " + (g["title"] or strip_tags(g["h1"])))}</span>'
                f'{head}{tools}{CITE_NOTE}{body}<nav class="pager">{"".join(nav)}</nav></main></div>')
     page(dest, strip_tags(g["h1"]), content, "guide", "", MATH_HEAD, dates.get(g["rel"]) or "",
          desc=g.get("preview") or BLURB)
