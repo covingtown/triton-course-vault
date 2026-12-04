@@ -132,10 +132,18 @@ def prepare(rel, text, pages):
 
     # Older guides cite slides in plain text, often in code spans: `(Slides 16–20)`.
     # Show those as tags too (outside fenced code, where diagrams live).
+    # A citation can name several sources, "(Slides 44–52; Krogh 2008)" or "(Slide 3, Notes p. 2)":
+    # each gets its own tag, and only slide tags say "slide deck".
     def old_cite(m):
-        inner = m.group(1).strip()
-        tip = f"{inner} of this lecture's slide deck. Not included here: use your own course copy."
-        return f'<span class="cite" tabindex="0" data-tip="{html.escape(tip, quote=True)}">{html.escape(inner)}</span>'
+        pieces = [x.strip() for x in re.split(r";|,(?=\s*(?!(?:Part|Lecture)\b|pp?\.)[A-Za-z])", m.group(1)) if x.strip()]
+        tags = []
+        for x in pieces:
+            if re.match(r"Slides?\b", x):
+                tip = f"{x} of this lecture's slide deck. Not included here: use your own course copy."
+            else:
+                tip = f"{x}: from this lecture's assigned reading or notes. Not included here: use your own copy."
+            tags.append(f'<span class="cite" tabindex="0" data-tip="{html.escape(tip, quote=True)}">{html.escape(x)}</span>')
+        return " ".join(tags)
     parts = re.split(r"(^```.*?^```[ \t]*$|\$\$.*?\$\$|\$[^$\n]+\$)", text, flags=re.S | re.M)
     text = "".join(pt if pt.startswith(("```", "$")) else
                    re.sub(r"`?\(((?:Slides?)\s+\d[^()`\n]{0,60})\)`?", old_cite, pt) for pt in parts)
