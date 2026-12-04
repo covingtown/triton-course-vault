@@ -1,7 +1,8 @@
 // Offline support. Pages are fetched fresh when online (network first) and saved;
 // with no connection, the saved copy is served. Styles, scripts, fonts and the math and
 // diagram libraries are served from the cache once saved (cache first).
-const CACHE = "tcv-v1";
+const CACHE = "tcv-v2";  // bump to drop every saved copy
+// style.css and site.js carry ?v=<hash>, so a changed file is a new URL and never served stale.
 
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) => {

@@ -246,7 +246,7 @@ HEAD = """<!DOCTYPE html>
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script>(function(){{var d=document.documentElement,l=localStorage,t=l.getItem("tcv-theme"),z=l.getItem("tcv-size");if(t)d.dataset.theme=t;if(z)d.style.setProperty("--text-scale",z);if(l.getItem("tcv-serif")==="1")d.classList.add("serif");}})();</script>
-<link rel="stylesheet" href="{root}style.css">
+<link rel="stylesheet" href="{root}style.css?v={ver}">
 {extra_head}
 </head>
 <body class="{kind}">
@@ -265,7 +265,7 @@ HEAD = """<!DOCTYPE html>
 <footer>
   <a href="{repo}">Source on GitHub</a> · Rebuilt on every push{updated}
 </footer>
-<script src="{root}site.js"></script>
+<script src="{root}site.js?v={ver}"></script>
 </body>
 </html>
 """
@@ -283,16 +283,36 @@ if (document.querySelector("pre.mermaid")) {
 </script>"""
 
 
+def asset_version():
+    """Short hash of the stylesheet and script. Their URLs carry it, so a browser (or the
+    offline cache) fetches the new copy as soon as either changes."""
+    import hashlib
+    h = hashlib.sha1()
+    for f in ("style.css", "site.js"):
+        h.update(open(os.path.join(HERE, f), "rb").read())
+    return h.hexdigest()[:10]
+
+
+def crumbs_html(dest, items, cls="crumbs"):
+    """Breadcrumb trail. items: (label, target page or None for the current page)."""
+    parts = []
+    for label, target in items:
+        parts.append(f'<a href="{rel_url(dest, target)}">{esc(label)}</a>' if target
+                     else f'<span aria-current="page">{esc(label)}</span>')
+    sep = '<span class="sep" aria-hidden="true">›</span>'
+    return f'<nav class="{cls}" aria-label="Breadcrumb">{sep.join(parts)}</nav>'
+
+
 def page(dest, title, content, kind, crumbs="", extra_head="", updated="", desc=BLURB):
     root = rel_url(dest, "index.html")[: -len("index.html")]
     path = os.path.join(OUT, dest)
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    nav = f'<nav class="crumbs">{crumbs}</nav>' if crumbs else ""
+    nav = crumbs_html(dest, crumbs) if crumbs else ""
     upd = f" · Guide last updated {updated}" if updated else ""
     open(path, "w", encoding="utf-8").write(HEAD.format(
         title=html.escape(title), desc=html.escape(desc, quote=True), base=URL,
         url=URL + quote(dest[: -len("index.html")] if dest.endswith("index.html") else dest), root=root, extra_head=extra_head, kind=kind, site=SITE,
-        crumbs=nav, content=content, repo=REPO, updated=upd))
+        crumbs=nav, content=content, repo=REPO, updated=upd, ver=asset_version()))
 
 
 # ------------------------------------------------------------------ pages
@@ -383,7 +403,7 @@ def course_page(c):
                    f'<span class="lbody"><span class="ltitle">{esc(g["title"])}</span>{pv}</span>'
                    f'<span class="rt">{g.get("minutes", "")} min</span></a></li>')
     out.append("</ol>")
-    crumbs = f'<a href="{rel_url(dest, "index.html")}">Courses</a> / <span>{esc(c["code"])}</span>'
+    crumbs = [("Courses", "index.html"), (c["code"], None)]
     page(dest, f'{c["code"]}: {c["title"]}', f'<main class="course">{"".join(out)}</main>', "course", crumbs,
          desc=f'{n} lecture study guides for {c["code"]} {c["title"]} at UC San Diego.')
 
@@ -424,11 +444,10 @@ def guide_page(c, i, texts, pages, dates):
     course_url = rel_url(dest, out_path(c["hub"]))
     meta = " · ".join(x for x in (esc(c["title"]), f'{g["minutes"]} min read') if x)
     head = (f'<header class="guide-head"><p class="eyebrow"><a href="{course_url}">{esc(c["code"])}</a>'
-            f'<span class="sep" aria-hidden="true">/</span><span>{esc(g["label"])}</span></p>'
+            f'<span class="sep" aria-hidden="true">·</span><span>{esc(g["label"])}</span></p>'
             f'<h1>{esc(g["title"] or strip_tags(g["h1"]))}</h1><p class="gmeta">{meta}</p></header>')
-    crumbs = (f'<nav class="crumbs side-crumbs" aria-label="Breadcrumb"><a href="{rel_url(dest, "index.html")}">Courses</a>'
-              f'<span aria-hidden="true">›</span><a href="{course_url}">{esc(c["code"])}</a>'
-              f'<span aria-hidden="true">›</span><span>{esc(g["label"])}</span></nav>')
+    crumbs = crumbs_html(dest, [("Courses", "index.html"), (c["code"], out_path(c["hub"])), (g["label"], None)],
+                         "crumbs side-crumbs")
     content = (f'<div class="progress" aria-hidden="true"><div id="bar"></div></div>'
                f'<div class="guide-wrap"><aside><div class="side">{crumbs}{toc(body)}</div></aside>'
                f'<main class="guide" data-pagefind-body data-pagefind-filter="course:{esc(c["code"])}">'
@@ -460,7 +479,7 @@ The first component captures the most variance, and each later one captures the 
 <div class="choices"><button type="button" id="clear-checks">Clear saved checklists</button>
 <button type="button" id="reset-settings">Reset all settings</button></div></section>"""
     page("settings.html", "Settings", f'<main class="doc settings">{body}</main>', "doc",
-         '<a href="index.html">Courses</a> / <span>Settings</span>')
+         [("Courses", "index.html"), ("Settings", None)])
 
 
 def contribute_page(texts, pages):
@@ -468,7 +487,7 @@ def contribute_page(texts, pages):
         return
     body = render(prepare(CONTRIB, texts[CONTRIB], pages))
     page("contribute.html", "Contribute a course", f'<main class="doc">{body}</main>', "doc",
-         '<a href="index.html">Courses</a> / <span>Contribute</span>')
+         [("Courses", "index.html"), ("Contribute", None)])
 
 
 def main():
