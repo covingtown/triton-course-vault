@@ -33,7 +33,6 @@
 !/courses/COGS 101A/COGS 101A.md
 !/courses/COGS 101B/COGS 101B.md
 !/courses/COGS 101C/COGS 101C.md
-!/courses/COGS 107A/COGS 107A.md
 !/courses/COGS 108/COGS 108.md
 !/courses/COGS 109/COGS 109.md
 !/courses/COGS 118A/COGS 118A.md
@@ -48,6 +47,9 @@
 /courses/*/Lectures/**
 !/courses/*/Lectures/**/
 !/courses/*/Lectures/**/*Study Guide*.md
+
+# Kept out until it's complete (being retaken Winter 2027; it will come back as a contribution).
+/courses/COGS 107A/
 
 # ---- 3. Never commit, wherever they appear ---------------------------------
 # (Everything outside courses/ is already excluded by step 1.)

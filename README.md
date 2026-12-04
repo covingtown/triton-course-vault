@@ -1,14 +1,14 @@
 # Triton Course Vault
 
+**Read the guides on the website: [covingtown.github.io/triton-course-vault](https://covingtown.github.io/triton-course-vault/)**. It shows the collapsible answers, math and diagrams the way they are meant to look, and is rebuilt on every push.
+
 Lecture study guides for UC San Diego cognitive science, computer science and math courses, written from each lecture's own slides and assigned readings.
 
 Each course page lists its lectures and links to their study guides. Slides, readings, quizzes and other course materials are not in this repository, so those links work only in the original Obsidian vault.
 
-The study guides read best as a website, which shows the collapsible answers, math and diagrams the way they are meant to look. It is rebuilt on every push: open the latest run of **Build study-guide site** under the repository's **Actions** tab, download **study-guides-site**, unzip it and open `index.html`.
-
 ## Courses
 
-17 courses, 243 study guides.
+16 courses, 228 study guides.
 
 | Course | Title | Quarter | Study guides |
 | --- | --- | --- | ---: |
@@ -20,7 +20,6 @@ The study guides read best as a website, which shows the collapsible answers, ma
 | [COGS 101A](courses/COGS%20101A/COGS%20101A.md) | Sensation and Perception | Winter 2026 | 26 |
 | [COGS 101B](courses/COGS%20101B/COGS%20101B.md) | Learning, Memory, and Attention | Summer II 2026 | 13 |
 | [COGS 101C](courses/COGS%20101C/COGS%20101C.md) | Language and Cognition | Summer I 2026 | 15 |
-| [COGS 107A](courses/COGS%20107A/COGS%20107A.md) | Neurobiological Foundations of Cognition (Neuroanatomy & Neurophysiology) | Fall 2026 | 15 |
 | [COGS 108](courses/COGS%20108/COGS%20108.md) | Data Science in Practice | Winter 2026 | 17 |
 | [COGS 109](courses/COGS%20109/COGS%20109.md) | Modeling and Data Analysis | Fall 2026 | 23 |
 | [COGS 118A](courses/COGS%20118A/COGS%20118A.md) | Supervised Machine Learning Algorithms | Fall 2026 | 16 |
