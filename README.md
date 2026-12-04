@@ -4,6 +4,8 @@ Lecture study guides for UC San Diego cognitive science, computer science and ma
 
 Each course page lists its lectures and links to their study guides. Slides, readings, quizzes and other course materials are not in this repository, so those links work only in the original Obsidian vault.
 
+The study guides read best as a website, which shows the collapsible answers, math and diagrams the way they are meant to look. It is rebuilt on every push: open the latest run of **Build study-guide site** under the repository's **Actions** tab, download **study-guides-site**, unzip it and open `index.html`.
+
 ## Courses
 
 17 courses, 243 study guides.

@@ -8,6 +8,9 @@
 !/.gitignore
 !/README.md
 
+# Website build (GitHub Action, build script, styles).
+!/.github/
+
 # Contributor drop folder: everything inside goes in, until it's processed.
 !/course-inbox/
 

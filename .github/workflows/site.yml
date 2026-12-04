@@ -1,0 +1,52 @@
+# Build the study-guide website on every push to main.
+#
+# Every run uploads the finished site as a downloadable artifact named
+# "study-guides-site" (Actions tab -> the run -> Artifacts). Unzip it and open
+# index.html in a browser.
+#
+# To also publish it with GitHub Pages: Settings -> Pages -> Source: "GitHub Actions",
+# then Settings -> Secrets and variables -> Actions -> Variables -> add
+# PUBLISH_PAGES = true. A Pages site is public, even from a private repository.
+name: Build study-guide site
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Install pandoc
+        uses: pandoc/actions/setup@v1
+      - name: Build site
+        run: python3 .github/site/build.py _site
+      - name: Upload site for download
+        uses: actions/upload-artifact@v7
+        with:
+          name: study-guides-site
+          path: _site/
+      - name: Upload site for Pages
+        if: vars.PUBLISH_PAGES == 'true'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site/
+  deploy:
+    if: vars.PUBLISH_PAGES == 'true'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
