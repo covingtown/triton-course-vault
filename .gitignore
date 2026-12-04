@@ -39,8 +39,6 @@
 !/courses/COGS 118B/COGS 118B.md
 !/courses/COGS 150/COGS 150.md
 !/courses/CSE 21/CSE 21.md
-!/courses/MATH 20E/MATH 20E.md
-!/courses/MATH 180A/MATH 180A.md
 
 # Study guides anywhere under a course's Lectures/ folder.
 !/courses/*/Lectures/
@@ -50,6 +48,10 @@
 
 # Kept out until it's complete (being retaken Winter 2027; it will come back as a contribution).
 /courses/COGS 107A/
+
+# Too few lectures to publish yet (Eric, 2026-12-04).
+/courses/MATH 20E/
+/courses/MATH 180A/
 
 # ---- 3. Never commit, wherever they appear ---------------------------------
 # (Everything outside courses/ is already excluded by step 1.)

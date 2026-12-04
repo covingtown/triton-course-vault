@@ -8,7 +8,7 @@ Each course page lists its lectures and links to their study guides. Slides, rea
 
 ## Courses
 
-16 courses, 228 study guides.
+14 courses, 225 study guides.
 
 | Course | Title | Quarter | Study guides |
 | --- | --- | --- | ---: |
@@ -26,8 +26,6 @@ Each course page lists its lectures and links to their study guides. Slides, rea
 | [COGS 118B](courses/COGS%20118B/COGS%20118B.md) | Introduction to Machine Learning II (Unsupervised Learning) | Summer I 2026 | 7 |
 | [COGS 150](courses/COGS%20150/COGS%20150.md) | Large Language Models & Cognitive Science (Neuronal Networks) | Summer II 2026 | 10 |
 | [CSE 21](courses/CSE%2021/CSE%2021.md) | Mathematics for Computer Science (Discrete Math) | Summer II 2026 | 5 |
-| [MATH 20E](courses/MATH%2020E/MATH%2020E.md) | Vector Calculus | Spring 2026 | 1 |
-| [MATH 180A](courses/MATH%20180A/MATH%20180A.md) | Introduction to Probability | Winter 2026 | 2 |
 
 ## Contributing a course
 
