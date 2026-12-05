@@ -1,148 +1,166 @@
-# COGS 118B — Lecture 02: Probability and Stats
+# COGS 118B Lecture 02: Probability and Stats
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture establishes the foundational probabilistic and statistical framework necessary for cognitive modeling and machine learning in COGS 118B. It introduces random variables ($X$) as formal mathematical objects representing uncertain real-world quantities, contrasting discrete countable outcomes with continuous uncountable spaces. The curriculum covers foundational axioms of probability, including the union rule for mutually exclusive and overlapping events, independence assumptions, and key theoretical distributions (Normal, Poisson, Uniform, and Binomial) alongside their governing parameters and algebraic formulas. Mastery of these quantitative structures is essential for evaluating statistical hypotheses, calculating expected risks, and formalizing behavioral or cognitive datasets.
+## What this lecture is about
 
----
+A random variable is a quantity you can't pin to one value, so the best answer to the question of X's value is a probability ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=22|S22]]). The habit to build here is of asking what you know about X before you bet on it, then gives two ways to compute probabilities: count outcomes when they are finite, or use a known distribution when they aren't ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=27|S27]], [[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=31|S31]]). It closes with a tour of four named distributions: normal, Poisson, uniform and binomial ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=34|S34]], [[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=36|S36]], [[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=38|S38]], [[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=40|S40]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Random variables and why we bet on them
 
-### Foundations of Random Variables & Probabilistic Intuition
-- **Definition of a Random Variable ($X$):** A variable whose value is subject to variations due to chance. When dealing with random variables, deterministic predictions are impossible; the optimal inferential response is probabilistic: *"There is $p$ probability that the value of $X$ will be $x$, or the value of $X$ will be between $a$ and $b$"* `(Slides 7, 22)`.
-- **Real-World Applications:** Random variables model uncertain phenomena across cognitive science and data science, including stock prices (e.g., Apple Inc.), political outcomes (e.g., senate seats), academic grades, and everyday events (e.g., marshmallows in rocky road ice cream) `(Slides 23)`.
-- **Contextual Conditioning:** Evaluating a random variable requires domain knowledge. For example:
-  - $X$ as a single die throw or the sum of a pair of dice establishes finite discrete sample spaces `(Slides 8–9)`.
-  - $X$ as human height at UCSD in inches or travel time in seconds from Price Center introduces continuous physical measurement spaces `(Slides 10, 21)`.
-- **Core Misconceptions (Memory Checks):** 
-  - If event $A$ and event $B$ are independent, $P(A \cap B) = P(A)P(B)$, **not** $0$ (which applies exclusively to mutually exclusive events where $P(A \cap B) = 0$). Thus, the independence statement is **False** `(Slide 6)`.
-  - A variable distributed according to a Normal distribution extends across real numbers from $-\infty$ to $+\infty$, meaning it **can** take negative values (e.g., temperature anomalies, deviations from a mean). Thus, the statement is **True** `(Slide 6)`.
+Almost every real problem involves a random variable: tomorrow's share price of Apple Inc. stock, the number of senate seats a party will hold in 2018, your midterm score or class grade, or the number of marshmallows in a scoop of rocky road ice cream ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=23|S23]]).
 
-### Two Fundamental Categories of Random Variables
-- **Classification Taxonomy:** Probability computations depend on whether the random variable's sample space is discrete or continuous `(Slide 27)`:
-  1. **Discrete Random Variables:** $X$ has a countable and finite number of possible outcomes (e.g., die rolls, coin flips, student counts).
-  2. **Continuous Random Variables:** $X$ has an infinite or uncountable number of outcomes (e.g., precise physical measurements, temporal durations, spatial coordinates).
+You can't answer "what is the value of X?" with one number. The best you can do is say there is some probability p that X takes the value x, or that X lies between a and b ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=22|S22]]). Everything below is about getting to that kind of answer.
 
-### Axioms of Probability & Discrete Computations
-- **Discrete Empirical Example:** Calculating the probability of hitting a "red" outcome on a roulette table with 18 red slots out of 38 total numbers yields $\frac{18}{38} \approx 0.474$ `(Slide 28)`.
-- **Set Theory & Probability Rules:**
-  - **General Union Rule:** $P(A \cup B) = P(A) + P(B) - P(A \cap B)$ `(Slide 29)`.
-  - **Mutually Exclusive Rule:** If events $A$ and $B$ are mutually exclusive ($A \cap B = \emptyset$), the joint intersection probability is zero, simplifying the union to: $P(A \cup B) = P(A) + P(B)$ `(Slide 29)`.
-- **Continuous Sample Spaces:** Characterized by real numbers over intervals (e.g., $[0, \infty)$). Events represent continuous intervals or specific precision points, such as a person's exact age (e.g., 2 years 6 months), being greater than 21, or falling between 18 and 20 years old `(Slide 30)`.
+### Betting as a test of what you know
 
-### Parametric Probability Distributions
-Beyond direct counting, probabilities are computed by defining the underlying theoretical distribution of $X$ `(Slide 31)`:
+A $10 bet motivates this: that X is less than 5, which doubles your money if you win ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=7|S7]]). With no information about X, you can't decide whether to take the bet. The more you know about X, the better the decision. The kinds of facts that help are the range of X (an upper and a lower limit), the mean and standard deviation, and the median. how X is generated, with an expected value of 10 in the example ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=7|S7]]).
 
-1. **Normal (Gaussian) Distribution:**
-   - *Conceptual Basis:* Describes variables that cluster symmetrically around a central mean. Found in adult male heights, molecular velocities in ideal gases, and physical measurement errors `(Slide 34)`.
-   - *Parameters:* Mean ($\mu$) and Variance ($\sigma^2$) `(Slide 35)`.
+The same pattern repeats with progressively better-specified variables:
 
-2. **Poisson Distribution:**
-   - *Conceptual Basis:* Models the number of discrete events occurring in a fixed interval of time or space, assuming events occur independently at a constant average rate. Examples include phone calls to a call center per minute, web server access rates, or monthly car accidents `(Slide 36)`.
-   - *Parameter:* Rate / Mean ($\lambda$) `(Slide 37)`.
+| Variable X | What the bet tells you |
+| --- | --- |
+| A single throw of one dice | The bet is "X is less than 5", with a payoff of doubling if X is less than 8; both thresholds are underlined ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=8\|S8]]) |
+| The sum of the two numbers shown after throwing a pair of dice | Bet $10 that X is less than 6; the question also covers the probability of the numbers adding up to less than 8 ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=9\|S9]]) |
+| The height of someone at UCSD in inches (60 inches = 5 ft) | The question is the probability of X being less than 62 inches ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=10\|S10]]) |
 
-3. **Continuous Uniform Distribution:**
-   - *Conceptual Basis:* Assigns equal probability density to any outcome within a bounded interval $[a, b]$. Applied in random number generation, lottery drawings, card selection, or waiting times at a bus stop `(Slide 38)`.
-   - *Parameters:* Lower boundary ($a$) and upper boundary ($b$) `(Slide 39)`.
+In the height example, the handwritten notes contrast two payoffs for the same event: one payoff that doubles your money if X is under 62 against another that triples it ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=12|S12]]). The point is that the right payoff for a bet depends on how probable the event is.
 
-4. **Binomial Distribution:**
-   - *Conceptual Basis:* Counts the number of successes in $n$ independent yes/no (Bernoulli) trials. Examples include flipping a coin $n$ times and counting heads, or rolling a die 10 times and counting the number of fours `(Slide 40)`.
-   - *Parameters:* Number of trials ($n$) and probability of success on each trial ($p$) `(Slide 41)`.
+Another handwritten example asks how many text messages you'll get tomorrow and offers a bet that the count on Facebook and Instagram exceeds 10, with a stake moving from $10 to $20 and an average of 5. Next to average, the notes list how often the speaker uses Facebook and how many friends they have there ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=11|S11]]).
 
----
+Two more examples show how little a bare question gives you. For the time to walk to class from Price Center, the average is 3 minutes and you have 200 seconds, so the question is the probability you are late by more than one minute ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=21|S21]]). For the number of students attending class next Wednesday, given 39 enrolled students, the question is the probability that X is less than 17 ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=25|S25]]). Neither is answered; they set up the need for a systematic method ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=26|S26]]).
 
-## 2. Key Terminology & Comparative Taxonomy
+> [!warning] Common confusion
+> A guess about a probability isn't a method. Before you can answer anything about X, you need to know a little more about it, because guessing is not enough and a systematic method is needed ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=26|S26]]).
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Random Variable ($X$)** | A formal mathematical object representing the outcome of a stochastic process whose exact value is uncertain, requiring probabilistic bounds ($P(a \le X \le b)$) rather than deterministic point estimates `(Slides 7, 22)`. |
-| **Discrete Random Variable** | A random variable characterized by a countable and finite set of distinct possible outcomes (e.g., dice rolls, student attendance counts) `(Slide 27)`. |
-| **Continuous Random Variable** | A random variable characterized by an infinite, uncountable set of possible outcomes spanning continuous real-number intervals (e.g., height in inches, time in seconds) `(Slides 10, 21, 27)`. |
-| **Mutually Exclusive Events** | Two events $A$ and $B$ whose intersection is empty ($A \cap B = \emptyset$), causing the joint probability $P(A \cap B) = 0$ and reducing the union rule to simple addition: $P(A \cup B) = P(A) + P(B)$ `(Slide 29)`. |
-| **Normal Distribution** | A continuous symmetric bell-shaped probability distribution parameterized by mean ($\mu$) and variance ($\sigma^2$), modeling natural clustering around a central tendency `(Slides 34–35)`. |
-| **Poisson Distribution** | A discrete probability distribution parameterized by mean rate ($\lambda$), modeling the count of independent events occurring within a fixed temporal or spatial interval `(Slides 36–37)`. |
-| **Continuous Uniform Distribution** | A continuous probability distribution parameterized by boundaries $a$ and $b$ where every sub-interval of equal length within $[a, b]$ has an identical probability of occurrence `(Slides 38–39)`. |
-| **Binomial Distribution** | A discrete probability distribution parameterized by trial count $n$ and success probability $p$, quantifying the exact number of successes across $n$ independent binary experiments `(Slides 40–41)`. |
+## Two ways to compute a probability
 
----
-
-## 3. Structural Architecture & Systems Dynamics
+Random variables split into two categories ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=27|S27]]):
 
 ```mermaid
-graph TD
-    A["Stochastic Process / Real-World Phenomenon"] --> B["Define Random Variable X"]
-    B --> C{"Sample Space Type?"}
-    
-    C -->|"Countable & Finite"| D["Discrete Probability Space"]
-    C -->|"Infinite / Uncountable"| E["Continuous Probability Space"]
-    
-    D --> F["Discrete Distributions"]
-    F --> F1["Binomial Distribution: n trials, p success probability"]
-    F --> F2["Poisson Distribution: Rate parameter lambda"]
-    
-    E --> G["Continuous Distributions"]
-    G --> G1["Normal Distribution: Mean mu, Variance sigma squared"]
-    G --> G2["Uniform Distribution: Bounded interval a to b"]
-    
-    D --> H["Set Operations & Axioms"]
-    H --> H1["General Union: P(A union B) = P(A) + P(B) - P(A intersect B)"]
-    H --> H2["Mutually Exclusive: P(A intersect B) = 0"]
+flowchart TD
+    A["Computing Probabilities"] --> B["1. X has countable and finite number of possible outcomes"]
+    A --> C["2. X has infinite or not countable number of outcomes"]
 ```
 
----
+[[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=27|S27]]
 
-## 4. Quantitative & Statistical Formalism
+For the first category you count outcomes. For the second you use the variable's distribution ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=31|S31]]). Both are developed below.
 
-### Probability Axioms & Set Union
-$$\begin{aligned}
-P(A \cup B) &= P(A) + P(B) - P(A \cap B) \\
-P(A \cup B) &= P(A) + P(B) \quad \text{if } A \text{ and } B \text{ are mutually exclusive}
-\end{aligned}$$
+## Way 1: counting outcomes
 
-### Normal (Gaussian) Probability Density Function
-$$f(x) = \frac{1}{\sigma \sqrt{2\pi}} e^{-\frac{1}{2}\left(\frac{x - \mu}{\sigma}\right)^2}$$
-*Where:*
-- $\mu = \text{mean parameter}$
-- $\sigma^2 = \text{variance parameter}$ ($\sigma$ is standard deviation)
+The roulette example divides favorable outcomes by total outcomes: hitting a "red" has 18 reds out of 38 total numbers, so the probability is 18/38 = 0.474 ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=28|S28]]). 
 
-### Poisson Probability Mass Function
-$$f(n) = \frac{\lambda^n e^{-\lambda}}{n!}$$
-*Where:*
-- $\lambda = \text{expected event rate (mean)}$
-- $n = \text{number of occurrences}$
+> [!example] Worked example
+> Probability of red on the roulette table.
+> 1. Count the favorable outcomes: 18 reds.
+> 2. Count all outcomes: 38 numbers.
+> 3. Divide: 18/38 = 0.474. ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=28|S28]])
 
-### Continuous Uniform Probability Density Function
-$$f(c < x < d) = \begin{cases} \frac{d - c}{b - a} & \text{for } a \le x \le b \\ 0 & \text{for } x < a \text{ or } x > b \end{cases}$$
-*Where:*
-- $a, b = \text{lower and upper boundaries of the support interval}$
+### Combining events
 
-### Binomial Probability Mass Function
-$$f(k) = \binom{n}{k} p^k (1-p)^{n-k}$$
-*Where:*
-- $n = \text{number of independent trials}$
-- $p = \text{probability of success on each trial}$
-- $k = \text{number of successful outcomes}$
+The probability that A or B happens is
 
----
+$$P(A \cup B) = P(A) + P(B) - P(A \cap B)$$ ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=29|S29]])
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+Here $P(A \cup B)$ is the probability of A or B, $P(A)$ and $P(B)$ are the probabilities of each event, and $P(A \cap B)$ is the probability of both ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=29|S29]]).
 
-> [!question] Drill 1: Independence vs. Mutually Exclusive Events
-> If event $A$ and event $B$ are independent, what is the mathematical implication for their joint probability $P(A \cap B)$, and how does this contrast with mutually exclusive events?
+If A and B are mutually exclusive, the formula reduces to
+
+$$P(A \cup B) = P(A) + P(B)$$ ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=29|S29]])
+
+> [!warning] Common confusion
+> Independent is not the same as mutually exclusive. The survey statement "If event A and event B are independent, the probability of A & B is always 0" is False; the handwritten correction replaces "independent" with "mutually exclusion" ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=6|S6]]).
+
+## Way 2: knowing the distribution
+
+When X can take infinitely many or uncountably many values, you can't count outcomes. The sample space for a person's age is a real number between 0 and infinity, and events include being 2 years 6 months (2.5 years), being greater than 21, or being between 18 and 20 ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=30|S30]]). The second way to compute the probability of a value of X is by knowing its distribution ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=31|S31]]).
+
+### Distributions are not always bell curves
+
+Many "typical" processes follow, approximately, pre-determined distributions ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=15|S15]]). We sometimes feel a variable should follow the bell curve, but in fact it follows a Pareto distribution ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=15|S15]]).
+
+> [!figure] Sketch: two height distributions (Disneyland vs. a bimodal alternative)
+> Two hand-drawn density curves share one horizontal axis. A green single-peaked curve and a red two-peaked curve are labelled as height at Disneyland and the pdf of a height distribution; the axis is marked 0, 20 and 40. ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=13|S13]])
+
+The Pareto distribution is the main example of a non-bell shape:
+
+- Income or wealth distribution is drawn as a bell curve versus a Pareto curve, and the Pareto curve is a sharp peak with a long right tail starting around \$100. The sketch is annotated with the 80-20 rule: 20% of the people own 80% of the wealth, or maybe 5% of the people own 95% of the wealth ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=16|S16]]).
+- Productivity in a typical company: about 80% of the work is done by about 20% of the people. About 80% of people live in 20% of the land in a country ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=16|S16]]).
+- More examples of the same shape: the square root of n people do most of the work; 90% of fiction books sold are written by 10% of the authors; 90% of Spotify downloads are of 10% of the artists; 99% of the mass is in 1% of the space; in Australia, 99% of the people live in 1% of the area. This pattern is labelled "Power law" ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=17|S17]]).
+
+> [!figure] Sketch: normal vs. Pareto curves for income
+> Hand-drawn curves labelled normal distribution (bell curve) and Pareto distribution, with a Pareto curve on the right that starts high at about \$100 and decays with a long right tail. ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=16|S16]])
 >
-> > [!faq]- Click to reveal solution
-> > **Answer:** If $A$ and $B$ are independent, the joint probability is defined as the product of their individual probabilities: $P(A \cap B) = P(A)P(B)$ (not zero, unless one of the probabilities is zero). In contrast, if $A$ and $B$ are mutually exclusive, they cannot occur simultaneously, meaning their intersection is empty and their joint probability is strictly zero: $P(A \cap B) = 0$, which simplifies their union to $P(A \cup B) = P(A) + P(B)$.
+> *Schematic sketch, not real data.*
 
-> [!question] Drill 2: Selecting the Appropriate Distribution
-> A cognitive researcher is recording the number of times a participant presses a response keyboard button during a fixed 60-second trial window, where button presses occur independently at a steady average rate. Which theoretical probability distribution best models this count data, and what is its governing parameter?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The **Poisson Distribution** is the correct model `(Slide 36)`. It is specifically designed to describe the number of discrete events occurring in a fixed time or space interval assuming independence. Its governing parameter is $\lambda$ (lambda), representing the mean event rate `(Slide 37)`.
+Other non-normal examples:
 
-> [!question] Drill 3: Continuous Variable Boundaries
-> A researcher measures the exact reaction time of participants. Reaction time is modeled as a continuous uniform distribution bounded between $a = 200$ milliseconds and $b = 800$ milliseconds. Using the continuous uniform probability density function, what is the probability density for a reaction time falling between $c = 300$ and $d = 500$ ms?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** Using the continuous uniform formula $f(c < x < d) = \frac{d - c}{b - a}$ for values within $[a, b]$ `(Slide 39)`:
-> > - $d - c = 500 - 300 = 200$
-> > - $b - a = 800 - 200 = 600$
-> > - $f(300 < x < 500) = \frac{200}{600} = \frac{1}{3} \approx 0.333$.
+> [!figure] Sketch: age distribution is not normal
+> A hand-drawn curve of age against people with two bumps, an arrow labelled "Boomers" pointing to the second (right-hand) one, and a sideways profile of age with M and F sides. The title marks the age distribution as not a normal distribution. ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=18|S18]])
+
+> [!figure] Sketch: stock price movement with fat tails
+> A bell-shaped curve with a small bump far out in the right tail, labelled fat tails and underlined. The title is stocks price movement. ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=19|S19]])
+
+There is also a note that if X ~ N(0, 1), then X² follows a Chi² distribution, drawn as a peak near zero with a long right tail ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=20|S20]]).
+
+## Four named distributions
+
+| Distribution | Describes | Parameters |
+| --- | --- | --- |
+| Normal | Approximately any variable that tends to cluster around the mean ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=34\|S34]]) | $\mu$: mean; $\sigma^2$: variance ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=35\|S35]]) |
+| Poisson | The number of events occurring in a fixed time, assuming independence ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=36\|S36]]) | $\lambda$: mean ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=37\|S37]]) |
+| Uniform | Equal probability for anything between a and b ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=38\|S38]]) | a, b: boundaries ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=39\|S39]]) |
+| Binomial | The number of successes in n independent yes/no experiments ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=40\|S40]]) | n: number of trials; p: success probability for each trial ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=41\|S41]]) |
+
+### Normal distribution
+
+Use it for variables that cluster around the mean: heights of adult males in the US, velocity of molecules in the ideal gas, most physical measurement errors ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=34|S34]]).
+
+$$f(x) = \frac{1}{\sqrt{2\pi\sigma^2}} e^{-\frac{(x-\mu)^2}{2\sigma^2}}$$ ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=35|S35]])
+
+$\mu$ is the mean and $\sigma^2$ is the variance ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=35|S35]]). $x$ and $f(x)$ are not defined beyond the formula.
+
+> [!figure] Line plot: four normal curves with different means and variances
+> The plot shows four bell curves, labelled $\mu=0,\ \sigma^2=0.2$; $\mu=0,\ \sigma^2=1.0$; $\mu=0,\ \sigma^2=5.0$; and $\mu=-2,\ \sigma^2=0.5$. Changing $\sigma^2$ changes the spread at the same center, and changing $\mu$ moves the center. ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=35|S35]])
+
+### Poisson distribution
+
+Use it for counts in a fixed time with independent events: phone calls to a call center per minute, times a web server is accessed per minute, car accidents in a month ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=36|S36]]).
+
+$$f(n) = \frac{\lambda^n e^{-\lambda}}{n!}$$ ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=37|S37]])
+
+$\lambda$ is the mean ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=37|S37]]). $n$ is not defined in words; the plot's horizontal axis is labelled k and its vertical axis P(X=k) ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=37|S37]]).
+
+> [!figure] Dot plot: Poisson probabilities for three values of lambda
+> Three dotted curves for $\lambda=1$, $\lambda=4$ and $\lambda=10$ show P(X=k) against k from 0 to 20. A larger $\lambda$ shifts the peak right and spreads it out. ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=37|S37]])
+
+A Poisson variable counts events, so it can't take negative values. The survey question about whether X can have negative values is edited to say Poisson, with the handwritten answer False for Poisson ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=6|S6]]).
+
+### Uniform distribution
+
+Use it when every value between a and b is equally likely: generating random numbers, a lottery drawing, the value of a card picked at random, the time you wait at a bus stop before the next bus ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=38|S38]]).
+
+$$f(c < x < d) = \begin{cases} \dfrac{d - c}{b - a} & \text{for } a \le x \le b \\ 0 & \text{for } x < a \text{ or } x > b \end{cases}$$ ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=39|S39]])
+
+a and b are the boundaries ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=39|S39]]). c and d are not defined; the formula treats them as the ends of the interval whose probability is wanted, and the formula is cut off at the right edge. The plot shows a flat line at height $1/(b-a)$ between a and b, and zero outside ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=39|S39]]).
+
+### Binomial distribution
+
+Use it to count successes in n independent yes/no experiments: flipping a coin n times and counting heads, rolling a die 10 times and counting the number of fours ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=40|S40]]).
+
+$$f(k) = \binom{n}{k} p^k (1-p)^{n-k}$$ ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=41|S41]])
+
+n is the number of trials and p is the success probability for each trial ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=41|S41]]). k is not defined separately.
+
+> [!figure] Dot plot: binomial probabilities for three settings
+> Dots for p=0.5 and n=20, p=0.7 and n=20, and p=0.5 and n=40 are plotted over values from 0 to 40. Raising p shifts the bulk to the right, and raising n moves it right and spreads it out. ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=41|S41]])
+
+## Know for the exam
+
+- [ ] Explain why the best answer for a random variable is a probability, a probability that X equals x, or that X falls between a and b ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=22|S22]])
+- [ ] Name the information about X that helps you decide a bet: range, mean, standard deviation, median, how X is generated ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=7|S7]])
+- [ ] Say when to count outcomes and when to use a distribution ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=27|S27]])
+- [ ] Compute a probability by counting favorable over total outcomes, as in 18/38 = 0.474 ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=28|S28]])
+- [ ] Use $P(A \cup B) = P(A) + P(B) - P(A \cap B)$, and its reduction for mutually exclusive events ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=29|S29]])
+- [ ] Distinguish independent from mutually exclusive ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=6|S6]])
+- [ ] Match each of the normal, Poisson, uniform and binomial distributions to its use, formula and parameters ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=35|S35]], [[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=37|S37]], [[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=39|S39]], [[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=41|S41]])
+- [ ] Recognize that some real quantities follow Pareto or other non-normal shapes, with the 80-20 rule as the example ([[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=16|S16]], [[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=18|S18]], [[COGS 118B Lecture 02 Slides - Probability and Stats.pdf#page=19|S19]])

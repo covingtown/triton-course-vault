@@ -1,116 +1,204 @@
-# COGS 118B — Lecture 01: Introduction to Machine Learning
+# COGS 118B Lecture 01: Machine Learning Introduction
 
-> [!abstract] Executive Summary & Scope
-> This lecture establishes the foundational framework for machine learning (ML) within cognitive science and artificial intelligence, drawing from an interdisciplinary intersection of linear algebra, statistics, probability theory, graph theory, information theory, computer science, game theory, analytical geometry, and domain expertise `(Slides 8)`. It formally defines machine learning through the metric of performance improvement via experience `(Slides 7)`. The curriculum is bifurcated into two foundational paradigms: **Supervised (Discriminant) Models** for classifying data on tasks humans can execute manually, and **Unsupervised (Generative) Models** for understanding data, detecting anomalies, and extracting hidden structures `(Slides 11, 14)`. Key methodological pillars introduced include Maximum Likelihood Estimation (MLE), the Expectation-Maximization (EM) algorithm, K-Means and Hierarchical Clustering, Principal Component Analysis (PCA), Bayesian networks, and optimization techniques such as Gradient Descent and Genetic Algorithms `(Slides 3, 4, 15, 23)`.
+## What this lecture is about
 
----
+Machine learning is the practice of getting a computer to improve its performance with experience ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=7|S7]]). This first lecture sets up the course (grading, schedule, topics) and then maps the field: what ML is used for, the split between classifying data and understanding data, and a first look at Bayesian networks as a way to model the relationships among variables. Nothing here is derived in detail; it is the vocabulary and the picture that the rest of the course fills in.
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Course logistics
 
-### Foundations and Definition of Machine Learning
-* **Operational Definition of Learning**: A system or agent is classified as learning if and only if it improves its operational performance metric as a function of acquired experience `(Slides 7)`.
-* **The Interdisciplinary Ecosystem**: Machine learning does not exist in a vacuum; it sits at the synthesis of multiple mathematical and computational disciplines `(Slides 8)`:
-  * *Linear Algebra & Analytical Geometry*: Representing multidimensional data, transformations, and vector spaces.
-  * *Probability & Statistics / Information Theory*: Managing uncertainty, quantifying entropy, modeling distributions, and parameter estimation.
-  * *Graph Theory & Computer Science*: Structuring relational data (e.g., Bayesian networks) and implementing efficient algorithms.
-  * *Game Theory & Domain Expertise*: Providing optimization frameworks and framing real-world constraints.
+Grades come from five pieces: a midterm (25%), a final exam (40%), Assignment 0 (5%), Assignment 1 (15%) and Assignment 2 (15%) ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=2|S2]]). Questions go on Canvas and Piazza, and you are asked to register on Piazza ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=5|S5]]).
 
-### Core Paradigms: Discriminative vs. Generative Models
-* **Supervised Learning (Discriminant Models)** `(Slides 11, 14)`:
-  * *Target Tasks*: Automation of tasks that humans can execute natively (e.g., manual labeling, classification), designed to save labor and increase throughput.
-  * *Empirical Examples*: Binary and multi-class classification (e.g., spam filtering into "Spam" vs. "Not Spam", identifying spoken languages from acoustic streams, facial expression recognition, and biological species classification based on physical morphometric features).
-  * *Exemplar Protocol*: Utilizing a database of 20,000 human-labeled handwritten digit images to train an automated classifier that maps pixel matrices to numeric class labels `(Slides 17, 18)`.
-* **Unsupervised Learning (Generative Models)** `(Slides 11, 14)`:
-  * *Target Tasks*: Discovery of hidden structural properties in data that humans cannot readily perceive or process manually (e.g., generating new insights, modeling underlying data distributions).
-  * *Empirical Examples*: Anomaly detection, calculating the joint or conditional probability of complex real-world scenarios, predicting future outcomes, and imputing missing data.
-  * *Exemplar Protocol*: Leveraging the same 20,000 handwritten digit images without supervision to model the underlying generative distribution, enabling the system to synthesize (regenerate) novel, prototypical instances of digits (e.g., generating synthetic matrices of a digit '2' or '5') `(Slides 19, 20)`.
+The tentative schedule runs from a machine learning overview and statistics, through linear algebra and PCA, K-Means, hierarchical clustering, probability and Bayes' rule, a midterm, MLE and the EM algorithm, to a review and a final exam ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=3|S3]]). The dates printed there are from a different term and inconsistent with each other, so use them only for the order of topics, not for the calendar.
 
-### Applied Domains and Case Studies
-* **Agricultural Automation**: 
-  * *Blue River Technologies*: Employing real-time machine vision and discriminative models to differentiate agricultural crop plant saplings from weed species for targeted herbicide application `(Slides 9, 10)`.
-  * *Root AI*: Utilizing computer vision and robotic manipulation to identify and selectively pick ripe tomatoes based on visual ripeness features `(Slides 10)`.
-* **Industrial & Cognitive Applications**: Speaker and language identification from acoustic streams, customer lifetime value (CLV) evaluation, video stream object recognition, medical disease diagnosis from symptom vectors, and stock portfolio adjustment via sentiment analysis and clustering `(Slides 9)`.
+The topics to be covered are statistical distributions, maximum likelihood estimates, the EM algorithm, K-Means, hierarchical clustering, PCA and a machine learning overview ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=4|S4]]). Two optimization algorithms are also promised: gradient descent and genetic algorithms ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=15|S15]]).
 
-### Probabilistic Modeling and Bayesian Frameworks
-* **Naïve Bayes and Tabular Data**: Demonstrated via structured tabular datasets (e.g., the canonical "Fishing Data" containing categorical and numerical predictors such as Outlook, Water Temperature, Pollutants in Water, Wind, and the binary target Fish Present) `(Slides 21)`.
-* **Bayesian Networks**: 
-  * *Definition*: Probabilistic graphical models that represent a set of random variables and their conditional dependencies via a Directed Acyclic Graph (DAG) paired with conditional probability tables (CPTs) `(Slides 23, 24)`.
-  * *Workflow*: Constructing qualitative network topology using expert domain knowledge (e.g., modeling causal pathways among *Temperature*, *Depth*, *Light*, *Food Source*, *Corals*, and *Fish Present*) and subsequently learning/refining exact parameters `(Slides 23)`.
-  * *Inference*: Answering complex query probabilities, such as determining $P(\text{Fish Present} \mid \text{Shallow}, \text{Cold}, \text{Corals})$ `(Slides 23)`. Applied across specialized diagnostic domains, such as Liver Disorder Diagnostic Bayesian Networks `(Slides 25)`.
-* **Philosophical Foundations: Bayesian vs. Frequentist**:
-  * *Frequentist Paradigm*: Emphasizes objective probability as limiting relative frequencies; famously aligned with Sherlock Holmes' dictum: *"I have no data yet. It is a capital mistake to theorize before one has data"* `(Slides 26)`.
-  * *Bayesian Paradigm*: Incorporates subjective prior beliefs updated iteratively with observed data via Bayes' theorem; aligned with modern data-society perspectives where intuition and prior structuring compound in value amid massive data streams `(Slides 26)`.
-* **Evolution of Probabilistic Architectures**: Complex Bayesian networks have largely been supplemented or replaced in high-dimensional tasks by deep learning algorithms, though foundational principles persist in unsupervised modeling and latent variable techniques like the Expectation-Maximization (EM) algorithm `(Slides 27)`.
+TA office hours are listed on [[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=6|S6]]; the lecturer and a second TA, Owen Chang, determine office hours as needed, and the lecturer is available in the evenings and early mornings with quick appointments.
 
----
+## What "learning" means
 
-## 2. Key Terminology & Comparative Taxonomy
+You are learning if you improve your performance with experience ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=7|S7]]). That one sentence is the working definition of machine learning for the course: a program whose performance improves with experience.
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Machine Learning** | An algorithmic system is said to learn if its operational performance metric improves as a direct function of accumulated experience `(Slides 7)`. |
-| **Supervised Learning (Discriminant Models)** | Modeling conditional probability distributions $P(Y \mid X)$ to map input features $X$ to discrete or continuous labels $Y$, automating tasks humans can perform manually (e.g., classification, spam filtering) `(Slides 11, 14)`. |
-| **Unsupervised Learning (Generative Models)** | Modeling joint probability distributions $P(X)$ or underlying data generation processes without human-provided labels, facilitating anomaly detection, data imputation, and synthetic generation `(Slides 11, 14)`. |
-| **Gradient Descent** | An iterative first-order optimization algorithm utilized to locate the local or global minimum of an objective loss function by taking steps proportional to the negative of the gradient `(Slides 15)`. |
-| **Genetic Algorithms** | Metaheuristic optimization techniques inspired by natural selection, utilizing evolutionary operators such as mutation, crossover, and selection to iteratively improve candidate solutions `(Slides 15)`. |
-| **Bayesian Network** | A probabilistic graphical model comprising a Directed Acyclic Graph (DAG) representing conditional independencies among random variables, coupled with explicit Conditional Probability Tables (CPTs) `(Slides 23, 24)`. |
-| **Expectation-Maximization (EM) Algorithm** | An iterative optimization method used to find maximum likelihood or maximum a posteriori (MAP) estimates of parameters in probabilistic models involving unobserved latent variables `(Slides 3, 27)`. |
-| **Principal Component Analysis (PCA)** | An unsupervised linear dimensionality reduction technique that transforms correlated variables into a smaller set of orthogonal axes (principal components) that maximize variance `(Slides 3, 4)`. |
-| **K-Means Clustering** | An iterative unsupervised partitioning algorithm that divides $n$ observations into $K$ clusters in which each observation belongs to the cluster with the nearest mean (centroid) `(Slides 3, 4)`. |
-| **Hierarchical Clustering** | An unsupervised clustering algorithm that builds a hierarchy of clusters either via an agglomerative (bottom-up) or divisive (top-down) linkage trajectory `(Slides 3, 4)`. |
+## The big picture
 
----
-
-## 3. Structural Architecture & Systems Dynamics
+ML sits where many fields meet. Input data goes into a collection of machine learning tools and an output comes out ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=8|S8]]).
 
 ```mermaid
-graph TD
-    A["Input Data"] --> B["Machine Learning Architecture"]
-    B --> C["Supervised Learning / Discriminant Models"]
-    B --> D["Unsupervised Learning / Generative Models"]
-    
-    C --> C1["Tasks Humans Can Do Manually"]
-    C1 --> C2["Classification & Labeling"]
-    C1 --> C3["Examples: Spam Filters, Digit Classifiers, Speech Recognition"]
-    
-    D --> D1["Tasks Beyond Direct Human Execution"]
-    D1 --> D2["Understanding & Generation"]
-    D1 --> D3["Examples: Synthetic Data Generation, Anomaly Detection, Clustering"]
-    
-    E["Optimization & Mathematical Engines"] --> E1["Gradient Descent"]
-    E --> E2["Genetic Algorithms"]
-    E --> E3["Expectation-Maximization Algorithm"]
-    E --> E4["Bayesian Networks & MLE"]
+flowchart LR
+    A[Input Data] --> B
+    subgraph B[Machine Learning Tools]
+        direction TB
+        L1[Linear Algebra]
+        L2[Statistics]
+        L3[Domain Expertise]
+        L4[Information Theory]
+        L5[Graph Theory]
+        L6[Computer Science]
+        L7[Algorithms]
+        L8[Game Theory]
+        L9[Probability Theory]
+        L10[Analytical Geometry]
+    end
+    B --> C[Output]
 ```
 
----
+([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=8|S8]])
 
-## 4. Quantitative & Statistical Formalism
+The tools listed include statistics, probability theory, linear algebra and algorithms, alongside domain expertise ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=8|S8]]).
 
-*No explicit mathematical equations or statistical formulas were presented on the slides for Lecture 01; mathematical mechanics (such as Maximum Likelihood Estimation, Bayesian updating rules, and EM derivations) are scheduled for subsequent lectures in the curriculum.*
+## What ML is used for
 
----
+ML tasks include identifying a speaker or language from a voice stream, recognizing handwritten numbers, evaluating the "lifetime value" of a customer or sales lead, face or object recognition in a video stream, diagnosing a disease from symptoms, adjusting a stock portfolio based on sentiment and clustering, telling a weed from a plant sapling, and hand gesture analysis (a glove that sends text messages) ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=9|S9]]). There are too many to count individually, and that breadth is what makes ML useful ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=9|S9]]).
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+Agriculture is one concrete example: Blue River Technologies differentiates weeds from plant saplings, and Root AI identifies ripe tomatoes to pick ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=10|S10]]).
 
-> [!question] Drill 1: Defining Machine Learning
-> According to the foundational definitions introduced in Lecture 01, under what precise condition is a computational system classified as "learning"?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** A system is classified as learning if and only if it **improves its performance with experience** `(Slides 7)`. This operational definition serves as the core criterion distinguishing adaptive computational models from static, hard-coded software routines.
+## Two broad categories: classifying vs. understanding data
 
----
+The course starts from two canonical categories ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=11|S11]]).
 
-> [!question] Drill 2: Supervised vs. Unsupervised Taxonomy
-> An engineer is designing an automated system to scan historical financial transaction logs and flag rare, previously unseen patterns of fraudulent activity without any prior human-labeled examples of fraud. Which broad machine learning category does this task fall under, and what is its formal classification?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** This task falls under **Unsupervised Learning (Generative Models)** `(Slides 11, 14)`. Specifically, detecting anomalies and finding hidden structures in unlabeled data represents the "Understanding Data" paradigm, contrasting with supervised discriminative models which require human-labeled training targets for tasks humans can perform manually.
+| | Supervised | Unsupervised |
+| --- | --- | --- |
+| Model family | Discriminant (discriminative) models | Generative models |
+| Goal | Classifying data | Understanding data |
+| Kind of task | Tasks humans can technically do ourselves, but it is nice to get help and automate them ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=11\|S11]]) | Tasks humans cannot do, e.g. potentially generating new insights and extracting hidden information the data contains ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=11\|S11]]) |
 
----
+([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=11|S11]])
 
-> [!question] Drill 3: Bayesian Networks and Structural Mechanics
-> A researcher is building a diagnostic decision support system for liver disorders. They map out causal relationships among physiological variables using expert knowledge and populate the network with conditional probability tables. What are the two core components that constitute a complete Bayesian Network?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** A complete Bayesian Network consists of **the Graph** (a Directed Acyclic Graph representing qualitative conditional dependencies) and **the Probability Tables (Conditional Probability Tables / CPTs)** containing the quantitative parameters for the nodes `(Slides 23, 24)`.
+> [!definition]
+> **Discriminative models** are used for classifying data; **generative models** are used for understanding data ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=14|S14]]).
+
+Typical uses of each ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=14|S14]]):
+
+| Discriminative (classifying data) | Generative (understanding data) |
+| --- | --- |
+| Spam filter (Spam, Not Spam) | Detect anomalies |
+| Identify language from a voice stream | Finding probability of a scenario |
+| Facial expression recognition | Predicting future outcomes |
+| Classify species according to some physical features | Completing the missing data |
+
+Supervised learning needs labeled data, as a handwritten note beside "Supervised" marks it ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=11|S11]]). The same hand-written notes tie the unsupervised, generative side to MLE and the EM algorithm, which are course topics ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=11|S11]], [[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=4|S4]]).
+
+> [!figure] Annotated slide: supervised vs. unsupervised, with handwritten notes
+> The two-category slide is overwritten in red pen. Next to "Supervised" it adds "labeled" and perceptron and single-layer neural network, and ChatGPT; next to "Unsupervised - Generative Models" it adds "MLE" and "EM Algorithm", a note that only some expert subject-matter people can do such tasks while A.I. can do better, and a note that 2023 has been the year of generative A.I. At the bottom it lists reinforcement learning (game playing). Handwriting is partly hard to read. ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=11|S11]])
+
+> [!figure] Handwritten slide: image generation and reinforcement learning
+> A blank slide with red handwriting: a prompt to draw the Statue of Liberty in the style of Van Gogh, with an arrow to DALL-E and OpenAI, and a note that ChatGPT also uses reinforcement learning to learn to behave. ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=12|S12]])
+
+> [!figure] Handwritten slide: generative AI timeline
+> A blank slide headed "Generative A.I." It places discriminative models (example: face recognition) on one side and generative models (completing missing data, predicting the next Netflix movie) on the other. It marks 2023 and "Deep learning" with convolutional neural networks and recurrent neural networks. Some of the years are hard to read. ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=13|S13]])
+
+## Running example: handwritten digits
+
+One database holds 20,000 images of handwritten digits, each labeled by a human, so it is a supervised setting ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=17|S17]]). Two different things can be done with the same data.
+
+**Classify.** Use the labeled images to learn a classifier that labels new digit images automatically ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=17|S17]]). The task is: given an image, what is the number? ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=18|S18]])
+
+> [!figure] Handwritten digit images: what is the number?
+> Two pixelated handwritten digits, a "5"-like shape and a "7"-like shape, each with an arrow to a question mark. The classifier has to fill in the question mark. ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=18|S18]])
+
+**Understand.** Use the 20,000 images to learn something about the digits and handwriting ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=19|S19]]). The proof that a model understands the data is that it can generate the numbers ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=20|S20]]).
+
+> [!figure] Image grid: regenerating digits from a "2" model and a "5" model
+> Rows show a sample of the digit "2" and a damaged copy (either 80% of pixels randomly removed, or the right 10 columns removed). Two more columns show the digit regenerated using the model of digit 2 and, for comparison, using the model of digit 5. The "2" model regenerates a recognizable 2 from the damaged image; the "5" model produces a messier result. The results come from a graduate-student project. ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=20|S20]])
+
+## Naive Bayes example: fishing data
+
+A small table of 14 days records outlook, water temperature, pollutants in water, wind, and whether fish were present ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=21|S21]]).
+
+| Day | Outlook | Water Temperature | Pollutants in Water | Wind | Fish Present |
+| --- | --- | --- | --- | --- | --- |
+| Day1 | Sunny | Hot | High | Weak | No |
+| Day2 | Sunny | Hot | High | Strong | No |
+| Day3 | Overcast | Hot | High | Weak | Yes |
+| Day4 | Rain | Mild | High | Weak | Yes |
+| Day5 | Rain | Cool | Normal | Weak | Yes |
+| Day6 | Rain | Cool | Normal | Strong | No |
+| Day7 | Overcast | Cool | Normal | Strong | Yes |
+| Day8 | Sunny | Mild | High | Weak | No |
+| Day9 | Sunny | Cool | Normal | Weak | Yes |
+| Day10 | Rain | Mild | Normal | Weak | Yes |
+| Day11 | Sunny | Mild | Normal | Strong | Yes |
+| Day12 | Overcast | Mild | High | Strong | Yes |
+| Day13 | Overcast | Hot | Normal | Weak | Yes |
+| Day14 | Rain | Mild | High | Strong | No |
+
+([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=21|S21]])
+
+The first four columns are the conditions, "Fish Present" is the outcome to predict. Count: fish were present on 9 of the 14 days and absent on 5 ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=21|S21]]). The data is given without a method; how Naive Bayes uses it is not explained here. The next slide (S22) is blank.
+
+## Bayesian networks
+
+Bayesian networks begin from a set of variables. In the fishing example the variables are Depth, Temperature, Light, Corals, Food Source and Fish Present ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=23|S23]]). You can map out relationships among them through "expert knowledge," then refine the map and learn the exact parameters ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=23|S23]]). Once the network exists you can ask questions such as: what is the probability of fish in shallow, cold water with corals? ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=23|S23]])
+
+```mermaid
+flowchart TD
+    Depth --> Temperature
+    Depth --> Light
+    Temperature --> FoodSource[Food Source]
+    Temperature --> Corals
+    Light --> FoodSource
+    Light --> Corals
+    FoodSource --> FishPresent[Fish Present]
+    Corals --> FishPresent
+```
+
+([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=23|S23]])
+
+An arrow records a relationship between two variables. Depth points to Temperature and Light; Temperature and Light each point to Food Source and Corals; Food Source and Corals point to Fish Present ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=23|S23]]).
+
+> [!definition]
+> A **complete Bayes net** is the graph together with its probability tables ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=24|S24]]).
+
+The example has five variables: Burglary and Earthquake both point to Alarm, and Alarm points to JohnCalls and MaryCalls ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=24|S24]]).
+
+```mermaid
+flowchart TD
+    Burglary --> Alarm
+    Earthquake --> Alarm
+    Alarm --> JohnCalls
+    Alarm --> MaryCalls
+```
+
+([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=24|S24]])
+
+Each variable has a table. A variable with no incoming arrow gets a plain probability; a variable with parents gets a table with one row per combination of parent values ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=24|S24]]).
+
+| Table | Values |
+| --- | --- |
+| P(B) | .001 |
+| P(E) | .002 |
+
+| B | E | P(A\|B,E) |
+| --- | --- | --- |
+| T | T | .95 |
+| T | F | .94 |
+| F | T | .29 |
+| F | F | .001 |
+
+| A | P(J\|A) | P(M\|A) |
+| --- | --- | --- |
+| T | .90 | .70 |
+| F | .05 | .01 |
+
+([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=24|S24]]) (P(J|A) and P(M|A) are separate tables in the figure, merged here for space.)
+
+Networks can get large: a liver disorder diagnostic Bayesian network is shown with dozens of linked variables ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=25|S25]]).
+
+> [!figure] Network diagram: liver disorder diagnosis
+> A very large Bayesian network with "Liver disorder" near the center, linked to many symptoms, test results and history variables (for example Jaundice, Total bilirubin, Ascites, Gallstones, Diabetes).  ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=25|S25]])
+
+## Bayesian vs. frequentist
+
+Two quotes are set against each other. Sherlock Holmes, "I have no data yet. It is a capital mistake to theorize before one has data" (A Scandal in Bohemia), is described as frequentist-sounding. John Naisbitt's remark that intuition becomes increasingly valuable in the new information society precisely because there is so much data "sounds like a Bayesian" ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=26|S26]]). Bayesian networks are for Bayesians, though frequentists are also welcome ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=23|S23]]).
+
+## Where Bayesian networks went
+
+Complex Bayesian networks have given way to "deep learning": new algorithms replaced the idea of Bayesian networks, though the networks still influence many unsupervised learning algorithms ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=27|S27]]). Other algorithms, such as the EM algorithm, also help model the "true" nature of the data ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=27|S27]]).
+
+## Know for the exam
+
+- [ ] State the working definition of learning: improving performance with experience ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=7|S7]]).
+- [ ] Name the fields that feed ML tools (statistics, probability theory, linear algebra, algorithms and others) ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=8|S8]]).
+- [ ] Contrast supervised/discriminative models (classifying data) with unsupervised/generative models (understanding data), with an example of each ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=14|S14]]).
+- [ ] Explain, with the handwritten digits, how the same data supports classification and generation ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=17|S17]], [[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=20|S20]]).
+- [ ] Say what a complete Bayes net contains (the graph and probability tables) and read the burglary/alarm example ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=24|S24]]).
+- [ ] Recall the grading breakdown and the course topic list ([[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=2|S2]], [[COGS 118B Lecture 01 Slides - Intro to ML.pdf#page=4|S4]]).
