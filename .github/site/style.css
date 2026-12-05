@@ -155,6 +155,10 @@ details.callout[open] > summary::after { transform: rotate(90deg); }
 .callout-caution { --c: var(--c-caution); } .callout-important { --c: var(--c-important); }
 .callout-example { --c: var(--c-example); } .callout-definition { --c: var(--c-definition); }
 .callout-danger { --c: var(--c-danger); }
+/* A slide figure that can't be rebuilt, explained in words: a quiet box set apart from the prose. */
+.callout-figure { --c: var(--muted); border-left-style: dashed; background: var(--bg2);
+                  border: 1px dashed var(--border); border-left: 4px dashed var(--muted); font-size: .95em; }
+.callout-figure .callout-title::before { content: "▣ "; }
 
 /* ---------- round 2: home hero, filter, recent; lecture previews; guide extras ---------- */
 .hero { padding: 1.5rem 0 .5rem; }
