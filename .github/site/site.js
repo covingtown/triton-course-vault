@@ -166,12 +166,31 @@
     apply();
   }
 
+  // Report page: fill in the page being reported, then open a pre-filled GitHub issue.
+  var rep = document.getElementById("report");
+  if (rep) {
+    var params = new URLSearchParams(location.search);
+    var pageTitle = params.get("title") || "", pageUrl = params.get("page") || document.referrer || "";
+    document.getElementById("r-page").value = pageTitle ? pageTitle + " (" + pageUrl + ")" : pageUrl;
+    rep.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var type = document.getElementById("r-type").value;
+      var q = new URLSearchParams({
+        template: "report.yml",
+        title: "[" + type + "] " + (pageTitle || pageUrl),
+        page: document.getElementById("r-page").value,
+        description: document.getElementById("r-desc").value
+      });
+      window.open("https://github.com/covingtown/triton-course-vault/issues/new?" + q.toString(), "_blank", "noopener");
+    });
+  }
+
   // Search: the Search page (query from ?q=) and each course page (scoped to that course).
   var pf = document.getElementById("pagefind");
   if (pf && window.PagefindUI) {
     var course = pf.dataset.course;
     var ui = new PagefindUI({
-      element: "#pagefind", showSubResults: true, showImages: false,
+      element: "#pagefind", showSubResults: true, showImages: false, highlightParam: "highlight",
       translations: { placeholder: course ? "Search " + course : "Search every study guide" },
       // Results show the term (quarter) after the title.
       processResult: function (r) {

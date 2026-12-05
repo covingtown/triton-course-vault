@@ -51,7 +51,10 @@ header.top { position: sticky; top: 0; z-index: 10; display: flex; align-items: 
              gap: 1rem; padding: .6rem 1.25rem; background: color-mix(in srgb, var(--bg) 92%, transparent);
              backdrop-filter: blur(6px); border-bottom: 1px solid var(--border); }
 .brand { font-weight: 700; text-decoration: none; color: var(--fg); white-space: nowrap; display: inline-flex; align-items: center; gap: .5rem; }
-.brand img { border-radius: 6px; }
+.brand .logo { flex: none; }
+.logo-tile { fill: var(--accent); }
+.logo-ink { stroke: var(--accent); }
+.logo-page { fill: color-mix(in srgb, var(--accent) 16%, #fff); }
 @media (max-width: 520px) { header nav { gap: .6rem; font-size: .85rem; } header nav a[href$="#search"], header nav a[href$="contribute.html"] { display: none; } .brand { font-size: .95rem; } }
 header nav { display: flex; align-items: center; gap: 1rem; font-size: .92rem; }
 header nav a { color: var(--muted); text-decoration: none; }
@@ -251,3 +254,23 @@ input[type=radio], input[type=checkbox] { accent-color: var(--accent); }
 @media (prefers-color-scheme: dark) {
   :root[data-scheme="ucsd"]:not([data-theme="light"]) { --accent: #ffcd00; --tag: #2b2a1c; --c-definition: #ffcd00; }
 }
+
+/* ---------- arriving from search ---------- */
+mark.pagefind-highlight { background: #ffe066; color: #000; border-radius: 2px; padding: 0 .1em; }
+.search-hit { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px;
+              animation: hit-fade 4s ease-out 1.5s forwards; }
+@keyframes hit-fade { to { outline-color: transparent; } }
+
+/* ---------- report ---------- */
+a.report { font-size: .85rem; color: var(--muted); text-decoration: none; align-self: center; margin-left: .4rem; }
+a.report:hover { color: var(--accent); }
+.report-line { margin-top: 1rem; text-align: right; }
+.report-form { display: grid; gap: 1rem; max-width: 640px; }
+.report-form label { display: grid; gap: .35rem; font-weight: 600; }
+.report-form input, .report-form select, .report-form textarea { font: inherit; font-weight: 400; padding: .55rem .7rem;
+  border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--fg); }
+.report-form input[readonly] { background: var(--bg2); color: var(--muted); }
+.report-form button { justify-self: start; padding: .55rem 1.1rem; background: var(--accent); color: var(--bg);
+  border-color: var(--accent); font-weight: 600; }
+main.report-page .meta { margin-bottom: 1.2rem; }
+.report-form .hint { margin: 0; color: var(--muted); font-size: .88rem; }

@@ -17,6 +17,7 @@ Needs Python 3 (standard library) and pandoc. Search is added afterwards by Page
 in the repo (slides, quizzes, readings) become plain text; slide citations become tags.
 """
 import collections, html, json, os, re, shutil, subprocess, sys
+from urllib.parse import urlencode
 from urllib.parse import quote, unquote
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -329,7 +330,7 @@ HEAD = """<!DOCTYPE html>
 </head>
 <body class="{kind}">
 <header class="top">
-  <a class="brand" href="{root}index.html"><img src="{root}logo.svg" alt="" width="26" height="26">{site}</a>
+  <a class="brand" href="{root}index.html">{logo}{site}</a>
   <nav>
     <a href="{root}index.html#courses">Courses</a>
     <a href="{root}search.html">Search</a>
@@ -347,6 +348,15 @@ HEAD = """<!DOCTYPE html>
 </body>
 </html>
 """
+
+# The header logo is inline so it takes the color scheme's accent (logo.svg stays the favicon).
+LOGO = ('<svg class="logo" viewBox="0 0 64 64" width="26" height="26" aria-hidden="true">'
+        '<rect class="logo-tile" width="64" height="64" rx="14"/>'
+        '<path d="M12 19c7-2.6 13.5-2 20 2v27c-6.5-4-13-4.6-20-2z" fill="#fff"/>'
+        '<path class="logo-page" d="M52 19c-7-2.6-13.5-2-20 2v27c6.5-4 13-4.6 20-2z"/>'
+        '<path class="logo-ink" d="M17 26c4-1 7.5-.6 11 1M17 32c4-1 7.5-.6 11 1M17 38c4-1 7.5-.6 11 1" stroke-width="2" '
+        'stroke-linecap="round" fill="none" opacity=".55"/>'
+        '<path class="logo-ink" d="M36 27l3 3 6-7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>')
 
 MATH_HEAD = """<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
@@ -390,7 +400,7 @@ def page(dest, title, content, kind, crumbs="", extra_head="", updated="", desc=
     open(path, "w", encoding="utf-8").write(HEAD.format(
         title=html.escape(title), desc=html.escape(desc, quote=True), base=URL,
         url=URL + quote(dest[: -len("index.html")] if dest.endswith("index.html") else dest), root=root, extra_head=extra_head, kind=kind, site=SITE,
-        crumbs=nav, content=content, repo=REPO, updated=upd, ver=asset_version()))
+        crumbs=nav, content=content, repo=REPO, logo=LOGO, updated=upd, ver=asset_version()))
 
 
 # ------------------------------------------------------------------ pages
@@ -545,6 +555,7 @@ def course_page(c):
                    f'<span class="lbody"><span class="ltitle">{esc(g["title"])}</span>{pv}</span>'
                    f'<span class="rt">{g.get("minutes", "")} min</span></a></li>')
     out.append("</ol>")
+    out.append(f'<p class="report-line">{report_link(dest, c["code"] + ": " + c["title"])}</p>')
     if c.get("readings"):
         out.append('<section class="readings"><h2>Assigned readings</h2>'
                    '<p class="hint">Not included here: use your own course copy.</p><ul>')
@@ -572,6 +583,29 @@ CITE_NOTE = ('<p class="cite-note">Tags like <span class="cite" tabindex="0" dat
              'Hover or tap a tag to see which file it means.</p>')
 
 
+# Arriving from search (?highlight=term): mark the searched words and scroll to the first one
+# (after the section heading the result pointed at, if any), outlining its paragraph.
+HIGHLIGHT = """<script type="module">
+if (new URLSearchParams(location.search).has("highlight")) {
+  const { default: PagefindHighlight } = await import("{root}pagefind/pagefind-highlight.js").catch(() => ({}));
+  if (PagefindHighlight) {
+    new PagefindHighlight({ highlightParam: "highlight", addStyles: false });
+    setTimeout(() => {
+      const marks = [...document.querySelectorAll("main.guide mark.pagefind-highlight")]
+        .filter((m) => m.offsetParent && !m.closest("[hidden], .math, h1, h2, h3, h4") && m.closest("p, li, td"));
+      const head = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      const first = marks.find((m) => !head || head.compareDocumentPosition(m) & Node.DOCUMENT_POSITION_FOLLOWING) || marks[0];
+      if (!first) return;
+      const block = first.closest("p, li, td, .callout") || first;
+      first.closest("details")?.setAttribute("open", "");
+      block.classList.add("search-hit");
+      block.scrollIntoView({ block: "center" });
+    }, 400);
+  }
+}
+</script>"""
+
+
 def guide_page(c, i, texts, pages, dates):
     g = c["guides"][i]
     dest = out_path(g["rel"])
@@ -587,7 +621,8 @@ def guide_page(c, i, texts, pages, dates):
         nav.append(f'<a class="next" href="{rel_url(dest, out_path(q["rel"]))}"><small>Next →</small>{esc(q["label"])}: {esc(q["title"])}</a>')
     tools = ('<div class="tools">'
              '<button type="button" id="answers" hidden>Show all answers</button>'
-             '<button type="button" onclick="print()">Print</button></div>')
+             '<button type="button" onclick="print()">Print</button>'
+             f'{report_link(dest, c["code"] + " " + g["label"] + ": " + (g["title"] or strip_tags(g["h1"])))}</div>')
     # The guide's own "# COGS X — Lecture N: Topic" heading is replaced by a designed header:
     # course and lecture as a small line above, the topic as the title, then course name and length.
     body = re.sub(r"<h1[^>]*>.*?</h1>", "", body, count=1, flags=re.S)
@@ -610,8 +645,37 @@ def guide_page(c, i, texts, pages, dates):
                # Search results show this title (course, lecture, topic), not the page's bare topic heading.
                f'<span data-pagefind-meta="title" hidden>{esc(c["code"] + " " + g["label"] + ": " + (g["title"] or strip_tags(g["h1"])))}</span>'
                f'{head}{tools}{CITE_NOTE}{body}<nav class="pager">{"".join(nav)}</nav></main></div>')
+    root = rel_url(dest, "index.html")[: -len("index.html")]
+    content += HIGHLIGHT.replace("{root}", root)
     page(dest, strip_tags(g["h1"]), content, "guide", "", MATH_HEAD, dates.get(g["rel"]) or "",
          desc=g.get("preview") or BLURB)
+
+
+def report_link(dest, title):
+    """The flag button on course and guide pages: opens the Report page about this page."""
+    q = urlencode({"page": URL + quote(dest), "title": title})
+    return (f'<a class="report" href="{rel_url(dest, "report.html")}?{html.escape(q)}" title="Report a problem with this page">'
+            '<span aria-hidden="true">⚑</span> Report a problem</a>')
+
+
+def report_page():
+    """Report a problem with a page. The form is turned into a pre-filled GitHub issue (template
+    .github/ISSUE_TEMPLATE/report.yml); filing it needs a GitHub account."""
+    types = ["Something on the page is broken", "Incorrect information", "Missing or unclear information",
+             "Malicious or inappropriate content", "Other"]
+    opts = "".join(f'<option>{esc(t)}</option>' for t in types)
+    body = f"""<h1>Report a problem</h1>
+<p class="meta">Reports become issues in this site's GitHub repository, where they're reviewed and fixed.</p>
+<form id="report" class="report-form">
+<label>Page<input id="r-page" name="page" readonly></label>
+<label>What kind of problem?<select id="r-type" name="type" required>{opts}</select></label>
+<label>Describe the problem<textarea id="r-desc" name="description" rows="6" required
+ placeholder="What's wrong, and where on the page (a section name or slide tag helps)."></textarea></label>
+<button type="submit">Continue on GitHub</button>
+<p class="hint">GitHub opens with your report filled in; review it and click <b>Create</b>. You need a free GitHub account to file it.</p>
+</form>"""
+    page("report.html", "Report a problem", f'<main class="doc report-page">{body}</main>', "doc",
+         [("Courses", "index.html"), ("Report a problem", None)])
 
 
 def settings_page():
@@ -675,7 +739,8 @@ def main():
     contribute_page(texts, pages)
     settings_page()
     search_page()
-    count = 4
+    report_page()
+    count = 5
     for c in courses.values():
         course_page(c)
         count += 1
