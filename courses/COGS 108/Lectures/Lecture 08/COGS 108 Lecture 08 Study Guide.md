@@ -21,7 +21,7 @@ Start with a scatterplot: an independent variable on the x-axis, a dependent var
 
 Not every line through the cloud qualifies. A line that sits systematically off to one side of the points, instead of running through the middle of the cloud, is not a best-fitting line [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=5|S5]].
 
-> [!figure] Two lines through the same points
+> [!figure] Scatterplot: a best-fitting line and a poor one
 > One line is labelled the best-fitting line; the other is explicitly labelled "NOT a best-fitting line". The second sits systematically below the upper points rather than running through the middle of the cloud. [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=5|S5]]
 
 That line is a **model**: a mathematical equation generated to represent the real-life situation [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=7|S7]].
@@ -52,12 +52,12 @@ There are two ways to measure how big a relationship is.
 
 **Correlation.** A stronger relationship means a higher correlation, and correlation is a kind of effect size [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=9|S9]].
 
-> [!figure] Weaker and stronger relationships
+> [!figure] Two scatterplots: weaker vs. stronger relationship
 > Two scatterplots, one with a weaker and one with a stronger relationship. The points are packed more tightly in the stronger one. [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=9|S9]]
 
 **Slope.** The magnitude of a relationship is also measured by the slope of the line, which is another kind of effect size [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=12|S12]].
 
-> [!figure] Absences and grades
+> [!figure] Scatterplot: absences against grades
 > A scatterplot of absences against grades, with a line that slopes down. [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=12|S12]] The slope is written $\beta$, and the effect size ($\beta$) can be estimated using the slope of the line [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=14|S14]].
 
 How to read the sign and size of $\beta$ from the picture [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=14|S14]]:
@@ -112,10 +112,10 @@ A poll asks for a hypothesis about the relationship before showing any result: A
 
 Both variables look roughly normal, and teen birth rate rises with poverty percentage, with wide spread around the line [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=26|S26]].
 
-> [!figure] Density plots of PovPct and TeenBrth
+> [!figure] Density plots: poverty percentage and teen births
 > Both are labelled "Normal(ish) distributions": roughly bell-shaped, with Poverty Percentage running from about 5 to 25 and Teen Births from 20 to 70 on the plotted axes. [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=35|S35]]
 
-> [!figure] Pairplot and TeenBrth against PovPct
+> [!figure] Pairplot and scatterplot: the five state variables
 > A grid of pairwise scatterplots with histograms on the diagonal compares PovPct, Brth15to17, Brth18to19, ViolCrime and TeenBrth, next to a scatterplot of TeenBrth against PovPct with a fitted line and shaded band. Teen birth rate rises with poverty percentage, with wide spread around the line. [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=26|S26]]
 
 The code that produced the residual plot and the fitted-line plot drops District_of_Columbia first, using `sns.jointplot(..., kind='resid')` and `sns.lmplot(...)` [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=27|S27]]. No reason for the drop is given.
@@ -159,7 +159,7 @@ where $n$ is the number of observations [[COGS 108 Lecture 08 Slides - Correlati
 
 The closer the points are to the regression line, the less uncertain we are in our estimate [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=10|S10]].
 
-> [!figure] Standard error and correlation across panels
+> [!figure] Scatterplot panels: rising SE, falling correlation
 > Moving from one panel to the next, the standard error in the y-axis increases and the correlation coefficient decreases. [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=10|S10]]
 
 ### Reporting $\beta \pm SE$
@@ -216,12 +216,12 @@ Details worth knowing:
 
 The five assumptions are checked against the poverty data, and "No multicollinearity" is crossed out. The strikethrough is not explained; the definition of multicollinearity refers to multiple independent variables [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=28|S28]], and this example has one.
 
-> [!figure] Scatterplot with the five assumptions listed
+> [!figure] Scatterplot: teen births vs. poverty, with the assumptions listed
 > Teen Birth Rate against Poverty Percentage, with the five assumptions listed on it and "No multicollinearity" crossed out. [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=37|S37]]
 
 The residuals are plotted beside the fitted line.
 
-> [!figure] Residual plot: TeenBrth against PovPct
+> [!figure] Residual plot: teen births vs. poverty
 > A residual plot of TeenBrth against PovPct, with a dotted line at 0, next to the fitted-line plot. [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=27|S27]]
 
 The data source for these plots is *Mind On Statistics*, 3rd edition, Utts and Heckard [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=36|S36]].
@@ -232,10 +232,10 @@ All models are wrong. A quoted passage titled "Parsimony" begins from the premis
 
 Now fit models to a small dataset. Fits of increasing complexity (M=0, M=1, M=3 and M=9) are compared on training and validation data [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=45|S45]].
 
-> [!figure] Training and validation data
+> [!figure] Scatterplot: training and validation points
 > Ten blue points, labelled training data, are plotted first, then the same ten points with many more yellow points, labelled validation data. [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=42|S42]] [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=44|S44]] [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=45|S45]]
 
-> [!figure] Fits M=0, M=1, M=3 and M=9
+> [!figure] Curve-fit plots: four models of increasing complexity (M=0, 1, 3, 9)
 > - M=0 is a flat red line.
 > - M=1 is a straight sloping line.
 > - M=3 is a smooth curve that follows the overall wave of the data.
@@ -257,7 +257,7 @@ flowchart LR
 
 The explanation is a third variable, Age, drawn as a dashed box with arrows to both Shoe Size and Literacy [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=49|S49]].
 
-> [!figure] Two kids and an adult
+> [!figure] Photo: shoe size and literacy in two kids and an adult
 > Small shoes, not literate, child; big shoes, literate, adult. [[COGS 108 Lecture 08 Slides - Correlation and Regression.pdf#page=48|S48]]
 
 
