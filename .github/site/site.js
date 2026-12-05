@@ -131,13 +131,15 @@
     var ls = localStorage;
     var get = { theme: function () { return ls.getItem("tcv-theme") || ""; },
                 size: function () { return ls.getItem("tcv-size") || "1"; },
-                serif: function () { return ls.getItem("tcv-serif") === "1" ? "1" : "0"; } };
+                serif: function () { return ls.getItem("tcv-serif") === "1" ? "1" : "0"; },
+                scheme: function () { return ls.getItem("tcv-scheme") || ""; } };
     var apply = function () {
       var t = get.theme();
       if (t) root.dataset.theme = t; else delete root.dataset.theme;
+      if (get.scheme()) root.dataset.scheme = get.scheme(); else delete root.dataset.scheme;
       root.style.setProperty("--text-scale", get.size());
       root.classList.toggle("serif", get.serif() === "1");
-      ["theme", "size", "serif"].forEach(function (n) {
+      ["theme", "scheme", "size", "serif"].forEach(function (n) {
         form.querySelectorAll("input[name=" + n + "]").forEach(function (r) { r.checked = r.value === get[n](); });
       });
       var n = 0;
@@ -146,7 +148,7 @@
         n ? "Saved for " + n + " guide" + (n === 1 ? "" : "s") + "." : "Nothing saved yet.";
     };
     form.addEventListener("change", function (e) {
-      var r = e.target, key = { theme: "tcv-theme", size: "tcv-size", serif: "tcv-serif" }[r.name];
+      var r = e.target, key = { theme: "tcv-theme", scheme: "tcv-scheme", size: "tcv-size", serif: "tcv-serif" }[r.name];
       if (!key) return;
       if (r.value === "" || (r.name === "size" && r.value === "1") || (r.name === "serif" && r.value === "0")) ls.removeItem(key);
       else ls.setItem(key, r.value);
@@ -158,18 +160,35 @@
       apply();
     });
     document.getElementById("reset-settings").addEventListener("click", function () {
-      ["tcv-theme", "tcv-size", "tcv-serif"].forEach(function (k) { ls.removeItem(k); });
+      ["tcv-theme", "tcv-scheme", "tcv-size", "tcv-serif"].forEach(function (k) { ls.removeItem(k); });
       apply();
     });
     apply();
   }
 
-  // Search (home page only): Pagefind's index is built by the GitHub Action.
-  if (document.getElementById("pagefind") && window.PagefindUI) {
-    new PagefindUI({ element: "#pagefind", showSubResults: true, showImages: false,
-                     translations: { placeholder: "Search every study guide" } });
-  } else if (document.getElementById("pagefind")) {
-    document.getElementById("pagefind").innerHTML =
-      '<p class="missing">Search is available on the published site.</p>';
+  // Search: the Search page (query from ?q=) and each course page (scoped to that course).
+  var pf = document.getElementById("pagefind");
+  if (pf && window.PagefindUI) {
+    var course = pf.dataset.course;
+    var ui = new PagefindUI({
+      element: "#pagefind", showSubResults: true, showImages: false,
+      translations: { placeholder: course ? "Search " + course : "Search every study guide" },
+      // Results show the term (quarter) after the title.
+      processResult: function (r) {
+        if (r.meta && r.meta.term) r.meta.title = r.meta.title + " · " + r.meta.term;
+        return r;
+      }
+    });
+    if (course) {
+      // Pagefind resets the selected filters once it has loaded them, so set the course
+      // filter again after loading and when the reader starts typing.
+      var scope = function () { ui.triggerFilters({ course: [course] }); };
+      scope(); setTimeout(scope, 800);
+      pf.addEventListener("focusin", scope, { once: true });
+    }
+    var q = new URLSearchParams(location.search).get("q");
+    if (q) ui.triggerSearch(q);
+  } else if (pf) {
+    pf.innerHTML = '<p class="missing">Search is available on the published site.</p>';
   }
 })();

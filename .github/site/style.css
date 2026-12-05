@@ -230,3 +230,24 @@ h2:hover .anchor, h3:hover .anchor, .anchor:focus { opacity: 1; }
 .readings .apa { margin: 0; padding-left: 1.5rem; text-indent: -1.5rem; line-height: 1.5; }
 .readings .apa a { color: var(--accent); overflow-wrap: anywhere; }
 .readings .rlec { display: block; margin-top: .25rem; padding-left: 1.5rem; color: var(--muted); font-size: .84rem; }
+
+/* ---------- search ---------- */
+.home-search { display: flex; gap: .5rem; max-width: 560px; margin: 1.2rem 0 .4rem; }
+.home-search input { flex: 1; font: inherit; padding: .6rem .9rem; border: 1px solid var(--border); border-radius: 8px;
+                     background: var(--bg); color: var(--fg); }
+.home-search input:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+.home-search button { padding: .55rem 1.1rem; background: var(--accent); color: var(--bg); border-color: var(--accent); font-weight: 600; }
+main.search-page { max-width: 1000px; }
+.course-search { margin: 1rem 0 1.4rem; }
+.pagefind-ui__result-tags { display: none !important; }  /* the term is already in each result's title */
+main.search-page { padding-top: 1.2rem; }
+input[type=radio], input[type=checkbox] { accent-color: var(--accent); }
+
+/* ---------- UC San Diego colors (Settings → Colors) ---------- */
+:root[data-scheme="ucsd"] { --accent: #00629b; --tag: #e3eff7; --c-definition: #00629b; }
+:root[data-scheme="ucsd"] header.top { border-bottom: 3px solid #ffcd00; }
+:root[data-scheme="ucsd"] #bar { background: #ffcd00; }
+:root[data-scheme="ucsd"][data-theme="dark"] { --accent: #ffcd00; --tag: #2b2a1c; --c-definition: #ffcd00; }
+@media (prefers-color-scheme: dark) {
+  :root[data-scheme="ucsd"]:not([data-theme="light"]) { --accent: #ffcd00; --tag: #2b2a1c; --c-definition: #ffcd00; }
+}

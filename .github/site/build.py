@@ -23,6 +23,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 OUT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "_site"))
 SITE = "Triton Course Vault"
+SCHOOL = "UC San Diego"  # default; a hub page may set its own with `school:` in frontmatter
 REPO = "https://github.com/covingtown/triton-course-vault"
 URL = "https://covingtown.github.io/triton-course-vault/"
 BLURB = "Lecture-by-lecture study guides for UC San Diego courses."  # home and course pages name the subjects
@@ -299,7 +300,8 @@ def course_data(files):
                            "date": info.get(g, {}).get("date", "")})
         courses[code] = {"code": code, "hub": hub, "title": parts[1] if len(parts) > 1 else "",
                          "quarter": frontmatter(t, "quarter"), "exams": exams, "guides": guides,
-                         "dept": next((n for p, n in DEPTS if code.startswith(p + " ")), "Other")}
+                         "dept": next((n for p, n in DEPTS if code.startswith(p + " ")), "Other"),
+                         "school": frontmatter(t, "school") or SCHOOL}
     return courses, texts
 
 
@@ -321,7 +323,7 @@ HEAD = """<!DOCTYPE html>
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script>(function(){{var d=document.documentElement,l=localStorage,t=l.getItem("tcv-theme"),z=l.getItem("tcv-size");if(t)d.dataset.theme=t;if(z)d.style.setProperty("--text-scale",z);if(l.getItem("tcv-serif")==="1")d.classList.add("serif");}})();</script>
+<script>(function(){{var d=document.documentElement,l=localStorage,t=l.getItem("tcv-theme"),z=l.getItem("tcv-size");if(t)d.dataset.theme=t;if(z)d.style.setProperty("--text-scale",z);if(l.getItem("tcv-serif")==="1")d.classList.add("serif");var s=l.getItem("tcv-scheme");if(s)d.dataset.scheme=s;}})();</script>
 <link rel="stylesheet" href="{root}style.css?v={ver}">
 {extra_head}
 </head>
@@ -330,7 +332,7 @@ HEAD = """<!DOCTYPE html>
   <a class="brand" href="{root}index.html"><img src="{root}logo.svg" alt="" width="26" height="26">{site}</a>
   <nav>
     <a href="{root}index.html#courses">Courses</a>
-    <a href="{root}index.html#search">Search</a>
+    <a href="{root}search.html">Search</a>
     <a href="{root}contribute.html">Contribute</a>
     <a href="{root}settings.html">Settings</a>
     <button id="theme" type="button" aria-label="Switch light or dark theme" title="Switch light or dark theme">◐</button>
@@ -398,12 +400,14 @@ def home(courses, texts, pages, dates):
     guides = [g for c in courses.values() for g in c["guides"]]
     cs = sorted(courses.values(), key=lambda c: natural(c["code"]))
     depts = {c["dept"] for c in cs}
+    schools = {c["school"] for c in cs}
     subj = [v for k, v in SUBJECT.items() if any(c["code"].startswith(k + " ") for c in cs)]
     subjects = subj[0] if len(subj) == 1 else ", ".join(subj[:-1]) + " and " + subj[-1] if subj else "many subjects"
     hero = f"""<section class="hero">
 <h1>{SITE}</h1>
 <p class="tagline">Lecture-by-lecture study guides for UC San Diego courses in {subjects}.</p>
-<div class="stats"><span><b>{len(cs)}</b> courses</span><span><b>{len(guides)}</b> study guides</span><span><b>{len(depts)}</b> departments</span></div>
+<div class="stats"><span><b>{len(schools)}</b> school{"s" * (len(schools) != 1)}</span><span><b>{len(depts)}</b> department{"s" * (len(depts) != 1)}</span><span><b>{len(cs)}</b> courses</span><span><b>{len(guides)}</b> study guides</span></div>
+<form class="home-search" action="search.html" role="search"><input name="q" type="search" placeholder="Search every study guide" aria-label="Search every study guide"><button type="submit">Search</button></form>
 <div class="sourcing">
 <p><b>How these guides are sourced.</b> Each guide is written from a single lecture's own slides and the readings assigned
 to that lecture, and nothing else. Points carry a citation to where they come from: <span class="cite" tabindex="0"
@@ -414,8 +418,6 @@ is a page in the assigned reading.</p>
 Each course page shows the quarter its guides were written in; content can change from one quarter to the next.</p>
 </div>
 </section>"""
-    search = ('<section id="search" class="search"><h2>Search the guides</h2><div id="pagefind"></div>'
-              '<noscript>Search needs JavaScript.</noscript></section>')
     recent = sorted((g for g in guides if dates.get(g["rel"])), key=lambda g: dates[g["rel"]], reverse=True)[:5]
     rec = ""
     if recent:
@@ -444,10 +446,21 @@ Each course page shows the quarter its guides were written in; content can chang
                 f'<span class="cmeta">{n} guide{"s" * (n != 1)}{" · " + esc(c["quarter"]) if c["quarter"] else ""}</span></a>')
         cards.append("</div></div>")
     cards.append('<p id="nomatch" class="missing" hidden>No course matches that filter.</p></section>')
-    head = ('<link href="pagefind/pagefind-ui.css" rel="stylesheet">'
-            '<script src="pagefind/pagefind-ui.js"></script>')
-    body = hero + search + "\n".join(cards) + rec
-    page("index.html", SITE, f'<main class="home">{body}</main>', "home", extra_head=head)
+    body = hero + "\n".join(cards) + rec
+    page("index.html", SITE, f'<main class="home">{body}</main>', "home")
+
+
+PAGEFIND_HEAD = ('<link href="{root}pagefind/pagefind-ui.css" rel="stylesheet">'
+                 '<script src="{root}pagefind/pagefind-ui.js"></script>')
+
+
+def search_page():
+    """Search every guide, with filters for school, department, course and term.
+    The home page's search box sends its query here (?q=)."""
+    body = ('<h1>Search</h1><p class="meta">Every study guide. Narrow results with the filters for school, '
+            'department, course and term.</p><div id="pagefind"></div><noscript>Search needs JavaScript.</noscript>')
+    page("search.html", "Search", f'<main class="doc search-page">{body}</main>', "doc",
+         extra_head=PAGEFIND_HEAD.format(root=""))
 
 
 def preview(body):
@@ -524,6 +537,7 @@ def course_page(c):
     meta = " · ".join(x for x in (c["dept"], f"Guides written {c['quarter']}" if c["quarter"] else "",
                                   f"{n} study guide{'s' * (n != 1)}") if x)
     out = [f'<h1><span class="code">{esc(c["code"])}</span> {esc(c["title"])}</h1>', f'<p class="meta">{esc(meta)}</p>',
+           f'<section class="course-search"><div id="pagefind" data-course="{esc(c["code"])}"></div></section>',
            '<ol class="lectures">']
     for g in c["guides"]:
         pv = f'<span class="preview">{esc(g["preview"])}</span>' if g.get("preview") else ""
@@ -540,6 +554,7 @@ def course_page(c):
         out.append("</ul></section>")
     crumbs = [("Courses", "index.html"), (c["code"], None)]
     page(dest, f'{c["code"]}: {c["title"]}', f'<main class="course">{"".join(out)}</main>', "course", crumbs,
+         extra_head=PAGEFIND_HEAD.format(root=rel_url(dest, "index.html")[: -len("index.html")]),
          desc=f'{n} lecture study guides for {c["code"]} {c["title"]} at UC San Diego.')
 
 
@@ -577,15 +592,21 @@ def guide_page(c, i, texts, pages, dates):
     # course and lecture as a small line above, the topic as the title, then course name and length.
     body = re.sub(r"<h1[^>]*>.*?</h1>", "", body, count=1, flags=re.S)
     course_url = rel_url(dest, out_path(c["hub"]))
-    meta = " · ".join(x for x in (esc(c["title"]), f'{g["minutes"]} min read') if x)
-    head = (f'<header class="guide-head"><p class="eyebrow"><a href="{course_url}">{esc(c["code"])}</a>'
+    meta = " · ".join(x for x in (esc(c["title"]), esc(c["quarter"]), f'{g["minutes"]} min read') if x)
+    head = (f'<header class="guide-head"><p class="eyebrow" data-pagefind-ignore><a href="{course_url}">{esc(c["code"])}</a>'
             f'<span class="sep" aria-hidden="true">·</span><span>{esc(g["label"])}</span></p>'
-            f'<h1>{esc(g["title"] or strip_tags(g["h1"]))}</h1><p class="gmeta">{meta}</p></header>')
+            f'<h1>{esc(g["title"] or strip_tags(g["h1"]))}</h1><p class="gmeta" data-pagefind-ignore>{meta}</p></header>')
     crumbs = crumbs_html(dest, [("Courses", "index.html"), (c["code"], out_path(c["hub"])), (g["label"], None)],
                          "crumbs side-crumbs")
     content = (f'<div class="progress" aria-hidden="true"><div id="bar"></div></div>'
                f'<div class="guide-wrap"><aside><div class="side">{crumbs}{toc(body)}</div></aside>'
-               f'<main class="guide" data-pagefind-body data-pagefind-filter="course:{esc(c["code"])}">'
+               f'<main class="guide" data-pagefind-body>'
+               # Search filters and the term shown in results (one hidden span each, so commas in values are safe).
+               f'<span data-pagefind-filter="school" hidden>{esc(c["school"])}</span>'
+               f'<span data-pagefind-filter="department" hidden>{esc(c["dept"])}</span>'
+               f'<span data-pagefind-filter="course" hidden>{esc(c["code"])}</span>'
+               + (f'<span data-pagefind-filter="term" hidden>{esc(c["quarter"])}</span>'
+                  f'<span data-pagefind-meta="term" hidden>{esc(c["quarter"])}</span>' if c["quarter"] else "") +
                # Search results show this title (course, lecture, topic), not the page's bare topic heading.
                f'<span data-pagefind-meta="title" hidden>{esc(c["code"] + " " + g["label"] + ": " + (g["title"] or strip_tags(g["h1"])))}</span>'
                f'{head}{tools}{CITE_NOTE}{body}<nav class="pager">{"".join(nav)}</nav></main></div>')
@@ -604,6 +625,9 @@ def settings_page():
 <label><input type="radio" name="theme" value=""> Match my device</label>
 <label><input type="radio" name="theme" value="light"> Light</label>
 <label><input type="radio" name="theme" value="dark"> Dark</label></div></section>
+<section class="setting"><h2>Colors</h2><p class="hint">Works with light and dark.</p><div class="choices">
+<label><input type="radio" name="scheme" value=""> Default</label>
+<label><input type="radio" name="scheme" value="ucsd"> UC San Diego</label></div></section>
 <section class="setting"><h2>Text size</h2><p class="hint">For study guides.</p><div class="choices">{size_opts}</div></section>
 <section class="setting"><h2>Font</h2><p class="hint">For study guides.</p><div class="choices">
 <label><input type="radio" name="serif" value="0"> Sans-serif</label>
@@ -650,7 +674,8 @@ def main():
     home(courses, texts, pages, dates)
     contribute_page(texts, pages)
     settings_page()
-    count = 3
+    search_page()
+    count = 4
     for c in courses.values():
         course_page(c)
         count += 1
