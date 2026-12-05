@@ -49,10 +49,6 @@
 # Kept out until it's complete (being retaken Winter 2027; it will come back as a contribution).
 /courses/COGS 107A/
 
-# Too few lectures to publish yet (Eric, 2026-12-04).
-/courses/MATH 20E/
-/courses/MATH 180A/
-
 # ---- 3. Never commit, wherever they appear ---------------------------------
 # (Everything outside courses/ is already excluded by step 1.)
 .DS_Store
