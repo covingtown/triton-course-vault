@@ -1,155 +1,249 @@
-# COGS 17 — Lecture 10: Emotion
+# COGS 17 Lecture 10: Emotion
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture explores the neurobiology of emotion, dissecting how central neural structures, autonomic circuits, and neurotransmitter systems interact to generate, regulate, and interpret emotional states. We examine classical psychological theories (James-Lange, Cannon-Bard, Schachter-Singer) alongside empirical phenomena like facial feedback and learned helplessness. Special emphasis is placed on the limbic system—particularly the anatomical nuclei of the amygdala and anterior insular cortex—and their reciprocal loops with the prefrontal cortex. Finally, quantitative and pharmacological mechanics of serotonin (5-HT), GABA, and cholecystokinin (CCK) are analyzed in relation to affective disorders, anxiety, and behavioral inhibition.
+## What this lecture is about
 
----
+Emotion is hard to study and even to define ([[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]). The unit starts with three theories of how bodily arousal and thinking combine to make an emotion. It then maps emotion onto the brain: the amygdala (fear, startle, conditioned fear), the anterior insula (disgust and spontaneous facial expression), and the frontal cortex (inhibition, social behavior, cost/benefit judgments). It closes with the neurotransmitters that tune emotional behavior: serotonin, GABA and CCK ([[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]], [[COGS 17 Lecture 10 Notes.pdf#page=2|S1.2]]). Most of the research here concerns aversive stimuli rather than attractive ones; the circuits for positive reinforcement come later, in the Learning & Memory ([[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Three theories of emotion
 
-### Classical Theories of Emotion
-- **James-Lange Theory (1880s):** Posits that subjective emotional feelings are "after-the-fact" labels we assign to our body's autonomic arousal and associated somatic behaviors `(Slides 1–2; Notes p. 1)`. 
-  - *Empirical Mechanics:* Autonomic and visceral reactions precede and dictate conscious emotional experience (e.g., we feel afraid *because* we tremble and our heart rate accelerates).
-- **Cannon-Bard Theory (1930s):** Proposes that once a threat is perceived, the visceral and subjective experiences of emotion occur simultaneously `(Slides 1–2; Notes p. 1)`.
-  - *Empirical Mechanics:* Perceptual input is relayed via the thalamus to both the cortex (for subjective awareness) and the autonomic nervous system (ANS) (for somatic responses) in parallel.
-- **Schacter-Singer Theory (1980s):** Argues that emotion is an interaction between cognitive appraisal and autonomic/limbic activity `(Slides 1–2; Notes p. 1)`.
-  - *Empirical Mechanics:* Physiological arousal determines the *intensity* of the emotion, whereas identification of the specific emotion depends on a cognitive appraisal of the environmental context. This involves bidirectional feedback loops: bottom-up (visceral to cognitive) and top-down (cognitive to visceral) influences across structures like the prefrontal cortex, amygdala, and hypothalamus `(Notes p. 1)`.
+The central question is the order of events: does the body react first and the feeling follow, do they happen together, or does thinking shape the whole loop? ([[COGS 17 Lecture 10 Slides.pdf#page=2|S2.2]])
 
-### Experimental Support & Behavioral Paradigms
-- **Chemical Arousal Studies:** Subjects injected with an arousing drug (e.g., amphetamine) versus a placebo and exposed to scary, funny, or sad images showed that chemically aroused subjects reported stronger emotions, with the specific emotion type dictated by the external stimuli `(Slides 2–3; Notes p. 1)`.
-- **Facial Feedback Hypothesis:** 
-  - *Pen-in-Teeth vs. Lips Paradigm:* Subjects holding a pen in their teeth (forcing a smile-like muscle configuration) judged comic strips as funnier than those holding a pen in their lips (which prevents smile configurations) `(Slide 4)`.
-  - *Directed Facial Action:* Instructing subjects to manipulate specific facial muscle groups (e.g., raise brows, pull them together, raise upper eyelids, stretch lips horizontally) without mentioning emotion terms led subjects to report "feeling" the corresponding universal emotion and produced distinct autonomic changes (e.g., fear increased heart rate and decreased skin temperature) `(Slide 5; Notes p. 1)`.
-- **Learned Helplessness & Autonomic Appraisal:**
-  - *Yoked Rat Experiment:* Two rats receive identical tail shocks. The rat equipped with a wheel can stop the shock by running; the yoked rat has no control. Only the helpless, non-active rat develops stress ulcers and depressive symptoms `(Slide 6; Notes p. 2)`.
-  - *Prefrontal Mediation:* If the non-active rat has a prefrontal cortex lesion, it fails to interpret the situation as helpless, does not react emotionally, and *does not* develop ulcers, proving that cognitive appraisal critically mediates autonomic stress responses `(Slide 7; Notes p. 2)`.
-- **Universality vs. Culture:** Basic emotional expressions (Anger, Fear, Disgust, Surprise, Joy, Sadness) are recognized universally across cultures, though culture-specific "display rules" govern when and to whom they may be shown `(Slide 8; Notes p. 1)`. Neonatal imitation demonstrates that humans are pre-wired to manipulate emotional expression muscles based on conspecific behavior `(Slide 9; Notes p. 1)`.
+| Theory | Era | Core idea | Slide's loop label |
+| --- | --- | --- | --- |
+| James-Lange | 1880s | Emotion is the label given after the fact to autonomic arousal and associated behavior. Subjective "feelings" are an interpretation of the body's reaction to a stimulus. | After-the-Fact Label |
+| Cannon-Bard | 1930s | Once a threat is perceived, the visceral and subjective experience of emotion is simultaneous. Perceptual input goes via the thalamus to the cortex, and also activates the autonomic nervous system (ANS) for somatic responses. | Simultaneous |
+| Schacter-Singer | 1980s | Emotion is the interaction between cognitive appraisal and autonomic/limbic activity. Physiology determines how strong the emotion is, but identifying which emotion it is depends on a cognitive appraisal of the situation. | Combines both of the above, plus top-down |
 
-### The Limbic System & The Amygdala
-- **Amygdala Architecture:** Composed of multiple functionally distinct nuclei with extensive connectivity, acting as the emotional center for producing and interpreting emotion `(Slides 10–12; Notes p. 1)`.
-  - *Cortico-Medial Amygdala:* The most primal area; direct stimulation induces immediate rage, anger, and fear `(Slide 13; Notes p. 1)`. Rabies virus targets the temporal/limbic regions, causing extreme aggression `(Notes p. 1)`.
-  - *Lateral Nuclei:* Receives input from pain fibers, visual, and auditory activity to mediate the unlearned startle reflex and detect negative associations `(Slides 14–15; Notes p. 1)`.
-    - *Outputs:* Projections to the Central Gray Area of the Midbrain (part of the tegmentum for motor control of neck muscles to protect cervical neurons) and the Hypothalamus (triggering sympathetic ANS responses like elevated blood pressure and heart rate) `(Slide 15; Notes p. 1)`.
-  - *Central & Basolateral Nuclei:* Mediates *conditioned fear* by integrating sensory information (e.g., pairing a neutral light with a noxious foot shock) `(Slides 15–18; Notes p. 1)`.
-    - *Modulation of Startle Reflex:* Unpleasant stimuli presented simultaneously (even if never classically paired) enhance the startle reflex, whereas pleasant or soothing paired signals decrease it `(Notes p. 1)`.
-    - *Memory Enhancement:* Connections to and from the hippocampus ensure that emotionally laden (especially aversive) stimuli are remembered better than neutral ones `(Notes p. 1)`.
-- **Shared Emotion & Social Observation:** The amygdala is active not only during felt emotion but also when observing emotion in others (e.g., infant primates learning what to fear via maternal observation) `(Notes p. 1)`.
-- **Urbach-Wiethe Disease:** Characterized by degenerative calcification of the amygdala, resulting in a flattening of affect, impaired recognition of facial expressions (especially fear and untrustworthiness), and difficulty judging facial approachability unless forced to focus on the eyes `(Slide 21; Notes p. 1)`. Patients generally remain placid and lack strong likes or dislikes `(Notes p. 1)`.
+Sources: ([[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]], [[COGS 17 Lecture 10 Slides.pdf#page=2|S2.2]]).
 
-### Insular Cortex & Facial Paresis
-- **Anterior Insula:** Located medial to the anterior temporal lobes (incorporating the primary gustatory cortex); critical for emotional expression in social contexts and the recognition/production of disgust `(Slide 22–24; Notes p. 2)`. The right hemisphere is dominant for these social-emotional functions `(Slide 23)`.
-- **Facial Paresis Dissociations:**
-  - *Volitional Facial Paresis:* Caused by damage to the Primary Motor Cortex (or its connections to facial nerves). Patients can *spontaneously* smile during a funny social situation but *cannot* show their teeth voluntarily on command (especially on the contralateral left face) `(Slides 25–30; Notes p. 2)`.
-  - *Emotional Facial Paresis:* Caused by damage to the (left) Anterior Insula. Patients *can* show their teeth voluntarily on command but *cannot* spontaneously smile in a funny social situation (especially on the contralateral right face) `(Slides 27–30; Notes p. 2)`.
+The Schacter-Singer view involves feedback among many regions (prefrontal cortex, amygdala, hypothalamus and others), so influence runs bottom-up (visceral to cognitive) and top-down (cognitive to visceral) ([[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]).
 
-### Frontal Cortex, Theory of Mind, and Decision-Making
-- **Orbito-Frontal / Prefrontal Cortex:** Possesses extensive reciprocal connections with the amygdala, governing the expression, inhibition, and social appropriateness of emotion `(Slide 31; Notes p. 2)`.
-  - *Phineas Gage:* Survival of a steel rod traversing the orbito-Frontal cortex left general intelligence intact but radically altered personality—producing impulsivity, loss of inhibition, and indifference to social consequences `(Slide 32; Notes p. 2)`.
-  - *Theory of Mind (ToM):* Contemporary work links prefrontal-amygdala circuits to attributing mental states to oneself and others; disruptions (such as premature prefrontal synaptogenesis before amygdala connections mature) are implicated in Autism `(Slide 33; Notes p. 2)`.
-- **Cost/Benefit Evaluation & The Gambling Task:**
-  - *Task Design:* Subjects pick cards from 4 decks ($A, B, C, D$) with varying payoff/penalty profiles (Decks A/B yield high payoffs with catastrophic occasional penalties; Decks C/D yield modest payoffs and small penalties) `(Slide 35; Notes p. 2)`.
-  - *Normal Subjects:* Develop anticipatory anxiety (feeling bad before picking from bad piles) and shift to safe piles before they can consciously articulate why `(Notes p. 2)`.
-  - *Prefrontal-Lesioned Subjects:* Do not develop anticipatory anxiety and fail to shift away from bad piles, despite expressing negative emotion when penalized `(Notes p. 2)`.
-  - *Amygdala-Lesioned Subjects:* Show no anticipatory anxiety, no behavioral shift, and *no* negative feeling upon penalty `(Notes p. 2)`.
-- **Von Economo ("Spindle") Cells:** Large spindle-shaped neurons with long, sparsely-branched fibers found exclusively in large-brained mammals (humans, elephants, whales) that allow rapid communication between distant brain regions without intervening synaptic processing `(Slide 36; Notes p. 2)`. They connect the Anterior Insula (social emotion) with the Anterior Cingulate Cortex (social risk and cost/benefit analysis) `(Slide 37; Notes p. 2)`.
+> [!figure] Diagrams: three theories drawn as arrows between brain, body and a tiger
+> Each theory is drawn with the same tiger stimulus and a head diagram labelling cortex, thalamus, limbic system and bodily reaction, next to a looping arrow: one direction for James-Lange, a split for Cannon-Bard, and a figure-eight for Schacter-Singer that adds the top-down loop. ([[COGS 17 Lecture 10 Slides.pdf#page=2|S2.2]])
 
-### Neurochemical Systems in Emotion
-- **Serotonin (5-HT) & Turnover:** 
-  - Measured by levels of its metabolic byproduct, 5-HIAA, in blood/CSF `(Notes p. 2; Slides 42–44)`.
-  - Low serotonin turnover is associated with impulsivity, sudden aggression, rapid addiction, poor delayed gratification, seasonal affective disorders, depression, and suicide `(Notes p. 2; Slide 44)`.
-  - *Pharmacology:* SSRIs like Prozac block 5-HT reuptake, prolonging synaptic availability to stimulate post-synaptic receptors `(Notes p. 2; Slides 45–47)`.
-- **GABA (Gamma-Aminobutyric Acid):**
-  - The primary inhibitory neurotransmitter; opens $\text{Cl}^-$ channels to hyperpolarize post-synaptic cells, suppressing the startle reflex and reducing anxiety within the amygdala and hypothalamus `(Notes p. 2; Slides 48–49)`.
-  - *Pharmacology:* Benzodiazepines (e.g., Valium, Xanax) act as GABA-agonists, binding to auxiliary sites to allow GABA to bind more easily and durably `(Notes p. 2; Slides 50–51)`. Blocking GABA sites in the amygdala triggers panic attacks `(Notes p. 2)`.
-- **Cholecystokinin (CCK):**
-  - An excitatory peptide neurotransmitter/hormone that opens $\text{Na}^+$ channels, enhancing the startle reflex in the amygdala and suppressing appetite in the hypothalamus when blood sugar rises `(Notes p. 2; Slides 52–56)`.
-  - *Pharmacology:* CCK-agonists used as diet pills suppress appetite but carry side effects of heightened anxiety `(Notes p. 2; Slides 54–56)`. CCK-antagonists (e.g., Proglumide) block receptor sites, exerting a calming, anti-anxiety effect in the amygdala while blocking satiation signals to protect stomach lining in ulcer patients `(Notes p. 2; Slides 57–59)`.
+> [!warning] Common confusion
+> No single theory is declared the winner. Behavioral and neurological data support aspects of all of them ([[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]). Match each study below to the idea it supports rather than to a "correct" theory.
 
----
+### Evidence that body and appraisal both matter
 
-## 2. Key Terminology & Comparative Taxonomy
+- **Arousal intensifies emotion, the stimulus picks the type.** Some subjects are injected with amphetamine, others with a placebo, then exposed to emotional stimuli (sad, funny, scary). Under chemical arousal, subjects show an exaggerated emotional response ([[COGS 17 Lecture 10 Slides.pdf#page=3|S2.3]]). Aroused subjects all reported stronger emotion, but the type of emotion varied with the stimuli ([[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]). This fits Schacter-Singer: physiology sets the strength, appraisal identifies the emotion.
+- **Facial feedback, pen in teeth vs. lips.** Subjects hold a pen in their mouths while reading comics and judging "how funny?". Pen in TEETH (Condition A) puts the face muscles in a smile-like configuration; pen in LIPS (Condition B) prevents a smile-like configuration. Condition A subjects judged the comics funnier, so facial muscles in a smile-like configuration affected the quality of emotion ([[COGS 17 Lecture 10 Slides.pdf#page=4|S2.4]]).
+- **Facial feedback, directed muscle changes.** Subjects are directed to alter muscle groups (raise brows, pull them together, raise upper eyelids, tighten lower eyelids, stretch lips horizontally) with no emotion terms in the instructions ([[COGS 17 Lecture 10 Slides.pdf#page=5|S2.5]]). Asked to report feelings, they reported emotions that matched the "universal" quality of the expression; this particular expression corresponds to fear ([[COGS 17 Lecture 10 Slides.pdf#page=5|S2.5]], [[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]). The expressions also produced body responses, such as a change in heart rate and skin temperature; for fear, heart rate goes up and temperature goes down ([[COGS 17 Lecture 10 Slides.pdf#page=5|S2.5]], [[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]).
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **James-Lange Theory** | Classical emotion model proposing that subjective emotional feelings are cognitive interpretations (labels) applied *after-the-fact* to physiological autonomic arousal and associated somatic behaviors `(Slides 1–2; Notes p. 1)`. |
-| **Cannon-Bard Theory** | Emotion model asserting that threat perception triggers visceral and subjective emotional experiences *simultaneously*, routed via the thalamus in parallel to the cortex and ANS `(Slides 1–2; Notes p. 1)`. |
-| **Schacter-Singer Theory** | Two-factor emotion model stating that physiological arousal determines emotional *intensity*, while qualitative identification relies on a cognitive appraisal of the environment, mediated by bidirectional limbic-cortical feedback `(Slides 1–2; Notes p. 1)`. |
-| **Facial Feedback Hypothesis** | Empirical phenomenon demonstrating that manipulating facial muscle configurations (e.g., holding a pen in teeth vs. lips, or contracting specific facial groups) directly alters the quality of experienced emotion and autonomic output `(Slides 4–5; Notes p. 1)`. |
-| **Learned Helplessness** | Experimental paradigm where inescapable aversive shock produces depression and stress ulcers in control animals, whereas animals with behavioral control (e.g., a wheel) or prefrontal cortex lesions do not develop ulcers `(Slides 6–7; Notes p. 2)`. |
-| **Cortico-Medial Amygdala** | Primal limbic subregion whose direct electrical stimulation or viral infection (e.g., rabies) triggers extreme, prolonged aggression and rage `(Slide 13; Notes p. 1)`. |
-| **Lateral Amygdala** | Nucleus receiving sensory and pain inputs to mediate the unlearned startle reflex, projecting to the central gray midbrain (neck motor control) and hypothalamus (ANS activation) `(Slides 14–15; Notes p. 1)`. |
-| **Central & Basolateral Amygdala** | Subregions responsible for associative learning and *conditioned fear*, integrating sensory cues (e.g., light paired with shock) to dynamically enhance or reduce startle reflexes `(Slides 15–18; Notes p. 1)`. |
-| **Urbach-Wiethe Disease** | Neurological condition involving degenerative calcification of the amygdala, leading to flattened affect, impaired facial expression recognition (especially fear/trustworthiness), and loss of social caution `(Slide 21; Notes p. 1)`. |
-| **Volitional Facial Paresis** | Motor deficit caused by primary motor cortex damage where patients cannot voluntarily show teeth on command but retain the ability to spontaneously smile during social humor `(Slides 25–30; Notes p. 2)`. |
-| **Emotional Facial Paresis** | Motor deficit caused by left anterior insula damage where patients can voluntarily show teeth on command but cannot spontaneously smile during emotional moments `(Slides 27–30; Notes p. 2)`. |
-| **Theory of Mind (ToM)** | Cognitive ability to attribute mental states, knowledge, and emotions to oneself and others, heavily mediated by prefrontal-amygdala reciprocal circuits whose disruption is implicated in autism `(Slide 33; Notes p. 2)`. |
-| **Von Economo ("Spindle") Cells** | Specialized long, sparsely-branched neurons found exclusively in large-brained species that connect the anterior insula and anterior cingulate cortex for rapid social risk and cost/benefit processing `(Slides 36–37; Notes p. 2)`. |
-| **Serotonin Turnover (5-HT)** | The rate of reuptake and resynthesis of serotonin, indexed by levels of its metabolic byproduct 5-HIAA; low turnover is strongly linked to impulsivity, aggression, and depression `(Notes p. 2; Slides 42–44)`. |
-| **GABA** | Primary inhibitory neurotransmitter opening $\text{Cl}^-$ channels to hyperpolarize postsynaptic neurons; enhanced by benzodiazepine agonists to suppress anxiety and startle responses `(Notes p. 2; Slides 48–51)`. |
-| **Cholecystokinin (CCK)** | Excitatory peptide neurotransmitter opening $\text{Na}^+$ channels to heighten startle reflexes in the amygdala and suppress feeding behavior in the hypothalamus `(Notes p. 2; Slides 52–56)`. |
+The facial-feedback results are the body-to-feeling direction, as James-Lange predicts. The amphetamine study shows that arousal alone does not fix which emotion you feel.
 
----
+## Emotional expression: universal, learned and social
 
-## 3. Structural Architecture & Systems Dynamics
+Emotion plays a role in all evaluative processes (discrimination, motivation, learning) and communicative processes ([[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]).
+
+- Facial expressions of the basic emotions are similar across cultures: anger, fear, disgust, surprise, joy and sadness ([[COGS 17 Lecture 10 Slides.pdf#page=8|S2.8]], [[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]).
+- Cultures differ in "display rules", which govern when and to whom you may show what kinds and extents of emotion ([[COGS 17 Lecture 10 Slides.pdf#page=8|S2.8]]).
+- Newborn humans mimic basic emotional expressions, so humans are pre-wired to practice manipulating the muscles of emotional expression based on the behavior of others ([[COGS 17 Lecture 10 Slides.pdf#page=9|S2.9]], [[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]). From its inception, emotional expression is shaped by social interaction ([[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]).
+
+## The amygdala
+
+The amygdala is part of the limbic system and is called the "emotional center" of the brain. It plays a critical role in both producing and interpreting emotion ([[COGS 17 Lecture 10 Slides.pdf#page=11|S2.11]]). Many other areas are involved too, including the thalamus, hypothalamus and frontal cortex; the focus here is on the amygdala and the frontal cortex ([[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]). The amygdala has multiple nuclei with different functions and patterns of connection ([[COGS 17 Lecture 10 Slides.pdf#page=12|S2.12]]). Stimulating particular regions produces typical reactions ([[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]).
+
+| Region | What it does |
+| --- | --- |
+| Corticomedial area | Direct stimulation produces rage (anger/fear), the most primal emotion and the one most critical to survival; the animal is primed to attack, with a prolonged inclination toward aggression. The rabies virus probably affects this area. |
+| Lateral nuclei | Startle reflex. |
+| Central and basolateral nuclei | Conditioned fear, by integrating sensory information (for example vision plus pain). |
+
+Sources: ([[COGS 17 Lecture 10 Slides.pdf#page=13|S2.13]], [[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]).
+
+The rabies example: the virus attacks especially the temporal region of the brain and produces extreme aggression ([[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]).
+
+### Startle reflex (lateral amygdala)
+
+A sudden loud noise produces a startle: you freeze, tense your neck to protect your spine, and your heart rate increases ([[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]). In the lab, a rat sits in a cage with springs under the floor. A speaker plays a sudden sound, and the rat's impact on the springs when it lands measures how high it jumped, which is the measure of startle reflex ([[COGS 17 Lecture 10 Slides.pdf#page=14|S2.14]]).
+
+The lateral amygdala's connections ([[COGS 17 Lecture 10 Slides.pdf#page=15|S2.15]], [[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]):
+
+- **Input** from pain fibers and from visual and auditory activity. This triggers the startle reflex and also lets the amygdala detect and learn emotional associations.
+- **Output to the central gray area of the midbrain**, part of the tegmentum, for motor control, especially of the neck muscles. Clenching these muscles helps protect fragile cervical neurons near the surface.
+- **Output to the hypothalamus**, which influences the autonomic nervous system response (for example, increased blood pressure and heart rate). Two of the hypothalamic "4 Fs" are fighting and fleeing.
+
+### Conditioned fear: enhancing startle
+
+The unlearned startle reflex can be modified by learning. The central and basolateral nuclei make the startle reflex become associated with other stimuli or contexts, and the association can either enhance or reduce the response ([[COGS 17 Lecture 10 Slides.pdf#page=15|S2.15]]).
 
 ```mermaid
-graph TD
-    A["Sensory Input / Threat Perception"] -->|"Thalamus Relay"| B["Amygdala Complex"]
-    B -->|"Cortico-Medial Area"| C["Rage & Aggressive Posturing"]
-    B -->|"Lateral Nuclei"| D["Startle Reflex Mechanics"]
-    D -->|"Central Gray Midbrain"| E["Neck Muscle Tension / Spine Protection"]
-    D -->|"Hypothalamus"| F["Autonomic NS Response (BP & HR Elevation)"]
-    B -->|"Basolateral & Central Nuclei"| G["Conditioned Fear & Associative Learning"]
-    
-    H["Anterior Insula"] -->|"Von Economo Spindle Cells"| I["Anterior Cingulate Cortex"]
-    I -->|"Cost / Benefit Analysis"| J["Orbito-Frontal / Prefrontal Cortex"]
-    J -->|"Top-Down Inhibitory Control"| B
-    
-    K["Neurochemical Modulation"] -->|"Serotonin 5-HT Turnover"| L["Impulse Control & Affect Regulation"]
-    K -->|"GABA & Benzodiazepines"| M["Cl- Influx & Anxiety Suppression"]
-    K -->|"CCK & CCK Agonists/Antagonists"| N["Startle Enhancement & Appetite Regulation"]
+flowchart TD
+    A["Establish baseline Startle Reflex"] --> B["Train rat: Light, then after brief delay a mild, unpleasant shock to feet"]
+    B --> C["Rat learns the association: when light comes on, it anxiously anticipates shock"]
+    C --> D["Test: Light On, but instead of shock, play loud sound"]
+    D --> E["Rat jumps VERY high: enhanced Startle Reflex"]
 ```
 
----
+([[COGS 17 Lecture 10 Slides.pdf#page=16|S2.16]], [[COGS 17 Lecture 10 Slides.pdf#page=17|S2.17]])
 
-## 4. Quantitative & Statistical Formalism
-*(Note: Lecture 10 focuses on qualitative neuroanatomical models, behavioral paradigms, and neurochemical mechanisms without formal mathematical proofs or statistical equations in the source text.)*
+Any unpleasant stimulus (a disturbing photo, sound or odor) presented at the same time as the noise enhances the startle reflex, whether or not it was ever paired with the noxious stimulus ([[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]).
 
----
+> [!example] Worked example
+> Baseline: a loud noise makes the rat jump to some height. After training with Light followed by shock, the rat anticipates shock whenever the light is on. Play the loud noise with the light on and the rat jumps higher than baseline. The shock never came; the learned fear alone amplified the reflex ([[COGS 17 Lecture 10 Slides.pdf#page=17|S2.17]]).
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+**PTSD** (post-traumatic stress disorder) includes a conditioned enhancement of the startle reflex. In the central and basolateral amygdala, the proportions of calming GABA versus stimulating CCK have shifted ([[COGS 17 Lecture 10 Slides.pdf#page=18|S2.18]]). Treating this with neurotransmitter agonists and antagonists has difficulties ([[COGS 17 Lecture 10 Slides.pdf#page=18|S2.18]]).
 
-> [!question] Drill 1: Facial Paresis Dissociations
-> A stroke patient is examined in a neurology clinic. When asked to smile voluntarily for a photograph, the patient's lower face remains flat and symmetric, unable to show teeth. However, when a clinician tells a genuinely funny joke, the patient produces a completely spontaneous, symmetrical smile. Where is the presumed site of brain damage, and what clinical term describes this condition?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The patient is exhibiting **Volitional Facial Paresis**, which is caused by damage to the **Primary Motor Cortex** (or its descending connections to facial nerves) governing voluntary facial movements. Because the limbic and insular pathways remain intact, emotional humor bypasses the motor cortex damage to elicit a normal spontaneous smile. Conversely, damage to the *Anterior Insula* produces *Emotional Facial Paresis*, where voluntary smiling is intact but spontaneous social smiling is lost.
+### Conditioned relief: reducing startle
 
----
+Train the opposite pairing: if the light is off, the rat gets a mild shock; if the light is on, the shock is turned off. The rat learns that the light predicts relief ([[COGS 17 Lecture 10 Slides.pdf#page=19|S2.19]]). Now a sudden sound in the presence of the light produces a reduced startle reflex relative to the rat's baseline ([[COGS 17 Lecture 10 Slides.pdf#page=20|S2.20]]). In general, a signal previously associated with a pleasant stimulus decreases the startle reflex; for example, a light paired with soothing warmth means less jumping to a noise when the light is on ([[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]).
 
-> [!question] Drill 2: The Gambling Task & Neural Substrates
-> In the Iowa Gambling Task, researchers evaluate normal subjects alongside patients with prefrontal cortex lesions and patients with amygdala lesions across four card decks (two with high immediate payoffs but massive occasional penalties, two with modest payoffs and small penalties). Contrast the behavioral and physiological profiles of these three groups.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > 1. **Normal Subjects:** Develop anticipatory anxiety (feeling bad before picking from bad decks) and successfully shift their behavior to safe decks long before they can consciously articulate the statistical payoff structure.
-> > 2. **Prefrontal-Lesioned Subjects:** Fail to develop anticipatory anxiety and fail to shift away from disadvantageous decks, although they *do* express immediate negative emotion when hit with a penalty.
-> > 3. **Amygdala-Lesioned Subjects:** Show a complete absence of anticipatory anxiety, fail to shift decks, and importantly, *do not even feel negative emotion* when penalized.
+| Training | What the light predicts | Startle to sound with light on |
+| --- | --- | --- |
+| Light then shock | Shock | Enhanced |
+| Light on, shock off (shock when light off) | Relief | Reduced |
 
----
+Sources: ([[COGS 17 Lecture 10 Slides.pdf#page=17|S2.17]], [[COGS 17 Lecture 10 Slides.pdf#page=19|S2.19]], [[COGS 17 Lecture 10 Slides.pdf#page=20|S2.20]]).
 
-> [!question] Drill 3: Learned Helplessness & Cognitive Appraisal
-> Two experimental rats receive identical electrical tail shocks. Rat A is equipped with a running wheel that allows it to terminate the shock for both animals; Rat B has no control (yoked). Rat B develops stress ulcers and depressive behaviors, while Rat A does not. Furthermore, if Rat B's prefrontal cortex is lesioned prior to the experiment, it fails to develop ulcers. Explain why.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** This experiment demonstrates the principle of **Learned Helplessness** and proves that physiological stress consequences depend critically on **cognitive appraisal**. Rat B develops ulcers because it interprets its inescapable situation as helpless, triggering maladaptive autonomic stress responses (overactive parasympathetic rebound). When the prefrontal cortex is lesioned, the animal can no longer cognitively appraise the situation as helpless or hopeless; lacking this appraisal, its autonomic stress response is altered, preventing the formation of ulcers despite receiving identical physical trauma.
+> [!figure] Photo-and-diagram: rat in a cage with the light on, sound playing
+> A rat sits in the startle cage with a light on and a speaker sounding; the caption says the sudden sound in the presence of the light leads to a reduced startle reflex relative to the rat's baseline. ([[COGS 17 Lecture 10 Slides.pdf#page=20|S2.20]])
 
----
+### Memory, shared emotion and Urbach-Wiethe disease
 
-> [!question] Drill 4: Neurochemical Pharmacology of Anxiety
-> A patient suffering from severe anxiety is prescribed a medication that acts as a GABA-agonist (such as a benzodiazepine like Valium), while another patient is given a drug affecting CCK systems. Detail the exact cellular and behavioral mechanisms of these two neurotransmitter systems within the amygdala.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > - **GABA System:** GABA is the primary inhibitory neurotransmitter. It opens chloride ($\text{Cl}^-$) channels to hyperpolarize postsynaptic cells in the amygdala and hypothalamus, which suppresses the startle reflex and reduces anxiety. Benzodiazepines act as GABA-agonists by binding to auxiliary sites that enable GABA to bind more easily and remain bound longer, increasing inhibitory effectiveness.
-> > - **CCK System:** CCK is an excitatory neurotransmitter that opens sodium ($\text{Na}^+$) channels to stimulate postsynaptic cells, actively enhancing the startle reflex and promoting anxiety. CCK-agonists heighten anxiety and suppress appetite, whereas CCK-antagonists (like Proglumide) block CCK receptor sites without opening channels, producing a calming effect in the amygdala while blocking satiation signals.
+These amygdala functions aid memory of emotionally laden stimuli through connections to and from the hippocampus: emotion-provoking (especially aversive) images or words, if not too intense, are remembered better than neutral ones ([[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]).
+
+The amygdala is active not just when you feel or express emotion but also when you observe emotion in others. In many primates, infants learn what to fear by watching and imitating the mother's reaction ([[COGS 17 Lecture 10 Slides.pdf#page=21|S2.21]], [[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]).
+
+> [!definition]
+> **Urbach-Wiethe disease**: calcification of the amygdala that impairs its function ([[COGS 17 Lecture 10 Slides.pdf#page=21|S2.21]]).
+
+Patients show a "flattening of affect" (less emotional expression) and trouble interpreting emotions in others, for example failing to judge which face is more "approachable" ([[COGS 17 Lecture 10 Slides.pdf#page=21|S2.21]]). They have trouble recognizing facial expressions, especially fear and untrustworthiness. They recognize individuals and gender but struggle to name an emotion ([[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]). With eyes alone, they do a bit better, possibly because eyes are represented in many brain areas ([[COGS 17 Lecture 10 Slides.pdf#page=21|S2.21]], [[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]). Patients are generally placid, do not experience strong likes or dislikes, and act less timid in strange environments ([[COGS 17 Lecture 10 Notes.pdf#page=1|S1.1]]).
+
+Overall, the amygdala is particularly involved in mediating critical social interactions (for example aggression and mating) and in learning and responding to potentially threatening or exciting stimuli ([[COGS 17 Lecture 10 Notes.pdf#page=2|S1.2]]).
+
+## The anterior insula and facial expression
+
+The anterior insula lies medial to the anterior temporal lobes and includes primary gustatory cortex. It is critical in emotional expression in social contexts ([[COGS 17 Lecture 10 Notes.pdf#page=2|S1.2]], [[COGS 17 Lecture 10 Slides.pdf#page=22|S2.22]]). Damage impairs recognition and production of disgust, which humans co-opt as a social reaction ([[COGS 17 Lecture 10 Notes.pdf#page=2|S1.2]]). The right hemisphere is dominant for these functions ([[COGS 17 Lecture 10 Slides.pdf#page=23|S2.23]]). Connections between the amygdala and orbito-frontal cortex pass through the anterior insula ([[COGS 17 Lecture 10 Slides.pdf#page=24|S2.24]]).
+
+The insula is also connected to hindbrain cranial nerves that control facial muscles ([[COGS 17 Lecture 10 Notes.pdf#page=2|S1.2]]). Damage to different areas leaves smiling intact in opposite situations:
+
+| | Volitional facial paresis | Emotional facial paresis |
+| --- | --- | --- |
+| Damage to | (right) Motor cortex | (left) Anterior insula |
+| On command | Cannot produce a full smile | Can produce a full smile |
+| In a funny social situation | But does spontaneously smile | But does not spontaneously smile |
+| Side of face most affected | Left side | Right side |
+
+Source: ([[COGS 17 Lecture 10 Slides.pdf#page=30|S2.30]]). Both are described in the notes as damage to the primary motor cortex for the face area and/or its connections to facial nerves (volitional), versus damage to the anterior insula (emotional) ([[COGS 17 Lecture 10 Notes.pdf#page=2|S1.2]]).
+
+> [!warning] Common confusion
+> Both patients have a smile problem, but in opposite situations. Volitional paresis is a problem on command (cannot show teeth voluntarily) with intact spontaneous smiling. Emotional paresis is the reverse: the patient can show teeth voluntarily but cannot spontaneously smile ([[COGS 17 Lecture 10 Notes.pdf#page=2|S1.2]], [[COGS 17 Lecture 10 Slides.pdf#page=30|S2.30]]).
+
+## The frontal cortex
+
+The frontal cortex has many reciprocal connections with the amygdala, more than any other cortical area. It is important in expressing, inhibiting and reading emotion ([[COGS 17 Lecture 10 Notes.pdf#page=2|S1.2]]). Orbito-frontal cortex is the area of prefrontal cortex of particular relevance to social emotional behavior ([[COGS 17 Lecture 10 Slides.pdf#page=31|S2.31]]).
+
+### Loss of inhibition: Phineas Gage
+
+Prefrontal damage causes loss of inhibition, socially inappropriate behavior and sudden aggression ([[COGS 17 Lecture 10 Notes.pdf#page=2|S1.2]]). Phineas P. Gage (1823-1860) had an accident that obliterated much of his orbito-frontal cortex. His personality changed from upstanding and responsible to impulsive, violent and indifferent to consequences, a loss of inhibition and of control by social appropriateness ([[COGS 17 Lecture 10 Slides.pdf#page=32|S2.32]]). He survived a steel rod through the cheek; his cognition stayed intact but his "personality" changed radically ([[COGS 17 Lecture 10 Notes.pdf#page=2|S1.2]]).
+
+### Theory of Mind and autism
+
+> [!definition]
+> **Theory of Mind (ToM)**: the ability to attribute mental states (knowledge, feelings, etc.) to self and others ([[COGS 17 Lecture 10 Slides.pdf#page=33|S2.33]]).
+
+Reciprocal connections between orbito-frontal cortex and amygdala are implicated in autism, which includes poor ToM skills. One possible cause is premature synaptogenesis within orbito-frontal cortex before its connections with the amygdala develop. This circuit is only one of several involved in ToM ([[COGS 17 Lecture 10 Slides.pdf#page=33|S2.33]]).
+
+### Appraisal changes the body: learned helplessness
+
+How you interpret your own responses can change the impact of stress. Helplessness under duress can lead to an overactive parasympathetic rebound and then ulcers ([[COGS 17 Lecture 10 Notes.pdf#page=2|S1.2]]).
+
+```mermaid
+flowchart TD
+    S["Same shock is delivered to both animals"] --> W["Rat with wheel"]
+    S --> N["Rat without wheel option"]
+    W --> W1["Soon learns that it can stop shock (to both rats) by running in wheel"]
+    N --> N1["Becomes depressed"]
+    N1 --> N2["Only this rat develops ulcers from stress of shocks = Learned Helplessness"]
+```
+
+([[COGS 17 Lecture 10 Slides.pdf#page=6|S2.6]])
+
+If the rat's prefrontal cortex is removed, it does not become depressed and does not interpret the situation as helpless, so it does not develop ulcers ([[COGS 17 Lecture 10 Slides.pdf#page=7|S2.7]]). Its cognitive appraisal affects its autonomic response ([[COGS 17 Lecture 10 Slides.pdf#page=7|S2.7]]). This is the top-down direction of the Schacter-Singer picture ([[COGS 17 Lecture 10 Slides.pdf#page=2|S2.2]]).
+
+### Cost/benefit evaluation and the Gambling Task
+
+A circuit linking orbito-frontal cortex, amygdala and anterior cingulate plays a role in cost/benefit evaluations: gambling, risk assessment, self control and the like ([[COGS 17 Lecture 10 Slides.pdf#page=34|S2.34]]).
+
+In the Gambling Task, subjects choose freely among four piles of cards and do not know the payoff structure (+ and -) of each pile in advance ([[COGS 17 Lecture 10 Slides.pdf#page=35|S2.35]]). Two piles have good payoffs but very bad occasional penalties; the other two have smaller payoffs and smaller penalties ([[COGS 17 Lecture 10 Notes.pdf#page=2|S1.2]]).
+
+| Pile | Card payoff | Card penalty |
+| --- | --- | --- |
+| A | + &#36;100 | - &#36;250 |
+| B | + &#36;100 | - &#36;1250 |
+| C | + &#36;50 | - &#36;50 |
+| D | + &#36;50 | - &#36;250 |
+
+Source: ([[COGS 17 Lecture 10 Slides.pdf#page=35|S2.35]]). Pile B, with its &#36;1250 penalty, is the worst pile.
+
+After some experience:
+
+| Group | Feel bad at penalty | Show anticipatory anxiety | Shift from worst (B) |
+| --- | --- | --- | --- |
+| Normal | + | + | + |
+| Prefrontal lesion | + | - | - |
+| Amygdala lesion | - | - | - |
+
+Source: ([[COGS 17 Lecture 10 Slides.pdf#page=35|S2.35]]). Both lesion groups are marked "Don't Learn!".
+
+Normals feel anxiety before taking from the bad piles and shift to better ones, even before they can explain their decision. Prefrontal-lesioned subjects show negative emotion at a penalty but develop no anticipatory anxiety and no shift. Amygdala-lesioned subjects show no anticipatory anxiety, no shift and no negative emotion at a penalty ([[COGS 17 Lecture 10 Notes.pdf#page=2|S1.2]]).
+
+### Von Economo ("spindle") cells
+
+Von Economo cells have long fibers with few branches, unlike typical pyramidal cells. They are found only in large-brained animals (humans, elephants, whales) and communicate between distant brain areas with little intervening influence ([[COGS 17 Lecture 10 Slides.pdf#page=36|S2.36]]). They connect the anterior insula (social emotion) to the anterior cingulate (social risk, cost/benefit analysis) ([[COGS 17 Lecture 10 Slides.pdf#page=37|S2.37]]).
+
+## Neurotransmitters of emotion
+
+### Serotonin (5HT)
+
+Serotonin is typically reuptaken whole into the presynaptic cell by a re-uptake enzyme ([[COGS 17 Lecture 10 Slides.pdf#page=39|S2.39]]). This creates a metabolic by-product, 5-HIAA, which is disposed of into the bloodstream ([[COGS 17 Lecture 10 Slides.pdf#page=42|S2.42]], [[COGS 17 Lecture 10 Slides.pdf#page=43|S2.43]]). Turnover (reuptake and resynthesis) is determined by the level of 5-HIAA in the blood ([[COGS 17 Lecture 10 Notes.pdf#page=2|S1.2]]).
+
+```mermaid
+flowchart LR
+    A["5HT in presynaptic cell, reuptaken whole by re-uptake enzyme"] --> C["Metabolic by-product 5-HIAA"]
+    C --> D["5-HIAA disposed of into bloodstream"]
+    D --> E["Low 5-HIAA in bloodstream: symptomatic of impulsivity, depression"]
+```
+
+([[COGS 17 Lecture 10 Slides.pdf#page=43|S2.43]], [[COGS 17 Lecture 10 Slides.pdf#page=44|S2.44]])
+
+Low serotonin turnover is associated with more impulsive behavior: sudden aggression, rapid cocaine addiction, no pause at choice points and poor delayed gratification. It is also associated with depression and suicide, especially seasonal disorders ([[COGS 17 Lecture 10 Notes.pdf#page=2|S1.2]]). Anti-depressants like Prozac (spelled "Prosac" in the figures) block 5HT reuptake, freeing available 5HT to re-stimulate the post-synaptic cell and prolonging the synaptic action ([[COGS 17 Lecture 10 Slides.pdf#page=45|S2.45]], [[COGS 17 Lecture 10 Slides.pdf#page=46|S2.46]], [[COGS 17 Lecture 10 Notes.pdf#page=2|S1.2]]).
+
+### GABA
+
+GABA (gamma-aminobutyric acid) is an inhibitory neurotransmitter that opens Cl- gates and inhibits the post-synaptic cell ([[COGS 17 Lecture 10 Slides.pdf#page=48|S2.48]]). In the amygdala this helps suppress the startle reflex and reduces anxiety ([[COGS 17 Lecture 10 Slides.pdf#page=49|S2.49]]). Anti-anxiety drugs like Valium (and other benzodiazepines, such as Xanax) are GABA-agonists. They enable GABA to bind more easily and for longer to the receptor site, increasing its effectiveness ([[COGS 17 Lecture 10 Slides.pdf#page=50|S2.50]], [[COGS 17 Lecture 10 Slides.pdf#page=51|S2.51]], [[COGS 17 Lecture 10 Notes.pdf#page=2|S1.2]]). They decrease both your own experience of anxiety and how you perceive anxiety in others. Blocking GABA sites in the amygdala can lead to panic attacks ([[COGS 17 Lecture 10 Notes.pdf#page=2|S1.2]]).
+
+### CCK (cholecystokinin)
+
+CCK stimulates the post-synaptic cell by opening Na+ gates. In the amygdala it is involved in learned enhancement of the startle reflex ([[COGS 17 Lecture 10 Slides.pdf#page=52|S2.52]], [[COGS 17 Lecture 10 Slides.pdf#page=53|S2.53]]). It is also a neurotransmitter/hormone in appetite suppression: in the hypothalamus it suppresses hunger when blood sugar rises ([[COGS 17 Lecture 10 Slides.pdf#page=54|S2.54]], [[COGS 17 Lecture 10 Notes.pdf#page=2|S1.2]]).
+
+| Drug class | Example | Effect in hypothalamus | Effect in amygdala |
+| --- | --- | --- | --- |
+| CCK agonist | Some diet pills | Mimics CCK, suppresses hunger | Side effect: increased anxiety |
+| CCK antagonist | Proglumide (for treating ulcers) | Blocks receptor sites without opening gates; no "satiation" signal, so the person keeps eating, protecting the stomach lining | Calming effect, but promotes over-eating |
+
+Sources: ([[COGS 17 Lecture 10 Slides.pdf#page=54|S2.54]], [[COGS 17 Lecture 10 Slides.pdf#page=56|S2.56]], [[COGS 17 Lecture 10 Slides.pdf#page=57|S2.57]], [[COGS 17 Lecture 10 Slides.pdf#page=58|S2.58]], [[COGS 17 Lecture 10 Slides.pdf#page=59|S2.59]]).
+
+| Neurotransmitter | Action | Emotional role |
+| --- | --- | --- |
+| Serotonin (5HT) | Reuptaken; Prozac blocks reuptake | Low turnover: impulsivity, depression |
+| GABA | Opens Cl- gates, inhibits | Suppresses startle, reduces anxiety; Valium is an agonist |
+| CCK | Opens Na+ gates, stimulates | Enhances startle; agonist raises anxiety, antagonist calms |
+
+Sources: ([[COGS 17 Lecture 10 Notes.pdf#page=2|S1.2]], [[COGS 17 Lecture 10 Slides.pdf#page=53|S2.53]]).
+
+## Know for the exam
+
+- [ ] Contrast James-Lange (after-the-fact label), Cannon-Bard (simultaneous) and Schacter-Singer (cognitive appraisal, with top-down influence) ([[COGS 17 Lecture 10 Slides.pdf#page=2|S2.2]])
+- [ ] Describe the amphetamine/placebo and facial-feedback (pen in teeth vs. lips; directed muscle changes) studies and what each shows ([[COGS 17 Lecture 10 Slides.pdf#page=3|S2.3]], [[COGS 17 Lecture 10 Slides.pdf#page=4|S2.4]], [[COGS 17 Lecture 10 Slides.pdf#page=5|S2.5]])
+- [ ] Explain universal expressions versus culture-specific display rules, and neonatal imitation ([[COGS 17 Lecture 10 Slides.pdf#page=8|S2.8]], [[COGS 17 Lecture 10 Slides.pdf#page=9|S2.9]])
+- [ ] Give the function of corticomedial, lateral, and central/basolateral amygdala ([[COGS 17 Lecture 10 Slides.pdf#page=13|S2.13]], [[COGS 17 Lecture 10 Slides.pdf#page=15|S2.15]])
+- [ ] Describe how startle reflex is measured and how conditioning enhances or reduces it ([[COGS 17 Lecture 10 Slides.pdf#page=14|S2.14]], [[COGS 17 Lecture 10 Slides.pdf#page=17|S2.17]], [[COGS 17 Lecture 10 Slides.pdf#page=20|S2.20]])
+- [ ] Describe Urbach-Wiethe disease and its symptoms ([[COGS 17 Lecture 10 Slides.pdf#page=21|S2.21]])
+- [ ] Distinguish volitional from emotional facial paresis and the damage behind each ([[COGS 17 Lecture 10 Slides.pdf#page=30|S2.30]])
+- [ ] Explain Phineas Gage, Theory of Mind and the orbito-frontal/amygdala link to autism ([[COGS 17 Lecture 10 Slides.pdf#page=32|S2.32]], [[COGS 17 Lecture 10 Slides.pdf#page=33|S2.33]])
+- [ ] Explain learned helplessness and the effect of removing prefrontal cortex ([[COGS 17 Lecture 10 Slides.pdf#page=6|S2.6]], [[COGS 17 Lecture 10 Slides.pdf#page=7|S2.7]])
+- [ ] Give the Gambling Task results for normal, prefrontal-lesioned and amygdala-lesioned subjects ([[COGS 17 Lecture 10 Slides.pdf#page=35|S2.35]])
+- [ ] Describe von Economo cells and what they connect ([[COGS 17 Lecture 10 Slides.pdf#page=36|S2.36]], [[COGS 17 Lecture 10 Slides.pdf#page=37|S2.37]])
+- [ ] Explain the roles of serotonin/5-HIAA/Prozac, GABA/Valium and CCK/diet pills/Proglumide ([[COGS 17 Lecture 10 Slides.pdf#page=44|S2.44]], [[COGS 17 Lecture 10 Slides.pdf#page=51|S2.51]], [[COGS 17 Lecture 10 Slides.pdf#page=56|S2.56]], [[COGS 17 Lecture 10 Slides.pdf#page=59|S2.59]])

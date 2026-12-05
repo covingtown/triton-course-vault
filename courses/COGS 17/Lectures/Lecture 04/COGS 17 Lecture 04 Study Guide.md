@@ -1,149 +1,363 @@
-# [COGS 17] — Lecture 04: Neurobiology of Cognition: Vision (Receptors, Pathways, and Cortical Processing)
+# COGS 17 Lecture 04: Vision
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture sequence provides a comprehensive neurobiological account of the visual system, tracing the transformation of photons into electrochemical neural signals from retinal photopigments through the LGN to specialized cortical processing streams. Central conceptual frameworks include the physiological mechanics of the "Dark Current" and photopigment isomerization, the differential properties of rods and cones driven by retinal convergence patterns, lateral inhibition underpinning center-surround receptive fields and simultaneous contrast, hemispheric visual field crossover, and the functional divergence of the ventral ("Who/What") and dorsal ("Where/How") pathways. The module concludes with higher-order cortical specializations, motion detection circuits, binocular disparity, and the binding problem.
+## What this lecture is about
 
----
+Vision starts in the retina, where rods and cones turn light into a neural signal [[COGS 17 Lecture 04 Notes.pdf#page=1|S1.1]]. The retina's wiring (convergence, receptive fields, lateral inhibition) explains acuity, sensitivity and illusions like simultaneous contrast [[COGS 17 Lecture 04 Slides.pdf#page=40|S2.40]]. The signal then crosses over and travels to visual cortex, where two largely independent pathways handle "who/what" (color and detail) and "where/how" (motion and depth) [[COGS 17 Lecture 04B Slides.pdf#page=6|S4.6]]. The topic closes with the binding problem: if features travel separately, how do you see a whole object? [[COGS 17 Lecture 04B Slides.pdf#page=72|S4.72]]
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Rods and cones
 
-### Photoreceptor Physiology & The Dark Current
-- **Photopigment Molecular Structure:** Visual receptors (rods and cones) feature outer segments composed of lamellae embedded with photopigment molecules `(Slides 1, 6, 8)`. These molecules consist of a long protein chain called **Opsin** (approximately 150 times larger than the lipid segment) and **Retinal**, a short lipid segment synthesized from Vitamin A `(Slides 1, 23)`. Rods contain ~10 million molecules of **Rhodopsin**, whereas cones possess fewer photopigments with distinct opsin variants `(Slides 1, 6, 9)`.
-- **Isomerization Mechanics:** In darkness, retinal exists in the `11-cis Retinal` configuration `(Slides 1, 23)`. Upon absorbing a photon of light, `11-cis Retinal` changes shape, straightening into `All-trans Retinal` and detaching from Opsin `(Slides 1, 24)`. This structural shift changes the opsin color from reddish-purple to pale yellow (**"bleached"**) and initiates a metabolic chain reaction converting `cGMP` into `5'GMP` `(Slides 1, 24, 26)`.
-- **The Dark Current State:** In an inactive (dark) receptor, `cGMP` holds `Na+` ion gates open `(Slides 1, 11-12)`. Inward `Na+` accumulation alters cell polarity, opening `Ca++` gates `(Slides 1, 13-14)`. The resulting calcium influx drives continuous neurotransmitter release `(Slides 1, 15)`. Positive charges exit via electrostatic pressure, while an energy-requiring `Ca++` pump continuously ejects calcium, sustaining an ongoing cyclic release of inhibitory neurotransmitter `(Slides 1, 16-21)`. **Strange but true:** Light turns receptor cells *off* (decreasing neurotransmitter release), whereas darkness turns them *on* (increasing neurotransmitter release) `(Slides 1, 34-39)`.
-- **Light Adaptation vs. Dark Adaptation:** When exposed to bright sunlight, extensive photopigment isomerization leaves receptors "light adapted" and temporarily insensitive `(Slides 1, 28)`. Regeneration of `11-cis Retinal` and Opsin via enzymes from the **Pigment Epithelium** requires time, gradually restoring sensitivity ("dark adaptation") `(Slides 1, 28)`.
+Two kinds of receptor sit in the rearmost neural layer of the retina [[COGS 17 Lecture 04 Notes.pdf#page=1|S1.1]]. They share a design: photopigment molecules embedded in outer segments, graded potentials, and release of an inhibitory neurotransmitter (NT) [[COGS 17 Lecture 04 Slides.pdf#page=8|S2.8]]. They differ in nearly everything else.
 
-### Retinal Architecture & Neural Circuitry
-- **Retinal Layering:** The retina is a multi-layered neural structure covering the rear inner eyeball wall, consisting of five neuronal layers: Receptors (rods/cones), Interneurons (Horizontal and Amacrine cells), Bipolar cells, Ganglion cells, and the non-neural Pigment Epithelium `(Slides 1, 3, 31)`.
-  - **Rods:** ~120 million per eye, larger, located primarily in the periphery, contain rhodopsin, highly sensitive to dim light, feature high convergence, and exhibit poor acuity `(Slides 1, 6, 9, 41)`.
-  - **Cones:** ~6 million per eye, smaller, dispersed throughout the retina with a high-density concentration exclusively in the **Fovea** (responsible for high detail resolution), contain three photopigment variants, exhibit low convergence, and provide high acuity `(Slides 1, 6, 7, 9, 41)`.
-- **Synaptic Signaling:** Receptors release inhibitory neurotransmitters onto Bipolar cells via graded potentials and spontaneous firing `(Slides 1, 8, 32)`. At receptor-bipolar junctions, glutamate acts *inhibitively* (permitting `Cl-` influx); at bipolar-ganglion junctions, glutamate acts *excitatively* (permitting `Na+` influx) `(Slides 30, 32)`. Ganglion cells generate true **all-or-none Action Potentials**, forming the optic nerve `(Slides 1, 32, 33)`.
-- **Interneurons & Lateral Influence:** 
-  - **Horizontal Cells:** Graded potentials releasing mostly inhibitory neurotransmitters, modifying interactions between receptors and bipolar cells `(Slides 1, 31)`.
-  - **Amacrine Cells:** Graded potentials releasing inhibitory neurotransmitters, modifying the interface between bipolar and ganglion cells and providing lateral inhibition to neighboring ganglion cells `(Slides 1, 2, 31, 49)`.
-- **Convergence & Acuity/Sensitivity Trade-offs:**
-  - **Acuity:** Cones show low convergence (average 6:1 ganglion; foveal midget ganglion cells often approach 1:1), preserving spatial detail `(Slides 1, 41, 42)`. Rods show high convergence (average 120:1 ganglion), causing spatial details to be lost `(Slides 1, 41, 43)`.
-  - **Sensitivity:** High convergence in rods allows subthreshold graded signals from multiple dim-light stimulated rods to temporally/spatially summate at the bipolar level, successfully triggering an action potential in the postsynaptic ganglion cell (explaining why dim stars are best seen via peripheral, non-foveal viewing) `(Slides 1, 45, 46)`.
+| | Rods | Cones |
+| --- | --- | --- |
+| Photopigment kinds | 1 [[COGS 17 Lecture 04 Slides.pdf#page=9\|S2.9]] | 3 (1 type per cone) [[COGS 17 Lecture 04 Slides.pdf#page=9\|S2.9]] |
+| Color | Do not code color [[COGS 17 Lecture 04 Slides.pdf#page=9\|S2.9]] | Do code color [[COGS 17 Lecture 04 Slides.pdf#page=9\|S2.9]] |
+| Motion | Excellent for motion detection [[COGS 17 Lecture 04 Slides.pdf#page=9\|S2.9]] | Poor for motion detection [[COGS 17 Lecture 04 Slides.pdf#page=9\|S2.9]] |
+| Acuity | Poor [[COGS 17 Lecture 04 Slides.pdf#page=9\|S2.9]] | Excellent (detail discrimination) [[COGS 17 Lecture 04 Slides.pdf#page=9\|S2.9]] |
+| Sensitivity | High (operate in dim light) [[COGS 17 Lecture 04 Slides.pdf#page=9\|S2.9]] | Low (require bright light) [[COGS 17 Lecture 04 Slides.pdf#page=9\|S2.9]] |
+| Pathway | Mainly Dorsal [[COGS 17 Lecture 04 Slides.pdf#page=9\|S2.9]] | Mainly Ventral [[COGS 17 Lecture 04 Slides.pdf#page=9\|S2.9]] |
+| Number | ~120 million/eye [[COGS 17 Lecture 04 Slides.pdf#page=6\|S2.6]] | ~6 million/eye [[COGS 17 Lecture 04 Slides.pdf#page=6\|S2.6]] |
+| Size | Larger outer segment, more photopigment [[COGS 17 Lecture 04 Slides.pdf#page=6\|S2.6]] | Smaller, cone-shaped outer segment [[COGS 17 Lecture 04 Slides.pdf#page=6\|S2.6]] |
+| Location | None in the fovea; abundant throughout the rest of the retina [[COGS 17 Lecture 04 Slides.pdf#page=7\|S2.7]] | Concentrated in the fovea; fewer, dispersed throughout the rest [[COGS 17 Lecture 04 Slides.pdf#page=7\|S2.7]] |
 
-### Receptive Fields & Lateral Inhibition
-- **Receptive Field (RF) Definition:** The set of receptors whose activity influences the activity of a target downstream cell (ganglion, LGN, or V1 cortical cell) `(Slides 2, 47)`.
-- **Center-Surround Receptive Fields:** Many ganglion, LGN, and V1 cells feature concentric **Excitatory Center / Inhibitory Surround** (or vice versa) architectures `(Slides 2, 48)`. Illumination of the center excites the cell, while illumination of the surround inhibits it `(Slides 2, 48-52)`. This design primarily serves to exaggerate differences, highlighting object edges `(Slide 2)`.
-- **Lateral Inhibition & Simultaneous Contrast:** Graded excitatory inputs from bipolar cells cause amacrine cells to send lateral inhibition to neighboring ganglion circuits `(Slide 2)`. This mechanism generates optical illusions such as **Simultaneous Contrast**, where identical medium-gray patches appear darker or lighter depending on whether they are surrounded by bright or dark borders `(Slides 2, 55-60)`.
+The fovea is a small central area holding only cones, built for high detail resolution [[COGS 17 Lecture 04 Notes.pdf#page=1|S1.1]]. The blind spot (optic disk) is where the optic nerve leaves the eye and blood vessels enter and leave, so it has no receptors [[COGS 17 Lecture 04 Notes.pdf#page=1|S1.1]].
 
-### Visual Field Crossover & Cortical Organization
-- **Optic Chiasm & Hemispheric Routing:** The Left Visual Field (LVF) projects onto the right side of both retinas, routing information to the **Right Hemisphere** (via the right LGN and right striate cortex) `(Slides 4B: 1-2)`. Conversely, the Right Visual Field (RVF) projects to the **Left Hemisphere** `(Slides 4B: 1-2)`. Temporal retinal fibers project ipsilaterally, whereas nasal retinal fibers cross over at the optic chiasm `(Slides 4B: 1-2)`. Interhemispheric integration occurs via the Corpus Callosum after signals reach the cortex `(Slides 4B: 2)`.
-- **Topological Mapping & Cortical Magnification:** Primary Visual Cortex (**V1 / Striate Cortex**) maintains a **Retinotopic Map** preserving spatial adjacency `(Slides 4B: 1, 17)`. However, absolute distances are distorted by the **Magnification Factor**: cortical cells with small receptive fields occupy disproportionately massive cortical areas (e.g., the fovea comprises ~0.01% of the retina but occupies ~8% of V1) `(Slides 4B: 1, 3)`. Visual imagery (imagining an elephant or mouse) activates corresponding retinal topographies in the visual cortex in the absence of bottom-up sensory input `(Slides 4B: 1, 4)`.
-- **Columnar Architecture:** V1 is organized into a six-layered cortical structure where layer 4 receives LGN input `(Slides 4B: 1, 13)`. Columns group cells sharing the same preferred stimulus orientation (`Simple Cells` / Bar Detectors) `(Slides 4B: 1, 14)`. A **Hypercolumn** contains a complete set of orientation columns plus color-processing **"Blobs"** from a single retinal locus, forming pairs that represent left and right eye dominance `(Slides 4B: 1, 15-16, 34-35)`.
+> [!figure] Diagram: the retina is built backwards
+> A cross-section of the retina labels the outer segments of the receptors as the part that responds to light. Light has to pass through the other layers to reach them, a design that is not particularly "intelligent". [[COGS 17 Lecture 04 Slides.pdf#page=3|S2.3]]
 
-### Dual Visual Processing Streams
-- **Ventral Stream ("Who/What" / Parvocellular Pathway):**
-  - **Mechanisms:** Specialized for color, fine detail, shape, and texture recognition `(Slides 4B: 1, 6, 11)`. Originates primarily from foveal cones projecting to small parvocellular ("X") ganglion cells with sustained responses and low convergence `(Slides 4B: 1, 6, 7)`.
-  - **Neural Pathway:** Top 4 layers of the **LGN** (Lateral Geniculate Nucleus) $\rightarrow$ **V1** $\rightarrow$ **V2** $\rightarrow$ **V3** $\rightarrow$ **V4** (Occipital lobe) $\rightarrow$ **Inferior Temporal (IT) Cortex** `(Slides 4B: 1, 9)`.
-  - **Spatial Frequency Coding:** V1 simple cells analyze scenes across multiple independent **Spatial Frequency Channels** (high SF for fine detail, low SF for gross outlines) via sine wave gradients `(Slides 4B: 1, 20-26)`.
-  - **Face & Object Recognition:** IT cortex processes complex stimuli. The **Fusiform Gyrus** on the medial ventral temporal surface contains face-sensitive cells; damage here produces **Prosopagnosia** (inability to recognize familiar faces) `(Slides 4B: 1, 27-28)`. Other IT regions specialize in expert categorization (e.g., dog breeds, cars) `(Slides 4B: 1, 29)`.
-  - **Color Vision & Constancy:** Supported by **Trichromatic Theory** (Three cone types: Short/Blue, Medium/Green, Long/Red with overlapping wavelength response curves) and **Color Opponency** (Red/Green and Blue/Yellow opponent cells in LGN and V1 blobs formed via horizontal cell lateral inhibition) `(Slides 4B: 2, 31-43)`. **Retinex Theory** posits that cortical area **V4** compares color and light levels across an entire scene, subtracting out shared environmental tint to achieve **Color Constancy** `(Slides 4B: 2, 44-45)`.
-- **Dorsal Stream ("Where/How" / Magnocellular Pathway):**
-  - **Mechanisms:** Specialized for visio-spatial mapping, motion detection, spatial navigation, and object manipulation `(Slides 4B: 1, 6)`. Originates primarily from peripheral rods and cones projecting to large magnocellular ("Y") ganglion cells with transient responses and high convergence `(Slides 4B: 1, 7)`.
-  - **Neural Pathway:** Bottom 2 layers of the **LGN** (with some Y ganglion branches passing through the **Superior Colliculus** in the midbrain tectum, implicated in "blindsight") $\rightarrow$ **V1** $\rightarrow$ **V2** $\rightarrow$ **MT (Medial Temporal Cortex)** $\rightarrow$ **MST (Medial Superior Temporal Cortex)** $\leftrightarrow$ **Posterior Parietal Cortex** `(Slides 4B: 1, 9, 10, 46-47)`.
-  - **Motion Detection (MT):** Features direction-sensitive cells driven by rod convergence and **Uni-Directional Lateral Inhibition** circuits `(Slides 4B: 2, 48-62)`. MST contains **Optic Flow** detectors responding to radial whole-environment movement during forward/backward locomotion `(Slides 4B: 2, 63-64)`. **Biological motion** is processed in the **Superior Temporal Sulcus (STS)** `(Slides 4B: 2, 70-71)`.
-  - **Depth Perception via Binocular Disparity:** Disparity detectors in V2 and MT compare retinal images from both eyes to compute degrees of visual angle difference relative to the fixation point (`Focal Point`), enabling relative depth judgment `(Slides 4B: 2, 65-67)`.
-  - **Parietal Integration & Action:** The **Anterior Intra-Parietal (AIP)** area contains **Canonical Cells** responding to object affordances (size, shape, graspability), while **Mirror Cells** in parieto-frontal circuits fire during execution or observation of familiar actions `(Slides 4B: 2, 68-69)`.
+## Turning light into a signal
 
-### Modularity & The Binding Problem
-- **Modularity Definition:** Brain structures specialized for processing specific information types (e.g., MT for motion, V4 for color, IT for faces, MST for optic flow) `(Slides 4B: 2, 72)`.
-- **The Binding Problem:** Given that color, shape, motion, and location are processed along anatomically independent pathways, how does the brain construct a unified perceptual whole (e.g., a flying blue frisbee)? `(Slides 4B: 2, 72)`
-- **Proposed Solution:** A **Temporal Solution** involving synchronized oscillations of distributed cell assemblies across independent brain regions when inputs originate from a common stimulus source `(Slides 4B: 2, 72)`.
+### Photopigment and isomerization
 
----
+> [!definition] Isomerization
+> Converting light into a neural signal. A photopigment molecule reacts to light and changes shape, which changes the NT the receptor releases. [[COGS 17 Lecture 04 Notes.pdf#page=1|S1.1]]
 
-## 2. Key Terminology & Comparative Taxonomy
+Each photopigment molecule has two parts: opsin, a long protein chain, and retinal, a short lipid segment made from Vitamin A [[COGS 17 Lecture 04 Notes.pdf#page=1|S1.1]]. When 11-cis retinal absorbs a photon it straightens into all-trans retinal and detaches from opsin [[COGS 17 Lecture 04 Notes.pdf#page=1|S1.1]]. The opsin then changes from reddish-purple ("visual purple") to pale yellow, which is called "bleached" [[COGS 17 Lecture 04 Notes.pdf#page=1|S1.1]] [[COGS 17 Lecture 04 Slides.pdf#page=24|S2.24]]. Each rod has about 10 million of these molecules, called rhodopsin; cones have less photopigment, with their own variants [[COGS 17 Lecture 04 Notes.pdf#page=1|S1.1]].
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Isomerization** | The molecular conversion of light into a neural signal wherein a photon causes `11-cis Retinal` to straighten into `All-trans Retinal`, detaching from Opsin, bleaching the pigment, and triggering second messenger cascades that close `Na+` gates `(Slides 1, 23-26)`. |
-| **Dark Current** | The steady depolarizing inward flow of `Na+` and `Ca++` ions through `cGMP`-gated channels in dark-adapted photoreceptors, maintaining continuous neurotransmitter release that ceases upon light exposure `(Slides 1, 11-21)`. |
-| **Fovea** | A small central retinal pit containing an exclusively high concentration of cones with low convergence (midget ganglion 1:1 ratios), specialized for high-acuity detail resolution `(Slides 1, 7, 41)`. |
-| **Lateral Inhibition** | A neural circuit arrangement where excited interneurons (horizontal/amacrine cells) send inhibitory signals to neighboring neural pathways, serving to sharpen edges and generate contrast illusions like simultaneous contrast `(Slides 1, 2, 55-60)`. |
-| **Receptive Field (RF)** | The specific set of sensory receptors whose light stimulation directly excites or inhibits the firing rate of a downstream target neuron `(Slides 2, 47)`. |
-| **Optic Chiasm** | The neural intersection where nasal retinal ganglion cell axons cross over to the contralateral brain hemisphere, while temporal retinal fibers remain ipsilateral, ensuring contralateral visual field processing `(Slides 4B: 1-2)`. |
-| **Retinotopic Map** | The topological organization of primary visual cortex (V1) that preserves spatial retinal relationships, distorted by cortical magnification where foveal representations occupy disproportionately massive cortical territory `(Slides 4B: 1, 3, 17)`. |
-| **Simple Cells (Bar Detectors)** | Cortical neurons in V1 column layers that fire optimally to static light bars of a specific orientation within a defined receptive field `(Slides 4B: 1, 14, 18-19)`. |
-| **Spatial Frequency Channels** | Independent neural mechanisms in V1 that simultaneously decompose visual scenes into sine-wave gradients of varying contrast changes per degree of visual angle, conveying fine details (high SF) or gross outlines (low SF) `(Slides 4B: 1, 20-26)`. |
-| **Fusiform Gyrus** | A specialized region on the medial ventral surface of the inferior temporal cortex dedicated to face recognition; structural damage here causes prosopagnosia `(Slides 4B: 1, 27-28)`. |
-| **Trichromatic Theory** | The color vision model proposing three cone receptor types (Short, Medium, Long) with overlapping wavelength sensitivity curves; perceived color is coded by the relative ratio of activation across fiber channels `(Slides 4B: 2, 31)`. |
-| **Color Opponency** | The neural recoding of trichromatic signals into antagonistic channel pairs (`R+G-`, `G+R-`, `B+Y-`) via lateral inhibition, accounting for complementary afterimages and red-green/blue-yellow color blindness `(Slides 4B: 2, 32-43)`. |
-| **Retinex Theory** | The computational model proposing that cortical area V4 compares illumination and wavelength levels across an entire visual scene and subtracts out shared ambient lighting tints to achieve color constancy `(Slides 4B: 2, 44-45)`. |
-| **Uni-Directional Lateral Inhibition** | The directional neural circuit architecture in medial temporal area MT utilizing asymmetric inhibitory timing delays to achieve direction-sensitive motion detection `(Slides 4B: 2, 48-62)`. |
-| **Binocular Disparity** | The angular difference in retinal position of an object projected onto both retinas relative to the fixation point, utilized by disparity detectors in V2 and MT to compute relative depth in depth perception `(Slides 4B: 2, 65-67)`. |
-| **The Binding Problem** | The neuroscientific question of how separately processed stimulus attributes (color, motion, form, location) processed along independent anatomical pathways are perceptually unified into coherent whole objects, potentially solved via synchronized temporal oscillations `(Slides 4B: 2, 72)`. |
+### The dark current: receptors fire in the dark
 
----
-
-## 3. Structural Architecture & Systems Dynamics
+In the dark, visual receptors fire [[COGS 17 Lecture 04 Slides.pdf#page=15|S2.15]]. The cycle runs like this [[COGS 17 Lecture 04 Slides.pdf#page=13|S2.13]]:
 
 ```mermaid
-graph TD
-    A["Photons of Light"] --> B["Photoreceptors: Rods & Cones"]
-    B -->|"Isomerization / Dark Current Modulation"| C["Horizontal Cells & Bipolar Cells"]
-    C -->|"Lateral Inhibition & Convergence"| D["Amacrine Cells & Ganglion Cells"]
-    D -->|"Optic Nerve & Optic Chiasm Crossover"| E["LGN: Lateral Geniculate Nucleus of Thalamus"]
-    
-    E -->|"Layers 1-2: Magnocellular Path"| F["Dorsal Stream: Where / How Path"]
-    E -->|"Layers 3-6: Parvocellular Path"| G["Ventral Stream: Who / What Path"]
-    
-    F --> H["V1 Striate Cortex"]
-    H --> I["V2 & V3 Intermediate Areas"]
-    I --> J["MT Medial Temporal: Motion & Optic Flow"]
-    J --> K["MST & Parietal Cortex: AIP Affordances & Mirror Systems"]
-    
-    G --> L["V1 Striate Cortex: Simple Cells & Blobs"]
-    L --> M["V2 & V4: Color Constancy & Form"]
-    M --> N["Inferior Temporal IT Cortex"]
-    N --> O["Fusiform Gyrus: Face & Expert Recognition"]
-    
-    F -.->|"Temporal Synchronization"| P["Perceptual Wholes / Binding Problem Resolution"]
-    G -.->|"Temporal Synchronization"| P
+flowchart TD
+    A["In the dark, cGMP holds Na+ gates open"] --> B["Na+ enters"]
+    B --> C["As Na+ accumulates, the change in polarity opens the Ca++ gate"]
+    C --> D["Ca++ enters: Ca++ in, NT out"]
+    D --> E["Na+ exits via electrostatic pressure; Ca++ pump ejects Ca++ (requires energy)"]
+    E --> A
 ```
+[[COGS 17 Lecture 04 Slides.pdf#page=13|S2.13]] [[COGS 17 Lecture 04 Slides.pdf#page=15|S2.15]] [[COGS 17 Lecture 04 Slides.pdf#page=17|S2.17]] [[COGS 17 Lecture 04 Slides.pdf#page=19|S2.19]]
 
----
+Ejecting Ca++ should end NT release, but the whole cycle begins again, so NT is repeatedly released as long as there is no light [[COGS 17 Lecture 04 Slides.pdf#page=19|S2.19]] [[COGS 17 Lecture 04 Slides.pdf#page=21|S2.21]]. Visual receptors fire in the dark [[COGS 17 Lecture 04 Slides.pdf#page=15|S2.15]].
 
-## 4. Quantitative & Statistical Formalism
-*(Note: No formal mathematical equations or statistical formulas are introduced in the source lecture texts; spatial relationships are governed by topological mapping and spatial frequency calculations based on visual angle degrees).*
+Light shuts the cycle down [[COGS 17 Lecture 04 Slides.pdf#page=27|S2.27]]:
 
----
+```mermaid
+flowchart TD
+    L["Photopigment isomerizes"] --> M["Metabolic chain reaction"]
+    M --> N["cGMP changes into 5'GMP, which will not hold Na+ gates open"]
+    N --> O["No influx of Na+, so Ca++ gates remain shut"]
+    O --> P["Dark Current is shut down: no NT is released"]
+```
+[[COGS 17 Lecture 04 Slides.pdf#page=26|S2.26]] [[COGS 17 Lecture 04 Slides.pdf#page=27|S2.27]]
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+### Light and dark adaptation
 
-> [!question] Drill 1: Photoreceptor Mechanics & The Dark Current
-> In complete darkness, a photoreceptor maintains an active depolarization state known as the "Dark Current." Explain the sequence of ionic movements and second-messenger states responsible for neurotransmitter release in the dark, and describe precisely what happens to this circuit when a photon of light strikes the outer segment.
+After isomerization a photopigment molecule soon regenerates into its original form, ready for the next photon [[COGS 17 Lecture 04 Slides.pdf#page=28|S2.28]]. Regeneration recombines retinal and opsin using enzymes from the pigment epithelium, and it takes time [[COGS 17 Lecture 04 Notes.pdf#page=1|S1.1]].
+
+- **Light adapted**: much of your photopigment has been isomerized. Coming indoors on a sunny day, the room at first seems very dim [[COGS 17 Lecture 04 Slides.pdf#page=28|S2.28]]. Bright snow can temporarily blind you if all your photopigment is isomerized at once [[COGS 17 Lecture 04 Slides.pdf#page=28|S2.28]].
+- **Dark adapted**: after time in the dark, regenerated photopigment lets you see faint shapes. Right after you turn out the light you cannot see anything [[COGS 17 Lecture 04 Slides.pdf#page=28|S2.28]].
+
+In both cases sensitivity returns as photopigment regenerates [[COGS 17 Lecture 04 Notes.pdf#page=1|S1.1]].
+
+## The retina's circuit
+
+The retina is multi-layered neurons (except the pigment epithelium) covering the rear inner wall of the eyeball [[COGS 17 Lecture 04 Notes.pdf#page=1|S1.1]]. Three cell types carry the signal toward the brain and two interneuron types adjust it sideways [[COGS 17 Lecture 04 Slides.pdf#page=31|S2.31]].
+
+| Cell | Potentials | NT effect | Role |
+| --- | --- | --- | --- |
+| Receptors (rods, cones) | Spontaneous, graded [[COGS 17 Lecture 04 Slides.pdf#page=32\|S2.32]] | Inhibitory [[COGS 17 Lecture 04 Slides.pdf#page=32\|S2.32]] | Rearmost layer of neurons [[COGS 17 Lecture 04 Notes.pdf#page=1\|S1.1]] |
+| Bipolars | Spontaneous, graded [[COGS 17 Lecture 04 Slides.pdf#page=32\|S2.32]] | Excitatory [[COGS 17 Lecture 04 Slides.pdf#page=32\|S2.32]] | Postsynaptic to receptors [[COGS 17 Lecture 04 Notes.pdf#page=1\|S1.1]] |
+| Ganglions | Action potentials [[COGS 17 Lecture 04 Slides.pdf#page=32\|S2.32]] | Excitatory [[COGS 17 Lecture 04 Slides.pdf#page=32\|S2.32]] | Postsynaptic to bipolars; their axons form the optic nerve [[COGS 17 Lecture 04 Notes.pdf#page=1\|S1.1]] |
+| Horizontals | Graded [[COGS 17 Lecture 04 Notes.pdf#page=1\|S1.1]] | Mostly inhibitory [[COGS 17 Lecture 04 Notes.pdf#page=1\|S1.1]] | Modify the interface of receptors and bipolars [[COGS 17 Lecture 04 Notes.pdf#page=1\|S1.1]] |
+| Amacrines | Graded [[COGS 17 Lecture 04 Notes.pdf#page=1\|S1.1]] | Mostly inhibitory [[COGS 17 Lecture 04 Notes.pdf#page=1\|S1.1]] | Modify the interface of bipolars and ganglions; many kinds [[COGS 17 Lecture 04 Notes.pdf#page=1\|S1.1]] |
+
+The pigment epithelium is the rearmost layer of non-neural cells; it feeds and recycles from the receptors and helps reflect light to maximize it [[COGS 17 Lecture 04 Notes.pdf#page=1|S1.1]].
+
+Whether glutamate is excitatory or inhibitory depends on its effect on the postsynaptic cell. At the receptor-to-bipolar junction it is inhibitory (letting Cl- into the next cell); at the bipolar-to-ganglion junction it is excitatory (letting Na+ into the next cell) [[COGS 17 Lecture 04 Slides.pdf#page=30|S2.30]].
+
+> [!definition] Mnemonic: where firing becomes all-or-none
+> Once you get to the ganglion, firing is all-or-none. Everything before it is graded. [[COGS 17 Lecture 04 Slides.pdf#page=33|S2.33]]
+
+### Strange but true: light turns receptors off
+
+If light reduces the receptors' NT release, how do they signal that light is present? What matters is not what one cell does but how the cells are connected [[COGS 17 Lecture 04 Slides.pdf#page=34|S2.34]]. By convention, circuit drawings mark excitatory and inhibitory connections differently [[COGS 17 Lecture 04 Slides.pdf#page=35|S2.35]].
+
+| Condition | Receptor | Bipolar | Ganglion (message to brain) |
+| --- | --- | --- | --- |
+| Dark | Releases enough inhibitory NT to keep bipolars from triggering ganglions [[COGS 17 Lecture 04 Notes.pdf#page=1\|S1.1]] | Silent [[COGS 17 Lecture 04 Slides.pdf#page=37\|S2.37]] | Does not fire: "No light" [[COGS 17 Lecture 04 Slides.pdf#page=36\|S2.36]] |
+| Bright light | Shut down; does not inhibit bipolars [[COGS 17 Lecture 04 Notes.pdf#page=1\|S1.1]] | Releases enough excitatory NT to pass the ganglion's threshold [[COGS 17 Lecture 04 Notes.pdf#page=1\|S1.1]] | Fires: "Light!" [[COGS 17 Lecture 04 Slides.pdf#page=37\|S2.37]] |
+| Dim light | NT release is decreased, a graded reaction: more light, less NT [[COGS 17 Lecture 04 Notes.pdf#page=1\|S1.1]] | Only somewhat inhibited, so it sometimes triggers the ganglion [[COGS 17 Lecture 04 Notes.pdf#page=1\|S1.1]] | Fires some: "Dim Light" [[COGS 17 Lecture 04 Slides.pdf#page=38\|S2.38]] |
+
+In short, the ganglion's silence reports darkness, and its firing reports light [[COGS 17 Lecture 04 Notes.pdf#page=1|S1.1]].
+
+## Connectivity: acuity and sensitivity
+
+The retina's wiring, not just its cells, determines how well it transmits information. Four examples show this: acuity in cones, sensitivity in rods, receptive fields and simultaneous contrast [[COGS 17 Lecture 04 Slides.pdf#page=40|S2.40]].
+
+**Convergence** is the number of receptors (through their bipolars) that feed one ganglion [[COGS 17 Lecture 04 Notes.pdf#page=1|S1.1]].
+
+| | Convergence onto one ganglion |
+| --- | --- |
+| Cones | Low: 1:1 or few:1; 6:1 on average across the retina [[COGS 17 Lecture 04 Slides.pdf#page=41\|S2.41]] |
+| Cones in the fovea | Very low, often 1:1 onto a midget ganglion [[COGS 17 Lecture 04 Notes.pdf#page=1\|S1.1]] |
+| Rods | High: many:1; 120:1 on average across the retina [[COGS 17 Lecture 04 Slides.pdf#page=41\|S2.41]] |
+
+### Why cones give high acuity
+
+When light from three points in the world falls on three cones and each cone has its own ganglion, three ganglions report "3 things out there": details are preserved [[COGS 17 Lecture 04 Notes.pdf#page=1|S1.1]] [[COGS 17 Lecture 04 Slides.pdf#page=42|S2.42]]. When three rods converge on one ganglion, that ganglion can only report "Something out there": details are lost [[COGS 17 Lecture 04 Notes.pdf#page=1|S1.1]] [[COGS 17 Lecture 04 Slides.pdf#page=43|S2.43]].
+
+### Why rods give high sensitivity
+
+In dim light each cone reacts slightly, but not enough activity from each bipolar crosses the threshold for its ganglion to fire, so the light is not perceived [[COGS 17 Lecture 04 Slides.pdf#page=44|S2.44]]. Each rod also reacts slightly, but because many rods converge on one ganglion, the bipolar activity summates and crosses the threshold, so the dim light is perceived [[COGS 17 Lecture 04 Slides.pdf#page=45|S2.45]].
+
+> [!example] Worked example: seeing a dim star
+> A dim star gives little light, so look slightly away from it. Looking directly at it puts its image on the fovea, which has only cones and little convergence. The surrounding retina has rods whose summed input can trigger a ganglion, so you see the dim star best by not looking directly at it. [[COGS 17 Lecture 04 Notes.pdf#page=1|S1.1]]
+
+Convergence is not the whole story. Rods are also larger and hold more photopigment, so a given photon is more likely to hit a rod than a cone, which also contributes to sensitivity [[COGS 17 Lecture 04 Slides.pdf#page=46|S2.46]]. Mnemonic: "More and bigger rods, better the odds!" [[COGS 17 Lecture 04 Slides.pdf#page=46|S2.46]]
+
+## Receptive fields and lateral inhibition
+
+> [!definition] Receptive field (RF)
+> The set of receptors whose activity influences the activity of a "target" cell (any downstream cell). Its size and type are set by patterns of convergence and lateral influences. [[COGS 17 Lecture 04 Notes.pdf#page=2|S1.2]] [[COGS 17 Lecture 04 Slides.pdf#page=47|S2.47]]
+
+A ganglion fed by converging rods has a large RF; one fed by cones has a small RF. Cells with small RFs are often involved in high-acuity perception [[COGS 17 Lecture 04 Notes.pdf#page=2|S1.2]].
+
+### Center-surround receptive fields
+
+Some ganglions, LGN cells and V1 cells have center-surround RFs, a pattern of excitation, inhibition and convergence [[COGS 17 Lecture 04 Notes.pdf#page=2|S1.2]]. For an excitatory-center, inhibitory-surround ganglion [[COGS 17 Lecture 04 Notes.pdf#page=2|S1.2]]:
+
+- Light on the center excites the ganglion, through bipolars from that area. [[COGS 17 Lecture 04 Notes.pdf#page=2|S1.2]]
+- Light on the surround inhibits it, through amacrines from that area. [[COGS 17 Lecture 04 Notes.pdf#page=2|S1.2]]
+- More light on the center than the surround makes it more likely to reach threshold or fire faster. More on the surround than the center makes it less likely or slower. [[COGS 17 Lecture 04 Notes.pdf#page=2|S1.2]]
+
+> [!figure] Receptive-field diagrams: excitatory center, inhibitory surround
+> Five diagrams show a ring-shaped RF (plus in the center, minus around it) with light covering more of it each time, each paired with a spike train for the target cell. Light on the center alone gives the strongest firing. As light spreads into the surround, firing falls, and light on the surround only gives no response. [[COGS 17 Lecture 04 Slides.pdf#page=48|S2.48]]
+
+The circuit: receptors feed bipolars, bipolars feed ganglions, and amacrines (lateral inhibitors) carry inhibition sideways to neighboring ganglions [[COGS 17 Lecture 04 Slides.pdf#page=49|S2.49]]. Light on the RF center of ganglion B gives the strongest response [[COGS 17 Lecture 04 Slides.pdf#page=50|S2.50]]. Light on the surround gives no response [[COGS 17 Lecture 04 Slides.pdf#page=51|S2.51]], and light on both gives some response [[COGS 17 Lecture 04 Slides.pdf#page=52|S2.52]]. The same receptors contribute to many overlapping receptive fields, for example those of ganglions A and B [[COGS 17 Lecture 04 Slides.pdf#page=53|S2.53]] [[COGS 17 Lecture 04 Slides.pdf#page=54|S2.54]].
+
+### Lateral inhibition
+
+> [!definition] Lateral inhibition
+> A connectivity pattern seen throughout the brain that helps create center-surround RFs. It mainly exaggerates differences, such as between dark and light areas, which highlights the edges of objects. [[COGS 17 Lecture 04 Notes.pdf#page=2|S1.2]]
+
+For example, an amacrine excited by its bipolar sends lateral inhibition to nearby ganglions. Its response is graded: the more excitation from the bipolar, the more inhibition it sends to the neighbors [[COGS 17 Lecture 04 Notes.pdf#page=2|S1.2]].
+
+### Simultaneous contrast
+
+The same medium grey looks different depending on its surround: the darker the surround, the brighter the central mid-grey square appears, and the brighter the surround, the darker it appears [[COGS 17 Lecture 04 Slides.pdf#page=55|S2.55]]. The patches are physically identical [[COGS 17 Lecture 04 Notes.pdf#page=2|S1.2]].
+
+Lateral inhibition explains it. Bipolars are more excited by the light border than the dark border, so amacrines near the light border send more lateral inhibition to the center region than amacrines from the dark border do [[COGS 17 Lecture 04 Notes.pdf#page=2|S1.2]] [[COGS 17 Lecture 04 Slides.pdf#page=60|S2.60]].
+
+> [!example] Worked example: the numbers behind the illusion
+> The figure gives a value for each ganglion in two displays (the same medium grey beside a bright region and beside a dark region). Each cell's output is printed as a subtraction [[COGS 17 Lecture 04 Slides.pdf#page=58|S2.58]].
 >
-> > [!faq]- Click to reveal solution
-> > **Answer:** In the dark, high intracellular concentrations of `cGMP` hold `Na+` ion gates open, permitting continuous influx of sodium ions. This accumulation alters cellular polarity, opening voltage-gated `Ca++` channels. The resulting calcium influx drives the continuous release of inhibitory neurotransmitters onto bipolar cells, while active `Ca++` pumps and electrostatic pressure maintain the cyclic balance. When light strikes, `11-cis Retinal` isomerizes into `All-trans Retinal` and detaches from Opsin. This bleaching triggers a metabolic cascade converting `cGMP` into `5'GMP`. Because `5'GMP` cannot maintain sodium gate opening, `Na+` and `Ca++` channels shut, the dark current is suppressed, the photoreceptor hyperpolarizes (turns *off* / reduces neurotransmitter release), releasing downstream bipolar cells from inhibition.
-
----
-
-> [!question] Drill 2: Retinal Convergence, Acuity, and Sensitivity
-> Compare the structural convergence patterns of rods and cones onto ganglion cells. How do these anatomical differences account for the inverse physiological trade-offs observed between visual acuity and sensitivity in dim versus bright light?
+> | Cell | Value |
+> | --- | --- |
+> | Medium grey beside the bright region | 7-4=3 [[COGS 17 Lecture 04 Slides.pdf#page=58\|S2.58]] |
+> | Bright region cell | 10-2=8 [[COGS 17 Lecture 04 Slides.pdf#page=58\|S2.58]] |
+> | Medium grey beside the dark region | 7-1=6 [[COGS 17 Lecture 04 Slides.pdf#page=58\|S2.58]] |
+> | Dark region cell | 3-2=1 [[COGS 17 Lecture 04 Slides.pdf#page=58\|S2.58]] |
 >
-> > [!faq]- Click to reveal solution
-> > **Answer:** Rods exhibit high convergence (averaging 120 rods per ganglion cell) and large physical size with abundant rhodopsin, whereas cones exhibit low convergence (averaging 6 cones per ganglion cell, reaching 1:1 midget ganglion ratios in the fovea). 
-> > - **Sensitivity (Rods):** In dim light, individual rods undergo minuscule graded changes insufficient individually to trigger an action potential. However, high convergence allows subthreshold graded signals from many rods to summate at the bipolar/ganglion level, successfully crossing the threshold to detect dim light.
-> > - **Acuity (Cones):** Low convergence in the cone/foveal system ensures that spatial details are preserved. If three environmental points stimulate three cones, three separate ganglion cells transmit independent signals ("three things present"), whereas high convergence pools multiple points into a single ganglion signal, resulting in a loss of spatial detail ("something present").
+> The same grey sends 3 in one case and 6 in the other, so the ganglions "lie" to the brain about it, and you perceive one as darker (3) and one as lighter (6) [[COGS 17 Lecture 04 Slides.pdf#page=59|S2.59]].
 
----
+## Crossover and visual cortex
 
-> [!question] Drill 3: Simultaneous Contrast & Center-Surround Receptive Fields
-> A patient fixates on a medium-gray square surrounded by a bright white border adjacent to an identical medium-gray square surrounded by a dark black border. The gray square with the bright border appears significantly darker than the one with the dark border. What neural mechanism in the retina explains this illusion?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** This optical illusion—**Simultaneous Contrast**—is mediated by **Lateral Inhibition** operating through Center-Surround Receptive Fields and Amacrine/Horizontal cell networks. Bipolar cells exposed to the bright white border experience robust excitation, causing their connected amacrine cells to discharge stronger lateral inhibition onto neighboring ganglion cell circuits corresponding to the central gray patch. Conversely, the dark border produces minimal bipolar excitation and weaker lateral inhibition onto its central patch. This differential lateral inhibition causes the ganglion cells to effectively "lie" to the brain regarding the true physical luminance of the gray patches, causing the patch receiving stronger surround inhibition to appear darker.
+### Visual fields and the optic chiasm
 
----
+Each optic nerve divides and goes to both sides of the brain [[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]]. When you fixate on a point, your foveas are aligned with it. Anything to the right of that point (the right visual field, RVF) falls on the left side of both retinas, and anything to the left (LVF) falls on the right side of both retinas [[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]]. The result: LVF goes to the right brain and RVF to the left brain [[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]].
 
-> [!question] Drill 4: Visual Pathways & Cortical Deficits
-> A neurological patient suffers a stroke damaging the medial ventral surface of the Inferior Temporal cortex (specifically the Fusiform Gyrus), while another patient suffers damage to Medial Temporal (MT) area. Predict the specific perceptual or cognitive deficits each patient will exhibit, and identify which visual processing streams are compromised in each case.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > - **Patient 1 (Fusiform Gyrus Damage):** This lesion compromises the **Ventral Stream ("Who/What" / Parvocellular Pathway)**. The patient will suffer from **Prosopagnosia**, the specific inability to recognize familiar faces, while potentially retaining basic shape, color, and motion processing.
-> > - **Patient 2 (MT Area Damage):** This lesion compromises the **Dorsal Stream ("Where/How" / Magnocellular Pathway)**. The patient will suffer from impairments in motion perception, direction-sensitive tracking, and optic flow analysis, while retaining object and face recognition capabilities.
+| Path | Route |
+| --- | --- |
+| LVF, right eye | Ipsilateral: right retina side, right LGN, right striate cortex [[COGS 17 Lecture 04B Notes.pdf#page=1\|S3.1]] [[COGS 17 Lecture 04B Slides.pdf#page=2\|S4.2]] |
+| LVF, left eye | Contralateral: crosses at the optic chiasm to the right LGN, right striate cortex [[COGS 17 Lecture 04B Notes.pdf#page=1\|S3.1]] [[COGS 17 Lecture 04B Slides.pdf#page=2\|S4.2]] |
+| RVF | The same, mirrored: left eye is ipsilateral, right eye is contralateral [[COGS 17 Lecture 04B Slides.pdf#page=2\|S4.2]] |
+
+Only after the information reaches cortex are the two visual fields combined, via the corpus callosum [[COGS 17 Lecture 04B Slides.pdf#page=2|S4.2]] [[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]]. The optic nerve axons are those of ganglions and travel to the LGN of the thalamus; the cross-over occurs along the way [[COGS 17 Lecture 04B Slides.pdf#page=8|S4.8]].
+
+> [!figure] Diagram: visual crossover
+> Two visual fields (left and right) feed the left and right eyes, which connect to the left and right hemispheres. The diagram labels each field-eye pair as ipsilateral or contralateral to the brain side it reaches. [[COGS 17 Lecture 04B Slides.pdf#page=2|S4.2]]
+
+### Organization of V1
+
+Visual cortex, like all cerebral cortex, has six layers of cells, and layer 4 receives input from the LGN [[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]].
+
+- **Column**: cells in all six layers that respond to the same "preferred" stimulus, for example lines of one orientation [[COGS 17 Lecture 04B Slides.pdf#page=14|S4.14]] [[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]].
+- **Hypercolumn**: one set of orientation columns with the same receptive field [[COGS 17 Lecture 04B Slides.pdf#page=15|S4.15]]. It includes columns for one full set of orientations, plus "blobs" for color processing from the same retinal area [[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]].
+- **Pairs**: hypercolumns come in pairs (left- or right-eye dominant) with corresponding RFs in the two eyes [[COGS 17 Lecture 04B Slides.pdf#page=16|S4.16]].
+- **Retinotopic map**: adjacent hypercolumn pairs have adjacent receptive fields in the retina, a topological map of the retina in V1 [[COGS 17 Lecture 04B Slides.pdf#page=17|S4.17]]. It preserves spatial relationships (A next to B next to C) but not necessarily absolute distances [[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]] [[COGS 17 Lecture 04B Slides.pdf#page=3|S4.3]].
+
+### Magnification and imagery
+
+Cortical cells with small RFs fill a disproportionally large area of visual cortex, called the magnification factor. The fovea takes up only .01% of the retina but 8% of V1 [[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]]. The fovea is greatly (80X) magnified in V1 [[COGS 17 Lecture 04B Slides.pdf#page=3|S4.3]].
+
+Visual imagery, with no actual input, activates some of the same areas as perception [[COGS 17 Lecture 04B Slides.pdf#page=4|S4.4]]. Visualizing a distant mouse activates the macular (fovea and nearby) map; visualizing a close-up elephant activates the peripheral map too [[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]].
+
+## Two visual pathways
+
+While the pathways share stops (LGN, V1, V2), their sub-pathways remain largely independent [[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]].
+
+| | Ventral stream | Dorsal stream |
+| --- | --- | --- |
+| Other names | Parvocellular, temporal, "Who/What" [[COGS 17 Lecture 04B Notes.pdf#page=1\|S3.1]] | Magnocellular, parietal, "Where/How" [[COGS 17 Lecture 04B Notes.pdf#page=1\|S3.1]] |
+| Function | Identifying stimuli: color and detail [[COGS 17 Lecture 04B Notes.pdf#page=1\|S3.1]] [[COGS 17 Lecture 04B Slides.pdf#page=6\|S4.6]] | Visuo-spatial mapping: motion and depth [[COGS 17 Lecture 04B Notes.pdf#page=1\|S3.1]] [[COGS 17 Lecture 04B Slides.pdf#page=6\|S4.6]] |
+| Begins at | Cones in and near the fovea (low convergence, 1:1) [[COGS 17 Lecture 04B Notes.pdf#page=1\|S3.1]] [[COGS 17 Lecture 04B Slides.pdf#page=7\|S4.7]] | Rods and cones in the periphery (high convergence, many:1 rods) [[COGS 17 Lecture 04B Notes.pdf#page=1\|S3.1]] [[COGS 17 Lecture 04B Slides.pdf#page=7\|S4.7]] |
+| Ganglions | Mostly parvocellular (small) "X" ganglions: small RFs, sustained response [[COGS 17 Lecture 04B Notes.pdf#page=1\|S3.1]] | Mostly magnocellular (large) "Y" ganglions: large RFs, transient response [[COGS 17 Lecture 04B Notes.pdf#page=1\|S3.1]] |
+| LGN layers | Layers 3-6 (parvocellular) [[COGS 17 Lecture 04B Slides.pdf#page=9\|S4.9]] | Layers 1 and 2 (magnocellular) [[COGS 17 Lecture 04B Slides.pdf#page=9\|S4.9]] |
+
+```mermaid
+flowchart LR
+    subgraph Ventral
+    A1["Cones in and near fovea"] --> A2["Top 4 layers of LGN"] --> A3["V1"] --> A4["V2"] --> A5["V3"] --> A6["V4"] --> A7["IT"]
+    end
+    subgraph Dorsal
+    B1["Rods and cones in periphery"] --> B2["Bottom 2 layers of LGN"] --> B3["V1"] --> B4["V2"] --> B5["MT"] --> B6["MST"] --> B7["Posterior Parietal"]
+    end
+```
+[[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]]
+
+The LGN is also organized by which eye is dominant in each layer [[COGS 17 Lecture 04B Slides.pdf#page=9|S4.9]]. Some magnocellular axons go first to the superior colliculus in the tectum of the midbrain, which maps the location of visually moving stimuli, and then on to the LGN. This sub-pathway is implicated in "blindsight" [[COGS 17 Lecture 04B Slides.pdf#page=10|S4.10]] [[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]].
+
+## Ventral stream: detail
+
+To determine shape and texture, visual cortex analyzes the scene by orientations and spatial frequencies [[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]].
+
+- **V1 simple cells** ("bar detectors") respond best to a bar of a particular orientation in a given receptive field and less well to similar orientations [[COGS 17 Lecture 04B Slides.pdf#page=19|S4.19]] [[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]].
+- **V2 complex cells** respond best to a moving bar of a particular orientation [[COGS 17 Lecture 04B Slides.pdf#page=19|S4.19]].
+- **V3** cells respond to combinations of lines [[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]].
+
+> [!definition] Spatial frequency
+> The number of dark-light changes (changes in contrast) per degree of visual (retinal) arc. High spatial frequencies carry detail, low spatial frequencies carry the gross outline. [[COGS 17 Lecture 04B Slides.pdf#page=20|S4.20]] [[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]]
+
+The ideal stimulus for these cells is usually a sine wave gradient, which shifts gradually from dark to light to dark at different spatial frequencies [[COGS 17 Lecture 04B Slides.pdf#page=21|S4.21]].
+
+**Spatial frequency channels.** For one image on the retina, simple cells simultaneously respond to different spatial frequencies at different orientations [[COGS 17 Lecture 04B Slides.pdf#page=23|S4.23]]. The scene is coded as simultaneous activity along multiple, semi-independent channels, and combinations of these at multiple orientations form the image used to identify objects and faces [[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]]. Further up the path the information is reassembled in an abstract, relational way, so almost any version of a face can be recognized [[COGS 17 Lecture 04B Slides.pdf#page=26|S4.26]].
+
+**Inferior temporal cortex (IT)** is the end of the path and is active in recognizing complex stimuli [[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]].
+
+- Some cells in the fusiform gyrus respond best to faces. Damage to certain parts of it can cause prosopagnosia, the inability to recognize familiar faces [[COGS 17 Lecture 04B Slides.pdf#page=27|S4.27]] [[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]].
+- Other IT cells respond to objects you are an expert (highly practiced) at discriminating, such as dog breeds or cars [[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]].
+
+## Ventral stream: color
+
+Visible light is wavelengths (λ) from about 350 nm to about 700 nm. A prism refracts the wavelengths into the rainbow, ROYGBV [[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]]. Short wavelengths look violet and blue, medium green, medium-long yellow, and long orange and red [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]].
+
+### Trichromatic theory (Young-Helmholtz)
+
+There are three cone types (short, medium, long), each with a different type of opsin that determines which wavelengths it responds to [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]] [[COGS 17 Lecture 04B Slides.pdf#page=31|S4.31]]. Each responds best to its own range and less well to adjacent wavelengths, so their response ranges overlap [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]].
+
+> [!figure] Line graph: response of the three cone types across wavelength
+> Three overlapping curves plot percentage of maximum response against wavelength in nanometers (400 to 650): short-wavelength cones peak at the left (blue end), medium in the middle (green-yellow), and long toward the right (yellow-red). [[COGS 17 Lecture 04B Slides.pdf#page=31|S4.31]]
+
+Orange (about 630 nm) gives high response from long-wavelength cones, less from medium, and none from short [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]]. So color is coded partly by the ratio of activity across receptor types, which is across-fiber coding [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]].
+
+### Color opponency
+
+The trichromatic signal is recoded into opponent systems: red/green, blue/yellow (and black/white) [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]]. Evidence:
+
+- **Afterimages.** Adapt to red and you see a green afterimage; adapt to green, red; adapt to yellow, blue; adapt to blue, yellow [[COGS 17 Lecture 04B Slides.pdf#page=32|S4.32]].
+- **Color blindness.** People are blind to red and green together, or to yellow and blue together, not to one of a pair alone [[COGS 17 Lecture 04B Slides.pdf#page=33|S4.33]] [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]].
+- **V1 blobs.** Embedded within each pair of hypercolumns are columns called blobs that process color. One blob is specialized for red and green, the other for blue and yellow [[COGS 17 Lecture 04B Slides.pdf#page=34|S4.34]] [[COGS 17 Lecture 04B Slides.pdf#page=35|S4.35]].
+
+Opponency arises via lateral inhibition, through horizontal cells in the retina and interneurons in the LGN and V1 [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]]. Some ganglion and LGN cells are **opponent cells** with RFs that are R+G-, G+R-, B+Y- or Y+B-. R+G- means red light on the RF increases the response and green light on the same RF decreases it [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]].
+
+```mermaid
+flowchart TD
+    L["Long wavelength cone (L)"] --> BP1["Bipolar"] --> G1["R+G- ganglion: turned on by Red, off by Green"]
+    M["Medium wavelength cone (M)"] --> BP2["Bipolar"] --> G2["G+R- ganglion: turned on by Green, off by Red"]
+    H["Horizontal C cells (lateral inhibitors) link the L and M pathways"]
+```
+[[COGS 17 Lecture 04B Slides.pdf#page=36|S4.36]]
+
+In the absence of inhibition the horizontal "C" cells fire spontaneously, inhibiting neighboring bipolars [[COGS 17 Lecture 04B Slides.pdf#page=37|S4.37]]. Blue/yellow opponency works much the same way: short-wavelength cones are set against medium plus long cones, which respond equally to yellow light [[COGS 17 Lecture 04B Slides.pdf#page=43|S4.43]].
+
+**Double opponent cells** in striate cortex (V1) are created by the convergence of opponent cells from the LGN. Most have an R+G- center and G+R- surround, which makes their optimal stimulus ripe fruit [[COGS 17 Lecture 04B Slides.pdf#page=40|S4.40]] [[COGS 17 Lecture 04B Slides.pdf#page=41|S4.41]] [[COGS 17 Lecture 04B Slides.pdf#page=42|S4.42]] [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]].
+
+### Color constancy
+
+> [!definition] Color constancy
+> Recognizing colors under changing light, where the actual wavelengths change. If a whole scene is tinted green you can still identify white, red and blue, as long as you can compare across the scene (not if you see only one object). [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]] [[COGS 17 Lecture 04B Slides.pdf#page=45|S4.45]]
+
+Retinex theory (retina plus cortex): V4 detects and filters out the overall tint of the scene by comparing color and light levels across it, probably through feedback circuits [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]] [[COGS 17 Lecture 04B Slides.pdf#page=45|S4.45]].
+
+## Dorsal stream: motion
+
+Many cells on the route to MT and MST are direction-sensitive: they respond to a stimulus moving in a certain direction [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]]. MT is medial, not on the outer surface of the temporal lobe [[COGS 17 Lecture 04B Slides.pdf#page=47|S4.47]].
+
+Their receptive fields consist mainly of rods, which suit motion because of their convergence and clustering. An image sweeping across several clustered peripheral rods is more likely to trigger a ganglion than one sweeping across scattered, non-convergent cones [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]].
+
+> [!warning] Common confusion: which way does the inhibition run?
+> The circuit relies on uni-directional lateral inhibition, which runs in the opposite direction from the motion the circuit detects [[COGS 17 Lecture 04B Slides.pdf#page=61|S4.61]]. The same MT cell that does not react to left-to-right motion across the retina does react to right-to-left motion [[COGS 17 Lecture 04B Slides.pdf#page=54|S4.54]] [[COGS 17 Lecture 04B Slides.pdf#page=60|S4.60]].
+
+> [!figure] Circuit diagram: direction-sensitive motion detector in MT
+> A row of cells feeds an MT cell, with a row of lateral inhibitors alongside that inhibit in one direction only (a red arrow marks the direction of inhibition). The circuit is animated step by step for each direction of motion; the steps are not explained in writing. [[COGS 17 Lecture 04B Slides.pdf#page=54|S4.54]] [[COGS 17 Lecture 04B Slides.pdf#page=60|S4.60]]
+
+Other MT cells detect other directions (downward, upward, diagonal, and so on) [[COGS 17 Lecture 04B Slides.pdf#page=62|S4.62]].
+
+In MST, some cells respond best to optic flow: the whole environment streaming toward or away from you, as when you move forward or backward [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]] [[COGS 17 Lecture 04B Slides.pdf#page=63|S4.63]].
+
+Motion is also represented elsewhere. The superior temporal sulcus (STS) is active when you observe biological motion: walking, head movements, facial expressions, gestures [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]] [[COGS 17 Lecture 04B Slides.pdf#page=70|S4.70]].
+
+## Dorsal stream: depth from binocular disparity
+
+> [!definition] Binocular (retinal) disparity
+> When both foveas are aligned on a focal point, the farther another point is from it, the greater the disparity (in degrees of visual angle) between where that point falls on the two retinas. [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]]
+
+Demo: line up two fingers with your nose and focus on the closer one. Look with one eye, then the other: the finger you are not focused on seems to shift. Repeat with it farther away, and then focus on the far finger [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]].
+
+A point near the focal point falls on nearly corresponding positions in the two retinas (a few degrees of disparity). A very distant point falls on very different locations (many degrees) [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]]. The visual system uses these disparities to judge relative distance in depth [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]].
+
+> [!example] Worked example: the policeman and the tree
+> Focused on the tree, the closer policeman falls about 15° to the right of the fovea in the left eye and about 15° to the left of the fovea in the right eye. The total disparity is 15° + 15° = 30° [[COGS 17 Lecture 04B Slides.pdf#page=66|S4.66]].
+
+**Disparity detectors.** In V2, detectors respond differentially to ranges of disparity (0°, 15°, 30° and so on) within a given RF [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]]. Each detector has a preferred disparity to which it responds most, but also responds to other, overlapping disparities; 0° disparity means the images fall on the same place on both retinas [[COGS 17 Lecture 04B Slides.pdf#page=67|S4.67]]. In MT, disparity detectors respond to ranges of disparity regardless of RF, anywhere on the retina [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]].
+
+> [!figure] Tuning curves: disparity detectors in V2
+> Detector response is plotted against degree of disparity (0°, 15°, 30°, 45°, 60°). Several bell-shaped curves, each peaking at a different disparity, overlap one another. [[COGS 17 Lecture 04B Slides.pdf#page=67|S4.67]]
+
+## Higher parietal cortex
+
+Higher parietal cortex integrates vision with touch and proprioception, with connections to premotor and motor cortex in the frontal lobe [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]] [[COGS 17 Lecture 04B Slides.pdf#page=68|S4.68]].
+
+- **Canonical cells** (in AIP, anterior intra-parietal) respond to the affordances of objects: given its size and shape, does the object afford grasping, sitting on, and so on? Activity reverberates with premotor cortex, shaping how the hand approaches [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]] [[COGS 17 Lecture 04B Slides.pdf#page=68|S4.68]].
+- **Mirror cells** (in the frontal lobe, premotor cortex) respond to seeing yourself or another perform a familiar action, which promotes imitation [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]] [[COGS 17 Lecture 04B Slides.pdf#page=69|S4.69]].
+
+## Modularity and the binding problem
+
+> [!definition] Module
+> A brain area specialized for processing a particular type of information or function. [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]] [[COGS 17 Lecture 04B Slides.pdf#page=72|S4.72]]
+
+For example, MT cells respond to movement and IT cells do not; V4 cells are sensitive to color and MST cells are not [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]]. Other modules include V1, STS, the fusiform gyrus and AIP [[COGS 17 Lecture 04B Slides.pdf#page=72|S4.72]].
+
+If color, shape, location and motion travel along independent pathways to different destinations, how do you perceive a coherent whole, like a blue Frisbee flying at you? This is the **binding problem** [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]] [[COGS 17 Lecture 04B Slides.pdf#page=72|S4.72]]. One possible answer is temporal: cell assemblies across different brain regions synchronize their activity when their inputs come from the same stimulus. The data are preliminary [[COGS 17 Lecture 04B Notes.pdf#page=2|S3.2]] [[COGS 17 Lecture 04B Slides.pdf#page=72|S4.72]].
+
+## Know for the exam
+
+- [ ] Compare rods and cones on number, location, photopigment, color, acuity, sensitivity, motion and pathway [[COGS 17 Lecture 04 Slides.pdf#page=9|S2.9]] [[COGS 17 Lecture 04 Slides.pdf#page=6|S2.6]] [[COGS 17 Lecture 04 Slides.pdf#page=7|S2.7]]
+- [ ] Explain isomerization: 11-cis retinal, all-trans retinal, opsin, bleaching, and regeneration [[COGS 17 Lecture 04 Notes.pdf#page=1|S1.1]] [[COGS 17 Lecture 04 Slides.pdf#page=24|S2.24]]
+- [ ] Describe the dark current (cGMP, Na+, Ca++, NT release) and how light shuts it down (cGMP to 5'GMP) [[COGS 17 Lecture 04 Slides.pdf#page=13|S2.13]] [[COGS 17 Lecture 04 Slides.pdf#page=27|S2.27]]
+- [ ] Explain light and dark adaptation [[COGS 17 Lecture 04 Slides.pdf#page=28|S2.28]]
+- [ ] Name the retinal cell types, their potentials and NT effects, and where firing becomes all-or-none [[COGS 17 Lecture 04 Slides.pdf#page=32|S2.32]] [[COGS 17 Lecture 04 Slides.pdf#page=33|S2.33]]
+- [ ] Explain why light turns receptors off yet ganglions report light: darkness, bright light, dim light [[COGS 17 Lecture 04 Slides.pdf#page=36|S2.36]] [[COGS 17 Lecture 04 Slides.pdf#page=37|S2.37]] [[COGS 17 Lecture 04 Slides.pdf#page=38|S2.38]]
+- [ ] Explain acuity (cones, low convergence) and sensitivity (rods, high convergence, plus more and bigger rods) [[COGS 17 Lecture 04 Slides.pdf#page=41|S2.41]] [[COGS 17 Lecture 04 Slides.pdf#page=46|S2.46]]
+- [ ] Define receptive field; describe an excitatory-center, inhibitory-surround RF and its responses [[COGS 17 Lecture 04 Slides.pdf#page=47|S2.47]] [[COGS 17 Lecture 04 Slides.pdf#page=48|S2.48]]
+- [ ] Define lateral inhibition and use it to explain simultaneous contrast, including the 3 vs. 6 numbers [[COGS 17 Lecture 04 Slides.pdf#page=58|S2.58]] [[COGS 17 Lecture 04 Slides.pdf#page=59|S2.59]]
+- [ ] Trace visual crossover (LVF to right brain, RVF to left brain), the chiasm and the corpus callosum [[COGS 17 Lecture 04B Slides.pdf#page=2|S4.2]] [[COGS 17 Lecture 04B Notes.pdf#page=1|S3.1]]
+- [ ] Define column, hypercolumn, retinotopic map and magnification in V1 [[COGS 17 Lecture 04B Slides.pdf#page=14|S4.14]] [[COGS 17 Lecture 04B Slides.pdf#page=15|S4.15]] [[COGS 17 Lecture 04B Slides.pdf#page=17|S4.17]] [[COGS 17 Lecture 04B Slides.pdf#page=3|S4.3]]
+- [ ] Contrast the ventral (parvocellular, who/what) and dorsal (magnocellular, where/how) pathways [[COGS 17 Lecture 04B Slides.pdf#page=6|S4.6]] [[COGS 17 Lecture 04B Slides.pdf#page=7|S4.7]] [[COGS 17 Lecture 04B Slides.pdf#page=9|S4.9]]
+- [ ] Describe simple cells, complex cells, spatial frequency and spatial frequency channels; fusiform gyrus and prosopagnosia [[COGS 17 Lecture 04B Slides.pdf#page=19|S4.19]] [[COGS 17 Lecture 04B Slides.pdf#page=20|S4.20]] [[COGS 17 Lecture 04B Slides.pdf#page=23|S4.23]] [[COGS 17 Lecture 04B Slides.pdf#page=27|S4.27]]
+- [ ] Explain trichromatic theory, color opponency (afterimages, color blindness, R+G- cells), double opponent cells and color constancy [[COGS 17 Lecture 04B Slides.pdf#page=31|S4.31]] [[COGS 17 Lecture 04B Slides.pdf#page=32|S4.32]] [[COGS 17 Lecture 04B Slides.pdf#page=36|S4.36]] [[COGS 17 Lecture 04B Slides.pdf#page=42|S4.42]] [[COGS 17 Lecture 04B Slides.pdf#page=45|S4.45]]
+- [ ] Explain the direction-sensitive motion circuit in MT, optic flow in MST and biological motion in STS [[COGS 17 Lecture 04B Slides.pdf#page=61|S4.61]] [[COGS 17 Lecture 04B Slides.pdf#page=63|S4.63]] [[COGS 17 Lecture 04B Slides.pdf#page=70|S4.70]]
+- [ ] Explain binocular disparity and disparity detectors, with the 15° + 15° = 30° example [[COGS 17 Lecture 04B Slides.pdf#page=66|S4.66]] [[COGS 17 Lecture 04B Slides.pdf#page=67|S4.67]]
+- [ ] Describe canonical cells and mirror cells [[COGS 17 Lecture 04B Slides.pdf#page=68|S4.68]] [[COGS 17 Lecture 04B Slides.pdf#page=69|S4.69]]
+- [ ] State the binding problem and the temporal (synchrony) proposal [[COGS 17 Lecture 04B Slides.pdf#page=72|S4.72]]

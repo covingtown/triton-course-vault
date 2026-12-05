@@ -1,143 +1,187 @@
-# COGS 17 — Lecture 11: Learning and Memory
+# COGS 17 Lecture 11: Learning & Memory
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture explores the neurobiological substrates of learning and memory, transitioning from behavioral conditioning to synaptic plasticity and specialized neural architectures. Learning is defined as the permanent behavioral change driven by experience, instantiated neurologically via Hebbian cell assemblies and Long-Term Potentiation (LTP). Memory is categorized into three primary systems mapped to distinct anatomical regions: **Spatial Memory** (Hippocampus), **Procedural/Motor Memory** (Cerebellum and Basal Ganglia), and **Declarative Memory** (Medial Temporal Lobe/Hippocampus, Mediodorsal Thalamus, and Prefrontal Cortex). The lecture examines molecular mechanisms of synaptic strengthening (AMPA/NMDA receptor dynamics, retrograde messengers, and structural perforation), animal models of associative learning (rabbit conditioned eye-blink), human neuropsychological case studies (H.M. and Korsakoff's Syndrome), and the distributed cortical storage of long-term representations.
+## What this lecture is about
 
----
+Learning is a lasting change in behavior that comes from experience, and the brain stays plastic enough to keep making new connections throughout life ([[COGS 17 Lecture 11 Slides.pdf#page=2|S2.2]], [[COGS 17 Lecture 11 Slides.pdf#page=3|S2.3]]). At the cellular level, learning is long-term potentiation: repeated co-activity strengthens specific circuits. Memory is the retrieval of what was learned, and it comes in three classes that depend on different brain areas: spatial, procedural and declarative ([[COGS 17 Lecture 11 Slides.pdf#page=23|S2.23]], [[COGS 17 Lecture 11 Notes.pdf#page=1|S1.1]]). You will need to know the cellular mechanism, the brain area tied to each memory class, and the evidence (rats, rabbits, H.M., Korsakoff's syndrome) for each.
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Learning and conditioning
 
-### Behavioral Foundations of Learning
-- **Definition of Learning:** The development of a permanent change in behavior based on experience `(Slides 1–3)`.
-- **Law of Effect:** Any stimulus, action, or context associated with positive reinforcement will tend to be repeated, forming the foundation of operant conditioning `(Slides 1–3)`.
-- **Classical Conditioning:** Developing an association between two stimuli. Pavlov’s apparatus paired an unconditioned stimulus (UCS, e.g., food yielding positive reinforcement and unconditioned salivation) with a conditioned stimulus (CS, e.g., a bell). Temporal contiguity—the co-occurrence in time of the CS and UCS—is strictly required for successful conditioning `(Slides 1–5)`.
+> [!definition]
+> **Learning** = the development of a permanent change in behavior based on experience ([[COGS 17 Lecture 11 Slides.pdf#page=3|S2.3]]).
 
-### Hebbian Plasticity & Long-Term Potentiation (LTP)
-- **Hebbian Cell Assemblies:** Donald Hebb proposed that co-activated neural circuits form the fundamental neural process of learning and retrieval (`Fire Together – Wire Together`) `(Slides 1, 5–6)`. Repeated co-activity increases the probability that firing in one circuit will trigger firing in the associated circuit `(Slides 5–6)`.
-- **Long-Term Potentiation (LTP):** Neurological instantiation of learning characterized by semi-permanent structural and connectivity changes among neurons, increasing synaptic transmission efficacy `(Slides 7–17)`.
-- **Glutamate Receptor Dynamics:** Glutamate is the principal neurotransmitter implicated in learning, interacting with two primary postsynaptic receptor sites `(Slides 8–16)`:
-  - **AMPA Receptors:** Ionotropic receptors that, upon binding glutamate, open ion channels to admit sodium ($\text{Na}^+$), depolarizing the postsynaptic membrane `(Slides 8–10)`.
-  - **NMDA Receptors:** Receptors that bind glutamate but are initially blocked by magnesium ions ($\text{Mg}^{++}$) resting in the channel pore at resting membrane potentials `(Slides 8, 11–12)`.
-- **The LTP Molecular Cascade:** 
-  1. Initial presynaptic release of glutamate binds to both AMPA and NMDA receptors `(Slides 8–11)`.
-  2. AMPA activation allows $\text{Na}^+$ influx, partially depolarizing the postsynaptic cell `(Slides 8–10, 13)`.
-  3. With repeated high-frequency circuit activation, cumulative $\text{Na}^+$ and calcium ($\text{Ca}^{++}$) entry generates metabolic changes that expel the blocking $\text{Mg}^{++}$ ion from the NMDA channel `(Slides 13–14)`.
-  4. Unblocked NMDA receptors allow a massive influx of $\text{Ca}^{++}$, which triggers intracellular enzymatic cascades `(Slides 14–16)`:
-     - Conversion of NMDA receptors into easier-to-stimulate AMPA receptors `(Slides 15–16)`.
-     - Upregulation and insertion of new AMPA receptors into the postsynaptic density.
-- **Structural Postsynaptic Modifications:** Enzymatic activation breaks protein "bridges" structuring dendritic spines, splitting them to form new dendritic branches (**Dendritization**), dramatically increasing surface area and receptor density `(Slides 1, 17–18)`.
-- **Presynaptic & Genetic Mechanisms:**
-  - **Retrograde Messengers:** Unlike typical unidirectional transmission, postsynaptic memory circuits release retrograde messengers (e.g., Nitrous Oxide) that diffuse backward to prolong neurotransmitter release from the presynaptic terminal `(Slides 1, 19)`.
-  - **Perforation:** The postsynaptic dendritic spine builds a temporary protuberance that deforms the presynaptic terminal membrane (stretching, not breaking it). This "perforation" promotes the physical division of the single presynaptic terminal into two distinct terminal buttons, alongside dendritic spine division `(Slides 1, 20–21)`.
-  - **Gene Transcription & Translation:** Neural activity turns on DNA transcription to RNA, coding for proteins that modify neurotransmitter vesicle availability, size, distribution, and metabolic enzymes `(Slides 1, 22)`.
-  - **Neurogenesis:** Rare in the adult nervous system overall, but active in the hippocampus, specifically supporting temporal-based and spatial learning `(Slides 1, 25)`.
+The **Law of Effect**: any stimulus, action or context associated with positive reinforcement tends to be repeated. This is the basis of **conditioning** ([[COGS 17 Lecture 11 Slides.pdf#page=3|S2.3]]). Two kinds:
 
-### Memory Systems Taxonomy & Neural Architecture
-Memory is divided into three primary classes based on the brain regions most critical for their mediation `(Slides 23, 38)`:
+- **Classical conditioning** develops an association between two stimuli.
+- **Operant conditioning** develops an association between a stimulus and a response ([[COGS 17 Lecture 11 Slides.pdf#page=3|S2.3]]).
 
-#### 1. Spatial Memory (Hippocampus)
-- **Cognitive Maps & Place Cells:** As rats explore mazes, hippocampal pyramidal neurons develop specialized "Place Cells" that fire differentially when the animal occupies specific, familiar spatial locations, enabling novel shortcut navigation via cognitive mapping `(Slides 1, 26–27)`.
-- **Comparative Evidence:** Animals that cache thousands of seeds (e.g., Clark's Nutcracker) possess significantly larger hippocampi than non-caching relatives. Similarly, humans with extensive navigation experience (e.g., London taxi drivers) show increased hippocampal volume and metabolic activation during spatial recall tasks `(Slides 1, 28)`.
+### Pavlov's dog
 
-#### 2. Procedural / Motor Memory (Cerebellum & Basal Ganglia)
-- **Cerebellum & Conditioned Eye-Blink:** Rabbit classical conditioning pairs a tone (CS) with an air-puff to the eye (unconditioned stimulus yielding an unconditioned blink response) `(Slides 30–33)`:
-  - **Lateral Interpositus Nucleus (LIP) of the Cerebellum:** Essential for acquiring and storing the association. Temporary cooling/suppression of the LIP during training prevents the animal from acquiring the conditioned response `(Slides 1, 34)`.
-  - **Red Nucleus of the Midbrain Tegmentum:** The motor relay receiving projections from the LIP. Suppressing the Red Nucleus prevents the *expression* of the blink during training, but once the suppression warms/wears off, the animal immediately executes the learned blink—proving the memory was encoded and stored in the cerebellum, requiring midbrain participation solely for motor output `(Slides 1, 35–36)`:
-- **Basal Ganglia & Striatum:** The striatum (caudate nucleus and putamen, the input structures of the basal ganglia) establishes criteria for the timing and sequencing of motor routines ("automating" habits) `(Slides 1, 37)`. Injecting NMDA antagonists directly into the striatum disrupts the recall of learned, cued procedures `(Slides 1, 37)`.
+Food is the positive reinforcement, or **unconditioned stimulus**: present it and the dog salivates without any training. The bell is the **conditioned stimulus**. Pair the bell with the food repeatedly and the dog learns a new association, so the bell alone (no food) produces salivation ([[COGS 17 Lecture 11 Slides.pdf#page=4|S2.4]]).
 
-#### 3. Declarative Memory (Hippocampus, Mediodorsal Thalamus, & Prefrontal Cortex)
-- **Declarative Subtypes:** Encompasses episodic memory (personal life history) and semantic memory (abstract facts, rules) `(Slides 39)`.
-- **Match-to-Sample Empirical Paradigm:** Animals learn a relational rule (choosing the stimulus matching a sample). Hippocampal lesions administered *after* learning impair performance on novel stimuli, demonstrating that the hippocampus is critical for both the formation *and* retrieval of declarative rules `(Slides 1, 40–41)`.
-- **Mediodorsal Nucleus (MDN) of the Thalamus & Korsakoff's Syndrome:** The MDN connects the medial temporal lobe structures to the prefrontal cortex ("working memory") `(Slides 1, 39, 42)`. Thalamocortical disruption from vitamin B1 (thiamine) deficiency—commonly caused by chronic alcoholism—results in **Korsakoff's Syndrome**, characterized by **anterograde amnesia** (inability to form new declarative memories) and **confabulation** (fabricating detailed stories to fill memory gaps based on current cues) `(Slides 1, 42)`.
-- **Neuropsychological Case Study — Patient H.M.:** Following bilateral surgical removal of much of the hippocampus, amygdala, and surrounding temporal cortex to control severe epilepsy `(Slides 43)`:
-  - **Preserved Capacities:** IQ, personality, working memory, and long-term procedural skill learning (e.g., mastering the *Tower of Hanoi* puzzle across days despite having zero conscious episodic memory of ever seeing the puzzle before) remained intact `(Slides 1, 44–46)`.
-  - **Deficits:** Suffered profound anterograde amnesia and temporally graded retrograde amnesia; unable to consolidate new episodic facts or recognize individuals met minutes prior `(Slides 1, 43–44)`.
-- **Amygdala & Emotional Consolidation:** The basolateral amygdala plays a critical role in consolidating temporary experiences into long-term memories, modulated by emotional arousal (blocking NMDA receptors in the amygdala specifically prevents emotional memory consolidation) `(Slides 1)`.
-- **Distributed Cortical Storage:** While medial temporal structures (hippocampus, thalamus) are strictly required for *consolidating* and *retrieving* declarative memories, the permanent memory traces reside across specialized higher cortical areas `(Slides 1, 47)`:
-  - **Fusiform Gyrus (Inferior Temporal Cortex):** Face recognition; damage causes prosopagnosia `(Slides 1, 48)`.
-  - **Dorsal Temporal Cortex (including Wernicke's Area):** Recognition of learned words and voices `(Slides 1, 49)`.
-  - **Precuneus / Medial Parietal Cortex:** Spatial memory for praxic space (within arms' reach from an egocentric perspective) `(Slides 1, 50)`.
-
----
-
-## 2. Key Terminology & Comparative Taxonomy
-
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Law of Effect** | Behavioral principle stating that any stimulus, action, or context associated with positive reinforcement will tend to be repeated, forming the basis of conditioning `(Slides 1, 3)`. |
-| **Hebbian Cell Assembly** | Neural network proposed by Donald Hebb wherein co-activated circuits wire together through repeated co-activity, serving as the fundamental neural unit of association formation and retrieval `(Slides 1, 5–6)`. |
-| **Long-Term Potentiation (LTP)** | Semi-permanent structural and synaptic connectivity changes among neurons resulting from high-frequency co-activation, representing the neurobiological substrate of learning `(Slides 1, 7–17)` |
-| **AMPA Receptor** | Ionotropic glutamate receptor subtype that admits sodium ($\text{Na}^+$) ions upon binding glutamate, causing immediate postsynaptic membrane depolarization `(Slides 1, 8–10)`. |
-| **NMDA Receptor** | Glutamate receptor channel blocked at resting membrane potential by magnesium ($\text{Mg}^{++}$) ions; unblocks upon substantial postsynaptic depolarization to permit massive calcium ($\text{Ca}^{++}$) and sodium influx `(Slides 1, 8, 11–16)`. |
-| **Retrograde Messenger** | Chemical signal (e.g., Nitrous Oxide) released across the synapse by the postsynaptic cell that travels backward to prolong neurotransmitter release from the presynaptic terminal `(Slides 1, 19)`. |
-| **Perforation** | Structural modification wherein a postsynaptic dendritic spine protuberance deforms the presynaptic terminal membrane, subsequently driving physical division into two distinct terminal buttons and dendritic spines `(Slides 1, 20–21)`. |
-| **Place Cells** | Specialized pyramidal neurons within the rat hippocampus that fire differentially when the animal occupies specific, familiar spatial locations, forming the neurological basis of cognitive maps `(Slides 1, 25–27)`. |
-| **Lateral Interpositus Nucleus (LIP)** | Cerebellar nuclei essential for acquiring and storing conditioned procedural motor responses, demonstrated via localized thermal suppression in rabbit eye-blink conditioning experiments `(Slides 1, 30–34)` |
-| **Red Nucleus** | Midbrain tegmentum motor relay receiving input from the cerebellar LIP; required for the overt physical expression of a conditioned motor response, but distinct from the cerebellar site of memory storage `(Slides 1, 30, 35–36)` |
-| **Striatum** | Input nuclear complex of the basal ganglia (caudate nucleus and putamen) that establishes motor timing and procedural habit execution, disrupted by localized NMDA antagonist infusions `(Slides 1, 37)`. |
-| **Mediodorsal Nucleus (MDN)** | Thalamic nucleus connecting medial temporal lobe structures to the prefrontal cortex; damage disrupts declarative memory consolidation and retrieval `(Slides 1, 39, 42)`. |
-| **Korsakoff's Syndrome** | Neuropsychological disorder caused by chronic alcohol-induced thiamine (Vitamin B1) deficiency damaging thalamocortical circuits, marked by severe anterograde amnesia and confabulation `(Slides 1, 42)`. |
-| **Prosopagnosia** | Neurological deficit in recognizing familiar faces caused by structural damage to the fusiform gyrus within the inferior temporal cortex `(Slides 1, 48)`. |
-
----
-
-## 3. Structural Architecture & Systems Dynamics
+> [!figure] Diagram: Pavlov's dog apparatus
+> A dog in a harness with a food bowl (labeled positive reinforcement, the unconditioned stimulus) and a bell (labeled conditioned stimulus). A circled device collects drops of saliva to measure the dog's response. ([[COGS 17 Lecture 11 Slides.pdf#page=4|S2.4]])
 
 ```mermaid
-graph TD
-    A["Sensory Perceptual Input"] --> B["Cortical Sensory Areas"]
-    B --> C["Medial Temporal Lobe / Hippocampus"]
-    C -->|"Consolidation & Retrieval"| D["Mediodorsal Nucleus of Thalamus"]
-    D --> E["Prefrontal Cortex / Working Memory"]
-    
-    C -->|"Spatial Information"| F["Hippocampal Place Cells & Cognitive Maps"]
-    
-    G["Procedural Training"] --> H["Cerebellar LIP & Basal Ganglia Striatum"]
-    H -->|"Motor Execution"| I["Red Nucleus / Motor Effector Systems"]
-
-    subgraph "Distributed Long-Term Storage"
-        J["Fusiform Gyrus / Face Recognition"]
-        K["Dorsal Temporal Cortex / Word-Voice Recognition"]
-        L["Precuneus / Egocentric Praxic Space"]
-    end
-
-    C -.->|"Long-Term Trace Routing"| J
-    C -.->|"Long-Term Trace Routing"| K
-    C -.->|"Long-Term Trace Routing"| L
+flowchart LR
+    A["Present food (unconditioned stimulus)"] --> B["Dog salivates without training"]
+    C["Repeatedly pair Bell with Food"] --> D["Bell alone (no food) produces salivation"]
 ```
+([[COGS 17 Lecture 11 Slides.pdf#page=4|S2.4]])
 
----
+### Temporal contiguity and "fire together, wire together"
 
-## 4. Quantitative & Statistical Formalism
-*(Note: Lecture 11 focuses exclusively on neurobiological, anatomical, and behavioral qualitative frameworks. No formal mathematical, statistical, or quantitative equations were introduced in the source texts.)*
+The bell and the food must be contiguous, meaning they must co-occur in time, for conditioning to succeed ([[COGS 17 Lecture 11 Slides.pdf#page=4|S2.4]]). The rule has a few exceptions ([[COGS 17 Lecture 11 Slides.pdf#page=5|S2.5]]). The reason is neural: the co-occurrence of the relevant neural activity is what builds the association. Repeated co-activation of circuits raises the likelihood that when one circuit activates (hearing the bell), the other activates too (salivating) ([[COGS 17 Lecture 11 Slides.pdf#page=5|S2.5]]). Hence **Fire Together, Wire Together** ([[COGS 17 Lecture 11 Slides.pdf#page=5|S2.5]]).
 
----
+> [!definition]
+> A **Hebbian cell assembly** is a set of co-activated neural circuits involved in learning and retrieving associations. Hebb proposed it as the fundamental neural process in learning ([[COGS 17 Lecture 11 Notes.pdf#page=1|S1.1]]). The **Hebbian synapse** is the synapse that changes this way ([[COGS 17 Lecture 11 Slides.pdf#page=6|S2.6]]).
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+During brain development, co-activation of pre- and post-synaptic cells forms topological maps. During learning, repeated co-activity changes patterns of activation, making co-firing of those circuits more likely ([[COGS 17 Lecture 11 Slides.pdf#page=6|S2.6]]). In contemporary computational models, this shows up as changes in "weighting" across neural nets ([[COGS 17 Lecture 11 Notes.pdf#page=1|S1.1]]).
 
-> [!question] Drill 1: Molecular Mechanics of LTP
-> During Long-Term Potentiation (LTP), what specific physiological event removes the magnesium ($\text{Mg}^{++}$) block from NMDA receptor channels?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The cumulative influx of $\text{Na}^+$ and $\text{Ca}^{++}$ through repeatedly activated AMPA receptors depolarizes the postsynaptic membrane. This massive local depolarization triggers intracellular metabolic processes that electrochemically eject the $\text{Mg}^{++}$ ion from the NMDA receptor pore, allowing calcium to enter `(Slides 13–14)`.
+## Long-term potentiation (LTP)
 
----
+In neurological terms, learning = **LTP**: (semi-)permanent structural and connectivity changes among neurons, which raise the likelihood of activity along repeated circuits ([[COGS 17 Lecture 11 Slides.pdf#page=7|S2.7]]). The best-studied mechanisms are in the rat hippocampus ([[COGS 17 Lecture 11 Notes.pdf#page=1|S1.1]]).
 
-> [!question] Drill 2: Cerebellar vs. Midbrain Contributions to Procedural Learning
-> In rabbit eye-blink conditioning experiments, researchers temporarily cooled either the Lateral Interpositus Nucleus (LIP) of the cerebellum or the Red Nucleus of the midbrain. Explain the functional dissociation observed between these two sites.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** Cooling the LIP during training prevents the rabbit from both blinking and acquiring the conditioned association—proving the Cerebellum is the site of **storage and acquisition**. Cooling the Red Nucleus prevents the *expression* of the blink during training because motor output is blocked; however, once the Red Nucleus warms and regains function, the rabbit immediately exhibits the conditioned blink, proving the memory was successfully stored in the cerebellum independently of immediate motor output expression `(Slides 34–36)`.
+### The glutamate receptor sequence
 
----
+Glutamate is the principal neurotransmitter implicated in learning. The post-synaptic cell has two types of glutamate receptor sites, **AMPA** and **NMDA** ([[COGS 17 Lecture 11 Slides.pdf#page=8|S2.8]]). Some sites are harder to trigger than others ([[COGS 17 Lecture 11 Notes.pdf#page=1|S1.1]]).
 
-> [!question] Drill 3: Neuropsychology of Patient H.M.
-> Patient H.M. underwent bilateral surgical resection of the hippocampus and surrounding temporal structures. Which of the following memory tasks would he be expected to successfully learn and retain across multiple testing sessions post-surgery?
-> A) Remembering the names of physicians he met 15 minutes prior
-> B) Recalling episodic details of his family's relocation events that occurred after his surgery
-> C) Mastering the complex sequence of moves required to solve the *Tower of Hanoi* puzzle
-> D) Stating the current date and political events occurring in the news
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **C) Mastering the complex sequence of moves required to solve the Tower of Hanoi puzzle.**
-> > **Explanation:** H.M. suffered severe declarative anterograde amnesia (ruling out A, B, and D, which depend on hippocampal-mediated declarative consolidation). However, his procedural memory systems (cerebellum and basal ganglia) remained intact, allowing him to improve significantly on motor skill puzzles across trials, despite having no conscious declarative memory of ever having seen the puzzle before `(Slides 1, 44–46)`.
+> [!figure] Diagram: LTP synapse with AMPA and NMDA receptors
+> A pre-synaptic cell above releases glutamate (Glu) across the cleft. The post-synaptic cell below carries AMPA receptors and one NMDA receptor with a Mg++ ion sitting on it; Na+ and Ca++ ions are in the cleft. ([[COGS 17 Lecture 11 Slides.pdf#page=8|S2.8]])
+
+Step by step ([[COGS 17 Lecture 11 Slides.pdf#page=9|S2.9]] to [[COGS 17 Lecture 11 Slides.pdf#page=16|S2.16]]):
+
+1. Glutamate attaches to AMPA sites, and their ion gates open to admit Na+ and Ca++ ([[COGS 17 Lecture 11 Slides.pdf#page=10|S2.10]]). AMPA receptors are ionotropic: Na+ entering excites the post-synaptic cell ([[COGS 17 Lecture 11 Notes.pdf#page=1|S1.1]]).
+2. Glutamate attaches to NMDA sites, but Mg++ blocks the ion gates ([[COGS 17 Lecture 11 Slides.pdf#page=11|S2.11]], [[COGS 17 Lecture 11 Slides.pdf#page=12|S2.12]]).
+3. As the circuit repeats, more and more Na+ and Ca++ enter the post-synaptic cell ([[COGS 17 Lecture 11 Slides.pdf#page=13|S2.13]]). With massive stimulation from multiple pre-synaptic cells, the AMPA receptors reduce the cell's polarity and evict the Mg++, so NMDA receptors can now respond too ([[COGS 17 Lecture 11 Notes.pdf#page=1|S1.1]]).
+4. Metabolic processes in the cell eject the Mg++ ([[COGS 17 Lecture 11 Slides.pdf#page=14|S2.14]]).
+5. Ca++ influx changes the structure of the post-synaptic cell and raises its future responsiveness to glutamate. New AMPA receptors form or old ones become more responsive. Some NMDA receptors are changed into easier-to-stimulate AMPA sites ([[COGS 17 Lecture 11 Slides.pdf#page=15|S2.15]], [[COGS 17 Lecture 11 Notes.pdf#page=1|S1.1]]).
+
+> [!warning] Common confusion
+> NMDA receptors do not respond to glutamate on their own. They only open once the cell is already partially depolarized by AMPA activity and the Mg++ is evicted. AMPA receptors respond readily to glutamate ([[COGS 17 Lecture 11 Notes.pdf#page=1|S1.1]]).
+
+### Other structural changes
+
+| Type | Change | Source |
+| --- | --- | --- |
+| Post-synaptic: dendritization | Prolonged activity builds new dendritic branches, increasing the number of branches and thus receptor sites. Enzymes break the protein "bridges" that structure dendritic spines, splitting them into new branches lined with AMPA receptors | [[COGS 17 Lecture 11 Slides.pdf#page=17\|S2.17]], [[COGS 17 Lecture 11 Slides.pdf#page=18\|S2.18]], [[COGS 17 Lecture 11 Notes.pdf#page=1\|S1.1]] |
+| Pre-synaptic: retrograde messengers | In some memory circuits, post-synaptic cells release retrograde messengers (e.g. nitrous oxide) throughout life, prolonging neurotransmitter release by the pre-synaptic cell. After birth, most circuits release chemicals only from the pre-synaptic cell | [[COGS 17 Lecture 11 Slides.pdf#page=19\|S2.19]] |
+| Pre-synaptic: perforation | The post-synaptic cell builds a temporary protuberance that deforms the pre-synaptic terminal. This promotes division of the terminal into two terminal buttons. The dendrite then dismantles the protuberance and divides into two spines, one per new button | [[COGS 17 Lecture 11 Slides.pdf#page=20\|S2.20]], [[COGS 17 Lecture 11 Slides.pdf#page=21\|S2.21]] |
+| Genetic | Segments of DNA are copied as RNA (gene transcription) to code for protein production. Such proteins can change the number of NTs available, the size and distribution of vesicles, and metabolic processes in cells | [[COGS 17 Lecture 11 Slides.pdf#page=22\|S2.22]], [[COGS 17 Lecture 11 Notes.pdf#page=1\|S1.1]] |
+| Neurogenesis | Rare in the nervous system overall, but common in the hippocampus, especially for temporal-based and spatial learning | [[COGS 17 Lecture 11 Slides.pdf#page=25\|S2.25]], [[COGS 17 Lecture 11 Notes.pdf#page=1\|S1.1]] |
+
+## Three classes of memory
+
+> [!definition]
+> **Memory** = the active process of retrieval of something learned ([[COGS 17 Lecture 11 Notes.pdf#page=1|S1.1]]).
+
+Memory is often divided into three classes, according to the brain areas most critical to each ([[COGS 17 Lecture 11 Slides.pdf#page=23|S2.23]]).
+
+| Class | Brain areas | The question it answers | Examples | Source |
+| --- | --- | --- | --- | --- |
+| Spatial | Hippocampus | Where is it? How do you get there? | Specific locations, spatial judgments of familiarity | [[COGS 17 Lecture 11 Slides.pdf#page=23\|S2.23]], [[COGS 17 Lecture 11 Notes.pdf#page=1\|S1.1]] |
+| Procedural | Cerebellum and Basal Ganglia | How do you do X? How do you do Y? | Motor skill (peck a target, ride a bike) | [[COGS 17 Lecture 11 Slides.pdf#page=23\|S2.23]], [[COGS 17 Lecture 11 Notes.pdf#page=1\|S1.1]] |
+| Declarative | Hippocampus, MDN (Thalamus) and Prefrontal Cortex | Who is this? What are the rules? | Episodic (personal history) and semantic/associative (facts) | [[COGS 17 Lecture 11 Slides.pdf#page=23\|S2.23]], [[COGS 17 Lecture 11 Slides.pdf#page=39\|S2.39]], [[COGS 17 Lecture 11 Notes.pdf#page=1\|S1.1]] |
+
+([[COGS 17 Lecture 11 Slides.pdf#page=23\|S2.23]], [[COGS 17 Lecture 11 Notes.pdf#page=1|S1.1]])
+
+Mnemonic for the hippocampus: "Hippocampus" is Latin for "seahorse," and if you saw a hippo on campus you'd never forget ([[COGS 17 Lecture 11 Slides.pdf#page=24|S2.24]]).
+
+## Spatial memory: the hippocampus
+
+A rat first explores a maze, entering all possible tunnels. In time it develops an efficient path. Over the course of this learning the hippocampus develops **place cells**: as the animal moves from known place to known place, the corresponding cells are active ([[COGS 17 Lecture 11 Slides.pdf#page=26|S2.26]]). New cell growth (rare neurogenesis) is part of this ([[COGS 17 Lecture 11 Slides.pdf#page=26|S2.26]]).
+
+After the rat learns the maze, remove a wall and it takes a shortcut, because it uses the **cognitive map** it developed while exploring ([[COGS 17 Lecture 11 Slides.pdf#page=27|S2.27]]).
+
+Further evidence:
+
+- Birds that cache thousands of seeds and must remember the locations over winter (Clark's Nutcracker) have a much larger hippocampus than non-caching relatives (Scrub Jay). Humans with extensive spatial experience (taxi drivers, bushmen) also have a larger one ([[COGS 17 Lecture 11 Notes.pdf#page=1|S1.1]]).
+- Humans show more hippocampal activity (PET scans) answering questions that depend on spatial information (locations in or routes through a city) than nonspatial ones (Who's Who) ([[COGS 17 Lecture 11 Notes.pdf#page=1|S1.1]]).
+- Damage to the human hippocampus can impair map reading, navigation and recall of location ([[COGS 17 Lecture 11 Slides.pdf#page=28|S2.28]]).
+
+## Procedural memory: cerebellum and basal ganglia
+
+Procedural memory is memory for "how to...": "motor memory," plus the organization of tasks, i.e. "habits" and "routines" ([[COGS 17 Lecture 11 Slides.pdf#page=29|S2.29]]).
+
+### The conditioned eye blink (rabbits)
+
+A puff of air to a rabbit's eye produces a blink. This is an unconditioned response (no learning required) ([[COGS 17 Lecture 11 Slides.pdf#page=32|S2.32]]). Pair a bell with the puff repeatedly and eventually the rabbit closes its eyes to the bell alone, anticipating the puff. This is classical conditioning ([[COGS 17 Lecture 11 Slides.pdf#page=33|S2.33]]).
+
+The circuit: the **Lateral Interpositus (LIP)** of the cerebellum sends input to the **Red Nucleus** of the tegmentum, which acts through a cranial nerve to produce the eye blink ([[COGS 17 Lecture 11 Slides.pdf#page=30|S2.30]]). Targeted cooling temporarily renders an area inactive ([[COGS 17 Lecture 11 Slides.pdf#page=31|S2.31]]).
+
+> [!figure] Anatomy drawing: Lateral Interpositus of the cerebellum and Red Nucleus
+> A cerebellum drawing with the Lateral Interpositus circled, and a midbrain image showing the Red Nucleus with an arrow leading to the cranial nerve for the blink. ([[COGS 17 Lecture 11 Slides.pdf#page=30|S2.30]])
+
+| Manipulation | Result | Source |
+| --- | --- | --- |
+| Cool the LIP during training | No blink during training, and the rabbit does not learn the association | [[COGS 17 Lecture 11 Slides.pdf#page=34\|S2.34]] |
+| Cool the Red Nucleus during training | No blink during training (it cannot signal the eye muscles). When it warms again, the rabbit blinks to the bell, showing it has learned | [[COGS 17 Lecture 11 Slides.pdf#page=35\|S2.35]], [[COGS 17 Lecture 11 Slides.pdf#page=36\|S2.36]] |
+
+(Notes: with extensive conditioning, LIP-damaged rabbits never learn the association, and with Red Nucleus suppression the response appears once suppression wears off ([[COGS 17 Lecture 11 Notes.pdf#page=2|S1.2]]).)
+
+The logic: learning is stored in the cerebellum, but not expressed without midbrain participation. The cerebellum is primarily responsible for this procedural learning ([[COGS 17 Lecture 11 Slides.pdf#page=36|S2.36]], [[COGS 17 Lecture 11 Notes.pdf#page=2|S1.2]]).
+
+### Basal ganglia
+
+The striatum (input to the basal ganglia) also plays a major role in procedural learning, e.g. automating habits. An NMDA antagonist injected into the striatum interferes with recall of learned, cued procedures ([[COGS 17 Lecture 11 Slides.pdf#page=37|S2.37]]). The basal ganglia are involved in selecting, integrating and ordering motor activity ([[COGS 17 Lecture 11 Notes.pdf#page=2|S1.2]]).
+
+## Declarative memory: hippocampus, thalamus, prefrontal cortex
+
+Declarative memory is memory for facts, abstract rules and episodic memory (particular life experiences), plus working memory ([[COGS 17 Lecture 11 Slides.pdf#page=39|S2.39]]). Mnemonic: "Memory Doctor" for the MDN of the thalamus ([[COGS 17 Lecture 11 Slides.pdf#page=39|S2.39]]). For cued facts or episodes, perceptual input is first processed by cortical sensory areas, then goes to the medial temporal lobe (hippocampus and associated structures), then to the mediodorsal thalamus, then to prefrontal cortex ("working memory") ([[COGS 17 Lecture 11 Notes.pdf#page=2|S1.2]]).
+
+### Match-to-sample and the hippocampus
+
+In match-to-sample a sample stimulus is shown and the subject picks which of two alternatives matches. Selecting the match gains positive reinforcement; the other gains negative reinforcement ([[COGS 17 Lecture 11 Slides.pdf#page=40|S2.40]]). After repeated exposure to such problems the animal learns the rule and can respond correctly to novel stimuli ([[COGS 17 Lecture 11 Slides.pdf#page=41|S2.41]]).
+
+> [!figure] Diagram: Match-to-sample problem
+> A blue square is the sample. The alternatives are a blue square (marked +, positive reinforcement) and an orange circle (marked -, negative reinforcement). ([[COGS 17 Lecture 11 Slides.pdf#page=40|S2.40]])
+
+If the hippocampus is lesioned after the animal has learned the rule, performance is impaired. So the hippocampus plays a role both in forming and retrieving memories ([[COGS 17 Lecture 11 Slides.pdf#page=41|S2.41]], [[COGS 17 Lecture 11 Notes.pdf#page=2|S1.2]]). The hippocampus is therefore not just for spatial memory: it also consolidates and retrieves declarative memories ([[COGS 17 Lecture 11 Notes.pdf#page=2|S1.2]]).
+
+### Korsakoff's syndrome
+
+Damage to connections from the MDN to the prefrontal cortex produces Korsakoff's syndrome. It arises from B1 deficiency (vitamin B1 is thiamine, [[COGS 17 Lecture 11 Notes.pdf#page=2|S1.2]]; required for cells to metabolize glucose) developing in chronic alcoholism ([[COGS 17 Lecture 11 Slides.pdf#page=42|S2.42]]). Two symptoms:
+
+- **Anterograde amnesia**: inability to form new memories.
+- **Confabulation**: making things up based on current cues ([[COGS 17 Lecture 11 Slides.pdf#page=42|S2.42]]).
+
+### H.M.
+
+H.M. had epilepsy with grand mal seizures. Much of his hippocampus, plus some amygdala and temporal cortex, was removed. His seizures were much reduced, but other problems developed ([[COGS 17 Lecture 11 Slides.pdf#page=43|S2.43]]). His IQ and personality were largely intact, but he had severe anterograde amnesia (plus some retrograde amnesia for the time near the trauma) ([[COGS 17 Lecture 11 Slides.pdf#page=43|S2.43]], [[COGS 17 Lecture 11 Notes.pdf#page=2|S1.2]]).
+
+- He would meet new people and, 15 minutes later, have no memory of having met them. He could not recall episodes from his life after the operation ([[COGS 17 Lecture 11 Slides.pdf#page=44|S2.44]]). He could not remember a page he had just read, and when his parents moved he could not find his way home ([[COGS 17 Lecture 11 Notes.pdf#page=2|S1.2]]).
+- He could be taught a simple associative task (word plus photo), so working memory was still OK, but could not recall it 15 minutes later. So the hippocampus may act to consolidate some types of memory ([[COGS 17 Lecture 11 Notes.pdf#page=2|S1.2]]).
+
+**Tower of Hanoi.** The goal is to move the entire tower to the third pole, moving one ring at a time and never putting a larger ring on a smaller one ([[COGS 17 Lecture 11 Slides.pdf#page=45|S2.45]]). Each time H.M. was presented with the puzzle he did not recall having seen it, yet after repeated practice he got very good at it ([[COGS 17 Lecture 11 Slides.pdf#page=45|S2.45]]). The most efficient solution is a sequence of moves, i.e. a procedure ([[COGS 17 Lecture 11 Slides.pdf#page=46|S2.46]]). His procedural memory was largely intact (cerebellum and basal ganglia little affected by the surgery); his declarative memory was the most affected ([[COGS 17 Lecture 11 Slides.pdf#page=46|S2.46]]).
+
+> [!warning] Common confusion
+> H.M. did not lose the ability to learn. He lost long-term declarative (fact) memory but kept long-term procedural (skill) memory, so he improved at the Tower of Hanoi without remembering ever doing it ([[COGS 17 Lecture 11 Slides.pdf#page=46|S2.46]], [[COGS 17 Lecture 11 Notes.pdf#page=2|S1.2]]).
+
+### The amygdala and emotion
+
+The amygdala plays a critical role in consolidating temporary associations into long-term memories. Blocking NMDA receptors in the basolateral amygdala prevents learning, but after learning the blocker has no effect ([[COGS 17 Lecture 11 Notes.pdf#page=2|S1.2]]). Emotion facilitates memory formation, although extremes of emotion or stress can impair learning and memory. An arbitrary list of words is easy to forget, except a few "taboo" words that evoke an emotional response ([[COGS 17 Lecture 11 Notes.pdf#page=2|S1.2]]).
+
+## Where long-term memories are stored
+
+Declarative memories are not stored in the hippocampus, thalamus or prefrontal circuits. Those circuits are required for consolidation and retrieval of information stored elsewhere in cortex ([[COGS 17 Lecture 11 Slides.pdf#page=47|S2.47]]).
+
+| Memory | Area | Damage | Source |
+| --- | --- | --- | --- |
+| Recognizing faces | Fusiform gyrus of inferior temporal (IT) higher visual cortex | Prosopagnosia | [[COGS 17 Lecture 11 Slides.pdf#page=48\|S2.48]] |
+| Recognizing words, voices | Dorsal temporal cortex, including Wernicke's area | Disrupted memory for well-learned words and voices | [[COGS 17 Lecture 11 Slides.pdf#page=49\|S2.49]], [[COGS 17 Lecture 11 Notes.pdf#page=2\|S1.2]] |
+| Praxic space (within hands' reach, egocentric frame of reference) | Medial parietal (precuneus) | Not stated in the materials | [[COGS 17 Lecture 11 Slides.pdf#page=50\|S2.50]], [[COGS 17 Lecture 11 Notes.pdf#page=2\|S1.2]] |
+
+([[COGS 17 Lecture 11 Slides.pdf#page=48\|S2.48]], [[COGS 17 Lecture 11 Slides.pdf#page=49\|S2.49]], [[COGS 17 Lecture 11 Slides.pdf#page=50\|S2.50]], [[COGS 17 Lecture 11 Notes.pdf#page=2|S1.2]])
+
+## Know for the exam
+
+- [ ] Define learning, the Law of Effect, classical conditioning and operant conditioning ([[COGS 17 Lecture 11 Slides.pdf#page=3|S2.3]]).
+- [ ] Explain Pavlov's dog, with unconditioned and conditioned stimulus, and why temporal contiguity matters ([[COGS 17 Lecture 11 Slides.pdf#page=4|S2.4]], [[COGS 17 Lecture 11 Slides.pdf#page=5|S2.5]]).
+- [ ] Explain "fire together, wire together" and Hebbian cell assemblies ([[COGS 17 Lecture 11 Slides.pdf#page=5|S2.5]], [[COGS 17 Lecture 11 Slides.pdf#page=6|S2.6]], [[COGS 17 Lecture 11 Notes.pdf#page=1|S1.1]]).
+- [ ] Describe LTP step by step: AMPA vs. NMDA, the Mg++ block, Ca++ influx, and the resulting changes ([[COGS 17 Lecture 11 Slides.pdf#page=8|S2.8]], [[COGS 17 Lecture 11 Slides.pdf#page=15|S2.15]]).
+- [ ] Describe dendritization, retrograde messengers, perforation, gene transcription and neurogenesis ([[COGS 17 Lecture 11 Slides.pdf#page=17|S2.17]], [[COGS 17 Lecture 11 Slides.pdf#page=19|S2.19]], [[COGS 17 Lecture 11 Slides.pdf#page=20|S2.20]], [[COGS 17 Lecture 11 Slides.pdf#page=22|S2.22]], [[COGS 17 Lecture 11 Slides.pdf#page=25|S2.25]]).
+- [ ] Name the three classes of memory and the brain areas for each ([[COGS 17 Lecture 11 Slides.pdf#page=23|S2.23]]).
+- [ ] Describe place cells and the cognitive map (rat shortcut) ([[COGS 17 Lecture 11 Slides.pdf#page=26|S2.26]], [[COGS 17 Lecture 11 Slides.pdf#page=27|S2.27]]).
+- [ ] Explain the conditioned eye blink experiments (LIP vs. Red Nucleus cooling) and what they show ([[COGS 17 Lecture 11 Slides.pdf#page=34|S2.34]], [[COGS 17 Lecture 11 Slides.pdf#page=36|S2.36]]).
+- [ ] Explain match-to-sample and the hippocampal lesion result ([[COGS 17 Lecture 11 Slides.pdf#page=41|S2.41]]).
+- [ ] Describe Korsakoff's syndrome and H.M., and the procedural/declarative dissociation shown by the Tower of Hanoi ([[COGS 17 Lecture 11 Slides.pdf#page=42|S2.42]], [[COGS 17 Lecture 11 Slides.pdf#page=46|S2.46]]).
+- [ ] Explain where declarative memories are stored versus what the hippocampus does, with face, word/voice and praxic-space examples ([[COGS 17 Lecture 11 Slides.pdf#page=47|S2.47]], [[COGS 17 Lecture 11 Slides.pdf#page=48|S2.48]], [[COGS 17 Lecture 11 Slides.pdf#page=49|S2.49]], [[COGS 17 Lecture 11 Slides.pdf#page=50|S2.50]]).

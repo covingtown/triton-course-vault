@@ -1,132 +1,263 @@
-# COGS 17 — Lecture 12: Language and Lateralization
+# COGS 17 Lecture 12: Language and Lateralization
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture explores hemispheric lateralization and the neurobiology of human language. It examines anatomical asymmetries (such as the planum temporale and corpus callosum), experimental paradigms like the Wada test and split-brain studies, and clinical neuropsychology syndromes including Broca’s, Wernicke’s, and Conduction aphasias. Additionally, it highlights the distributed neural architecture of language and the distinct cognitive specializations of the right hemisphere (global processing, spatial relations, and socio-emotional prosody).
+## What this lecture is about
 
----
+The two halves of the cortex do not do identical jobs. For most people the left hemisphere is dominant for language, and the right for visuo-spatial and socio-emotional processing ([[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]). You learn how researchers find out which side does what (the Wada test, split-brain patients), what damage to each language area does (the aphasias), and how language still depends on many areas in both hemispheres ([[COGS 17 Lecture 12 Notes.pdf#page=2|S1.2]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Review: crossover pathways
 
-### Hemispheric Lateralization and Anatomical Asymmetries `(Slides 1–16)`
-*   **Perceptual and Motor Crossovers:** 
-    *   *Vision:* The right visual cortex receives input from the left visual field (via the right retinas of both eyes) and vice versa `(Slides 1–2)`.
-    *   *Somatosensory:* The right somatosensory cortex processes input from the left half of the body; facial representations are more bilaterally shared `(Slides 1–3)`.
-    *   *Motor:* The right motor hemisphere controls the left half of the body; both hemispheres control the face, though opposite sides are dominant `(Slides 1–4)`.
-    *   *Audition:* Bilateral auditory crossover integrates sound inputs from both ears `(Slide 5)`.
-*   **Definition of Lateralization:** The dominance of one hemisphere of the cerebral cortex over the other for particular functions `(Slide 6)`.
-*   **The Wada Test:** An empirical method used to determine hemispheric dominance by injecting sodium amytal into either the left or right carotid artery to temporarily anesthetize a single hemisphere while testing cognitive performance `(Slides 1, 7)`.
-    *   *Left Hemisphere Dominance:* Typically speech, language, sequential/analytic processes, and fine motor control (associated with ~90% human right-handedness) `(Slides 1, 7)`.
-    *   *Right Hemisphere Dominance:* Typically visuo-spatial tasks, global pattern recognition, and socio-emotional processes `(Slides 1, 7)`.
-*   **Interference Effects:** Simultaneous tasks controlled by the same hemisphere compete for neural resources, producing performance decrements. For example, talking (left-hemisphere dominant) interferes more with tapping a rhythm with the right hand (left-hemisphere controlled) than with the left hand (right-hemisphere controlled) `(Slides 1, 8)`. Stuttering, particularly in left-handers, may stem from hemispheric competition for speech control `(Slides 1, 9)`.
-*   **Anatomical Asymmetries:** 
-    *   *Planum Temporale:* An area in the temporal cortex containing Wernicke’s area that is significantly larger in the left hemisphere of humans, whereas non-human primates show equal or only slightly larger left-side asymmetry associated with vocal communication `(Slides 1, 10)`.
-    *   *Corpus Callosum:* A thick axon bundle connecting the cortical hemispheres. It is thicker in left-handers (who tend to be more ambidextrous) and in women, who exhibit less lateralization and greater functional recovery after unilateral damage `(Slide 1)`.
-*   **Split-Brain Surgery & Research:** 
-    *   *Clinical Rationale:* Performed as a treatment for severe epilepsy to prevent runaway seizure activation from spreading across the cortex via the corpus callosum `(Slides 11–13)`.
-    *   *Split-Brain Experimental Dissociations:* Words or images flashed in the right visual field project to the left hemisphere, allowing verbal naming and right-hand tactile identification, but failing left-hand identification `(Slides 1, 14)`. When visual stimuli are projected to the right hemisphere (left visual field), the mute right hemisphere can guide non-verbal responses (e.g., pointing or picking up an object with the left hand), while the isolated left hemisphere may rationalize or generate incorrect verbal guesses `(Slide 1)`.
-    *   *Alternative Commissures:* Inter-hemispheric communication is also mediated by the anterior, hippocampal, and posterior commissures `(Slide 16)`. The anterior commissure connects anterior temporal lobes and is larger in females and homosexual males `(Slide 1)`.
+Crossover of perceptual and motor pathways plays a role in some dominance patterns, so recall it first ([[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]).
 
-### Left Hemisphere Specializations: The Aphasias `(Slides 17–36)`
-*   **Broca’s Area & Broca’s Aphasia (Nonfluent / Productive Aphasia):** Located in the left frontal lobe, rostral to the primary motor face/mouth cortex. Damage to Broca’s area and surrounding cortex (including underlying basal ganglia) produces `(Slides 1, 17–23)`:
-    *   *Articulation Difficulties:* Slow, halting, laborious speech with a loss of prosody and frequent phonemic switches (e.g., "lipstick" $\rightarrow$ "lickstip") `(Slide 19)`.
-    *   *Anomia for Closed-Class Terms:* Impaired production and repetition of closed-class grammatical words (prepositions like *of, by, for*; articles like *the, a*; conjunctions like *and, but*; and tense/number markers like *-ed, -es*). Patients can easily repeat or read open-class content terms (nouns, verbs, adjectives) like "Cows eat grass" or "Two bee oar knot two bee," but fail on closed-class strings like "No ifs, ands, or buts" or "To be or not to be" `(Slides 1, 20)`.
-    *   *Agrammatism:* Inability to process or produce complex grammatical forms and word orders (e.g., failing to distinguish "Boy chase Man" from "Man chase boy" or understanding embedded relative clauses like "The boy that the girl is chasing is tall") `(Slides 1, 21–22)`.
-    *   *Comprehension & Affect:* General comprehension is markedly better than speech production; patients can follow simple action commands (e.g., "Go and knock on the door") but experience intense frustration and depression over their deficits `(Slides 1, 23)`.
-*   **Wernicke’s Area & Wernicke’s Aphasia (Receptive / Fluent Aphasia):** Located in the left temporal lobe on the superior temporal gyrus, caudal to primary auditory cortex. Damage to Wernicke’s area and adjacent parietal cortex produces `(Slides 1, 24–28)`:
-    *   *Fluent Articulation & Nonsensical Speech:* Unlabored, prosodic, grammatically correct-sounding speech that is entirely devoid of meaning or filled with neologisms `(Slides 24–25)`.
-    *   *Anomia for Content Terms:* Inability to name familiar objects, actions, or specific semantic categories (such as animate vs. inanimate objects or body parts), often substituting vague phrases or incorrect words `(Slides 1, 26–27)`.
-    *   *Incomprehension & Pure Word Deafness:* Severe deficits in understanding spoken language, following simple directions, or identifying named objects. Some patients retain reading, writing, and lip-reading abilities while losing spoken language comprehension—a syndrome known as *pure word deafness* `(Slides 1, 28)`.
-    *   *Clinical Affect:* Patients are often unaware of their deficits, appearing glib or detached rather than depressed `(Slide 28)`.
-*   **Arcuate Fasciculus & Conduction Aphasia:** A white-matter axon bundle forming reciprocal connections between Broca’s and Wernicke’s areas `(Slides 1, 29–30)`.
-    *   *Conduction Aphasia:* Damage to these white matter tracts impairs the ability to repeat heard words (especially unfamiliar or nonsense words) and disrupts the phonological loop component of working memory `(Slides 1, 29–31)`.
-    *   *Phonemic Paraphasia:* Substituting incorrect phonemes into words (e.g., saying "hippy" for "happy" or "partoo" for "party") `(Slides 1, 32)`.
-    *   *Additional Deficits:* Impairments in conversational exchange, lip-reading, and processing facial expressions due to disruptions in connections with the Superior Temporal Sulcus (STS) `(Slides 1, 34–35)`.
-*   **Multi-Modality of Speech:** The McGurk effect demonstrates that speech perception integrates auditory and visual (lip-reading) modalities across distributed cortical networks `(Slide 36)`.
-*   **Distributed Cortical and Subcortical Language Networks:** Language relies on multiple auxiliary brain regions `(Slides 37–38)`:
-    *   *Parietal Lobe:* Spatial relationships and spatial metaphors (e.g., "on the right path").
-    *   *Occipital Lobe:* Visual imagery.
-    *   *Orbitofrontal Cortex:* Evaluating social appropriateness of responses.
-    *   *Precuneus (Medial Parietal):* Episodic memory and self-perspective.
-    *   *Limbic System:* Mediating emotional content and memory activation.
-    *   *Basal Ganglia:* Pragmatic goals, articulation sequences, and context shifting. (Influenced by the *FOXP2* "language gene") `(Slide 38)`.
-    *   *Cerebellum:* Rapid, skilled motor articulation sequences and attention shifting via the dentate nucleus `(Slide 38)`.
+| System | What crosses over |
+| --- | --- |
+| Vision | The right visual cortex receives from the left visual field (from the right retinas of both eyes), and vice versa |
+| Somatosensory | The right somatosensory cortex receives from the left half of the body, and vice versa; the face is more shared |
+| Motor | The right hemisphere controls the left half of the body, and vice versa; both hemispheres control the face, although the opposite one is dominant |
 
-### Right Hemisphere Specializations `(Slides 39–45)`
-*   **Global vs. Local Processing:** Right occipital magnocellular pathways (low spatial frequency) dominate over parvocellular pathways (high spatial frequency), prioritizing the "big picture" (gist, organizing narratives, getting a joke) over fine details `(Slide 41)`.
-*   **Musical Perception:** Appreciation of melodic patterns and affective tonal qualities `(Slide 42)`.
-*   **Spatial Abilities:** Right parietal damage impairs map reading, generating cognitive maps, solving puzzles, spatial relational judgments, and geometry `(Slide 43)`.
-*   **Socio-Emotional Processes:** Right frontal damage reduces emotional facial expressions and speech inflection (monotone voice) and impairs the ability to recognize emotional tone, sarcasm, and irony in others `(Slide 44)`.
+([[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]])
 
----
+Audition is different: the auditory crossover is bilateral ([[COGS 17 Lecture 12 Slides.pdf#page=5|S2.5]]).
 
-## 2. Key Terminology & Comparative Taxonomy
+## Lateralization
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Wada Test** | Clinical procedure injecting sodium amytal into the left or right carotid artery to temporarily anesthetize one hemisphere, revealing functional lateralization for speech, motor control, or visio-spatial tasks. |
-| **Planum Temporale** | An anatomical region in the temporal cortex encompassing Wernicke’s area, significantly larger in the left hemisphere of humans to support language lateralization. |
-| **Corpus Callosum** | A massive bundle of white-matter axons connecting the left and right cerebral hemispheres, enabling the integration of inter-hemispheric sensory and motor information. |
-| **Split-Brain Patient** | An individual whose corpus callosum has been surgically severed (typically to treat intractable epilepsy), isolating hemispheric sensory inputs and motor outputs. |
-| **Broca’s Aphasia** | A nonfluent/productive aphasia caused by left frontal damage near motor cortex; characterized by slow, halting articulation, anomia for closed-class grammar words, and agrammatism. |
-| **Closed-Class Terms** | A fixed grammatical set of words (prepositions, articles, conjunctions, tense/number markers) selectively impaired in Broca’s aphasia. |
-| **Agrammatism** | A profound linguistic deficit in producing and comprehending complex syntactic structures, word orders, and grammatical embeddings. |
-| **Wernicke’s Aphasia** | A fluent/receptive aphasia caused by left superior temporal gyrus damage; characterized by effortless yet nonsensical speech, content-term anomia, and severe comprehension deficits. |
-| **Pure Word Deafness** | A specific auditory deficit where patients can read, write, and lip-read normally, but cannot comprehend spoken words due to temporal-parietal damage. |
-| **Conduction Aphasia** | A language disorder caused by damage to the arcuate fasciculus connecting Broca’s and Wernicke’s areas; marked by impaired repetition, phonemic paraphasias, and phonological loop deficits. |
-| **Phonemic Paraphasia** | A speech error seen in conduction aphasia where an incorrect phoneme is substituted into a word (e.g., saying "hippy" for "happy"). |
-| **Phonological Loop** | A component of working memory dependent on the arcuate fasciculus used for verbal rehearsal of auditory-linguistic information. |
-| **Magnocellular Pathway** | A low-spatial-frequency visual pathway dominant in the right occipital lobe, specialized for global pattern recognition and "gist" processing. |
-| **Anterior Commissure** | A bundle of axons connecting anterior temporal lobes, found to be larger in females and homosexual males. |
+> [!definition]
+> **Lateralization** is the dominance of (an area in) one hemisphere of the cortex over the other for a particular function. ([[COGS 17 Lecture 12 Slides.pdf#page=6|S2.6]])
 
----
+### The Wada test
 
-## 3. Structural Architecture & Systems Dynamics
+The Wada test shows which hemisphere a function depends on. Sodium Amytal is injected into the left or the right carotid artery, which anesthetizes only that one hemisphere. The subject then does tasks, and you see which hemisphere has more impact on performance ([[COGS 17 Lecture 12 Slides.pdf#page=7|S2.7]]).
+
+The usual pattern:
+
+| Hemisphere | Usually dominant for |
+| --- | --- |
+| Left | Language and other sequential and analytic processes; speech; fine motor control |
+| Right | Visuo-spatial tasks and socio-emotional processes |
+
+([[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]; [[COGS 17 Lecture 12 Slides.pdf#page=7|S2.7]])
+
+Handedness follows the left hemisphere: about 90% of humans are right-handed, and early tools and artwork suggest this was true even prehistorically ([[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]).
+
+### Structural asymmetry: the planum temporale
+
+The planum temporale is an area of temporal cortex that includes Wernicke's area, and it is significantly larger in the left hemisphere. Lateralization is sometimes based on structural differences across the hemispheres ([[COGS 17 Lecture 12 Slides.pdf#page=10|S2.10]]). In nonhuman primates it is equal in size or only slightly larger on the left, and it is also involved in vocal communication ([[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]).
+
+> [!figure] Brain section: the planum temporale in each hemisphere
+> A horizontal slice through the brain with the left planum temporale outlined in blue and labeled "Significantly larger in Left Hemisphere". The right planum temporale is visibly smaller. ([[COGS 17 Lecture 12 Slides.pdf#page=10|S2.10]])
+
+### Interference and why be lateralized
+
+If similar parts of the brain are critical for two tasks, the tasks tend to interfere. Listening to music does not interfere with reading, but listening to lyrics does ([[COGS 17 Lecture 12 Slides.pdf#page=8|S2.8]]). Hand and face areas are adjacent in the dominant left hemisphere, so talking while tapping a rhythm with the right hand is hard: you tap more slowly with the right hand than with the left while talking ([[COGS 17 Lecture 12 Slides.pdf#page=8|S2.8]]; [[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]).
+
+Competition between hemispheres can also cause trouble. One cause of stuttering, seen mainly in left-handers, may be hemispheric competition for control of speech. Lateralizing a function may be a way to avoid such competition ([[COGS 17 Lecture 12 Slides.pdf#page=9|S2.9]]).
+
+> [!warning] Common confusion
+> Lateralization is dominance, not exclusivity. In most cases both hemispheres contribute to processing information and producing behavior. ([[COGS 17 Lecture 12 Slides.pdf#page=9|S2.9]]; [[COGS 17 Lecture 12 Slides.pdf#page=45|S2.45]])
+
+## Connecting the hemispheres
+
+The corpus callosum is a bundle of axons connecting the two cortical hemispheres, which integrates sensory and motor information from the two sides ([[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]). Two sex and handedness differences are listed:
+
+- It is thicker in left-handers, who also tend to be more ambidextrous than right-handers.
+- It is thicker in women, who are thus less lateralized. After damage to one hemisphere, the other is more able to take over the function.
+
+([[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]])
+
+The anterior commissure connects anterior parts of the cerebral cortex, especially the temporal lobes. It is larger in females and homosexual males ([[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]). It is an alternative pathway for communication between the hemispheres, as are the hippocampal commissure and the posterior commissure ([[COGS 17 Lecture 12 Slides.pdf#page=16|S2.16]]).
+
+### Split-brain surgery
+
+Severing the corpus callosum is sometimes performed as a treatment for epilepsy. Epilepsy is runaway activation that spreads from a source node throughout the cortex and causes debilitating seizures. Cutting the callosum reduces the spread of activation and lessens the severity of seizures. The surgery generally requires only local anesthetic to the scalp, but the patient can be awake and responsive ([[COGS 17 Lecture 12 Slides.pdf#page=13|S2.13]]).
+
+### What split-brain patients show
+
+The key logic: the left visual field sends information to the right hemisphere, the left hand is represented in the right hemisphere, and the right hand is represented in the left hemisphere ([[COGS 17 Lecture 12 Slides.pdf#page=14|S2.14]]).
+
+> [!example] Worked example: the matching-object task
+> A recovered patient looks at an X while an image is presented in one visual field. The patient must handle unseen objects to find the match.
+>
+> 1. The left visual field sends information to the right hemisphere.
+> 2. Reaching with the right hand, the patient cannot identify the matching object by feel. Reaching with the left hand, the patient can.
+> 3. Why: the left hand is represented in the right hemisphere, which saw the image. The right hand is represented in the left hemisphere, which did not.
+>
+> ([[COGS 17 Lecture 12 Slides.pdf#page=14|S2.14]])
+
+Naming works the opposite way: an image flashed in the right visual field (so, the left hemisphere) is easily named, but not if flashed in the left visual field ([[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]).
+
+> [!warning] Common confusion
+> The visual-field crossover occurs at the optic chiasm, not the corpus callosum. Patients can also "cheat" by talking to themselves, since the acoustic system crosses over in the medulla. ([[COGS 17 Lecture 12 Slides.pdf#page=14|S2.14]])
+
+More findings:
+
+- A word or image flashed in the right visual field can be identified by touch only by the right hand, not the left ([[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]).
+- When an image (for example a 5) is flashed in the left visual field (right hemisphere) and the experimenter asks a yes/no question such as "Is this a letter?", the subject may answer "Yes", a response produced by the ignorant left hemisphere. If it is incorrect, the knowledgeable right hemisphere produces a frown, the left hemisphere detects the frown, and it changes the response ([[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]).
+- Sometimes the patient's hands operate independently, for example one buttons a shirt while the other unbuttons it ([[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]).
+- Overall behavior is fairly normal. The subject learns to cope by shifting eyes, hands, talking to self, and so on ([[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]).
+- Some recovered patients show visual dominance for one visual field ([[COGS 17 Lecture 12 Slides.pdf#page=15|S2.15]]).
+
+> [!figure] Photo-and-drawing panels: a split-brain face task
+> Panel (a) shows a composite face made of two different halves, with the patient told to look at its center. Panel (b) shows the patient asked to point to the person seen among four faces. A diagram of the two hemispheres shows which half-face reaches which hemisphere, with the right hemisphere circled as the "Dominant Hemisphere" for this task. ([[COGS 17 Lecture 12 Slides.pdf#page=15|S2.15]])
+
+## Language areas and aphasia
+
+Aphasia is a language impairment, and the pattern of impairment shows what each damaged area contributes ([[COGS 17 Lecture 12 Slides.pdf#page=17|S2.17]]). There are three main sites: Broca's area (premotor cortex), Wernicke's area (higher auditory cortex) and the white matter between them ([[COGS 17 Lecture 12 Slides.pdf#page=17|S2.17]]).
+
+| | Broca's aphasia | Wernicke's aphasia | Conduction aphasia |
+| --- | --- | --- | --- |
+| Also called | Production, nonfluent or productive aphasia | Receptive or fluent aphasia | none given |
+| Damage | Broca's area (left frontal lobe) and surrounds, including underlying basal ganglia | Wernicke's area (left superior temporal gyrus) and surrounds, including adjacent parietal | Arcuate fasciculus (white matter between the two areas) |
+| Core deficit | Producing (and comprehending) grammatical speech | Comprehending (and producing) meaningful speech | Repeating what is heard |
+| Awareness | Aware and highly frustrated | Often seem unaware, though they detect the reaction of others | not stated |
+
+([[COGS 17 Lecture 12 Slides.pdf#page=18|S2.18]]; [[COGS 17 Lecture 12 Slides.pdf#page=24|S2.24]]; [[COGS 17 Lecture 12 Slides.pdf#page=29|S2.29]]; [[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]; [[COGS 17 Lecture 12 Notes.pdf#page=2|S1.2]])
+
+### Broca's aphasia
+
+Broca's area lies in the left frontal lobe, just rostral to the base of the primary motor cortex, which controls face and mouth movements ([[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]). Damage gives three symptoms ([[COGS 17 Lecture 12 Slides.pdf#page=18|S2.18]]).
+
+**1. Articulation difficulties.** Speech is slow, halting and laborious, prosody is lost, and words are often mispronounced ([[COGS 17 Lecture 12 Slides.pdf#page=19|S2.19]]). Phonemes may be switched, as in "lipstick" becoming "lickstip" ([[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]). Words are generally used correctly and speech is at least somewhat comprehensible ([[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]).
+
+**2. Anomia, especially for closed-class terms.** A closed class is a fixed set of terms in a language that serve syntactical functions. Open-class (content) terms are nouns, verbs and adjectives ([[COGS 17 Lecture 12 Slides.pdf#page=20|S2.20]]; [[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]).
+
+| Closed class | Examples |
+| --- | --- |
+| Prepositions | of, by, for |
+| Articles | the, a |
+| Conjunctions | and, but |
+| Tense and number markers | -ed, -es |
+
+([[COGS 17 Lecture 12 Slides.pdf#page=20|S2.20]])
+
+Patients cannot repeat or read closed-class terms. This is why these contrast pairs work ([[COGS 17 Lecture 12 Slides.pdf#page=20|S2.20]]):
+
+| Task | Can do (all open class) | Cannot do (all closed class) |
+| --- | --- | --- |
+| Repeat | "Cows eat Grass" | "No ifs, ands, or buts" |
+| Read | "Two bee oar knot two bee" | "To be or not to be" |
+
+Their speech lacks closed-class terms too: "I . . . go . . . store", not "I will go to the store" ([[COGS 17 Lecture 12 Slides.pdf#page=20|S2.20]]).
+
+> [!warning] Common confusion
+> A Broca's patient can read "Two bee oar knot two bee" (all open class) but not "To be or not to be" (all closed class). ([[COGS 17 Lecture 12 Slides.pdf#page=20|S2.20]])
+
+**3. Agrammatism.** This is difficulty producing and understanding grammatical forms ([[COGS 17 Lecture 12 Slides.pdf#page=21|S2.21]]). Examples:
+
+- *Word order.* Given "Boy chase Man", the patient cannot select which image represents it ([[COGS 17 Lecture 12 Slides.pdf#page=21|S2.21]]). They can pick the right drawing only when meaning gives away the order, for example "Man swats mosquito" ([[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]).
+- *Syntactical embedding.* Given "The boy that the girl is chasing is tall", the patient cannot say who is tall ([[COGS 17 Lecture 12 Slides.pdf#page=22|S2.22]]). The sentence nests the clause "that the girl is chasing" inside the noun phrase "The boy":
 
 ```mermaid
-graph TD
-    A["Sensory Input / Visual & Auditory Fields"] -->|"Contralateral Crossover"| B["Cerebral Cortex Hemispheres"]
-    B --> C["Left Hemisphere (Analytical & Language)"]
-    B --> D["Right Hemisphere (Global & Spatial)"]
-    
-    C --> E["Broca's Area (Frontal Lobe)"]
-    C --> F["Wernicke's Area (Temporal Lobe)"]
-    E <-->|"Arcuate Fasciculus / Phonological Loop"| F
-    
-    E -->|"Damage"| G["Broca's Aphasia: Nonfluent, Closed-Class Anomia, Agrammatism"]
-    F -->|"Damage"| H["Wernicke's Aphasia: Fluent, Nonsensical, Content Anomia, Incomprehension"]
-    E -.->|"White Matter Damage"| I["Conduction Aphasia: Impaired Repetition & Phonemic Paraphasia"]
-    
-    D --> J["Right Occipital: Magnocellular / Global Gist"]
-    D --> K["Right Parietal: Spatial Relations & Maps"]
-    D --> L["Right Frontal: Socio-Emotional Prosody & Sarcasm"]
+flowchart TD
+    Sentence --> NP1[NP]
+    Sentence --> VP1[VP]
+    NP1 --> NP2[NP]
+    NP1 --> PP
+    NP2 --> Art1[Article: The]
+    NP2 --> N1[Noun: boy]
+    PP --> Prep[Prep: that]
+    PP --> NP3[NP]
+    PP --> VP2[VP]
+    NP3 --> Art2[Article: the]
+    NP3 --> N2[Noun: girl]
+    VP2 --> V1[Verb: is]
+    VP2 --> V2[Verb: chasing]
+    VP1 --> V3[Verb: is]
+    VP1 --> Adj[Adjective: tall]
 ```
 
----
+([[COGS 17 Lecture 12 Slides.pdf#page=22|S2.22]])
 
-## 4. Quantitative & Statistical Formalism
-*(Note: Lecture 12 focuses exclusively on neurobiological, anatomical, and neuropsychological qualitative frameworks; no formal mathematical or statistical equations are presented in the source text.)*
+- *Sequential commands.* The patient cannot follow "Put red block on green block" ([[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]).
 
----
+Comprehension is generally better than production in Broca's aphasia. Given "Go and knock on the door", the patient can comply, even if what they understand is "Go -- knock -- door". But asked "What did you do before you came to the hospital?", they seem to understand yet cannot generate a reply ([[COGS 17 Lecture 12 Slides.pdf#page=23|S2.23]]). Broca's patients tend to be highly frustrated and depressed ([[COGS 17 Lecture 12 Slides.pdf#page=23|S2.23]]). The damage also produces deficits in sign language production ([[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]).
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+### Wernicke's aphasia
 
-> [!question] Drill 1: Split-Brain Tactile Dissociation
-> A split-brain patient has an image flashed exclusively in their **Right Visual Field**. If the experimenter asks the patient to identify the matching object by reaching behind a screen with their hands, which hand will successfully identify the object by touch, and why?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The **Right Hand** will successfully identify the object, while the Left Hand will fail. 
-> > *Explanation:* Visual information flashed in the Right Visual Field projects exclusively to the **Left Hemisphere** via the optic chiasm. Because motor and somatosensory pathways are crossed, the left hemisphere controls and receives tactile feedback from the **Right Hand**. Because the corpus callosum is severed, the right hemisphere (which controls the left hand) receives no visual information about the flashed stimulus and cannot guide a correct tactile match.
+Wernicke's area is in the left temporal lobe, on the superior temporal gyrus just caudal to primary auditory cortex ([[COGS 17 Lecture 12 Notes.pdf#page=2|S1.2]]). Damage gives four symptoms ([[COGS 17 Lecture 12 Slides.pdf#page=24|S2.24]]).
 
-> [!question] Drill 2: Agrammatism vs. Closed-Class Deficits
-> A patient presents with halting, laborious speech, omits all articles and prepositions (e.g., saying "I... store" instead of "I will go to the store"), and fails to determine who is tall in the sentence *"The boy that the girl is chasing is tall."* What specific brain region is most likely damaged, and what is the clinical diagnosis?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **Broca’s Area** (and surrounding frontal/premotor cortex and underlying basal ganglia), resulting in **Broca’s Aphasia** (also known as Nonfluent or Productive Aphasia).
-> > *Explanation:* The patient exhibits hallmark symptoms of Broca’s aphasia: articulation difficulties, anomia specifically for closed-class grammatical terms (prepositions, articles), and agrammatism (inability to process complex grammatical structures or syntactic embedding).
+**1. Fluent articulation but nonsensical speech.** The speech sounds roughly like English but is mostly nonsensical ([[COGS 17 Lecture 12 Slides.pdf#page=25|S2.25]]). It is unlabored, prosody is maintained, and it sounds like it should make sense, but it doesn't. Patients still take turns in conversation, recognize questions and readily answer, and respond to intonation ([[COGS 17 Lecture 12 Notes.pdf#page=2|S1.2]]). Speech is grammatical, although agent and object are sometimes switched (for example "The Astros listened to the radio") ([[COGS 17 Lecture 12 Notes.pdf#page=2|S1.2]]). Patients are very glib but use wrong words or nonsense words ([[COGS 17 Lecture 12 Notes.pdf#page=2|S1.2]]).
 
-> [!question] Drill 3: Repetition Deficits and Working Memory
-> During a neuropsychological exam, a patient is asked to repeat an unfamiliar nonsense word ("partoo"). The patient speaks fluently with normal prosody and good comprehension in conversation, but fails the repetition task and substitutes wrong phonemes into words. Where is the lesion located, and which working memory subsystem is disrupted?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The lesion is located in the **Arcuate Fasciculus** (white matter connections between Broca’s and Wernicke’s areas), resulting in **Conduction Aphasia**.
-> > *Explanation:* Damage to the arcuate fasciculus disrupts the **Phonological Loop** component of working memory, which is responsible for the rehearsal of heard speech. This impairment specifically causes difficulties in repeating unfamiliar or nonsense words and leads to phonemic paraphasias (substituting incorrect phonemes).
+**2. Anomia for content terms.** Patients cannot name familiar objects, actions and features, meaning nouns, verbs and adjectives ([[COGS 17 Lecture 12 Slides.pdf#page=26|S2.26]]). They may substitute vague phrases or a wrong word ([[COGS 17 Lecture 12 Notes.pdf#page=2|S1.2]]). Depending on the extent and location of damage, specific deficits appear: a patient may name animate but not inanimate objects, or be unable to name parts of the body. This suggests such word categories may be spatially sorted in the brain ([[COGS 17 Lecture 12 Slides.pdf#page=27|S2.27]]).
+
+**3. Incomprehension.** Many patients cannot understand speech. Given "Go and knock on the door", they may produce a fluent-sounding response but do not comply ([[COGS 17 Lecture 12 Slides.pdf#page=28|S2.28]]). Some can read, write words and even read lips but cannot understand spoken language. This is **pure word deafness** ([[COGS 17 Lecture 12 Slides.pdf#page=28|S2.28]]).
+
+Wernicke's patients suffer somewhat less depression than Broca's patients, but tend to become withdrawn and detached ([[COGS 17 Lecture 12 Slides.pdf#page=28|S2.28]]).
+
+> [!definition]
+> **Pure word deafness**: the patient can read, write words and even lip-read, but cannot understand spoken language. ([[COGS 17 Lecture 12 Slides.pdf#page=28|S2.28]])
+
+Wernicke's damage does not typically produce deficits in sign language comprehension. Instead, damage to the STS and parietal lobe is implicated in those deficits ([[COGS 17 Lecture 12 Notes.pdf#page=2|S1.2]]).
+
+### Conduction aphasia
+
+The arcuate fasciculus is a bundle of white-matter axons forming reciprocal connections between Broca's and Wernicke's areas, and it is larger in the left hemisphere. There are multiple paths of connection between the two areas ([[COGS 17 Lecture 12 Notes.pdf#page=2|S1.2]]; [[COGS 17 Lecture 12 Slides.pdf#page=30|S2.30]]). Damage to these axons gives conduction aphasia, with three features ([[COGS 17 Lecture 12 Slides.pdf#page=29|S2.29]]).
+
+**1. Difficulty repeating what is heard**, especially unfamiliar or nonsense words ([[COGS 17 Lecture 12 Notes.pdf#page=2|S1.2]]). The arcuate fasciculus partly supports rehearsal of just-heard or about-to-be-spoken words ([[COGS 17 Lecture 12 Notes.pdf#page=2|S1.2]]). This is an aspect of a form of working memory called the **phonological loop**, as when you are told a phone number and rehearse it until you store it ([[COGS 17 Lecture 12 Slides.pdf#page=31|S2.31]]).
+
+**2. Phonemic paraphasia**: substituting the wrong phoneme for part of a word. "Happy" becomes "hippy" (a different word) and "party" becomes "partoo" (nonsense) ([[COGS 17 Lecture 12 Notes.pdf#page=2|S1.2]]). The materials disagree here: elsewhere both substitutions are called words, only one of them possibly appropriate ([[COGS 17 Lecture 12 Slides.pdf#page=32|S2.32]]).
+
+**3. Impaired conversational exchange.** Patients may be able to generate and understand sentences yet have difficulty carrying on a coherent conversation ([[COGS 17 Lecture 12 Slides.pdf#page=33|S2.33]]).
+
+Damage to other white-matter connections between the temporal and frontal lobes may leave speech meaningful and fluent and comprehension fairly good, but still cause problems in conversation. It may also impair lip reading and the processing of facial expression, especially when the right STS (superior temporal sulcus, biological motion) is involved ([[COGS 17 Lecture 12 Notes.pdf#page=2|S1.2]]; [[COGS 17 Lecture 12 Slides.pdf#page=34|S2.34]]). These connections and functions are actually dominant in the right hemisphere ([[COGS 17 Lecture 12 Slides.pdf#page=34|S2.34]]).
+
+### The McGurk effect
+
+Speech is multimodal. In the McGurk effect, you hear "Ba-ba" from the monitor while you see lips making "ga-ga", and you perceive "Da-da" ([[COGS 17 Lecture 12 Slides.pdf#page=36|S2.36]]).
+
+```mermaid
+flowchart LR
+    A["You HEAR: Ba-ba"] --> P["You PERCEIVE: Da-da"]
+    B["You SEE: Lips ga-ga"] --> P
+```
+
+([[COGS 17 Lecture 12 Slides.pdf#page=36|S2.36]])
+
+## Many areas are involved in language
+
+Broca's and Wernicke's areas are not the whole story. Both hemispheres and multiple cortical and subcortical areas take part ([[COGS 17 Lecture 12 Notes.pdf#page=2|S1.2]]).
+
+| Area | Contribution to language |
+| --- | --- |
+| Occipital lobe | Visual imagery |
+| Parietal lobe | Spatial relationships, spatial metaphors (e.g. "He is on the right path", "She is going crazy") |
+| Orbito-frontal cortex | Social appropriateness |
+| Precuneus (medial parietal lobe) | Episodic memory, self perspective |
+| Cerebellum | Articulation as a motor sequence; attention shifting (dentate nucleus) |
+| Limbic system | Mediates emotion, activates memories |
+| Basal ganglia | Pragmatic goals, articulation sequences, context shifting |
+
+([[COGS 17 Lecture 12 Slides.pdf#page=37|S2.37]]; [[COGS 17 Lecture 12 Slides.pdf#page=38|S2.38]])
+
+The FOXP2 gene (the "language gene") influences basal ganglia output to the cortex and to subcortical areas ([[COGS 17 Lecture 12 Slides.pdf#page=38|S2.38]]). Some language skills are also lateralized to the right hemisphere ([[COGS 17 Lecture 12 Slides.pdf#page=39|S2.39]]).
+
+## Right-hemisphere specializations
+
+The right hemisphere is not as well studied or understood as the left, but we are lateralized to it for some cognitive functions ([[COGS 17 Lecture 12 Slides.pdf#page=40|S2.40]]).
+
+**Global processes.** The right hemisphere does global pattern recognition rather than local, detailed analysis ([[COGS 17 Lecture 12 Notes.pdf#page=2|S1.2]]). Magnocellular (low spatial frequency) paths dominate over parvocellular (high spatial frequency) paths in the right occipital lobe. The right hemisphere organizes narrative, putting the "big picture" over details and getting the "gist", so it is also involved in getting a joke ([[COGS 17 Lecture 12 Slides.pdf#page=41|S2.41]]).
+
+**Music.** It processes musical patterns and the emotional interpretation of music. Music is complex and involves many brain areas ([[COGS 17 Lecture 12 Slides.pdf#page=42|S2.42]]). This is probably related to global pattern recognition, organization and interpreting affective tonal qualities ([[COGS 17 Lecture 12 Notes.pdf#page=2|S1.2]]).
+
+**Spatial abilities.** Damage especially to the right parietal lobe can lead to deficits in spatial relations, map reading, some types of mathematics and solving puzzles ([[COGS 17 Lecture 12 Slides.pdf#page=43|S2.43]]). Split-brain patients complete a picture puzzle better with the left hand ([[COGS 17 Lecture 12 Notes.pdf#page=2|S1.2]]). Parietal damage also impairs generating and using your own "cognitive map" (patients resort to landmarks to get around) and perceiving or discussing relations such as over/under and left of/right of ([[COGS 17 Lecture 12 Notes.pdf#page=2|S1.2]]).
+
+**Socio-emotional processes.** These include the nonlinguistic aspects of language interpretation, emotional expression and interpretation, and recognizing sarcasm and irony. Damage especially to the right frontal lobe can lead to deficits in these ([[COGS 17 Lecture 12 Slides.pdf#page=44|S2.44]]). Emotional expression is reduced in the face and in speech (monotone, little inflection), and recognizing and categorizing emotion in others is reduced. This includes failing to recognize sarcasm and humor ([[COGS 17 Lecture 12 Notes.pdf#page=2|S1.2]]).
+
+> [!example] Worked example: "Do you love me?"
+> Asked "Do you love me?", the answer "...Yeah..." is read by the left hemisphere as affirmative ("Affirmative!") and by the right hemisphere as a warning ("Uh oh!"). ([[COGS 17 Lecture 12 Slides.pdf#page=44|S2.44]])
+
+> [!warning] Common confusion
+> In normal people both hemispheres participate in and contribute to all of these functions. The differences are in dominance, timing and how coordinated the hemispheres are. ([[COGS 17 Lecture 12 Slides.pdf#page=45|S2.45]]; [[COGS 17 Lecture 12 Notes.pdf#page=2|S1.2]])
+
+## Know for the exam
+
+- [ ] Define lateralization and explain what the Wada test does and why it anesthetizes only one hemisphere ([[COGS 17 Lecture 12 Slides.pdf#page=6|S2.6]]; [[COGS 17 Lecture 12 Slides.pdf#page=7|S2.7]]).
+- [ ] State which hemisphere is usually dominant for language, handedness, visuo-spatial tasks and socio-emotional processes ([[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]).
+- [ ] Review the visual, somatosensory and motor crossovers, and the bilateral auditory crossover ([[COGS 17 Lecture 12 Notes.pdf#page=1|S1.1]]; [[COGS 17 Lecture 12 Slides.pdf#page=5|S2.5]]).
+- [ ] Explain interference with the lyrics and tapping examples, and the hemispheric-competition account of stuttering ([[COGS 17 Lecture 12 Slides.pdf#page=8|S2.8]]; [[COGS 17 Lecture 12 Slides.pdf#page=9|S2.9]]).
+- [ ] Describe the planum temporale asymmetry and the corpus callosum, anterior commissure and split-brain surgery ([[COGS 17 Lecture 12 Slides.pdf#page=10|S2.10]]; [[COGS 17 Lecture 12 Slides.pdf#page=13|S2.13]]; [[COGS 17 Lecture 12 Slides.pdf#page=16|S2.16]]).
+- [ ] Predict split-brain results: which hand can identify the matching object, and why visual crossover at the optic chiasm does not explain it ([[COGS 17 Lecture 12 Slides.pdf#page=14|S2.14]]).
+- [ ] Contrast Broca's, Wernicke's and conduction aphasia by damage site and symptoms, with the examples given ([[COGS 17 Lecture 12 Slides.pdf#page=18|S2.18]]; [[COGS 17 Lecture 12 Slides.pdf#page=24|S2.24]]; [[COGS 17 Lecture 12 Slides.pdf#page=29|S2.29]]).
+- [ ] Explain closed-class versus open-class terms and the repeat and read examples ([[COGS 17 Lecture 12 Slides.pdf#page=20|S2.20]]).
+- [ ] Define agrammatism, anomia, pure word deafness, phonemic paraphasia and the phonological loop ([[COGS 17 Lecture 12 Slides.pdf#page=20|S2.20]]; [[COGS 17 Lecture 12 Slides.pdf#page=21|S2.21]]; [[COGS 17 Lecture 12 Slides.pdf#page=26|S2.26]]; [[COGS 17 Lecture 12 Slides.pdf#page=28|S2.28]]; [[COGS 17 Lecture 12 Slides.pdf#page=31|S2.31]]; [[COGS 17 Lecture 12 Slides.pdf#page=32|S2.32]]).
+- [ ] Name the other areas involved in language (occipital, parietal, orbito-frontal, precuneus, cerebellum, limbic system, basal ganglia) and what each contributes ([[COGS 17 Lecture 12 Slides.pdf#page=37|S2.37]]; [[COGS 17 Lecture 12 Slides.pdf#page=38|S2.38]]).
+- [ ] List the right hemisphere's specializations: global processes, music, spatial abilities and socio-emotional processes ([[COGS 17 Lecture 12 Slides.pdf#page=41|S2.41]]; [[COGS 17 Lecture 12 Slides.pdf#page=42|S2.42]]; [[COGS 17 Lecture 12 Slides.pdf#page=43|S2.43]]; [[COGS 17 Lecture 12 Slides.pdf#page=44|S2.44]]).
+- [ ] Explain why both hemispheres contribute to all of these functions ([[COGS 17 Lecture 12 Slides.pdf#page=45|S2.45]]).

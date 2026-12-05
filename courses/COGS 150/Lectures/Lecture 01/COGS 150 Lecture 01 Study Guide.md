@@ -1,161 +1,294 @@
-# COGS 150 — Lecture 01: LLMs and Cognitive Science & History of Neural Networks
+# COGS 150 Lecture 01: Large Language Models and Cognitive Science
 
-> [!abstract] Executive Summary & Scope
-> This study guide synthesizes the foundational concepts introduced in COGS 150 Lecture 01 and Krogh (2008), establishing the intersection of Large Language Models (LLMs), cognitive science, and artificial neural networks. An LLM is defined as a multi-layered neural network with billions or trillions of parameters trained on massive text corpora using next-token or masked-token prediction paradigms `(Slides 14, 16)`. The curriculum traces historical paradigms of the mind—from behaviorism (stimulus-response associations) to cognitivism (mental representations and rules) `(Slides 37–40)`—and maps David Marr’s four levels of analysis to cognitive systems `(Slide 42)`. Furthermore, the guide details the historical arc of artificial neural networks: starting with the McCulloch-Pitts binary threshold neuron (1943) `(Slides 44–66)`, Frank Rosenblatt's Perceptron and the introduction of learning rules `(Slides 69–81)`, Minsky and Papert's discovery of the XOR non-linear separability limitation leading to AI Winter #1 `(Slides 83–105)`, and the eventual rescue of connectionism via multi-layer feed-forward architectures, backpropagation algorithms, and deep learning `(Slides 106–117; Krogh 2008)`.
+## What this lecture is about
 
----
+A large language model (LLM) is a neural network with many parameters, trained on text to predict the next word ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=16|S16]]). The first meeting introduces that idea, argues that cognitive science is well placed to study these systems, and then retells the history behind them: from the 1943 artificial neuron, through the perceptron and the first "AI winter", to hidden layers, backpropagation and ChatGPT ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=35|S35]]). The history matters because many current debates about neural networks are old ones ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=34|S34]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## What a language model does
 
-### Introduction to Large Language Models & Cognitive Science
-- **Definition & Mechanics of a Language Model**: 
-  - A language model is formally defined as a probabilistic model of language that assigns mathematical probabilities to words or sequences of words `(Slides 7–8)`. Given a specific linguistic context $c$ (e.g., *"She likes her coffee with cream and ____"*), the model calculates the probability $P(w|c)$ of upcoming candidate words $w$ (e.g., *sugar*, *salt*, *mercury*, *happen*) `(Slides 8–12)`.
-  - Simple implementation via $n$-gram frequency counting divides the frequency of a word occurring in a specific context by the overall frequency of that context `(Slides 9–13)`.
-- **Definition of a Large Language Model (LLM)**: 
-  - An LLM is a large artificial neural network trained on vast text datasets (often trillions of words) using parameters numbering in the billions or trillions to predict upcoming or masked tokens `(Slides 14–18)`.
-  - Structural anatomy consists of multiple sequential layers containing computational units ("neurons" or nodes), interconnected by weighted directed edges ("weights" or parameters) `(Slides 19–21)`.
-- **Autoregressive Prediction Power & Societal Impact**: 
-  - Although LLMs function fundamentally as advanced auto-complete engines, next-token prediction scales to solve complex non-linguistic tasks spanning the labor market, scientific discovery, creativity, and security `(Slides 24–26)`.
-  - Probing the "black box" of LLMs mirrors cognitive science research on human and animal minds, utilizing behavioral and internalist approaches across psychology, philosophy, neuroscience, and anthropology `(Slides 27–28)`.
+A **language model** is a probabilistic model of language that assigns probabilities to words or word sequences ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=7|S7]]). Given the context "She likes her coffee with cream and ____", the model must say how likely each candidate continuation is: *sugar*, *salt*, *mercury*, *happen* ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=8|S8]]).
 
-### Historical Paradigms of the Mind & Levels of Analysis
-- **Behaviorism**: 
-  - Dominant prior to introspectionism/cognitivism, behaviorism emphasizes observable behavior and learned stimulus-response associations (e.g., classical conditioning with Pavlovian dogs or operant conditioning with Skinnerian rats) `(Slides 37–38)`.
-  - Core insight: Generating correct behavioral outputs depends entirely on structured "training data" and environmental rewards.
-- **Cognitivism**: 
-  - Emerging in the mid-1950s, cognitivism challenged behaviorism through three key arguments: (1) understanding the mind requires studying internal *mental representations* and states, not just overt behavior; (2) much of human cognition (e.g., language acquisition) relies on innate architecture rather than pure statistical learning (*nature vs. nurture*); and (3) learned associations alone cannot account for the novelty, creativity, and adaptivity of human thought `(Slides 39–40)`.
-- **David Marr’s Four Levels of Analysis (1980)**: 
-  - Any cognitive process must be examined across distinct explanatory tiers `(Slide 42)`:
-    1. *Computational level*: What is the system computing, and what are the logical goals?
-    2. *Representational level*: What specific formal representations and algorithms mediate inputs and outputs?
-    3. *Implementational level*: How is the algorithm physically instantiated in hardware or biological neural tissue?
-    4. *Evolutionary level*: How did the system increase biological fitness and what selective pressures shaped it?
+> [!definition] Language model
+> A probabilistic model of language that assigns probabilities to words or word sequences. ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=7|S7]])
 
-### History of Artificial Neural Networks: From McCulloch-Pitts to Perceptrons
-- **The McCulloch-Pitts Artificial Neuron (1943)**: 
-  - Developed by Warren McCulloch and Walter Pitts as a proof-of-concept demonstrating that biological neural "all-or-none" firing properties can analogize to logical operations `(Slides 44–52; Krogh 2008)`.
-  - Architecture aggregates binary inputs $x_i$, sums them, and evaluates whether the total exceeds an absolute threshold $t$ to output a binary 1 or 0 `(Slides 53–58; Krogh 2008)`:
-    - *OR Gate*: Fires if $\sum x_i \geq 1$ `(Slides 54–58)`.
-    - *AND Gate*: Fires if all inputs equal 1, meaning $\sum x_i \geq N$ (where $N$ is total inputs) `(Slides 59–61)`.
-    - *NOT Gate*: Multiplies input by a weight of $-1$ against a threshold `(Slides 62–66)`.
-  - *Major Limitation*: Weights and thresholds were entirely hard-coded rather than dynamically learned from experience `(Slide 67)`.
-- **Hebbian Learning & Perceptrons (1957)**: 
-  - Donald Hebb formulated synaptic plasticity ("Cells that fire together, wire together"), establishing that experience can update connection weights `(Slide 68; Krogh 2008)`.
-  - Frank Rosenblatt proposed the **Perceptron**, combining the McCulloch-Pitts threshold unit with an iterative learning mechanism driven by prediction errors `(Slides 69–81; Krogh 2008)`.
-  - Perceptron computational steps: (1) Multiply each input $x_i$ by its weight $w_i$; (2) Sum the products $\sum w_i x_i$; (3) Add a bias term $b$; (4) Pass the aggregate sum through an activation function $g(\cdot)$ `(Slides 70–73; Krogh 2008)`.
+### The simple counting solution (an n-gram model)
 
-### The AI Winters: XOR Limitations, Hidden Layers, and Backpropagation
-- **The XOR Problem and AI Winter #1**: 
-  - In 1969, Marvin Minsky and Seymour Papert published *Perceptrons*, proving mathematically that single-layer perceptrons are incapable of solving non-linearly separable logical functions such as the **Exclusive-OR (XOR)** operation `(Slides 83–105; Krogh 2008)`.
-  - Geometrically, linearly separable functions (AND, OR) can be partitioned in input space by a single straight line (hyperplane) `(Slides 95–97; Krogh 2008)`. XOR data points require two intersecting lines, rendering single-layer perceptrons structurally blind to non-linear boundaries `(Slides 98–104)`.
-  - This placed an upper bound on single-layer capabilities, causing research funding and interest to collapse—the first "AI Winter" `(Slide 105)`.
-- **Hidden Layers & Backpropagation (1980s Resurgence)**: 
-  - The theoretical solution to non-linear separability involved inserting intermediate **hidden layers** between input and output layers, scaling parameters to model complex decision surfaces `(Slides 107–110; Krogh 2008)`:
-    - A standard multi-layer perceptron (feed-forward network) comprises an input layer (performing no computation), one or more hidden layers, and an output layer `(Krogh 2008)`.
-  - Training multi-layer networks required the invention of **backpropagation** (popularized by Rumelhart, Hinton, and Williams in 1986) `(Slides 111–113; Krogh 2008)`:
-    1. *Forward Pass*: Input data propagates forward through network weights to generate a prediction $y'$ `(Slide 111)`.
-    2. *Error Computation*: Calculate total squared error between predicted outputs and target values `(Slides 112–113; Krogh 2008)`.
-    3. *Backward Pass*: Propagate the error signal backward through the network using calculus (gradient descent) to quantify each weight's contribution to the error `(Slides 113–115; Krogh 2008)`.
-    4. *Weight Update*: Adjust weights iteratively to minimize total error `(Slide 113)`.
-- **AI Winter #2 & Modern Deep Learning**: 
-  - Despite backpropagation, computational constraints, limited datasets, and competition from Support Vector Machines (SVMs) led to a second AI winter in the late 1980s/1990s `(Slides 114–115)`.
-  - The modern deep learning era ignited around 2000s–2012 due to hardware expansion, massive datasets, and algorithmic refinements, culminating in ImageNet (2012), Word2Vec (2013), Transformers/Attention (2017–2018), and ChatGPT (2022) `(Slides 116–117)`.
+How would a model know the probabilities? The "simple" solution has three steps ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=9|S9]]):
 
----
+1. Find a text corpus. ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=9|S9]])
+2. Count the number of times $w_i$ appears in context $c$. ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=9|S9]])
+3. Divide this by the number of times context $c$ occurs overall. ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=9|S9]])
 
-## 2. Key Terminology & Comparative Taxonomy
+Here $w_i$ is a candidate word and $c$ is the context ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=12|S12]]). The exact sentence may never occur in the corpus, so the context is simplified, here to "cream and …" ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=10|S10]]). Counting what follows "cream and …" in 100 occurrences gives the probabilities $P(w|c)$:
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Language Model** | A probabilistic model of language that assigns mathematical probabilities $P(w\|c)$ to words or word sequences based on preceding linguistic context $c$ `(Slides 7–8)`. |
-| **$N$-gram Language Model** | A simple probabilistic model that calculates word likelihood by dividing the corpus frequency of a target word in a specific local context by the overall frequency of that context `(Slides 9–13)`. |
-| **Large Language Model (LLM)** | A deep neural network comprising billions or trillions of parameters, trained on massive text corpora (trillions of words) using next-token or masked-token prediction paradigms `(Slides 14–16)`. |
-| **Behaviorism** | A scientific paradigm emphasizing observable behavior and learned stimulus-response associations driven by environmental training data and reward contingencies `(Slides 37–38)`. |
-| **Cognitivism** | A scientific paradigm emerging in the 1950s asserting that understanding the mind requires studying internal mental representations, states, and innate rules rather than overt behavior alone `(Slides 39–40)`. |
-| **McCulloch-Pitts Neuron** | A simplified mathematical model of a biological neuron (1943) that aggregates binary inputs and fires a binary 1 if the weighted sum exceeds a fixed threshold $t$ `(Slides 44–52; Krogh 2008)`. |
-| **Perceptron** | A single-layer neural network proposed by Frank Rosenblatt that extends the McCulloch-Pitts neuron by introducing an iterative learning rule to update weights based on prediction errors `(Slides 69–81; Krogh 2008)`. |
-| **Hyperplane** | A decision boundary in input space defined by points where the total weighted input equals the activation threshold (a line in 2D dimensions, a plane in 3D) `(Krogh 2008)`. |
-| **Linear Separability** | A property of classification problems where distinct classes can be completely separated by a single linear hyperplane; non-separable problems require multi-layer architectures `(Krogh 2008)`. |
-| **Exclusive-OR (XOR)** | A canonical non-linearly separable logical function where output is 1 if exactly one input is 1, and 0 otherwise; impossible for single-layer perceptrons to solve `(Slides 88–104; Krogh 2008)`. |
-| **Feed-Forward Network** | A multi-layer perceptron containing an input layer, one or more hidden layers, and an output layer, where information flows strictly forward without recurrent loops `(Slides 107–110; Krogh 2008)`. |
-| **Backpropagation** | A numerical optimization technique utilizing gradient descent and calculus to propagate error signals backward through network layers, updating weights to minimize total squared error `(Slides 111–113; Krogh 2008)`. |
-| **Over-fitting** | A modeling failure where a network possesses excessive free parameters relative to training examples, fitting noise perfectly while generalizing poorly to independent test data `(Krogh 2008)`. |
+| Word | Count after "cream and …" (100x) | P(w\|c) |
+| --- | --- | --- |
+| sugar | 90x | 90% |
+| salt | 10x | 10% |
+| mercury | 0x | 0% |
+| happen | 0x | 0% |
 
----
+([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=12|S12]])
 
-## 3. Structural Architecture & Systems Dynamics
+This is a simple implementation of an **n-gram language model** ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=13|S13]]). It raises the question of what makes an LLM "large" ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=13|S13]]).
+
+## What makes an LLM an LLM
+
+A **large language model** is a large neural network trained to predict upcoming (or masked) words or word sequences ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=14|S14]]). Three ingredients define it: a neural-network architecture, a big size (billions or trillions of parameters), and lots of training data (sometimes trillions of words) ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=14|S14]]). The course promises to explain what all this means by the end ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=14|S14]]).
+
+> [!definition] Large Language Model (LLM)
+> A neural network with many parameters trained on text data, typically using a next- (or masked-) token prediction paradigm. ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=16|S16]])
+
+The pieces of the network:
+
+- An LLM has multiple **layers** ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=19|S19]]).
+- Each layer contains some number of "neurons" (nodes) ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=20|S20]]).
+- Connections between nodes are called **weights** (or **parameters**) ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=21|S21]]).
+
+> [!figure] Diagram: text going into a stack of layers
+> The prompt "I like my coffee with cream and ___" enters a box labeled BERT with encoder layers numbered 1, 2 and 12; the box stands for a stack of layers. A small diagram beside it shows one layer's nodes connected to the next layer's nodes by arrows of different thickness, which are the weights. ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=21|S21]])
+
+The output is a ranking of candidate words ("Sugar? … Salt? … Dog?") ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=22|S22]]).
+
+### Prediction goes a long way
+
+LLMs are "just" auto-complete, but auto-complete can be surprisingly powerful ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=24|S24]]). They also have non-linguistic applications ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=25|S25]]).
+
+> [!figure] Collage of headlines and screenshots: non-linguistic uses of LLMs
+> A set of screenshots: a headline about researchers populating a tiny virtual town with AI, a paper on predicting atomic-level protein structure with a language model, an AgentGPT page, a self-driving lab illustration, and an essay on text as the universal interface. They are examples of uses beyond text completion. ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=25|S25]])
+
+They could have huge impacts on society: on the labor market, scientific discovery, creativity and security ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=26|S26]]). Since ChatGPT's release in late 2022, the news has included a bar-exam headline, a chatbot that unsettled a reporter, a paper on labor market impact, an open letter calling for a pause on giant AI experiments, an executive order on trustworthy AI, and Geoffrey Hinton saying he is scared of the technology he helped build ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=6|S6]]).
+
+> [!figure] Timeline of headlines since ChatGPT (2022)
+> Along an arrow starting at the 2022 ChatGPT release, news items, undated: a headline that GPT-4 beats 90% of lawyers trying to pass the bar; a story on Bing's AI chatbot unsettling a US reporter; a paper on the labor market impact potential of large language models; an open letter calling for a pause on giant AI experiments; a fact sheet on a presidential executive order on safe, secure and trustworthy AI; and Geoffrey Hinton on why he is now scared of the tech he helped build. ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=6|S6]])
+
+## Why cognitive science
+
+Despite having built LLMs, we know surprisingly little about how they work ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=27|S27]]). Open questions include: whether LLMs "understand" the language they produce, what they "know" about the world, what abilities they have and how to measure them, what "kind of thing" an LLM is, what different layers "do", and whether LLMs could have "goals" and pose a threat ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=27|S27]]).
+
+Cognitive scientists already probe similar black boxes: human and animal cognition ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=28|S28]]). That is why cognitive science is "uniquely situated" to study LLMs, and it brings a blend of perspectives ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=28|S28]]):
+
+| Field | Question it asks about LLMs |
+| --- | --- |
+| Psychology | What cognitive capacities does an LLM have? |
+| Philosophy | What "kind of thing" is an LLM? |
+| Neuroscience | How do LLMs work under the hood? |
+| Anthropology | How do LLMs interact with human culture? |
+
+([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=28|S28]])
+
+The course has three goals, each covering roughly a block of meetings ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=30|S30]]):
+
+| Goal | Topics | Meetings | Source |
+| --- | --- | --- | --- |
+| Building foundational knowledge | History of AI; basic n-gram models; "neural" models, transformers | 1-4 | ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=30\|S30]]) |
+| Probing capacity and mechanism | What can LLMs "do"? What can't they do?; LLM-ology: behavioral and internalist approaches | 5-7 | ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=30\|S30]]) |
+| Explore applications and impacts | Frontier models; harms, concerns; linguistic and non-linguistic applications | 8-10 | ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=30\|S30]]) |
+
+([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=30|S30]]; the schedule is approximate.)
+
+## Two paradigms for understanding a mind
+
+The history is organized around major paradigm shifts and major debates about the nature of the mind ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=35|S35]]). Questions that sound new were already argued: can a neural network "think"; are cognitive capacities learned or innate; does cognition require symbolic representations; does it require a body; can it "emerge" from distributed neural circuits ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=34|S34]])?
+
+**Behaviorism** studies observable behavior and learned stimulus-response associations ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=37|S37]]). Before it, the dominant paradigm was introspectionism; behaviorists argued for focusing on what can be observed and measured, and treated "cognition" as learned associations between inputs, actions and rewards ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=37|S37]]). A dog learns to pair a bell with a reward; a rat learns that pressing a button leads to food ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=38|S38]]). The insight is that generating the right behavior is about the right "training data", and the slide asks whether this reminds you of anything ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=38|S38]]).
+
+Around the mid-1950s, **cognitivism** challenged behaviorism on three grounds ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=39|S39]]):
+
+| Argument | Theme |
+| --- | --- |
+| #1: To understand the mind, we need to study mental states, not just behavior. | Mental representations ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=39\|S39]]) |
+| #2: Much of what we know can't be learned from data, like language. | Nature vs. nurture ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=39\|S39]]) |
+| #3: How can learned associations ever generate novel behavior? | Creativity and adaptivity ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=39\|S39]]) |
+
+([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=39|S39]])
+
+Its questions include how many items a person can hold in mind, how people solve reasoning tasks, and what rules underlie the use and acquisition of language ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=40|S40]]). The insight is that understanding behavior benefits from studying the representations that produce it ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=40|S40]]).
+
+> [!definition] Behaviorism vs. cognitivism
+> Behaviorism emphasizes associations between inputs (data) and outputs (behaviors). Cognitivism emphasizes the representations or rules that govern behavior. ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=41|S41]])
+
+### Marr's levels of analysis
+
+In the 1980s, the neuroscientist David Marr argued that any cognitive process can and should be studied at multiple levels ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=42|S42]]):
+
+1. **Computational:** what is the system doing?
+2. **Representational:** what representations mediate input/output?
+3. **Implementational:** how is it implemented in the physical world?
+4. **Evolutionary:** how does the system or process increase fitness, and what selected for it? ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=42|S42]])
+
+This framework is meant as a guide to thinking about the study of LLMs ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=42|S42]]).
+
+## The artificial neuron (1943)
+
+Walter Pitts (1923-1969) and Warren McCulloch (1898-1969) asked whether the nervous system is a kind of "computing device" ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=44|S44]]). Pitts was self-taught and fascinated by mathematical logic, computing and neurobiology; McCulloch was a neurophysiologist with similar interests ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=44|S44]]).
+
+The starting observation: biological neurons appear to be all-or-none. If activation exceeds a threshold the neuron "fires", otherwise it does not ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=45|S45]]). Real neurons are more complex, but the system is also categorical, which suggests an analogy to logic gates ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=46|S46]]).
+
+Two gates, in truth-table form:
+
+| Gate | Rule | Example |
+| --- | --- | --- |
+| AND | requires that both inputs be TRUE ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=47\|S47]]) | TRUE AND FALSE gives FALSE ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=48\|S48]]) |
+| OR | fire if ≥1 input is 1 ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=49\|S49]]) | FALSE OR FALSE gives FALSE ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=50\|S50]]) |
+
+The **McCulloch-Pitts artificial neuron** (1943) was a proof of concept that certain logical operations could be implemented with the machinery of simplified neurons ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=52|S52]]). It has two stages: $g$ aggregates the inputs and $f$ makes the decision ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=53|S53]]).
 
 ```mermaid
-graph TD
-    A["Input Layer (x1, x2, ..., xN)"] -->|"Forward Pass & Weight Multiplication (wi xi)"| B["Hidden Layer (Threshold Units / Hyperplanes)"]
-    B -->|"Partial Classifications & Feature Assembly"| C["Output Layer (Activation Function / Sigmoid)"]
-    C -->|"Prediction Generation (y') vs Target (y)"| D["Error Computation (Sum of Squared Differences)"]
-    D -->|"Backward Pass via Gradient Descent (Backpropagation)"| E["Weight & Threshold Optimization"]
-    E -->|"Iterative Weight Updates"| B
+flowchart LR
+    x1["x1"] --> g["g (aggregates inputs)"]
+    x2["x2"] --> g
+    g --> f["f (makes decision)"]
+    f --> y["y"]
 ```
 
----
+([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=53|S53]])
 
-## 4. Quantitative & Statistical Formalism
+### Building gates from the neuron
 
-- **McCulloch-Pitts & Threshold Unit Aggregation**:
-  $$\text{Net Input} = \sum_{i=1}^{N} w_i x_i = w_1 x_1 + w_2 x_2 + \dots + w_N x_N$$
-  The output $y$ is governed by a step transfer function $g(\cdot)$ evaluated against a threshold $t$:
-  $$y = g\left( \sum_{i=1}^{N} w_i x_i - t \right)$$
-  where $g(\text{arg}) = 1$ if $\text{arg} \geq 0$, and $0$ otherwise `(Krogh 2008)`.
+- **OR gate:** fire if at least 1 input is 1; the threshold test is "≥1?" ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=54|S54]]). With inputs 0 and 1 the sum is 1, so the output is 1 ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=58|S58]]).
+- **AND gate:** fire if all inputs are 1; the threshold test is "≥N?" where N is the number of inputs ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=59|S59]]). With inputs 1 and 1 the sum is 2 and the output is 1 ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=61|S61]]). With inputs 0 and 1 the output is 0 ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=62|S62]]).
+- **NOT gate:** return the opposite of the input. The input is multiplied by a weight of −1 and tested with "≥0?" ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=64|S64]]). Input 1 gives −1, and the output is 0 ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=65|S65]]). Input 0 gives 0, and the output is 1 ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=66|S66]]).
 
-- **Perceptron Summation with Bias Term**:
-  $$z = \left( \sum_{i=1}^{N} x_i w_i \right) + b$$
-  where $x_i$ represents input features, $w_i$ represents connection weights, and $b$ represents an adjustable bias term governing activation propensity `(Slides 70–73)`.
+> [!example] Worked example: the AND gate with inputs 0 and 1
+> 1. Sum the inputs: 0 + 1 = 1.
+> 2. The AND gate has two inputs, so N (the number of inputs) is 2.
+> 3. 1 is not ≥ N, so the neuron does not fire and the output is 0. ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=62|S62]])
 
-- **Total Network Error Function**:
-  $$\text{Error} = \sum_{m} \left( y^{(m)} - \hat{y}^{(m)} \right)^2$$
-  where $y^{(m)}$ is the desired target output for training example $m$, and $\hat{y}^{(m)}$ is the actual continuous or binary output generated by the neural network `(Krogh 2008)`.
+Takeaways: this was the first implementation of logic in a biology-inspired system; inputs can be transformed using weights, aggregated, and passed through a threshold; but the weights and thresholds were fixed, not learned, which was a key limitation ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=67|S67]]).
 
----
+## Learning the weights
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+**Hebbian learning.** Donald Hebb (1904-1985), a neuropsychologist, formalized a theory of synaptic plasticity ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=68|S68]]). Its premise: cells that fire together, wire together; repeated activation of neuron B by neuron A strengthens the connection between them ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=68|S68]]). The usable insight is that experience can update the connections ("weights") between neurons ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=68|S68]]).
 
-> [!question] Drill 1: Probabilistic Language Modeling
-> > [!abstract] Question
-> > Given an $n$-gram language model evaluating the context *"She likes her coffee with cream and ____"*, how does the model mathematically determine the probability assigned to the candidate word *sugar*?
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** The $n$-gram model scans a text corpus to calculate the frequency with which the target word ($w_i$) appears immediately following the specific context ($c$). It then divides this frequency by the total number of times context $c$ appears overall in the corpus:
-> > $$P(w_i|c) = \frac{\text{Count}(\text{Context } c \text{ followed by } w_i)}{\text{Count}(\text{Context } c \text{ overall})}$$
-> > For instance, if *"cream and sugar"* occurs 90 times out of 100 occurrences of *"cream and ..."*, the assigned probability $P(\text{sugar}|\text{cream and}) = 0.90$ `(Slides 9–12)`.
+**The perceptron.** Frank Rosenblatt's perceptron is based on the M-P neuron but includes a mechanism to learn weights ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=69|S69]]). It has an aggregation function and an activation function ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=69|S69]]). Krogh's primer describes the same unit as a threshold unit that weighs each input, adds them up, and outputs one above a threshold and zero otherwise ([[Krogh (2008) - What are Artificial Neural networks (Reading 1).pdf#page=1&selection=111,13,112,2|Krogh-2008 PDF p. 1]] %%q: weighs each input and adds them up%%).
 
----
+The aggregation function (steps 1 to 3 on [[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=72|S72]]):
 
-> [!question] Drill 2: Historical Paradigm Shifts in Cognitive Science
-> > [!abstract] Question
-> > Contrast Behaviorism and Cognitivism regarding their core assumptions about what constitutes a cognitive system and how language is acquired.
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > - **Behaviorism** posits that cognition is reducible to observable behavior and learned stimulus-response associations forged through environmental training data and reinforcement contingencies. It rejects unobservable internal mental states `(Slides 37–38)`.
-> > - **Cognitivism** (emerging in the 1950s) argues that overt behavior cannot be understood without studying internal *mental representations* and rules. Furthermore, cognitivists maintain that language and complex knowledge cannot be learned purely from statistical training data (nurture), but require innate cognitive structures and generative mechanisms (nature) `(Slides 39–40)`.
+$$\left(\sum_{i}^{n} x_i w_i\right) + b$$ ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=72|S72]])
 
----
+1. Multiply each input by its weight.
+2. Sum these products.
+3. Add a bias term (toward or against activation).
 
-> [!question] Drill 3: Neural Network Architectures & Logical Operators
-> > [!abstract] Question
-> > Explain why a single-layer McCulloch-Pitts neuron or Perceptron can successfully implement an OR gate but fails completely when tasked with implementing an Exclusive-OR (XOR) gate.
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > An OR gate is **linearly separable**, meaning that in a 2D or 3D input space, the positive output instances (class 1) can be cleanly separated from negative output instances (class 0) by drawing a single straight line or hyperplane `(Slides 95–97; Krogh 2008)`. 
-> > Conversely, the **XOR function** is **non-linearly separable**. When plotted on a coordinate grid, the opposing classes occupy diagonal quadrants that cannot be partitioned by any single straight line without misclassifying data points `(Slides 98–104; Krogh 2008)`. Because a single-layer perceptron can only establish one linear decision boundary, it cannot solve XOR unless intermediate hidden layers are introduced `(Slides 107–110; Krogh 2008)`.
+The term $b$ is the bias term, which pushes toward or against activation ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=72|S72]]). The sum is then passed through an activation function, which maps the activation level to some decision threshold ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=73|S73]]; [[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=69|S69]]).
 
----
+### How weights are learned
 
-> [!question] Drill 4: Backpropagation Mechanics
-> > [!abstract] Question
-> > Describe the four core conceptual steps involved in training a multi-layer feed-forward neural network using the backpropagation algorithm.
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > 1. **Forward Pass**: Given an initial configuration of weights and an input vector, data flows forward through the network layers to generate a prediction $y'$ `(Slide 111)`.
-> > 2. **Error Computation**: The network compares the generated prediction against the target ground truth value to calculate the total squared error `(Slides 111–113; Krogh 2008)`.
-> > 3. **Backward Pass**: The error signal is propagated backward through the network using calculus (gradient descent) to determine how much each individual weight and threshold contributed to the total error (`"how much each weight mattered"`) `(Slides 112–113; Krogh 2008)`.
-> > 4. **Weight Update**: Connection weights are iteratively adjusted in the direction that minimizes the error function `(Slide 113)`.
+The recipe ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=75|S75]]):
+
+1. Show the network examples of the function you want to learn.
+2. Adjust weights according to the prediction errors the network makes.
+3. Repeat until the network can predict the example data.
+
+> [!example] Worked example: one weight, three tries
+> A single-input network uses the "identity" activation function ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=76|S76]]).
+> 1. Initialize $w_1$ at 0 and generate predictions $y'$. Predictions are way too low, so change $w_1$ ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=78|S78]]).
+> 2. Try $w_1 = 2$. Now predictions are too large, so decrease $w_1$ ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=79|S79]]).
+> 3. Try $w_1 = 1$. Close enough ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=80|S80]]).
+
+> [!figure] Scatterplot: predictions against data as the weight changes
+> Grey dots rise in a staircase from lower left to upper right (the data). Light-blue dots are the model's predictions. With $w_1 = 0$ the blue dots lie flat along the bottom axis; with $w_1 = 2$ they sit above the grey dots; with $w_1 = 1$ they lie on top of them. ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=78|S78]]; [[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=79|S79]]; [[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=80|S80]])
+
+In practice a learning rule is applied to adjust the weights, but the key idea is that experience ("training data") provides information for finding the optimal weights; weights are no longer fixed or hard-coded ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=81|S81]]). In a 1958 press release the Navy announced an "embryo of an electronic computer" it expected to walk, talk, see, write, reproduce itself and be conscious of its existence, but not everyone was convinced ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=81|S81]]).
+
+## The XOR problem and the first AI winter
+
+A perceptron can implement a range of logical functions, but in the 1960s Minsky and Papert showed that perceptrons struggle with X-OR ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=89|S89]]). Compare the three truth tables:
+
+| X1 | X2 | OR (Y) | AND (Y) | X-OR (Y) |
+| --- | --- | --- | --- | --- |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 1 | 1 | 0 | 1 |
+| 1 | 0 | 1 | 0 | 1 |
+| 1 | 1 | 1 | 1 | 0 |
+
+(OR: [[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=86|S86]]; AND: [[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=87|S87]]; X-OR, "Exclusive OR": [[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=88|S88]])
+
+The reason is geometric. Plot the four input pairs on a grid, marking the ones with Y = 1. The OR function is **linearly separable** ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=95|S95]]), and so is AND ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=97|S97]]). X-OR is not: there is no way to "draw a line" to separate the two classes ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=99|S99]]).
+
+> [!figure] Grid plots: separating the Y = 1 points with a line
+> A 2-by-2 grid with X1 and X2 each running 0 to 1. For OR, three points are blue (Y = 1) and one grey (0,0), and a straight line cuts the grey point off from the blue ones. For AND, one point is blue (1,1), the other three are grey, and a line again separates them. For X-OR, the blue points are (0,1) and (1,0) and the grey points are (0,0) and (1,1), diagonally opposite, so no single line separates the colors. ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=95|S95]]; [[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=97|S97]]; [[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=99|S99]])
+
+> [!definition] Linear separability
+> A function is linearly separable if a line can be drawn separating its two classes. X-OR is not linearly separable. ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=99|S99]])
+
+Krogh gives the general version: a threshold unit's output flips where the weighted sum equals the threshold; those points form a hyperplane, which is a line in two dimensions, and a problem is linearly separable if the two classes can be separated by a hyperplane ([[Krogh (2008) - What are Artificial Neural networks (Reading 1).pdf#page=1&selection=118,19,119,20|Krogh-2008 PDF p. 1]] %%q: In two dimensions, a hyperplane is a line%%). He also calls the "exclusive or" the canonical example of a nonlinearly separable function ([[Krogh (2008) - What are Artificial Neural networks (Reading 1).pdf#page=2&selection=59,25,60,43|Krogh-2008 PDF p. 2]] %%q: it is the canonical example of a nonlinearly separable function%%).
+
+In *Perceptrons*, Minsky and Papert showed that a single-neuron network cannot implement X-OR. This was devastating to connectionist research and launched the first AI winter ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=104|S104]]). X-OR set an upper bound on what perceptrons could do, so research funding and interest in AI dried up ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=105|S105]]). Both McCulloch and Pitts died in 1969, believing their work would not go anywhere ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=105|S105]]). Even decades later, the question of what neural networks can and can't do never really went away ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=105|S105]]).
+
+## Hidden layers and backpropagation
+
+An in-principle solution was known even in the 1960s: hidden layers ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=107|S107]]). A single-layer perceptron cannot solve X-OR ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=107|S107]]). Adding a hidden layer between input and output adds parameters, which lets the model solve more complex functions ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=110|S110]]).
+
+```mermaid
+flowchart LR
+    x1["x1"] -->|w| h1["h1"]
+    x1 -->|w| h2["h2"]
+    x2["x2"] -->|w| h1
+    x2 -->|w| h2
+    h1 -->|w| y["y"]
+    h2 -->|w| y
+```
+
+Input layer: x1, x2. Hidden layer: h1, h2. Output layer: y. ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=110|S110]])
+
+Krogh makes the same point for his cancer example: an X-OR-like problem requires a multi-layer network ([[Krogh (2008) - What are Artificial Neural networks (Reading 1).pdf#page=2&selection=63,17,65,6|Krogh-2008 PDF p. 2]] %%q: it would be necessary to use a multi-layer network to classify the tumors%%).
+
+The catch: learning the weights of larger models was computationally intractable until the 1980s ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=110|S110]]).
+
+**Backpropagation** is a method for "training" neural network models, that is, identifying the optimal configuration of weights ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=111|S111]]). It has four steps ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=113|S113]]):
+
+1. **Forward pass:** given a configuration of weights, run the input through the network and obtain predictions. ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=113|S113]])
+2. **Compute error:** compare predictions to real values; how much error? ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=113|S113]])
+3. **Backward pass:** propagate the error signal back through the network to figure out how much each weight "mattered". ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=113|S113]])
+4. **Update weights** to minimize error. ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=113|S113]])
+
+The real implementation relies on calculus; this is the conceptual intuition ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=113|S113]]).
+
+Krogh adds detail: training starts with all weights set to small random numbers, and the squared difference between the output and the desired output is measured ([[Krogh (2008) - What are Artificial Neural networks (Reading 1).pdf#page=2&selection=71,33,72,40|Krogh-2008 PDF p. 2]] %%q: Training starts by setting all the weights in the network to small random numbers.%%).
+
+> [!warning] Common confusion
+> The "backward" in backpropagation refers to the error signal, which is propagated back through the network to work out how much each weight "mattered". ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=113|S113]])
+
+Krogh also warns about **over-fitting**, which occurs when the network has too many parameters to be learned from the number of examples available ([[Krogh (2008) - What are Artificial Neural networks (Reading 1).pdf#page=3&selection=23,8,24,4|Krogh-2008 PDF p. 3]] %%q: Over-fitting occurs when the network has too many parameters to be learned from the number of examples%%). A network that overfits is unlikely to generalize well to inputs it was not trained on ([[Krogh (2008) - What are Artificial Neural networks (Reading 1).pdf#page=3&selection=24,19,25,48|Krogh-2008 PDF p. 3]] %%q: A network that overfits the training data is unlikely to generalize well%%).
+
+## Winter #2 and modern times
+
+Backpropagation brought a resurgence of interest and another hype cycle, but computational limits still capped what the systems could do ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=114|S114]]). Funding dried up again, alongside interest in symbolic approaches to AI and in alternative machine-learning approaches such as support vector machines ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=114|S114]]). An "eternal debate" is whether AI systems should be primarily symbolic (rule-based, explicit symbols) or connectionist (neural networks) ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=115|S115]]).
+
+In the 2000s, deep learning brought another resurgence, through improvements in training and architectures, more computational resources and larger datasets ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=116|S116]]). In 2012, neural networks won the ImageNet challenge, and since then they have been applied more and more to language: word2vec (2013), BERT (2018), ChatGPT (2022) ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=116|S116]]).
+
+```mermaid
+flowchart LR
+    a["1943: M-P neuron"] --> b["1957: implemented perceptron"]
+    b --> c["1969: Perceptrons published"]
+    c --> d["AI winter #1"]
+    d --> e["1986: back-propagation paper"]
+    e --> f["1988-1990s: AI winter #2"]
+    f --> g["2012: ImageNet challenge won"]
+    g --> h["2013: word2vec"]
+    h --> i["2017-2018: attention, transformers"]
+    i --> j["2022: ChatGPT"]
+    j --> k["2023: more LLMs, concerns, debates"]
+    k --> l["2026: ????"]
+```
+
+([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=117|S117]])
+
+## What comes next
+
+The lab meeting that day is a scaffolded introduction to Python in Google Colab; next time is help with Lab 1. The initial Canvas survey and the response to reading [2] are also due. The next lecture is on language modeling and distributional semantics ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=120|S120]]).
+
+## Know for the exam
+
+- [ ] Define a language model and an LLM, and explain what makes an LLM "large" ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=14|S14]]; [[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=16|S16]]).
+- [ ] Compute $P(w|c)$ from counts in a simple n-gram model ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=12|S12]]).
+- [ ] Define layers, neurons (nodes) and weights/parameters ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=21|S21]]).
+- [ ] Contrast behaviorism and cognitivism, with the three arguments against behaviorism ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=39|S39]]; [[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=41|S41]]).
+- [ ] List Marr's four levels of analysis ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=42|S42]]).
+- [ ] Trace an input through an M-P neuron acting as an AND, OR or NOT gate ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=54|S54]]; [[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=59|S59]]; [[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=64|S64]]).
+- [ ] State what the perceptron added to the M-P neuron and write the aggregation function ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=69|S69]]; [[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=72|S72]]).
+- [ ] Explain why X-OR is not linearly separable and why that caused the first AI winter ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=99|S99]]; [[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=104|S104]]).
+- [ ] Explain how hidden layers address X-OR and list the four steps of backpropagation ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=110|S110]]; [[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=113|S113]]).
+- [ ] Place the key events on the timeline from 1943 to 2022 ([[COGS 150 Lecture 01 Slides - LLMs and Cognitive Science.pdf#page=117|S117]]).

@@ -1,184 +1,360 @@
-# COGS 17 — Lecture 02: Neurobiology of Cognition (Structure & Function of Cells in the Nervous System & The Synapse)
+# COGS 17 Lecture 02: Structure and Function of Cells in the Nervous System
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This study guide provides an exhaustive, source-grounded active-recall breakdown of cellular neurobiology, covering the physical and electrochemical foundations of neural communication `(Slides 1–70, Lecture 2a & Slides 1–66, Lecture 2b)`. It details subcellular organelle functions, passive and active transmembrane ion gradients, the mechanics of the all-or-none action potential, saltatory conduction via myelination, chemical synaptic transmission (ionotropic and metabotropic mechanisms), summation principles, pharmacological agonism/antagonism, and structural/metabolic exceptions such as autoreceptors and axoaxonal synapses.
+## What this lecture is about
 
----
+Neurons pass information by changing the electrical charge across their membranes, and they pass it to the next cell with chemicals. The story builds from the ground up. First comes the cell itself and the difference between neurons and glia ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]). Then the resting charge of a neuron, the action potential that travels down the axon, and how myelin speeds it up ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]). The second half covers the synapse, where neurotransmitters carry the message across a gap, and the many ways drugs, diet and the cell's own machinery can modify that message ([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]], [[COGS 17 Lecture 02B Notes.pdf#page=2|S3.2]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## The cell and its parts
 
-### Subcellular Structures & Cellular Constituents `(Slides 1–8, Lecture 2a)`
-- **Soma (Cell Body):** Contains cytoplasm and core organelles; houses the nucleus where DNA stores instructions for protein production `(Slides 1–3)`.
-- **Nucleus & Ribosomes:** DNA dispatches messenger RNA (mRNA) to ribosomes. Ribosomes synthesize proteins critical for cell structure, transport, metabolism, and membrane gate construction `(Slide 1)`.
-- **Mitochondria:** Synthesize adenosine triphosphate (ATP), releasing metabolic energy to power active, energy-demanding cellular functions `(Slide 1)`. Mitochondria cluster densely in active metabolic zones, such as presynaptic terminal buttons `(Slide 1)`.
-- **Double Lipid Membrane:** A lipid bilayer measuring approximately 8 nm thick containing hydrophobic tails. Permeable to small molecules ($\text{H}_2\text{O}$, $\text{O}_2$, $\text{CO}_2$, and select fats) while remaining generally impermeable to charged ions and large molecules `(Slides 1–3)`.
-- **Glial Cells (Glia):** Non-neural cells comprising roughly 50% of brain mass by weight, outnumbering neurons 10-to-1 despite being approximately one-tenth the size `(Slides 1, 5)`. Glia do not directly participate in information transfer `(Slide 1)`:
-  - **Astrocytes:** Provide metabolic nutrients to neurons, maintain the blood-brain barrier, recycle neurotransmitters (NTs), and remove cellular debris `(Slide 1)`.
-  - **Microglia:** Proliferate in regions of neural tissue damage, functioning as the central nervous system's immune cells to remove toxic materials `(Slide 1)`.
-  - **Schwann Cells:** Myelinate axons in the peripheral nervous system (PNS) by wrapping entirely around axonal segments `(Slide 1)`.
-  - **Oligodendrocytes:** Extend specialized cellular arms to myelinate multiple axonal segments in the central nervous system (CNS) `(Slide 1)`.
-  - **Ependymal Cells:** Line brain ventricles, secrete cerebrospinal fluid (CSF), and beat cilia to circulate CSF `(Slide 1)`.
-  - **Radial Glia:** Guide the physical migration and axonal growth of developing neurons during embryogenesis `(Slide 1)`.
-  - **Pathology:** Unlike most mature neurons, many glial cells retain regenerative capacity; runaway glial cell proliferation results in gliomas (brain tumors) `(Slide 1)`.
-- **Neurons:** Specialized cells optimized for intercellular information transfer via specialized processes and selectively permeable membranes `(Slide 1)`. Cell body diameters range from $\sim 4 \times 10^{-6}\text{ m}$ (making a scaled-up neuron car-sized render axonal trees up to 2 meters long—a million times longer than the soma) `(Slide 7)`.
+Most cells in the body, including nervous system cells, share the same basic features. The **soma** is the cell body, the **cytoplasm** is the fluid inside the cell, and the **extracellular fluid** is the fluid outside it ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]).
 
-### Electrochemical Gradients & Resting Membrane Potential `(Slides 9–30, Lecture 2a)`
-- **Key Ionic Species:** Sodium ($\text{Na}^+$), Potassium ($\text{K}^+$), Calcium ($\text{Ca}^{2+}$), Chloride ($\text{Cl}^-$), and large negatively charged intracellular proteins `(Slides 1, 9)`.
-- **The Two Competing Forces (Nature's Balance):**
-  - **Concentration Gradient:** Molecules diffuse randomly from regions of higher concentration to regions of lower concentration `(Slides 10–17)`.
-  - **Electrical Gradient (Electrostatic Pressure):** Like-charged particles repel each other, while oppositely charged particles attract `(Slides 10, 18–20)`.
-- **Resting Potential Mechanics:** 
-  - In a resting, non-signaling neuron, the interior is maintained at approximately **$-70\text{ mV}$** relative to the extracellular fluid, making the cell **highly polarized** (more positive charges outside than inside) `(Slides 24–28)`.
-  - **Sodium-Potassium Pump ($3\text{Na}^+/2\text{K}^+$ Pump):** An active, energy-requiring transport mechanism that continuously pumps **$3\text{ Na}^+$ ions out** of the cell for every **$2\text{ K}^+$ ions pumped in** `(Slides 25, 61)`.
-  - **Ionic Conditions at Rest:** Extracellular fluid resembles seawater rich in $\text{NaCl}$. $\text{Na}^+$ gates are closed, trapping high concentrations of $\text{Na}^+$ outside ($10:1$ outside-to-inside ratio). $\text{K}^+$ gates remain semi-open, allowing some $\text{K}^+$ to leak out, establishing a $1:10$ outside-to-inside ratio `(Slide 1)`. Negatively charged protein molecules remain trapped inside `(Slide 1)`.
-  - **Mnemonic:** The resting cell is like a **salted banana**: $3\text{ Na}^+$ (from sodium chloride) outside, and $2\text{ K}^+$ (from potassium chloride) inside `(Slide 61)`.
+| Part | What it does |
+| --- | --- |
+| Nucleus | Stores DNA, mostly instructions for building proteins ([[COGS 17 Lecture 02 Notes.pdf#page=1\|S1.1]]) |
+| Ribosomes | Site of protein production; DNA sends messenger RNA from the nucleus, mRNA attaches to ribosomes and instructs protein production ([[COGS 17 Lecture 02 Notes.pdf#page=1\|S1.1]]) |
+| Mitochondria | Produce ATP, whose breakdown frees energy to power cell functions; they cluster where energy-requiring processes occur ([[COGS 17 Lecture 02 Notes.pdf#page=1\|S1.1]]) |
+| Membrane | A double layer of lipids, 8nm thick ([[COGS 17 Lecture 02 Notes.pdf#page=1\|S1.1]]) |
 
-### The Action Potential & Neural Conduction `(Slides 31–70, Lecture 2a)`
-- **Initiation & Depolarization:** Triggered by neurotransmitters, electrical stimulation, or sensory transduction beginning at the axon hillock `(Slides 1, 31–32)`:
-  - Voltage-activated $\text{Na}^+$ gates open, allowing $\text{Na}^+$ to rush down its electrochemical gradient into the cell, reversing local polarization to **$+50\text{ mV}$** (depolarization) `(Slides 2, 33)`.
-  - The influx of positive charge triggers adjacent voltage-activated $\text{Na}^+$ gates to open while preceding $\text{Na}^+$ gates close, propagating the spike down the axon toward the terminal `(Slides 2, 34–35)`.
-- **Repolarization & Hyperpolarization:**
-  - As the depolarization wave advances, voltage-activated $\text{K}^+$ gates open wide, allowing $\text{K}^+$ to exit the cell driven by both concentration and electrical gradients, restoring local negativity (`$-50\text{ mV}$` and returning toward baseline) `(Slides 2, 36–38, 52–53)`.
-  - When the spike reaches the axon terminal, voltage-gated $\text{Ca}^{2+}$ channels open; $\text{Ca}^{2+}$ influx triggers vesicle fusion and neurotransmitter exocytosis `(Slides 2, 49–51)`.
-  - The $\text{Na}^+/\text{K}^+$ pump and calcium pumps actively restore ionic distribution and resting potential ($-70\text{ mV}$) `(Slide 2)`.
-- **Refractory Period & All-or-None Law:**
-  - **Refractory Period:** A temporary post-firing state during which the cell resists or prevents subsequent action potentials, locking gates behind the propagating impulse to enforce unidirectional travel toward the terminal `(Slides 2, 58)`.
-  - **All-or-None Law:** Once threshold is crossed, an action potential maintains a fixed amplitude and velocity regardless of stimulus intensity `(Slides 2, 62)`. Signal intensity is encoded dynamically via **firing frequency** (spikes per second) and **firing patterns** `(Slide 2)`.
-- **Myelination & Saltatory Conduction:**
-  - Glial sheaths (Oligodendrocytes in CNS, Schwann cells in PNS) insulate axonal segments, permitting rapid **Electrical Conduction** beneath the sheath where ionic flux is absent `(Slides 2, 64–65)`.
-  - Because electrical signals degrade under insulation, naked gaps called **Nodes of Ranvier** contain high concentrations of voltage-gated ion channels where slower, high-amplitude **Ionic Conduction** regenerates the signal `(Slides 2, 64–65)`.
-  - **Saltatory Conduction ("Jumping"):** The action potential effectively leaps from node to node, accelerating propagation velocity from $1\text{–}10\text{ m/s}$ up to $100\text{–}120\text{ m/s}$ `(Slide 2)`.
-  - **Multiple Sclerosis (MS):** A demyelinating pathology where myelin destruction exposes uninsulated axonal membrane lacking adequate $\text{Na}^+$ gates, causing electrical signal decay and conduction failure `(Slides 2, 66–68)`.
-- **Graded Potentials:**
-  - Occur in specialized receptor cells (e.g., retinal hair cells in the cochlea), lateral inhibitors, and small local neurons without traditional axons `(Slide 2)`.
-  - Amplitudes vary directly in proportion to input stimulus intensity (e.g., loud sounds generate large cilia deflections, massive $\text{Ca}^{2+}$ influx, and high neurotransmitter release) `(Slides 2, 70)`.
+Proteins do many jobs: structure, transport, metabolism and membrane gates ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]).
 
-### The Synapse & Intercellular Communication `(Slides 1–38, Lecture 2b)`
-- **Synaptic Architecture:** The synaptic cleft spans $20\text{–}50\text{ nm}$ between the presynaptic terminal and postsynaptic membrane `(Lecture 2a Notes, Slide 1)`.
-- **Exocytosis:** Terminal membrane depolarization opens voltage-gated $\text{Ca}^{2+}$ channels; extracellular $\text{Ca}^{2+}$ floods the terminal, triggering vesicle fusion pores that release neurotransmitter packets into the cleft `(Lecture 2b Notes, Slides 4–6)`.
-- **Postsynaptic Potentials (PSPs):**
-  - **EPSP (Excitatory Post-Synaptic Potential):** Neurotransmitter binding opens $\text{Na}^+$ channels, causing intracellular influx of positive ions that **hypo-polarize** the postsynaptic cell (bringing it closer to firing threshold). *Mnemonic:* When you are **excited**, you say **"O!"** `(Slides 12–13, 18)`.
-  - **IPSP (Inhibitory Post-Synaptic Potential):** Neurotransmitter binding opens $\text{Cl}^-$ influx or $\text{K}^+$ efflux channels, causing **hyper-polarization** (moving the cell further from firing threshold). *Mnemonic:* When you are **inhibited**, you say **"ER..."** `(Slides 15–18)`.
-- **Summation Principles:** Neurons integrate thousands of simultaneous excitatory and inhibitory inputs `(Slide 17)`:
-  - **Temporal Summation:** Rapid, repeated stimulation from a single presynaptic source over time.
-  - **Spatial Summation:** Simultaneous convergence of inputs from multiple different presynaptic cells at once.
-- **Synaptic Clearance Mechanisms:** To prevent continuous receptor activation, neurotransmitters detach and undergo:
-  1. Enzymatic degradation in the cleft (e.g., Acetylcholinesterase) `(Slide 23)`.
-  2. Astrocytic uptake and metabolic disposal into the bloodstream `(Slide 21)`.
-  3. Whole re-uptake back into the presynaptic terminal via transporter proteins `(Slides 26–28)`.
-- **Receptor Mechanisms:**
-  - **Ionotropic Receptors:** Neurotransmitter binding directly opens an attached ion gate; yields rapid, short-lived responses ideal for precise sensory pathway signaling `(Slides 29, 37)`.
-  - **Metabotropic Receptors:** Neurotransmitter binding alters receptor configuration, releasing intracellular **G-proteins** that trigger **Second Messengers**, which subsequently open separate ion gates through complex metabolic cascades. Slower onset, longer duration (lasting up to hours), ideal for modulating baseline states like mood and attention `(Slides 30–37)`.
+The membrane is permeable to H2O, O2, CO2 and some fats, but generally impermeable to charged ions and larger molecules ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]). A neuron's special **selective permeability** controls which chemicals enter and leave, and it does this with gates ("channels") that open or close to let charged ions through ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]).
 
-### Pharmacology: Agonists, Antagonists & Regulatory Mechanisms `(Slides 39–66, Lecture 2b)`
-- **Agonist vs. Antagonist Taxonomy:**
-  - **Agonist:** A chemical that increases the net functional effect of a neurotransmitter (whether excitatory or inhibitory) `(Slide 39)`.
-  - **Antagonist:** A chemical that decreases the net functional effect of a neurotransmitter `(Slide 39)`.
-- **Empirical Acetylcholine (ACh) Processing & Pharmacology:**
-  - ACh in the cleft is normally cleaved by the enzyme **Acetylcholinesterase (AChE)** into acetate (cleared by glia) and choline (re-uptaken by the presynaptic cell) `(Slides 43–48)`.
-  - **$\text{AChE}-Blockers$ (e.g., nerve agents/insecticides):** Prevent enzymatic breakdown of ACh, allowing ACh to repeatedly re-stimulate postsynaptic receptors. Therefore, an $\text{AChE}-blocker$ functions as an **ACh Agonist** `(Slides 49–51)`.
-  - **Choline Reuptake-Blockers:** Prevent choline recycling, depleting synthetic precursors and reducing ACh availability. Therefore, a reuptake-blocker here functions as an **ACh Antagonist** `(Slides 52–53)`.
-- **Empirical Serotonin (5-HT) Processing & Pharmacology:**
-  - Serotonin is typically cleared from the cleft by being **re-uptaken whole** into the presynaptic terminal `(Slides 55–57)`.
-  - **Selective Serotonin Reuptake Inhibitors (SSRIs like Prozac):** Block whole reuptake of 5-HT, prolonging its residence in the cleft to repeatedly re-stimulate postsynaptic receptors. Therefore, an SSRI reuptake-blocker functions as a **5-HT Agonist** `(Slides 58–60)`.
-- **Metabolic Precursors & Structural Modifications:**
-  - Dietary precursors cross the blood-brain barrier (e.g., tryptophan for serotonin, choline for ACh, or pharmacological L-DOPA for dopamine) `(Slide 63)`.
-  - Chronic neural activity increases dendritic spine density and receptor site counts (dendritization) `(Slide 62)`.
-- **Synaptic Exceptions & Feedback Loops:**
-  - **Autoreceptors:** Inhibitory receptor sites located on the presynaptic terminal that bind the neuron's own released neurotransmitter, establishing an intracellular negative feedback loop (e.g., closing $\text{Ca}^{2+}$ channels or suppressing $\text{Na}^+/\text{K}^+$ pumps) to suppress further exocytosis `(Slide 65)`.
-  - **Axoaxonic Synapses:** Presynaptic terminals equipped with receptor sites for neurotransmitters released by *other* neurons (e.g., brain endorphins binding to opiate receptors on pain terminals to inhibit the release of Substance P) `(Slide 66)`.
+### Glia
 
----
+Glial cells are the non-neural cells of the nervous system. They have many functions but do not take part in information transfer ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]). "Glia" means "glue": they hold the nervous system together by physically and chemically buffering and supporting the neurons ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]). They are about one tenth the size of a neuron, ten times as numerous, and make up about 50% of the brain by weight ([[COGS 17 Lecture 02 Slides.pdf#page=5|S2.5]]).
 
-## 2. Key Terminology & Comparative Taxonomy
+| Glial cell | Job |
+| --- | --- |
+| Astrocytes | Provide nutrients to neurons, form the blood-brain barrier, recycle NTs, remove waste ([[COGS 17 Lecture 02 Notes.pdf#page=1\|S1.1]]) |
+| Microglia | Proliferate in areas of brain damage and remove toxic materials, like the body's immune system ([[COGS 17 Lecture 02 Notes.pdf#page=1\|S1.1]]) |
+| Schwann cells / oligodendrocytes | Myelination: whole Schwann cells wrap around an axon in the PNS; arms of an oligodendrocyte do it in the CNS ([[COGS 17 Lecture 02 Notes.pdf#page=1\|S1.1]]) |
+| Ependymal cells | Line the ventricles, secrete cerebrospinal fluid, and beat cilia to circulate it ([[COGS 17 Lecture 02 Notes.pdf#page=1\|S1.1]]) |
+| Radial glia | Guide the migration and growth of neurons during development ([[COGS 17 Lecture 02 Notes.pdf#page=1\|S1.1]]) |
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Resting Membrane Potential** | The electrical polarization of a resting neuron maintained at $-70\text{ mV}$ (interior negative relative to exterior), established and sustained by the active $3\text{ Na}^+/2\text{ K}^+$ pump and selective membrane permeability. |
-| **Action Potential ("Spike")** | An all-or-none rapid depolarization of the axonal membrane from resting potential up to $+50\text{ mV}$, propagated via voltage-gated $\text{Na}^+$ influx followed by $\text{K}^+$ efflux. |
-| **Saltatory Conduction** | The rapid propagation of an action potential along myelinated axons where electrical conduction beneath glial sheaths alternates with ionic regeneration at exposed Nodes of Ranvier. |
-| **EPSP (Excitatory Post-Synaptic Potential)** | A graded depolarization (hypo-polarization) of the postsynaptic membrane caused by $\text{Na}^+$ influx, bringing the cell closer to its action potential firing threshold. |
-| **IPSP (Inhibitory Post-Synaptic Potential)** | A graded hyper-polarization of the postsynaptic membrane caused by $\text{Cl}^-$ influx or $\text{K}^+$ efflux, pushing the cell further from its firing threshold. |
-| **Ionotropic Receptor** | A fast-acting synaptic receptor complex where neurotransmitter binding directly opens an associated ion gate, producing rapid, short-lived electrical responses. |
-| **Metabotropic Receptor** | A slow-acting synaptic receptor where neurotransmitter binding releases intracellular G-proteins that activate second-messenger cascades to open separate ion gates, altering cellular state over hours. |
-| **$\text{AChE}-Blocker$ (ACh Agonist)** | A pharmacological agent that inhibits Acetylcholinesterase in the synaptic cleft, preventing the breakdown of ACh and thereby increasing its net postsynaptic excitatory effect. |
-| **Serotonin Reuptake Blocker (5-HT Agonist)** | A pharmacological agent (such as Prozac) that blocks the whole reuptake of Serotonin into the presynaptic terminal, prolonging its presence in the cleft to increase net postsynaptic stimulation. |
-| **Autoreceptor** | An inhibitory presynaptic receptor that binds the neuron's own neurotransmitter to enact an intracellular negative feedback loop that suppresses further neurotransmitter release. |
+Unlike most neurons, many glial cells can regenerate; runaway regeneration is a "glioma" brain tumor ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]).
 
----
+### The neuron
 
-## 3. Structural Architecture & Systems Dynamics
+Neurons are specialized for information transfer through two modified features: their **processes** and their **membrane** ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]). The processes are elongated structures projecting from the soma: the dendrites and the axon.
+
+- **Dendrites** receive the incoming message. The name comes from the Greek for "tree": usually many tapering, dividing branches, sometimes with extra spines. Receptor sites along the surface interact with molecules of neurotransmitter (NT) from other neurons ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]).
+- **Axon** releases the outgoing message. A neuron has at most one axon, often long and non-tapering, possibly myelinated, with an end that may branch. It ends in presynaptic terminals (terminal buttons, end bulbs) where NT is released, and mitochondria there power NT release and re-uptake and the ion pumps ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]).
+
+Neurons are tiny but their branches are long. Cell-body diameters run around 4 X 10-6m, yet a neuron's branches can be 2m long, a million times longer than the cell body ([[COGS 17 Lecture 02 Slides.pdf#page=7|S2.7]]).
+
+## Why a neuron needs a charge difference: gradients
+
+"Nature seeks a balance." Any inequality, or **gradient**, between the chemicals inside and outside the cell tends toward equilibrium if it is allowed to ([[COGS 17 Lecture 02 Slides.pdf#page=10|S2.10]]). There are two kinds.
+
+- **Concentration gradient.** Molecules in an area of greater concentration diffuse toward an area of lesser concentration ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]). The Na+ and K+ pictures show particles spreading from the higher-concentration side to the lower until they reach equilibrium ([[COGS 17 Lecture 02 Slides.pdf#page=14|S2.14]], [[COGS 17 Lecture 02 Slides.pdf#page=15|S2.15]], [[COGS 17 Lecture 02 Slides.pdf#page=16|S2.16]], [[COGS 17 Lecture 02 Slides.pdf#page=17|S2.17]]).
+- **Electrical gradient.** Positively charged particles move away from other positives and toward negatives, and negatives move away from negatives and toward positives. This is electrostatic pressure ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]). Identical charges repel ([[COGS 17 Lecture 02 Slides.pdf#page=18|S2.18]]).
+
+In a neuron, the distribution of charged particles (ions) inside and outside the cell is controlled. Remember that the blood-brain barrier restricts what can move from the bloodstream into the brain ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]).
+
+The key ions are sodium Na+, potassium K+, calcium Ca++ and chloride Cl-, plus some charged proteins ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]). An ion is a charged particle with extra electrons (-) or fewer electrons (+) ([[COGS 17 Lecture 02 Slides.pdf#page=9|S2.9]]).
+
+> [!definition]
+> **Membrane potential**: the difference in charge inside versus outside the cell, measured in millivolts (mV) with microelectrodes ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]).
+
+### What equilibrium would mean
+
+The charge-counting example makes the electrical gradient concrete. In the first picture one side of the membrane totals +7 and the other side totals +4-1=+3 ([[COGS 17 Lecture 02 Slides.pdf#page=19|S2.19]]). Charge moves through the membrane gates by electrostatic pressure until both sides total +5 (the other side is +6-1=+5), which is equilibrium ([[COGS 17 Lecture 02 Slides.pdf#page=20|S2.20]]).
+
+| | Before | At equilibrium |
+| --- | --- | --- |
+| One side | +7 ([[COGS 17 Lecture 02 Slides.pdf#page=19\|S2.19]]) | +5 ([[COGS 17 Lecture 02 Slides.pdf#page=20\|S2.20]]) |
+| Other side | +4-1=+3 ([[COGS 17 Lecture 02 Slides.pdf#page=19\|S2.19]]) | +6-1=+5 ([[COGS 17 Lecture 02 Slides.pdf#page=20\|S2.20]]) |
+
+Equilibrium means no potential ([[COGS 17 Lecture 02 Slides.pdf#page=21|S2.21]]). With no ion flow, no message is possible ([[COGS 17 Lecture 02 Slides.pdf#page=22|S2.22]]). This is why a neuron cannot sit at equilibrium: it has to hold a gradient so it can signal.
+
+## The resting potential
+
+A resting neuron is not at equilibrium. It is highly polarized ([[COGS 17 Lecture 02 Slides.pdf#page=24|S2.24]]). Its resting potential is -70 mV: the cell is less positive inside and more positive outside ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]).
+
+> [!definition]
+> **Resting potential**: the charge difference of a resting neuron, -70 mV. The resting cell is polarized, more positive outside than inside ([[COGS 17 Lecture 02 Slides.pdf#page=28|S2.28]]).
+
+### How the cell gets there
+
+The sodium-potassium pump is an energy-requiring pump that actively transports 3 Na+ out and 2 K+ in ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]). Then all the gates are locked, which gives the resting potential of -70mV ([[COGS 17 Lecture 02 Slides.pdf#page=26|S2.26]]).
+
+The ions then sit in these conditions ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]):
+
+| Ion | Resting situation | Why it stays that way |
+| --- | --- | --- |
+| Na+ | 10:1 outside:inside, with a high overall quantity | It "wants" to enter to equalize both gradients, but the Na+ gates have closed after transport, so the membrane is impermeable to it |
+| K+ | 1:10 outside:inside, a lower overall quantity than Na+ | K+ gates stay semi-open, so it leaks out a bit. It wants out to equalize the chemical gradient, but the electrical gradient inhibits it, since outside is more positive |
+| Cl- | More outside | Attracted to the more positive outside |
+| Ca++ | Kept out | Closed Ca++ gates |
+| Negatively charged proteins | Stay inside | Too large to leave |
+
+The extracellular fluid is similar to seawater, with NaCl salt ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]). A resting cell is thus polarized, with a large electro-chemical difference between inside and out, and is ready to "fire" ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]).
+
+> [!warning] Common confusion
+> The pump moves 3 Na+ out for every 2 K+ in ([[COGS 17 Lecture 02 Slides.pdf#page=25|S2.25]]). Do not mix up the numbers or the directions. A mnemonic: the resting cell is like a Salted Banana, with 3 Na+ (from sodium chloride) outside and 2 K+ (from potassium chloride) inside ([[COGS 17 Lecture 02 Slides.pdf#page=61|S2.61]]).
+
+## The action potential
+
+An **action potential** is the depolarization of a neuron: the cell "fires," also called a "spike." It is a change in the membrane permeability of the axon, propagated by ionic conduction ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]). It can be triggered by NT from another neuron, by electrical stimulation, or by other means ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]). Whatever the trigger, a change in the polarity of the neuron starts it ([[COGS 17 Lecture 02 Slides.pdf#page=31|S2.31]]).
+
+### Step by step
 
 ```mermaid
-graph TD
-    A["Resting Neuron (-70mV)"] -->|"Threshold Crossed / Stimulus"| B["Axon Hillock Depolarization"]
-    B --> C["Voltage-Activated Na+ Gates Open"]
-    C --> D["Na+ Rushes In (+50mV Spike)"]
-    D --> E["Voltage-Activated K+ Gates Open"]
-    E --> F["K+ Exits Cell (Repolarization)"]
-    F --> G["Action Potential Reaches Terminal"]
-    G --> H["Voltage-Gated Ca++ Channels Open"]
-    H --> I["Ca++ Influx Triggers Exocytosis"]
-    I --> J["Neurotransmitter Released into Synaptic Cleft"]
-    
-    J -->|"Binds Ionotropic Receptor"| K["Direct Ion Gate Open (Rapid EPSP/IPSP)"]
-    J -->|"Binds Metabotropic Receptor"| L["G-Protein & Second Messenger Cascade"]
-    L --> M["Indirect Ion Gate Open (Slow, Long-Lasting Modulatory State)"]
-    
-    J -->|"Cleft Clearance"| N["Enzymatic Breakdown / Astrocytic Uptake / Reuptake"]
+flowchart TD
+    A["Resting: -70mV, ready to fire"] --> B["Na+ gates at hillock open, Na+ enters cell"]
+    B --> C["Local depolarization to +50mV"]
+    C --> D["Local polarity change opens the next Na+ gates"]
+    D --> E["Previous Na+ gates close"]
+    E --> F["K+ gates at hillock open, K+ exits cell"]
+    F --> G["Local re-polarization to -50mV"]
+    G --> H["Spike reaches terminal"]
+    H --> I["Ca++ enters cell, neurotransmitter released"]
+    I --> J["Final K+ gates open, K+ exits"]
+    J --> K["Na+/K+ pump and calcium pump restore resting potential"]
+    K --> L["Ready to fire again at -70mV"]
 ```
+Labels from [[COGS 17 Lecture 02 Slides.pdf#page=32|S2.32]], [[COGS 17 Lecture 02 Slides.pdf#page=33|S2.33]], [[COGS 17 Lecture 02 Slides.pdf#page=34|S2.34]], [[COGS 17 Lecture 02 Slides.pdf#page=35|S2.35]], [[COGS 17 Lecture 02 Slides.pdf#page=36|S2.36]], [[COGS 17 Lecture 02 Slides.pdf#page=38|S2.38]], [[COGS 17 Lecture 02 Slides.pdf#page=49|S2.49]], [[COGS 17 Lecture 02 Slides.pdf#page=50|S2.50]], [[COGS 17 Lecture 02 Slides.pdf#page=52|S2.52]], [[COGS 17 Lecture 02 Slides.pdf#page=59|S2.59]].
 
----
+1. **Start at the axon hillock**, where the axon joins the soma. Voltage-activated Na+ gates open there ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]).
+2. **Na+ rushes in** and reverses the local polarization, depolarizing it to +50mV ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]). This is a local depolarization: more positive inside than outside ([[COGS 17 Lecture 02 Slides.pdf#page=33|S2.33]]).
+3. **The wave moves down the axon.** Na+ moving inside causes the adjacent voltage-activated Na+ gates to open, and the previously open ones close. This continues along the axon toward the terminal ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]).
+4. **K+ gates follow behind.** As the previous Na+ gates close, local K+ gates open wide and K+ leaves, now driven by both the chemical and the electrical gradients ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]). When K+ exits it creates a local re-polarization to -50mV, once again less positive inside ([[COGS 17 Lecture 02 Slides.pdf#page=38|S2.38]]).
+5. **At the terminal**, Ca++ gates open and Ca++ enters the cell. The Ca++ influx leads to neurotransmitter (NT) release ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]).
+6. **Restoring the resting state.** As K+ outflow brings the potential back toward more positive outside than in, K+ gates begin to close ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]). After the last K+ gates open and K+ exits, polarity is back to negative (-50mV) but K+ and Na+ are on the wrong side of the membrane ([[COGS 17 Lecture 02 Slides.pdf#page=53|S2.53]]). The Na+/K+ pump then restores the resting potential, -70mV, by moving 3 Na+ out and 2 K+ in ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]). A calcium pump actively ejects Ca++ from the terminal ([[COGS 17 Lecture 02 Slides.pdf#page=57|S2.57]]).
 
-## 4. Quantitative & Statistical Formalism
-*(Note: Quantitative mechanics in this domain center on electrical potential differences and ion ratios established across the membrane rather than algebraic statistical formulas. The fundamental biophysical metrics are summarized below.)*
+Passive ion flow through open gates costs no energy. The pumps do ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]).
 
-- Resting Membrane Potential: 
-$$\text{V}_{\text{rest}} \approx -70\text{ mV}$$
-- Action Potential Peak Depolarization: 
-$$\text{V}_{\text{peak}} \approx +50\text{ mV}$$
-- Active Ion Transport Stoichiometry ($3\text{ Na}^+/2\text{ K}^+$ Pump): 
-$$\text{3 Na}^+_{\text{out}} : \text{2 K}^+_{\text{in}} \text{ per ATP hydrolyzed}$$
-- Synaptic Cleft Dimensions: 
-$$\text{Width} \approx 20\text{–}50\text{ nm} \quad (1\text{ nm} = 10^{-9}\text{ m})$$
+Because the spike rises to +50 and falls back, the action potential is called a "spike" ([[COGS 17 Lecture 02 Slides.pdf#page=60|S2.60]]).
 
----
+### Refractory period
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+While the cell is being re-polarized, it cannot fire (or resists firing) ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]). The refractory period also keeps the impulse from traveling back along the axon toward the soma, because the gates behind the impulse are locked down as it moves from hillock to terminal ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]). Once the resting potential is fully restored, the cell is ready to fire ([[COGS 17 Lecture 02 Slides.pdf#page=59|S2.59]]).
 
-> [!question] Drill 1: Transmembrane Ion Dynamics at Rest
-> Which of the following accurately describes the ionic distribution and active transport parameters maintaining a neuron's resting potential of $-70\text{ mV}$?
-> A. The sodium-potassium pump transports $2\text{ Na}^+$ out and $3\text{ K}^+$ in, utilizing passive diffusion.
-> B. The sodium-potassium pump actively transports $3\text{ Na}^+$ out and $2\text{ K}^+$ in, establishing high extracellular $\text{Na}^+$ and high intracellular $\text{K}^+$.
-> C. Extracellular fluid is depleted of sodium, while intracellular fluid contains high concentrations of free $\text{Na}^+$.
-> D. Resting potential is maintained at $+50\text{ mV}$ by continuous $\text{Ca}^{2+}$ influx across the lipid bilayer.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **B**
-> > **Explanation:** Option B correctly identifies the stoichiometry and active nature of the $\text{Na}^+/\text{K}^+$ pump ($3\text{ Na}^+$ out, $2\text{ K}^+$ in using ATP energy), which maintains the high extracellular sodium and high intracellular potassium concentration gradients characteristic of a polarized resting neuron ($-70\text{ mV}$). Option A is incorrect because the pump moves sodium *out* and potassium *in* via active transport, not passive diffusion. Option C reverses ionic concentrations. Option D misstates both the resting voltage (which is $-70\text{ mV}$, not $+50\text{ mV}$) and the primary ion responsible.
+### All-or-none law
 
----
+> [!definition]
+> **All-or-None Law**: in a given cell, an action potential always has the same amplitude and velocity, regardless of the intensity of the stimulus that triggered it ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]).
 
-> [!question] Drill 2: Pharmacological Mechanisms (Agonism vs. Antagonism)
-> Why does an $\text{AChE}-blocker$ function as an acetylcholine agonist, whereas a choline reuptake-blocker functions as an acetylcholine antagonist?
-> A. $\text{AChE}-blockers$ destroy postsynaptic receptors, while reuptake-blockers stimulate dendritic spine growth.
-> B. $\text{AChE}-blockers$ prevent the enzymatic degradation of ACh in the cleft, allowing it to repeatedly restimulate receptors, whereas reuptake-blockers starve the presynaptic terminal of choline needed to synthesize fresh ACh.
-> C. $\text{AChE}-blockers$ hyper-polarize the postsynaptic membrane, while reuptake-blockers trigger immediate action potentials.
-> D. Both mechanisms act exclusively through metabotropic second-messenger G-protein cascades without affecting neurotransmitter recycling.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **B**
-> > **Explanation:** Option B correctly explains the underlying biochemical mechanics from the source material. Acetylcholinesterase ($\text{AChE}$) normally breaks down ACh in the cleft into acetate and choline; blocking this enzyme leaves free ACh available to repeatedly activate postsynaptic receptors (an agonistic effect). Conversely, blocking choline reuptake prevents the presynaptic terminal from re-synthesizing ACh, thereby depleting neurotransmitter supply and reducing overall signaling efficacy (an antagonistic effect). Option A, C, and D introduce false mechanisms not supported by the lecture notes.
+An action potential produces the same NT release however strong the input, as long as the "Threshold for Firing" is crossed ([[COGS 17 Lecture 02 Slides.pdf#page=62|S2.62]]). So how can a cell send different messages? Not through spike size. The amplitude of the spike and the amount of NT released are fixed, but the message can vary through the **frequency of firing** (spikes per second) and the **pattern of firing** ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]).
 
----
+> [!figure] Spike trains: two firing patterns over time
+> Two plots of cell response against time. In the left plot the spikes are evenly spaced and all the same height ("Every spike is the same"). In the right plot the spikes are all the same height again, but they come in tight bursts separated by gaps ("But message can vary temporally"). ([[COGS 17 Lecture 02 Slides.pdf#page=62|S2.62]])
 
-> [!question] Drill 3: Conduction Velocity & Myelination Pathology
-> In Multiple Sclerosis (MS), myelin is destroyed along CNS axons. Why does this demyelination lead to conduction failure rather than simply slower saltatory conduction?
-> A. Uninsulated axons possess high concentrations of voltage-gated $\text{Na}^+$ channels under the myelin sheath that override the nodes of Ranvier.
-> B. Myelinated axons rely purely on chemical synapses along the axon trunk, which fail when glia degenerate.
-> C. Under normal conditions, electrical conduction degrades as it travels under the myelin sheath and must be regenerated by ionic conduction at the uninsulated nodes of Ranvier; without myelin, the signal rapidly decays and uninsulated axonal segments lack the necessary $\text{Na}^+$ gates to sustain ionic conduction.
-> D. Demyelination converts all action potentials into graded potentials that permanently hyper-polarize the soma to $-90\text{ mV}$.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **C**
-> > **Explanation:** Option C captures the exact physiological mechanics taught in the slides: electrical conduction (flow of electrons under insulation) degrades over distance and requires periodic re-boosting via ionic conduction at the Nodes of Ranvier. Because uninsulated axonal segments beneath missing myelin lack the necessary voltage-gated $\text{Na}^+$ channels to support ionic conduction, the electrical signal decays completely and the cell cannot fire. Options A, B, and D contain factually incorrect biological statements.
+## Myelination and saltatory conduction
+
+Glial cells form insulating sheaths around some axons, with small gaps called **nodes of Ranvier** between the sheaths. Oligodendrocytes myelinate axons in the central nervous system (brain and spinal cord), and Schwann cells in the peripheral nervous system ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]).
+
+There are two kinds of conduction, with opposite strengths ([[COGS 17 Lecture 02 Slides.pdf#page=64|S2.64]]):
+
+| | Electrical conduction | Ionic conduction |
+| --- | --- | --- |
+| What happens | Electricity flows through the axon under the "insulation" | Ions flow across the membrane |
+| Speed | VERY fast | Slow |
+| Over distance | Decays | Stays strong |
+
+Electrical conduction occurs along the myelinated segment, but the signal weakens as it moves and must be re-boosted periodically to its original strength. That happens at the nodes of Ranvier, where the electrical signal triggers the slower but stronger ionic conduction, which in turn triggers electrical conduction that moves rapidly under the next sheath to the next node ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]). Overall, myelinated axons show **saltatory** ("jumping") conduction: the impulse jumps from node to node ([[COGS 17 Lecture 02 Slides.pdf#page=65|S2.65]]).
+
+The payoff is speed. Myelination increases the overall speed of the impulse from 1-10 m/sec to 100-120 m/sec ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]). Depending on the axon's length and how myelinated it is, an action potential can travel anywhere from 0.1 to 100 meters per second ([[COGS 17 Lecture 02 Slides.pdf#page=69|S2.69]]). The two ranges differ slightly; know both.
+
+> [!example] Worked example: multiple sclerosis
+> Multiple sclerosis (MS) is a disease that destroys myelin. In an un-insulated axon the electrical signal quickly degrades. And since there are no Na+ gates under the sheath, the cell cannot fall back on ionic conduction, so it cannot fire ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]). With no ion gates under the myelin, the signal does not propagate ([[COGS 17 Lecture 02 Slides.pdf#page=68|S2.68]]).
+
+## Graded potentials
+
+Not every neuron produces action potentials. Releasing NT does not always require one ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]). Cells that produce **graded potentials** release more or less NT depending on the stimulus. Auditory hair cells are the example: a soft sound moves the cilia a little and a little NT is released; a loud sound moves them a lot and a lot of NT is released ([[COGS 17 Lecture 02 Slides.pdf#page=70|S2.70]]). Receptor cells in the retina and cochlea also react to light and sound this way ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]).
+
+Other places graded responses show up ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]):
+
+- **Lateral inhibitors** suppress neighboring cells so the central cell's message can get through. They are often graded: the more excited the principal cell, the more inhibition to its neighbors.
+- **Local neurons** are very small, with short or even no axon or dendrites, and communicate only with immediately adjacent cells. Extremely rapid electrical conduction can cause NT release in them. Because the cells are so small, electrical conduction does not travel far and does not completely degrade.
+
+The contrast with action potentials is the key point: graded potentials vary in amplitude in proportion to the input (react a lot to a strong stimulus, less to a weak one), and NT release also tends to be graded, rather than the fixed amounts an action potential typically releases ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]).
+
+| | Action potential | Graded potential |
+| --- | --- | --- |
+| Amplitude | Fixed (all-or-none) | Varies in proportion to the input |
+| NT release | Fixed amount | Tends to be graded |
+
+([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]])
+
+## The synapse
+
+The **synapse** is where the presynaptic cell releases NT into the **synaptic cleft**, the gap between cells, and so affects the postsynaptic cell. The cleft is typically 20-50 nm wide ([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]]).
+
+### Releasing the NT: exocytosis
+
+**Exocytosis** is the release of vesicles (packets) of NT from the presynaptic terminal ([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]]). When membrane depolarization reaches the axon's terminal, voltage-dependent Ca++ gates open and extracellular Ca++ rushes in, following the electrical and concentration gradients, which causes NT release ([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]]).
+
+```mermaid
+flowchart LR
+    A["1: Undocked synaptic vesicle holding NTs"] --> B["2: Docked vesicle; entry of calcium opens fusion pore"]
+    B --> C["3: Fusion pore widens, vesicle membrane fuses with presynaptic membrane"]
+    C --> D["4: NT molecules begin to leave terminal button"]
+    D --> E["5: Omega figure; NTs released"]
+    E --> F["6-9: NTs have drifted into the cleft; reclaimed empty vesicle is re-filled with NTs"]
+```
+Stages from [[COGS 17 Lecture 02B Slides.pdf#page=5|S4.5]] and [[COGS 17 Lecture 02B Slides.pdf#page=6|S4.6]]. Exocytosis is an energy-requiring process ([[COGS 17 Lecture 02B Slides.pdf#page=5|S4.5]]).
+
+Three kinds of proteins embedded in neuron membranes each do one job: ion gates, fusion pores and receptor sites ([[COGS 17 Lecture 02B Slides.pdf#page=7|S4.7]]).
+
+### Crossing the cleft
+
+1. The NT flows passively (diffuses) across the cleft ([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]]). It floats around until it chances to bump against a receptor site it fits ([[COGS 17 Lecture 02B Slides.pdf#page=9|S4.9]]).
+2. It binds to an NT-specific receptor site, usually on the dendrites of the postsynaptic cell ([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]]).
+3. Binding triggers a reaction in the postsynaptic cell, which may lead to it firing its own NT ([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]]). When the NT attaches, an ion gate opens ([[COGS 17 Lecture 02B Slides.pdf#page=11|S4.11]]).
+
+### Cleaning up
+
+The NT soon detaches from the receptor site and floats in the cleft again. Most NTs do not enter the postsynaptic cell ([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]]). The ion gate closes as the NT detaches ([[COGS 17 Lecture 02B Slides.pdf#page=20|S4.20]]). The NT mnemonic: it binds to the post, but does not go in, and floats back home to be used again ([[COGS 17 Lecture 02B Slides.pdf#page=28|S4.28]]).
+
+The NT is then often deactivated by enzymes or glia in the cleft: broken down, carried off, or re-uptaken by the presynaptic cell ([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]]). Astro-glia may carry NT off and dispose of it into the bloodstream ([[COGS 17 Lecture 02B Slides.pdf#page=21|S4.21]]); an enzyme may deactivate it ([[COGS 17 Lecture 02B Slides.pdf#page=23|S4.23]]); the presynaptic cell may re-uptake it ([[COGS 17 Lecture 02B Slides.pdf#page=26|S4.26]]). This prevents the NT from continuing to affect the postsynaptic cell after the message has been sent ([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]]).
+
+## Excitation and inhibition: EPSP and IPSP
+
+An NT can have one of two basic effects on the polarity of the postsynaptic cell ([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]]).
+
+| | EPSP | IPSP |
+| --- | --- | --- |
+| Full name | Excitatory Post-Synaptic Potential | Inhibitory Post-Synaptic Potential |
+| Effect on firing | Increases the cell's likelihood of releasing NT | Decreases the cell's likelihood of releasing NT |
+| Polarization | Hypo-polarized: less polarized, less difference between inside and out | Hyper-polarized: more polarized, greater difference between inside and out |
+| Relation to threshold | Closer to the firing threshold | Farther from the firing threshold |
+| Usual ion movement | Na+ entering the cell | K+ exiting or Cl- entering the cell |
+
+([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]])
+
+Example: ACh opens a gate and adding positively charged Na+ decreases the polarity of the postsynaptic cell, bringing it closer to its threshold for firing, which is excitation ([[COGS 17 Lecture 02B Slides.pdf#page=12|S4.12]]). GABA opens a gate and adding negatively charged Cl- increases the polarity, pushing the cell farther from its threshold, which is inhibition ([[COGS 17 Lecture 02B Slides.pdf#page=15|S4.15]]).
+
+> [!definition]
+> **Hypo-polarization** (hypo- means less) is EPSP; **hyper-polarization** (hyper- means more) is IPSP ([[COGS 17 Lecture 02B Slides.pdf#page=13|S4.13]], [[COGS 17 Lecture 02B Slides.pdf#page=16|S4.16]]).
+
+A mnemonic: when you are excited you say "O!" (EPSP, hypo-polarized); when you are inhibited you say "ER..." (IPSP, hyper-polarized) ([[COGS 17 Lecture 02B Slides.pdf#page=18|S4.18]]).
+
+### Summation
+
+The response of a neuron is nearly always the product of a **summation** of EPSPs and/or IPSPs. A neuron virtually never receives input from only one cell and can receive from 1000s of others. Excitatory and inhibitory NTs often converge on a cell at the same time, summating their positive and negative effects ([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]]). If the effects reach or exceed the cell's threshold of firing, they trigger an action potential, in cells that have action potentials ([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]]).
+
+| Type | When it happens |
+| --- | --- |
+| Temporal summation | One (or more) cells repeatedly stimulate another in rapid succession |
+| Spatial summation | Multiple cells converge on a single cell at the same time |
+
+([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]])
+
+## Two mechanisms: ionotropic and metabotropic
+
+NT affects postsynaptic cells through one of two mechanisms ([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]]).
+
+**Ionotropic** synapses directly affect ion gates: the NT binds to the receptor site and that opens an ion gate ([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]]).
+
+**Metabotropic** synapses trigger metabolic changes in the postsynaptic cell. The sequence ([[COGS 17 Lecture 02B Slides.pdf#page=31|S4.31]], [[COGS 17 Lecture 02B Slides.pdf#page=32|S4.32]], [[COGS 17 Lecture 02B Slides.pdf#page=33|S4.33]], [[COGS 17 Lecture 02B Slides.pdf#page=34|S4.34]]):
+
+```mermaid
+flowchart TD
+    A["NT attaches; receptor site changes its configuration inside post-synaptic cell"] --> B["Releases a G Protein"]
+    B --> C["Presence of G-Proteins triggers production of Second Messengers"]
+    C --> D["Second Messenger binds w/G-Protein"]
+    D --> E["This complex then opens a separate Ion Gate from inside cell"]
+```
+Labels from [[COGS 17 Lecture 02B Slides.pdf#page=31|S4.31]] to [[COGS 17 Lecture 02B Slides.pdf#page=34|S4.34]].
+
+This chain reaction requires energy ([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]]).
+
+| | Ionotropic | Metabotropic |
+| --- | --- | --- |
+| Response | Rapid | Slow |
+| Duration | Very short-lived | Long lasting; up to hours |
+| Role | For sending a message along a pathway; especially good for conveying information about rapidly changing events | For setting conditions (e.g. mood, attention) |
+
+([[COGS 17 Lecture 02B Slides.pdf#page=37|S4.37]], [[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]])
+
+### Spontaneous activity
+
+Some neurons fire spontaneously, without any incoming NT. These are usually graded potentials that release variable amounts of NT. Converging NTs increase or decrease such cells' activity, modifying how much NT they then release ([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]]).
+
+## Neurotransmitters
+
+The same chemicals have different names by context. They are neurotransmitters if they affect nearby neurons, **neuromodulators** if they diffuse over long distances and affect many cells (not necessarily triggering firing, but altering its likelihood), and **hormones** when found circulating in the bloodstream ([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]]).
+
+| NT | Functions |
+| --- | --- |
+| Acetylcholine (ACh) | All neuro-muscular junctions; cortical arousal ([[COGS 17 Lecture 02B Slides.pdf#page=38\|S4.38]]) |
+| GABA | Suppresses cortical activity; regulates anxiety. Most abundant inhibitory NT, opens Cl- gates ([[COGS 17 Lecture 02B Notes.pdf#page=1\|S3.1]]) |
+| Glutamate | Most common excitatory NT, opens Na+ gates ([[COGS 17 Lecture 02B Notes.pdf#page=1\|S3.1]]); learning, perception, schizophrenia ([[COGS 17 Lecture 02B Slides.pdf#page=38\|S4.38]]) |
+| Serotonin (5HT) | Often a neuromodulator; mood, sleep, perception ([[COGS 17 Lecture 02B Slides.pdf#page=38\|S4.38]]) |
+| Dopamine | Reinforcement; attention; motor control (Parkinsons) ([[COGS 17 Lecture 02B Slides.pdf#page=38\|S4.38]]) |
+| Norepinephrine | Arousal; attention ([[COGS 17 Lecture 02B Slides.pdf#page=38\|S4.38]]) |
+| Epinephrine (Adrenalin) | Arousal; attention ([[COGS 17 Lecture 02B Slides.pdf#page=38\|S4.38]]) |
+| Substance P | Pain (damage, itch, extreme temp, etc); a peptide released from pain receptors ([[COGS 17 Lecture 02B Slides.pdf#page=38\|S4.38]], [[COGS 17 Lecture 02B Notes.pdf#page=2\|S3.2]]) |
+| Endorphins | Counter the effects of Substance P; a peptide with opiate effects, produced in "runner's high"; "endorphin" = "endogenous morphine" ([[COGS 17 Lecture 02B Slides.pdf#page=38\|S4.38]], [[COGS 17 Lecture 02B Notes.pdf#page=2\|S3.2]]) |
+| Hormones | e.g. Testosterone, Estrogen, Oxytocin, Insulin, CCK, Cortisol, Adrenalin ([[COGS 17 Lecture 02B Slides.pdf#page=38\|S4.38]]) |
+
+Dopamine, norepinephrine and epinephrine are the catecholamines, and they often act as neuromodulators ([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]]). Hormones are released by brain cells or glands, act as NTs, neuromodulators or circulate in the blood, and affect neurons, muscles and organs ([[COGS 17 Lecture 02B Notes.pdf#page=2|S3.2]]).
+
+> [!warning] Common confusion
+> The same NT can have very different physiological and behavioral effects in different parts of the brain and body ([[COGS 17 Lecture 02B Notes.pdf#page=2|S3.2]]). Do not file an NT under a single role: its effect depends on where it acts.
+
+## Modifying the message
+
+Besides summation, the information a neuron transmits can be modified in many ways: variations in any of the functions above can change the message sent ([[COGS 17 Lecture 02B Notes.pdf#page=2|S3.2]]).
+
+### Agonists and antagonists
+
+> [!definition]
+> An **agonist** increases the likelihood of a neurotransmitter having its effect; an **antagonist** decreases it. Either can result in excitation or inhibition, depending on the type of NT ([[COGS 17 Lecture 02B Slides.pdf#page=39|S4.39]], [[COGS 17 Lecture 02B Notes.pdf#page=2|S3.2]]).
+
+Which one a drug is depends on how the NT is normally processed in the cleft ([[COGS 17 Lecture 02B Slides.pdf#page=40|S4.40]]). Two examples contrast.
+
+**ACh.** The enzyme acetylcholinesterase (AChE) in the cleft breaks ACh down into acetate and choline ([[COGS 17 Lecture 02B Slides.pdf#page=43|S4.43]]). Glia carry off the acetate to dispose of it in the bloodstream ([[COGS 17 Lecture 02B Slides.pdf#page=44|S4.44]]), and the choline is re-uptaken into the presynaptic cell for re-use ([[COGS 17 Lecture 02B Slides.pdf#page=47|S4.47]]).
+
+- An **AChE-blocker** prevents the breakdown of ACh, which frees ACh to re-stimulate the postsynaptic cell. It is an ACh agonist ([[COGS 17 Lecture 02B Slides.pdf#page=50|S4.50]]). In patients with an ACh deficit, blocking the enzyme means the little ACh available repeatedly stimulates the postsynaptic cell ([[COGS 17 Lecture 02B Notes.pdf#page=2|S3.2]]).
+- A **choline reuptake-blocker** prevents the re-synthesis of ACh and is an ACh antagonist. Choline alone cannot stimulate the postsynaptic cell, so the effectiveness of ACh is reduced ([[COGS 17 Lecture 02B Slides.pdf#page=53|S4.53]], [[COGS 17 Lecture 02B Notes.pdf#page=2|S3.2]]).
+
+**Serotonin (5HT).** The typical pattern is different: 5HT is re-uptaken whole into the presynaptic cell by transporter proteins ([[COGS 17 Lecture 02B Slides.pdf#page=55|S4.55]], [[COGS 17 Lecture 02B Notes.pdf#page=2|S3.2]]).
+
+- A reuptake blocker like Prosac frees 5HT to re-stimulate the postsynaptic cell, so unlike with ACh, this reuptake blocker is a 5HT agonist ([[COGS 17 Lecture 02B Slides.pdf#page=58|S4.58]], [[COGS 17 Lecture 02B Slides.pdf#page=60|S4.60]]).
+- The enzyme MAO converts serotonin into an inactive form that will not affect the postsynaptic cell, which makes it a 5HT antagonist ([[COGS 17 Lecture 02B Notes.pdf#page=2|S3.2]]).
+
+| Drug type | Molecule | Why | Result |
+| --- | --- | --- | --- |
+| AChE-blocker | ACh | Stops ACh breakdown | ACh agonist ([[COGS 17 Lecture 02B Slides.pdf#page=49\|S4.49]]) |
+| Reuptake-blocker | ACh (choline) | Prevents re-synthesis of ACh | ACh antagonist ([[COGS 17 Lecture 02B Slides.pdf#page=52\|S4.52]]) |
+| Reuptake-blocker (Prosac) | 5HT | 5HT is re-uptaken whole, so blocking it leaves 5HT in the cleft | 5HT agonist ([[COGS 17 Lecture 02B Slides.pdf#page=60\|S4.60]]) |
+
+> [!warning] Common confusion
+> Both an AChE-blocker and a reuptake-blocker "block" something, but the result depends on what is being re-used. Blocking ACh reuptake reduces ACh effectiveness, because choline alone cannot stimulate the cell ([[COGS 17 Lecture 02B Slides.pdf#page=53|S4.53]]). Blocking 5HT reuptake increases 5HT's effect, because 5HT goes back whole ([[COGS 17 Lecture 02B Slides.pdf#page=60|S4.60]]).
+
+Agonists and antagonists can also work inside the presynaptic cell to affect NT release. Reserpine, an antagonist, prevents monoamine NTs from being packaged into vesicles. Black widow spider venom, an agonist, causes massive release of NT (ACh) ([[COGS 17 Lecture 02B Notes.pdf#page=2|S3.2]]).
+
+### Other factors that modify function
+
+- **Gene transcription.** Copies of segments of DNA (RNA) are made to code for protein production ([[COGS 17 Lecture 02B Slides.pdf#page=61|S4.61]]). Activation of DNA sequences starts production of proteins for structural and chemical changes within the cell ([[COGS 17 Lecture 02B Notes.pdf#page=2|S3.2]]).
+- **Receptor numbers change.** Repeated activity leads to more dendritic spines and more receptor sites ([[COGS 17 Lecture 02B Notes.pdf#page=2|S3.2]]). This is called dendritization: an increase in the number of dendritic spines ([[COGS 17 Lecture 02B Slides.pdf#page=62|S4.62]]).
+- **Receptor sites can be blocked** by NT mimics that do not readily detach, for example LSD binding to serotonin sites ([[COGS 17 Lecture 02B Notes.pdf#page=2|S3.2]]).
+- **Where the NT is made.** Some NTs, like Substance P, are produced in the soma and may take hours or days to replenish. Kinesin molecules (proteins) carry them by "walking" along microtubules from soma to terminal ([[COGS 17 Lecture 02B Notes.pdf#page=2|S3.2]]). Others, like ACh, are produced in the terminal and efficiently recycled from the cleft ([[COGS 17 Lecture 02B Notes.pdf#page=2|S3.2]]).
+- **Diet and precursors.** Availability of NT components depends on diet: choline for ACh from milk or nuts and seeds, and tryptophan for 5HT from turkey ([[COGS 17 Lecture 02B Slides.pdf#page=63|S4.63]]). A few precursors, like L-DOPA, a dopamine precursor, cross the blood-brain barrier and can be given as drugs ([[COGS 17 Lecture 02B Slides.pdf#page=63|S4.63]]). Fat-soluble drugs (heroin, canobinol, LSD) cross the barrier and mimic NTs ([[COGS 17 Lecture 02B Slides.pdf#page=63|S4.63]]).
+
+### Exceptions: receptors on the presynaptic terminal
+
+Normally receptors sit on the postsynaptic cell. Two exceptions put receptor sites on the presynaptic terminal ([[COGS 17 Lecture 02B Notes.pdf#page=2|S3.2]]).
+
+- **Autoreceptors.** Some axons have receptor sites for their own (usually inhibitory) NT. Binding creates a negative feedback loop through second messengers in the presynaptic cell, so the cell's own NT prevents it from releasing more. For example, it can close its own Ca++ gates or interfere with the Na+/K+ pump so the resting potential is not reset ([[COGS 17 Lecture 02B Notes.pdf#page=2|S3.2]]). In such cells the presynaptic cell inhibits itself as well as the postsynaptic cell, which limits how much NT it releases ([[COGS 17 Lecture 02B Slides.pdf#page=65|S4.65]]).
+- **Axoaxonic synapses** (axon to axon). The presynaptic terminal may have receptor sites for an inhibitory or excitatory NT from another cell. For example, activity along pain pathways provokes activity from endorphin cells, and receptor sites on the terminal of the pain cell respond to endorphins, reducing release of Substance P ([[COGS 17 Lecture 02B Notes.pdf#page=2|S3.2]], [[COGS 17 Lecture 02B Slides.pdf#page=66|S4.66]]).
+
+## Know for the exam
+
+- [ ] List the main parts of a cell (nucleus, ribosomes, mitochondria, membrane) and say what each does ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]).
+- [ ] Name the glial cell types and their jobs, and say what glia do not do ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]).
+- [ ] Distinguish dendrites (receive) from the axon (releases), and locate the terminal ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]).
+- [ ] Explain concentration and electrical gradients, and why equilibrium means no message ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]], [[COGS 17 Lecture 02 Slides.pdf#page=14|S2.14]], [[COGS 17 Lecture 02 Slides.pdf#page=18|S2.18]], [[COGS 17 Lecture 02 Slides.pdf#page=22|S2.22]]).
+- [ ] State the resting potential, how the Na+/K+ pump (3 Na+ out, 2 K+ in) sets it up, and where each ion sits ([[COGS 17 Lecture 02 Notes.pdf#page=1|S1.1]]).
+- [ ] Walk through an action potential in order: Na+ in, K+ out, Ca++ at the terminal, pumps restore the resting potential ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]).
+- [ ] Explain the refractory period and the all-or-none law, and how a cell still varies its message (frequency and pattern of firing) ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]).
+- [ ] Explain myelination, nodes of Ranvier, saltatory conduction and why MS stops signals ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]).
+- [ ] Contrast graded potentials with action potentials ([[COGS 17 Lecture 02 Notes.pdf#page=2|S1.2]]).
+- [ ] Describe exocytosis and what happens to NT in the cleft afterward ([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]]).
+- [ ] Define EPSP and IPSP (hypo- vs hyper-polarization, which ions) and temporal vs spatial summation ([[COGS 17 Lecture 02B Notes.pdf#page=1|S3.1]]).
+- [ ] Contrast ionotropic and metabotropic mechanisms ([[COGS 17 Lecture 02B Slides.pdf#page=37|S4.37]]).
+- [ ] Match each NT to its functions ([[COGS 17 Lecture 02B Slides.pdf#page=38|S4.38]]).
+- [ ] Explain agonist vs antagonist using the ACh and 5HT examples ([[COGS 17 Lecture 02B Slides.pdf#page=49|S4.49]], [[COGS 17 Lecture 02B Slides.pdf#page=52|S4.52]], [[COGS 17 Lecture 02B Slides.pdf#page=53|S4.53]], [[COGS 17 Lecture 02B Slides.pdf#page=60|S4.60]]).
+- [ ] Describe autoreceptors and axoaxonic synapses ([[COGS 17 Lecture 02B Notes.pdf#page=2|S3.2]]).

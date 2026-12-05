@@ -1,176 +1,170 @@
-# COGS 17 — Lecture 03: Development
+# COGS 17 Lecture 03: Development
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This study guide provides a comprehensive analysis of human neurodevelopment from embryogenesis through postnatal maturation and lifelong neural plasticity (Slides 1–35, Notes pp. 1–2). The curriculum spans the tripartite embryonic germ layers, neural tube closure defects (Spina Bifida), the foundational stages of neurogenesis (symmetric vs. asymmetric stem cell division), radial glial-mediated migration, and axon guidance mechanisms via growth cones and neurotrophic factors. Special emphasis is placed on competitive synaptogenesis, programmed cell death (apoptosis), Hebbian learning dynamics ("Cells that Fire Together, Wire Together"), topological mapping (Penfield somatosensory maps), postnatal dendritic branching (dendritization), critical period visual deprivation experiments (Hubel & Wiesel kitten paradigms), and protracted white matter myelination extending into early adulthood.
+## What this lecture is about
 
----
+How a nervous system builds itself, from a three-layered embryo to a brain that keeps changing after birth. The sequence runs: neural tube formation, then proliferation, migration and differentiation of cells, then synaptogenesis with competition and cell death. After birth, growth continues mainly through larger existing cells and axonal and dendritic branching, shaped by experience. The recurring theme is that the brain overproduces cells and connections and then prunes them, with activity deciding which survive. ([[COGS 17 Lecture 03 Slides.pdf#page=2|S2.2]], [[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## From embryo to neural tube
 
-### Embryonic Development & Neural Tube Formation
-* **Tri-Laminar Germ Disc Formation:** Over the first two weeks post-conception, the human embryo transitions from a spherical cell cluster into a three-layered elongated worm structure (Slides 1–2, Notes p. 1):
-  * **Ectoderm (Outer Layer):** Gives rise to the entire nervous system (Central and Peripheral) and the skin.
-  * **Mesoderm (Middle Layer):** Gives rise to bones, muscles, and blood vessels.
-  * **Endoderm (Inner Layer):** Gives rise to internal organs and glands.
-* **Neurulation Mechanics:** 
-  * The dorsal ectoderm (along the anatomical back) thickens to form the **Neural Plate** by approximately Day 21 (Slide 3, Notes p. 1).
-  * The lateral edges of the plate elevate to form **Neural Folds**, flanking a central depression. These folds curl toward each other along the rostral-caudal (head-tail) axis until they contact and fuse by Day 28 (Slide 3, Notes p. 1).
-  * **Neural Tube Closure & Derivatives:** The fused edges form the **Neural Tube**, which is lined with ectoderm and embedded within the mesoderm. The rostral end expands and differentiates into the Forebrain, Midbrain, and Hindbrain; the caudal end develops into the Spinal Cord. The hollow interior of the tube evolves into the four ventricular chambers and the central canal of the spinal cord, later filled with cerebrospinal fluid (CSF) (Slide 5, Notes p. 1).
-  * **Neural Crest:** Surface ridge cells that break away from the closing neural tube during neurulation. These cells give rise to the ganglia of the Autonomic Nervous System (ANS), peripheral neurons, and peripheral glia (Slide 3, Notes p. 1).
-* **Clinical Pathology:** **Spina Bifida** occurs when the neural folds fail to join properly, resulting in severe brain and spinal cord deformations, motor deficits, cognitive retardation, or neonatal death (Slides 3–4, Notes p. 1).
+A new embryo has three cell layers: the outer ectoderm, the mid-layer mesoderm and the inner endoderm. ([[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
 
----
+| Layer | Becomes |
+| --- | --- |
+| Ectoderm (outer) | Nervous system, skin ([[COGS 17 Lecture 03 Slides.pdf#page=2\|S2.2]]) |
+| Mesoderm (middle) | Bones, muscles, blood vessels ([[COGS 17 Lecture 03 Notes.pdf#page=1\|S1.1]]) |
+| Endoderm (inner) | Organs, glands ([[COGS 17 Lecture 03 Notes.pdf#page=1\|S1.1]]) |
 
-### Proliferation, Migration, and Differentiation
-* **Cellular Proliferation (Ventricular Zone):** 
-  * Ectodermal stem cells lining the interior of the neural tube form the **Ventricular Zone**. Proliferation occurs primarily prenatally, with minor continuation into infancy (Notes p. 1).
-  * **Symmetric Division (First ~7 Weeks):** Stem cells divide to produce two identical daughter stem cells, continuously expanding the total size of the ventricular zone (Slide 6, Notes p. 1).
-  * **Asymmetric Division (Starting ~Week 7):** Stem cells shift division modes to produce one identical stem cell and one newborn neuron (or glial cell) (Slide 6, Notes p. 1). This phase lasts approximately 3 months, generating approximately 100 billion neurons in the cerebral cortex alone (Notes p. 1).
-* **Neuronal Migration:**
-  * While stem cells remain anchored in the ventricular zone, newly minted neurons migrate outward to their final anatomical destinations (Slide 8, Notes p. 1).
-  * **Radial Glia:** Specialized glial cells that develop early, extending long fiber spokes from the ventricular zone to the pial (ectoderm/mesoderm) boundary, anchoring via cup-like feet that lengthen as the cortex expands (Slides 7–8, Notes p. 1).
-  * **Crawling & Chemical Guidance:** Newborn neurons migrate by "crawling" along radial glial fibers, heavily assisted by cell-adhesion molecules and glycoproteins (Slide 8, Notes p. 1). Other neuronal populations navigate by following extracellular chemical trails laid down by glia or preceding neurons (Notes p. 1).
-* **Cellular Differentiation:**
-  * As neurons migrate (and continuing after arrival), they differentiate into structurally and functionally diverse phenotypes (Slide 9, Notes p. 1).
-  * Differentiation is governed by two major mechanisms: **Cell-Autonomous Factors** (genetic programming) and **Induction** (chemical and physical influences from the local microenvironment) (Slide 9, Notes p. 1).
+The nervous system is built from the dorsal (back) ectoderm in a fixed order. ([[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
 
----
-
-### Synaptogenesis, Cell Death, and Neural Competition
-* **Growth Cones & Axonal Pathfinding:**
-  * Once neurons reach their destination, they extend axons to seek out postsynaptic target cells (Slide 10, Notes p. 1).
-  * The leading edge of an elongating axon is the **Growth Cone**, which features specialized sensory motile cilia called **Filopodia** that actively detect surrounding chemical gradients (Slide 11, Notes p. 1).
-  * **Guidepost Cells:** Intermediate glial cells that ooze diffusible chemical signals (**Neurotrophins**) to physically attract or repel advancing axon growth cones toward correct targets (Slides 12–14, Notes p. 1).
-  * **Neurotrophic Factors:** Target-derived molecules that promote neuronal survival, growth, and activity. Examples include **NGF (Nerve Growth Factor)** secreted by peripheral muscles/organs to support Sympathetic Nervous System (SNS) axons, and **BDNF (Brain-Derived Neurotrophic Factor)** in the central nervous system (Notes p. 1).
-* **Apoptosis (Programmed Cell Death) & Overproduction:**
-  * The developing fetal nervous system massively overproduces neurons—generating up to **50% more cells** than will ultimately survive into maturity (Slide 16, Notes p. 1).
-  * All neurons possess active suicide genes. During competitive synaptogenesis, cells that arrive too late, fail to secure synaptic space on a postsynaptic target, or fail to capture adequate neurotrophins undergo programmed cell death (**Apoptosis**) (Notes p. 1).
-  * **Distinction from Necrosis:** Apoptosis is an orderly, clean genetic self-destruction program, whereas necrosis results from traumatic injury or toxins, which triggers destructive inflammation (Notes p. 1).
-  * **Redundancy Function:** Massive initial overproduction and broad arborization ensure robust error-correction and allow the nervous system to adapt flexibly to local environmental conditions before pruning redundant pathways (Notes p. 1).
-
----
-
-### Hebbian Dynamics & Topological Mapping
-* **"Cells that Fire Together, Wire Together":**
-  * Fetal circuits exhibit spontaneous waves of synchronized electrical activity prior to sensory experience (Slides 17–18, Notes p. 2).
-  * When a presynaptic axon spontaneously releases neurotransmitters (NT) that successfully depolarize a postsynaptic cell, that active postsynaptic cell releases neurotrophins back to the presynaptic terminal, promoting its survival (Slides 19–21, Notes p. 2).
-  * Presynaptic inputs that fail to fire in correlation with postsynaptic depolarization receive inadequate neurotrophic feedback, weaken, retract, and ultimately commit apoptosis (Slides 22–25, Notes p. 2).
-* **Collateral Sprouting & Topological Maps:**
-  * When out-competed connections die, surviving active inputs extend collateral sprouts to occupy vacated synaptic real estate (Notes p. 2).
-  * Because adjacent presynaptic neurons exhibit correlated bursts of activity, they naturally wire to adjacent postsynaptic targets, preserving spatial receptor relationships in the brain to form precise **Topological Maps** (e.g., Penfield's somatosensory homunculus in the parietal lobe) (Slide 26–27, Notes p. 2).
-
----
-
-### Postnatal Development & Experience-Dependent Plasticity
-* **Postnatal Volumetric Growth:**
-  * Human brain weight transitions rapidly from ~350 grams at birth to 800–1,000 grams at age 1, reaching an adult mass of 1,200–1,400 grams (Slide 29, Notes p. 2).
-  * **Dendritization:** Postnatal mass increases are driven almost entirely by hypertrophy of existing cells, extensive **axonal and dendritic branching**, and myelination—**not** the genesis of new neurons (Slide 30, Notes p. 2). Adult neurogenesis is extremely rare, restricted to localized niches such as the olfactory receptors, parts of the cerebellum, and the subgranular zone of the hippocampus (Notes p. 2).
-* **Experience-Dependent Plasticity & Critical Periods:**
-  * **Visual Cortex (V1) Deprivation Studies:** Kittens reared with exposure exclusively to vertical lines during their postnatal critical period develop cortical columns tuned solely to vertical stimuli. Neurons that would normally process horizontal lines are out-competed and hijacked by vertical inputs; as adult cats, these animals are permanently blind to horizontal lines in their visual field (Slides 31–32, Notes p. 2).
-  * **Enriched Environments:** Rats housed in enriched environments demonstrate significantly greater dendritic spine density than those in deprived environments (Notes p. 2).
-  * **Somatosensory Re-mapping:** Professional string musicians (e.g., violinists) who begin training in early childhood exhibit a dramatically expanded somatosensory cortical map representing the fingers of the left hand, driven by extensive use-dependent dendritic branching (Notes p. 2).
-  * **Adult Lifelong Plasticity:** Higher-order cortical structures, such as the fusiform gyrus within the inferior temporal (IT) ventral pathway, continue altering synaptic circuitry throughout life every time an individual learns to recognize a new face (Slide 33, Notes p. 2).
-* **Myelination Trajectory:** Myelination follows a strict developmental gradient, proceeding sequentially from the spinal cord $\rightarrow$ hindbrain $\rightarrow$ midbrain $\rightarrow$ forebrain $\rightarrow$ peripheral nervous system (PNS). White matter myelination actively continues into early adulthood (approx. age 20) (Notes p. 2).
-
----
-
-## 2. Key Terminology & Comparative Taxonomy
-
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Ectoderm** | The outer embryonic germ layer formed during the first two weeks of development. It gives rise to the entire central and peripheral nervous systems and the skin (Slides 1–2, Notes p. 1). |
-| **Neural Tube** | A hollow embryonic structure formed by Day 28 via the rostral-to-caudal fusion of neural folds. Its walls develop into the CNS (forebrain, midbrain, hindbrain, spinal cord) and its lumen forms the ventricular system (Slides 3–5, Notes p. 1). |
-| **Ventricular Zone** | The specialized germinal layer of ectodermal stem cells lining the interior of the embryonic neural tube where active cellular proliferation occurs (Notes p. 1). |
-| **Radial Glia** | Early-developing glial cells extending long spoke-like fibers from the ventricular zone to the pial boundary. They serve as structural scaffolds along which newborn neurons migrate via cellular crawling (Slides 7–8, Notes p. 1). |
-| **Growth Cone & Filopodia** | The motile, ciliated terminal tip of an elongating axon. Its filopodia detect extracellular chemical gradients to steer the axon toward its synaptic target (Slide 11, Notes p. 1). |
-| **Neurotrophins** | Target-derived soluble protein factors (e.g., NGF, BDNF) secreted by glia and target cells that attract/repel growth cones and promote the survival, growth, and synaptogenesis of active neurons (Notes p. 1). |
-| **Apoptosis** | Programmed, genetically driven cell suicide. During fetal development, overproduced neurons lacking adequate neurotrophic feedback activate suicide genes and cleanly self-destruct (Slide 16, Notes p. 1). |
-| **Hebbian Plasticity** | The empirical principle wherein correlated pre- and postsynaptic co-activity ("Cells that Fire Together, Wire Together") triggers postsynaptic neurotrophin release, stabilizing the synapse while uncoordinated pathways are pruned (Slides 17–25, Notes p. 2). |
-| **Topological Map** | A neural representation (such as Penfield's somatosensory homunculus) that preserves the precise spatial relationships of an external sensory or motor surface within the brain (Slides 26–27, Notes p. 2). |
-| **Dendritization** | The extensive postnatal branching and arborization of neuronal dendrites and dendritic spines driven by sensory experience and environmental enrichment, accounting for the bulk of postnatal brain mass growth (Slide 30, Notes p. 2). |
-
----
-
-## 3. Structural Architecture & Systems Dynamics
+1. The dorsal ectoderm thickens into the **neural plate**. ([[COGS 17 Lecture 03 Slides.pdf#page=3|S2.3]], [[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
+2. The edges of the plate form ridges, the **neural folds**, that curl toward each other from the rostral (head) end to the caudal (tail) end until they touch and fuse. ([[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
+3. By week 4 the folds have fused into the **neural tube**, lined with ectoderm and embedded in mesoderm. ([[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
 
 ```mermaid
-graph TD
-    A["Embryonic Ectoderm Layer"] -->|"Neurulation (Days 21-28)"| B["Neural Tube Formation"]
-    B -->|"Rostral Expansion"| C["Forebrain, Midbrain & Hindbrain"]
-    B -->|"Caudal Elongation"| D["Spinal Cord"]
-    B -->|"Neural Crest Detachment"| E["PNS Neurons, Glia & ANS Ganglia"]
-    
-    F["Ventricular Zone Stem Cells"] -->|"Symmetric Division (Weeks 1-7)"| F
-    F -->|"Asymmetric Division (Week 7 Onward)"| G["Newborn Neurons & Glia"]
-    
-    G -->|"Radial Glial Scaffolding"| H["Neuronal Migration"]
-    H -->|"Differentiation (Genetic & Induction)"| I["Axon Elongation & Growth Cones"]
-    
-    I -->|"Guidepost Neurotrophins"| J["Synaptogenesis & Target Innervation"]
-    J -->|"Hebbian Co-Activity & Neurotrophin Feedback"| K["Synaptic Stabilization"]
-    J -->|"Lack of Co-Activity / Insufficient Neurotrophins"| L["Apoptosis (Programmed Cell Death)"]
-    
-    K -->|"Postnatal Experience & Dendritization"| M["Topological Maps & Lifelong Plasticity"]
+flowchart LR
+  A["Neural Plate (21 Days)"] --> B["Neural Fold (22 Days)"] --> C["Neural Tube (28 Days), Folds seal together"]
 ```
+([[COGS 17 Lecture 03 Slides.pdf#page=3|S2.3]])
 
----
+The tube becomes the central nervous system (CNS), while the **neural crest**, the surface of the ridges, later breaks away from the tube and becomes the peripheral nervous system (PNS): ganglia of the autonomic nervous system, peripheral neurons and glia. ([[COGS 17 Lecture 03 Slides.pdf#page=3|S2.3]], [[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
 
-## 4. Quantitative & Statistical Formalism
-*(Note: No formal mathematical equations, probability models, or statistical formulas are present in the source lecture notes or slide decks for Lecture 03. Embryonic and developmental mechanisms in this module are purely qualitative, structural, and physiological.)*
+> [!figure] Diagrams and photos: neural plate, fold and tube at 21, 22 and 28 days
+> Cross-section drawings above embryo photos show the plate (21 days), the fold (22 days) and the closed tube with the crest above it (28 days), labelled "Folds seal together". ([[COGS 17 Lecture 03 Slides.pdf#page=3|S2.3]])
 
----
+> [!warning] Common confusion
+> Spina bifida is the failure of this fusion: the neural folds fail to join, which causes serious brain and cord defects (deformation, retardation, death). ([[COGS 17 Lecture 03 Slides.pdf#page=4|S2.4]], [[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+The rostral end of the tube becomes the brain, dividing into forebrain, midbrain and hindbrain, and the caudal end becomes the spinal cord. The hollow center forms four ventricles in the brain and the central canal of the cord, later filled with CSF. ([[COGS 17 Lecture 03 Slides.pdf#page=5|S2.5]], [[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
 
-> [!question] Drill 1: Embryonic Germ Layers & Neural Derivation
-> During early embryogenesis, a researcher isolates cells from the outer germ layer of a two-week-old embryo. Which of the following principal anatomical structures will these specific cells differentiate into?
-> A) Bones, skeletal muscles, and blood vessels
-> B) Internal organs, endocrine glands, and gut lining
-> C) The Central Nervous System, Peripheral Nervous System, and skin
-> D) Only the ventricular system and cerebrospinal fluid
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **C**
-> > **Explanation:** The embryo develops three primary cell layers: the outer Ectoderm, mid-layer Mesoderm, and inner Endoderm. The Ectoderm specifically gives rise to the nervous system (both CNS and PNS) and the skin. The Mesoderm forms bones, muscles, and blood vessels, while the Endoderm forms internal organs and glands (Slides 1–2, Notes p. 1).
+## Proliferation: making the cells
 
----
+Proliferation is the growth of new neurons and glia. It occurs mainly prenatally, with some in infancy. ([[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
 
-> [!question] Drill 2: Proliferation Dynamics in the Ventricular Zone
-> Contrast the two distinct phases of cell division occurring within the ventricular zone of the neural tube during prenatal development.
-> A) Symmetric division begins at week 7 to produce neurons, while asymmetric division occurs earlier to expand the stem cell pool.
-> B) Symmetric division produces identical daughter stem cells to expand ventricular zone size, whereas asymmetric division produces one stem cell and one neuron/glia.
-> C) Both divisions produce identical neurons, but asymmetric division is restricted exclusively to postnatal life.
-> D) Symmetric division creates radial glia, while asymmetric division creates endodermal glands.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **B**
-> > **Explanation:** For the first 7 weeks, neural tube stem cells undergo symmetric division (producing 2 identical stem cells to grow the ventricular zone). Around week 7, they shift to asymmetric division, generating one identical stem cell and one differentiating neuron (or glial cell) for the duration of neurogenesis (Slide 6, Notes p. 1).
+The source cells are **stem cells**, ectodermal cells lining the inside of the neural tube (the ventricular zone). They divide in two phases. ([[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
 
----
+| Phase | Division | Result |
+| --- | --- | --- |
+| First 7 weeks | Symmetrical | 2 identical daughter cells ([[COGS 17 Lecture 03 Slides.pdf#page=6\|S2.6]]), continuously increasing the size of the ventricular zone ([[COGS 17 Lecture 03 Notes.pdf#page=1\|S1.1]]) |
+| Then | Asymmetrical | 1 stem cell and 1 neuron or 1 glia ([[COGS 17 Lecture 03 Slides.pdf#page=6\|S2.6]]) |
 
-> [!question] Drill 3: Mechanisms of Axon Guidance and Apoptosis
-> Explain why the developing fetal brain massively overproduces neurons (by up to 50%) and how competitive synaptogenesis determines ultimate survival.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** Massive overproduction ensures sufficient redundancy for error correction and flexible adaptation to local microenvironments. As axons extend growth cones guided by guidepost cell neurotrophins, they compete for limited synaptic space and target-derived neurotrophic factors (like NGF and BDNF). Neurons and synapses whose firing patterns do not correlate postsynaptically fail to secure neurotrophins, leading to the activation of intracellular suicide genes and neat elimination via apoptosis, while successfully coordinated pathways are reinforced ("Cells that Fire Together, Wire Together") (Slides 16–25, Notes pp. 1–2).
+Asymmetrical division lasts about 3 months and produces about 100 billion neurons in the cortex alone. The rate, type and location of proliferation differ across future brain areas. ([[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
 
----
+Because the stem cell stays put to divide again, the newborn neurons are the ones that leave. Some stem cells become glia, including **radial glia**, which extend fibers from the ventricular zone like wheel spokes. ([[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]], [[COGS 17 Lecture 03 Slides.pdf#page=7|S2.7]])
 
-> [!question] Drill 4: Critical Period Deprivation (Hubel & Wiesel Paradigm)
-> A newborn kitten is experimentally deprived of visual experience in all orientations except vertical lines during its postnatal critical period in area V1. What long-term behavioral and neurophysiological consequence will this animal exhibit as an adult cat?
-> A) Total blindness across all visual field dimensions due to widespread necrosis.
-> B) An expanded somatosensory map for the whiskers compensating for the visual deficit.
-> C) Permanent inability to detect horizontal lines in the environment because horizontal-responsive cells were out-competed by vertically active circuits.
-> D) Complete recovery of horizontal line detection once adult myelination finishes at age 20.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **C**
-> > **Explanation:** Postnatal experience shapes V1 columnar maps during critical windows. Kittens exposed solely to vertical lines develop cortical responses tailored exclusively to vertical stimuli. Neuronal circuits that would normally respond to horizontal lines are out-competed by strongly active vertical connections, rendering the adult cat permanently incapable of detecting horizontal lines (Slide 32, Notes p. 2).
+## Migration and differentiation
 
----
+**Migration** moves neurons to their final destinations. As new cells accumulate in the ventricular zone, neurons "crawl" along radial glia fibers, often aided by glycoproteins. Others follow chemical trails laid down by glia or by other neurons. ([[COGS 17 Lecture 03 Slides.pdf#page=8|S2.8]], [[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
 
-> [!question] Drill 5: Postnatal Brain Mass Growth
-> A student claims that the tripling of human brain weight from birth (350g) to adulthood (1400g) is primarily driven by the mitotic generation of billions of new cortical neurons. Evaluate this statement using source-grounded evidence.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The student's claim is **false**. Postnatal brain mass increase is **not** driven by the creation of new neurons (which are exceedingly rare postnatally, limited to the hippocampus, cerebellum, and olfactory receptors). Instead, postnatal growth is driven by **dendritization** (extensive axonal and dendritic branching, increased dendritic spine density), cellular hypertrophy (enlargement of existing cells), and protracted white matter myelination continuing into early adulthood (Slides 29–30, Notes p. 2).
+> [!figure] Diagram: neurons migrating along radial glia
+> Radial glia span from the ventricular zone outward and newborn neurons climb along them. Radial glia are labelled one of the first types of glia to develop. ([[COGS 17 Lecture 03 Slides.pdf#page=8|S2.8]])
+
+**Differentiation** happens while or after neurons migrate: they become a wide variety of cell types. Two kinds of influence shape it: cell-autonomous (genetic) factors and induction (chemical influences from the local environment). ([[COGS 17 Lecture 03 Slides.pdf#page=9|S2.9]], [[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
+
+## Synaptogenesis: wiring up
+
+Synaptogenesis forms the connections between neurons. After migration neurons grow axons (outgoing branches) and later dendrites (incoming branches). Each axon must find an appropriate postsynaptic target cell. ([[COGS 17 Lecture 03 Slides.pdf#page=10|S2.10]], [[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
+
+The end of the growing axon is a **growth cone**, whose many filopodia detect chemical gradients in their surroundings. ([[COGS 17 Lecture 03 Slides.pdf#page=11|S2.11]], [[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
+
+Two guidance mechanisms are taught. ([[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
+
+- **Guidepost cells** are glia that ooze neurotrophins to attract or repel the growth cone, steering it toward its target. ([[COGS 17 Lecture 03 Slides.pdf#page=12|S2.12]], [[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
+- **Chemical trails** are produced by glia or by other migrating neurons and axons. ([[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
+
+> [!figure] Diagram series: guidepost cells steering an axon (Time 1 to Time 3)
+> Drawings of a developing axon and gray guidepost cells, with red dots marking the secreted chemical, show the growth cone moving across successive time points. ([[COGS 17 Lecture 03 Slides.pdf#page=12|S2.12]], [[COGS 17 Lecture 03 Slides.pdf#page=14|S2.14]])
+
+> [!definition]
+> **Neurotrophins** are chemicals that attract or repel neurons and promote their survival and activity. NGF (nerve growth factor), produced by muscles and organs, attracts and promotes survival of SNS axons. BDNF (brain-derived neurotrophic factor) in the CNS promotes axon survival and later axonal branching. ([[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
+
+## Competition and apoptosis
+
+Synaptogenesis is a competitive process. ([[COGS 17 Lecture 03 Slides.pdf#page=15|S2.15]])
+
+The fetal nervous system massively overproduces neurons, up to 50% more than are present at birth. All neurons carry suicide genes, and brain chemistry and activation patterns decide whether they are switched on. Cells compete for connections and the "losers" die in **apoptosis** (cell suicide), so the best-connected cells persist. ([[COGS 17 Lecture 03 Slides.pdf#page=16|S2.16]], [[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
+
+- An axon that arrives too late to find space on the postsynaptic cell cannot compete for neurotrophins and dies. ([[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
+- Axons often branch widely at first, but only a few connections are strengthened and kept, so each cell makes fewer, more selective connections as prenatal development proceeds. ([[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
+- The redundancy probably helps ensure correct connections and allows flexible adapting to local conditions. ([[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
+- After development, most remaining stem cells also die. A few survive in the lining of the ventricles and may later produce new glia or, rarely, neurons. ([[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
+
+> [!warning] Common confusion
+> Apoptosis is not necrosis. Necrosis comes from injury or toxins and can contaminate and inflame; apoptosis is the "neat" form of cell death. ([[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
+
+## Cells that fire together, wire together
+
+Activity decides who wins the competition. A developing presynaptic axon releases neurotransmitter spontaneously. If that produces a postsynaptic response, the active postsynaptic cell releases neurotrophins that promote survival of the presynaptic cell. ([[COGS 17 Lecture 03 Notes.pdf#page=2|S1.2]])
+
+Take the example in which waves of spontaneous activity sweep across fetal cells representing wrist, forearm and elbow. ([[COGS 17 Lecture 03 Slides.pdf#page=18|S2.18]])
+
+1. Fetal postsynaptic cells release more neurotrophins the more neurotransmitter (NT) they receive. ([[COGS 17 Lecture 03 Slides.pdf#page=19|S2.19]])
+2. Presynaptic cells that do not get strong feedback weaken. ([[COGS 17 Lecture 03 Slides.pdf#page=22|S2.22]])
+3. Presynaptic cells without strong feedback finally undergo apoptosis. ([[COGS 17 Lecture 03 Slides.pdf#page=25|S2.25]])
+4. The remaining connections preserve topological maps. ([[COGS 17 Lecture 03 Slides.pdf#page=26|S2.26]])
+
+```mermaid
+flowchart TD
+  A["Waves of spontaneous activity"] --> B["Post-synaptic cells: more NTs received, more Neurotrophins released"]
+  B --> C["Pre-synaptic cells that do not get strong feedback weaken"]
+  C --> D["Pre-synaptic cells w/out strong feedback commit Apoptosis"]
+  D --> E["Remaining connections preserve Topological maps"]
+```
+([[COGS 17 Lecture 03 Slides.pdf#page=19|S2.19]], [[COGS 17 Lecture 03 Slides.pdf#page=22|S2.22]], [[COGS 17 Lecture 03 Slides.pdf#page=25|S2.25]], [[COGS 17 Lecture 03 Slides.pdf#page=26|S2.26]])
+
+Neurotrophin release works mostly on active presynaptic cells, so the more correlated the pre- and postsynaptic activity of a pathway, the more likely it strengthens, while less correlated connections die off. When competitors die, remaining active cells produce collateral sprouts that take over their synapses. Blocking spontaneous firing therefore yields more cells and connections than normal. ([[COGS 17 Lecture 03 Notes.pdf#page=2|S1.2]])
+
+Adjacent presynaptic cells tend to correlate their bursts, so they connect to adjacent targets. The result is often a **topographic map**. ([[COGS 17 Lecture 03 Notes.pdf#page=2|S1.2]])
+
+> [!definition]
+> A "topological" map preserves the spatial relationships of the (here sensory) surface it represents. The Penfield map in somatosensory cortex is the example. ([[COGS 17 Lecture 03 Slides.pdf#page=27|S2.27]])
+
+> [!figure] Diagram: wrist, forearm and elbow cells connecting in order
+> Two rows of neurons labelled Wrist, Forearm and Elbow are linked so that neighbours connect to neighbours, under the caption "The remaining connections preserve Topological maps." ([[COGS 17 Lecture 03 Slides.pdf#page=26|S2.26]])
+
+## Development after birth
+
+Brain growth continues after birth, especially in the first 4 years, with a later spurt in adolescence. ([[COGS 17 Lecture 03 Notes.pdf#page=2|S1.2]])
+
+| Age | Brain weight |
+| --- | --- |
+| At birth | ~350 g |
+| At 1 year | 800-1000 g |
+| Adult | 1200-1400 g |
+
+([[COGS 17 Lecture 03 Slides.pdf#page=29\|S2.29]])
+
+This increase is not new cells. It comes mostly from larger existing cells and from axonal and dendritic branching, called **dendritization**. New neurons are rare (a few exceptions in parts of the cerebellum, olfactory receptors and hippocampus). ([[COGS 17 Lecture 03 Slides.pdf#page=30|S2.30]], [[COGS 17 Lecture 03 Notes.pdf#page=2|S1.2]])
+
+> [!figure] Drawings: a neuron's dendrites at fetal week 12, birth and adulthood
+> A single blue neuron grows from a sparse set of branches at fetal week 12 to a dense dendritic tree at birth and a much larger one in the adult, shown above photos of a baby, a girl and a woman with violins. ([[COGS 17 Lecture 03 Slides.pdf#page=30|S2.30]])
+
+Dendrites receive input, so more branching increases the "receiving" surface area. It usually begins after migration and axonal growth and continues with experience. Two examples show experience at work. ([[COGS 17 Lecture 03 Notes.pdf#page=2|S1.2]])
+
+- Rats in an enriched environment have significantly more dendritic spines than deprived rats. ([[COGS 17 Lecture 03 Notes.pdf#page=2|S1.2]])
+- Musicians who finger string instruments, trained from childhood, show an expanded somatosensory (parietal lobe) map for the fingers of the left hand, probably from increased dendritic branching. ([[COGS 17 Lecture 03 Notes.pdf#page=2|S1.2]])
+
+### Effects of experience on V1
+
+V1 maps include columns of cells that prefer horizontal, vertical or diagonal lines. These maps are largely laid down in fetal development but are also shaped by experience. ([[COGS 17 Lecture 03 Slides.pdf#page=31|S2.31]])
+
+Kittens exposed only to vertical lines during the critical period for postnatal synaptogenesis in V1 have their would-be horizontal cells taken over by connections activated by vertical lines. As cats they never detect horizontal lines. ([[COGS 17 Lecture 03 Slides.pdf#page=32|S2.32]], [[COGS 17 Lecture 03 Notes.pdf#page=2|S1.2]])
+
+Not all visual cortex is locked in. The fusiform gyrus of the inferior temporal (IT) area, at the end of the ventral pathway, keeps changing; its circuitry changes every time you learn to recognize a new face. ([[COGS 17 Lecture 03 Slides.pdf#page=33|S2.33]])
+
+### Myelination and learning
+
+Glia keep developing too. Myelination begins in the spinal cord, then the hindbrain, midbrain, forebrain and finally the PNS. Some is still forming at age 20 and in a few areas it continues into adult life. ([[COGS 17 Lecture 03 Notes.pdf#page=2|S1.2]], [[COGS 17 Lecture 03 Slides.pdf#page=34|S2.34]])
+
+The brain is very plastic and keeps making new connections, though not new neurons, throughout life. ([[COGS 17 Lecture 03 Slides.pdf#page=35|S2.35]], [[COGS 17 Lecture 03 Notes.pdf#page=2|S1.2]])
+
+## Know for the exam
+
+- [ ] Name the three embryonic layers and what each becomes. ([[COGS 17 Lecture 03 Slides.pdf#page=2|S2.2]], [[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
+- [ ] Order the steps from neural plate to neural tube, and say what the tube and the crest become; explain spina bifida. ([[COGS 17 Lecture 03 Slides.pdf#page=3|S2.3]], [[COGS 17 Lecture 03 Slides.pdf#page=4|S2.4]], [[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
+- [ ] Contrast symmetrical and asymmetrical division and say when the switch happens. ([[COGS 17 Lecture 03 Slides.pdf#page=6|S2.6]])
+- [ ] Describe migration along radial glia and the two influences on differentiation. ([[COGS 17 Lecture 03 Slides.pdf#page=8|S2.8]], [[COGS 17 Lecture 03 Slides.pdf#page=9|S2.9]])
+- [ ] Explain growth cones, filopodia, guidepost cells and neurotrophins (NGF, BDNF). ([[COGS 17 Lecture 03 Slides.pdf#page=11|S2.11]], [[COGS 17 Lecture 03 Slides.pdf#page=12|S2.12]], [[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
+- [ ] Explain apoptosis, why neurons are overproduced, and how it differs from necrosis. ([[COGS 17 Lecture 03 Slides.pdf#page=16|S2.16]], [[COGS 17 Lecture 03 Notes.pdf#page=1|S1.1]])
+- [ ] Explain "cells that fire together, wire together" and how it yields topographic maps. ([[COGS 17 Lecture 03 Slides.pdf#page=26|S2.26]], [[COGS 17 Lecture 03 Slides.pdf#page=27|S2.27]], [[COGS 17 Lecture 03 Notes.pdf#page=2|S1.2]])
+- [ ] State what drives postnatal brain growth and give the experience examples (rats, musicians, kittens). ([[COGS 17 Lecture 03 Slides.pdf#page=30|S2.30]], [[COGS 17 Lecture 03 Slides.pdf#page=32|S2.32]], [[COGS 17 Lecture 03 Notes.pdf#page=2|S1.2]])
+- [ ] Say which changes continue throughout life (myelination, learning, IT circuitry) and which do not (new neurons). ([[COGS 17 Lecture 03 Slides.pdf#page=33|S2.33]], [[COGS 17 Lecture 03 Slides.pdf#page=34|S2.34]], [[COGS 17 Lecture 03 Slides.pdf#page=35|S2.35]])

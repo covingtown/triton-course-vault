@@ -1,196 +1,316 @@
-# COGS 150 — Lecture 02: Language Modeling
+# COGS 150 Lecture 02: Language Modeling
 
-> [!abstract] Executive Summary & Scope
-> This study guide establishes a rigorous, textbook-grade foundation in statistical language modeling, covering $N$-gram architectures, parameter estimation via Maximum Likelihood Estimation (MLE), chain rule decomposition, log-probability transformation to prevent underflow, intrinsic and extrinsic evaluation frameworks (Perplexity), data splitting and contamination control, and smoothing/generalization mechanics (Laplace smoothing, back-off, interpolation, and Kneser-Ney). Grounded in Ben Bergen's COGS 150 lecture slides and Jurafsky & Martin (2026, Chapter 3), this document provides complete theoretical frameworks, formal mathematical derivations, comparative taxonomies, and exam-ready active recall drills.
+## What this lecture is about
 
----
+A language model assigns probabilities to words and to sequences of words, and n-gram models are the simplest way to build one: count how often words follow other words in a corpus and turn the counts into probabilities ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=13|S13]]). You build up from unigrams to bigrams to general N-grams, see how to generate text and score whole sentences, and learn how models are evaluated with perplexity on held-out data. The second half is about what goes wrong when a model meets words or word sequences it never saw in training, and the smoothing methods that repair it ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=77|S77]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## What a language model is
 
-### Foundations of Language Modeling (Slides 12–16)
-* **Definition of a Language Model (LM):** A machine learning model that assigns a probability to a word or sequence of words, typically in some context and order `(Slides 13–15; Jurafsky & Martin Ch 3, p. 1)`.
-  * *Probabilistic Distribution:* Gives a probability distribution over possible next words $P(w_t | w_{1:t-1})$ or assigns an aggregate joint probability to an entire sentence $P(w_{1:n})$ `(Jurafsky & Martin Ch 3, p. 1)`.
-  * *Context Sensitivity:* The same words in different orders (e.g., *"I saw three people standing on the sidewalk"* vs. *"three standing I people sidewalk the saw on"*) or different final words in identical contexts (e.g., *"Please turn your homework in"* vs. *"Please turn your homework refrigerator"*) demonstrate that language models must evaluate structural likelihood based on distributional context `(Slide 13; Jurafsky & Martin Ch 3, p. 1)`.
-* **Core Commonalities:**
-  1. *Language:* Operating over symbolic tokens (words, subwords, or characters) `(Slide 14)`.
-  2. *Probabilities:* Relying on probability theory to quantify linguistic expectations `(Slide 14)`.
-  3. *Order:* Capturing the temporal unfolding of linguistic sequences over time `(Slide 16)`.
-* **Motivations for Language Modeling (Slide 17):**
-  * *Theoretical:* Helps cognitive scientists understand human language representation, syntax, meaning, and statistical learning.
-  * *Applied / Downstream:* Powers auto-correct, speech recognition, machine translation, assistive technologies (Augmentative and Alternative Communication, AAC), and large language models (LLMs) `(Slide 17; Jurafsky & Martin Ch 3, p. 1)`.
+A language model assigns a probability to a word or a sequence of words, typically in some context and order ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=13|S13]]). Two contrasts show what that means. The same words in different orders get different probabilities: "I saw three people standing on the sidewalk" should beat a scrambled version. The same context with a different final word does too: "Please turn your homework in." should beat "Please turn your homework refrigerator." A language model should be able to work out which words and word sequences are most likely ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=13|S13]]). A language model, put formally, assigns a probability to each possible next word ([[Jurafsky & Martin (2026) Ch 3 N-Grams.pdf#page=1&selection=61,36,65,26|Jurafsky-2026 p. 1]] %%q: More formally, a language model assigns a probability to each possible next word%%).
 
-### Taxonomic Landscape of Language Models (Slides 18–19)
-* **Statistical Language Models:** Rely on frequency counts and probability distributions over explicit token sequences ($N$-gram models) `(Slides 18–19)`.
-* **Neural Models:** Parameterize probability distributions via continuous representations and neural network architectures, transitioning from Recurrent Neural Networks (RNNs) to Transformers (e.g., ChatGPT) `(Slides 18–19; Jurafsky & Martin Ch 3, p. 2)`.
+Many ways of building a language model share three ingredients ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=16|S16]]):
 
-### Unigram and Bigram Models (Slides 20–50)
-* **Approach #1: Unigram Models (Slides 21–26):**
-  * *Mechanics:* Treats each word as completely independent. The probability of a word $w_t$ is simply its relative frequency (unconditional probability) in a corpus `(Slide 21)`:
-    $$P(w_t) = \frac{count(w_t)}{\text{Size of corpus}}$$
-  * *Joint Sequence Probability:* The probability of an entire sequence $w_{1:n}$ in a unigram model is the product of individual unigram probabilities `(Slide 26)`:
-    $$P(w_{1:n}) = \prod_{k=1}^{n} P(w_k)$$
-  * *Limitations:* Unigram models fail because they completely ignore context; the same word is not equally likely in all positions, and word order is disregarded `(Slides 24, 26)`.
-* **Approach #2: Bigram Models (Slides 27–50):**
-  * *Mechanics:* Conditions the probability of a given word $w_t$ on the *immediately preceding* word $w_{t-1}$ (a 2-gram model) `(Slide 27; Jurafsky & Martin Ch 3, p. 2)`:
-    $$P(w_t | w_{t-1}) = \frac{C(w_{t-1} w_t)}{C(w_{t-1})}$$
-  * *The Markov Assumption:* The foundational statistical assumption that the probability of a word depends only on the preceding $N-1$ words, allowing us to approximate long histories by looking only at a fixed local window `(Slide 38; Jurafsky & Martin Ch 3, p. 3)`:
-    $$P(w_n | w_{1:n-1}) \approx P(w_n | w_{n-1})$$
-  * *Special Boundary Tokens:* Introduction of special markers `<s>` (start of sequence) and `</s>` (end of sequence) `(Slides 39–42)`. The end symbol is strictly required to make the bigram grammar a true probability distribution; without it, sentence probabilities would sum to one per sentence length rather than across all complete sentences `(Jurafsky & Martin Ch 3, p. 4)`.
-  * *The Chain Rule of Probability:* Decomposes the joint probability of an entire sequence into a product of conditional probabilities `(Slides 42–43; Jurafsky & Martin Ch 3, pp. 2–3)`:
-    $$P(w_{1:n}) = P(w_1) \prod_{k=2}^{n} P(w_k | w_1^{k-1}) \approx P(w_1 | \langle s \rangle) \prod_{k=2}^{n} P(w_k | w_{k-1})$$
-  * *Numerical Underflow & Log Probabilities:* Multiplying many fractional probabilities together yields numbers so small that standard computer floating-point representations underflow to zero `(Slide 44; Jurafsky & Martin Ch 3, p. 6)`. **Solution:** Compute and store values in log space (using natural logarithms, $\ln$), where multiplication becomes addition `(Slide 44; Jurafsky & Martin Ch 3, p. 6)`:
-    $$\log(p_1 \times p_2 \times p_3 \times p_4) = \log p_1 + \log p_2 + \log p_3 + \log p_4$$
-    To convert back to linear probability when reporting:
-    $$\exp(\sum_{i} \log p_i)$$
-  * *Text Generation:* Bigram models can generate text by treating the probability distribution as transitions in a directed graph, sampling successive words according to their conditional transition probabilities `(Slides 46–49)`.
+- **Language:** the model deals with words (or characters).
+- **Probabilities:** it relies on probability theory.
+- **Order:** language unfolds over time.
 
-### Generalizing to N-gram Models (Slides 51–58)
-* **General $N$-gram Equation:** Conditions the probability of word $w_t$ on the preceding $N-1$ words `(Slide 51; Jurafsky & Martin Ch 3, p. 4)`:
-  $$P(w_t | w_{t-N+1 : t-1}) = \frac{C(w_{t-N+1 : t-1} w_t)}{C(w_{t-N+1 : t-1})}$$
-* **The Trade-off of Increasing $N$ (Slides 53–58; Jurafsky & Martin Ch 3, pp. 6–7):**
-  * *Advantages:* More accurate predictions, better capture of local syntactic structure, and improved handling of intermediate context.
-  * *Disadvantages:* **Data sparsity** (as $N$ increases, the number of possible $N$-grams grows exponentially, making it highly probable that a valid test sequence was never observed in training), memory consumption, and poor generalization to unseen combinations.
-  * *Long-Distance Dependencies:* Even larger $N$-grams struggle with unbounded structural dependencies (e.g., subject-verb agreement across relative clauses: *"The dog that you are watching for your sisters \_\_\_\_ (eat/eats)"*) `(Slide 58)`.
-
-### Evaluating Language Models (Slides 59–72; Jurafsky & Martin Ch 3, pp. 7–9)
-* **Extrinsic vs. Intrinsic Evaluation:**
-  * *Extrinsic Evaluation:* End-to-end evaluation embedding the LM into a downstream task (e.g., speech recognition or machine translation) and measuring task accuracy. This is the gold standard but computationally expensive `(Jurafsky & Martin Ch 3, p. 7)`.
-  * *Intrinsic Evaluation:* Evaluating model quality independently of any application by measuring how well the model predicts held-out text data `(Jurafsky & Martin Ch 3, p. 7)`.
-* **Perplexity (PP):** The standard intrinsic evaluation metric. Defined as the inverse probability of the test set, normalized by the number of words $N$ (using the geometric mean / $N$-th root) `(Slides 61–66; Jurafsky & Martin Ch 3, p. 9)`:
-  $$\text{Perplexity}(W) = P(w_1 w_2 \dots w_N)^{-\frac{1}{N}} = \sqrt[N]{\frac{1}{P(w_1, w_2, \dots, w_N)}} = \exp \left( -\frac{1}{N} \sum_{i=1}^{N} \log P(w_i | w_1 \dots w_{i-1}) \right)$$
-  * *Interpretation:* A lower perplexity indicates a better language model because it means the model is less "surprised" by (assigns higher probability to) actual observed text sequences `(Slide 64; Jurafsky & Martin Ch 3, p. 9)`.
-* **Data Splits and Contamination Control (Slides 68–70; Jurafsky & Martin Ch 3, pp. 7–8):**
-  * *Training Set:* Used to learn model parameters (counts/probabilities).
-  * *Development Set (Devset):* Used during model development to tune hyperparameters and evaluate iterative changes without biasing the final evaluation.
-  * *Test Set:* A strictly held-out corpus with zero overlap with training data, used exclusively for final unbiased evaluation.
-  * *Data Contamination:* Testing an LM on data it was trained on results in artificially inflated probabilities and invalid perplexity metrics `(Slides 68–69; Jurafsky & Martin Ch 3, p. 8)`.
-
-### Generalization, Zeros, and Smoothing (Slides 73–88)
-* **The Problem of Zeros:** Limited training corpora result in unobserved valid sequences, yielding conditional probabilities of zero $P(w|c) = 0$. In log space, $\log(0) = -\infty$, which breaks probability calculations and causes test set probabilities to collapse to zero `(Slides 75–77)`.
-* **Out-of-Vocabulary (OOV) Words:** Words appearing in the test set that never appeared in the training vocabulary `(Slides 77–79)`:
-  * *Solution:* Define a fixed vocabulary $V$, map all non-vocabulary words to a special unknown token symbol (`<unk>`), and estimate $P(\langle \text{unk} \rangle)$ like any normal word `(Slide 79)`.
-* **Smoothing Techniques:** Removing probability mass from frequent events and redistributing it to unseen or rare events `(Slides 81–87)`:
-  1. *Laplace (Add-1) Smoothing:* Adds $1$ to every $N$-gram count and normalizes by the vocabulary size $|V|$ to eliminate zeros `(Slides 81–83)`:
-     $$P_{Laplace}(w_n | w_{n-1}) = \frac{C(w_{n-1} w_n) + 1}{C(w_{n-1}) + |V|}$$
-  2. *Back-off:* If a higher-order $N$-gram probability is zero ($P(w_n | w_{n-2} w_{n-1}) = 0$), "back off" to lower-order contexts (e.g., bigram or unigram) `(Slide 86)`.
-  3. *Interpolation:* Linearly combine estimates from unigram, bigram, and trigram models using weighting parameters $\lambda$ that sum to 1 `(Slide 86)`:
-     $$P_{interp}(w_n | w_{n-2} w_{n-1}) = \lambda_3 P(w_n | w_{n-2} w_{n-1}) + \lambda_2 P(w_n | w_{n-1}) + \lambda_1 P(w_n)$$
-  4. *Kneser-Ney Smoothing:* Modifies lower-order unigram probabilities based on how many different contexts a word appears in (continuation probability), providing state-of-the-art smoothing for traditional $N$-gram models `(Slide 86)`.
-
----
-
-## 2. Key Terminology & Comparative Taxonomy
-
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Language Model (LM)** | A probabilistic machine learning model that assigns a probability distribution over upcoming words $P(w_t \| w_{1:t-1})$ or computes the joint probability of an entire word sequence $W = w_{1:n}$. |
-| **$N$-gram** | A contiguous sequence of $N$ items (words or tokens) from a text corpus. A 2-gram is a bigram, and a 3-gram is a trigram `(Jurafsky & Martin Ch 3, p. 2)`. |
-| **Markov Assumption** | The statistical approximation that the conditional probability of a future word depends only on the preceding $N-1$ words rather than the entire historical context: $P(w_n \| w_{1:n-1}) \approx P(w_n \| w_{n-N+1:n-1})$ `(Jurafsky & Martin Ch 3, p. 3)`. |
-| **Maximum Likelihood Estimation (MLE)** | Parameter estimation method where relative frequency counts from a training corpus are normalized by dividing the joint count by the prefix count: $P(w_n \| w_{n-1}) = \frac{C(w_{n-1} w_n)}{C(w_{n-1})}$ `(Jurafsky & Martin Ch 3, p. 4)`. |
-| **Chain Rule of Probability** | Mathematical decomposition allowing the joint probability of a sequence to be expressed as the product of conditional probabilities: $P(w_{1:n}) = \prod_{k=1}^{n} P(w_k \| w_{1:k-1})$ `(Jurafsky & Martin Ch 3, pp. 2–3)`. |
-| **Numerical Underflow** | Computer science limitation where repeated multiplication of fractional probabilities results in numbers too small to represent, resolved by summing log probabilities `(Jurafsky & Martin Ch 3, p. 6)`. |
-| **Perplexity (PP)** | The standard intrinsic evaluation metric defined as the inverse probability of a test set, normalized by sequence length $N$: $\text{Perplexity}(W) = P(w_1 \dots w_N)^{-\frac{1}{N}}$. Lower values indicate superior predictive performance `(Jurafsky & Martin Ch 3, p. 9)`. |
-| **Data Contamination** | The methodological error of including test data within the training set, resulting in artificially inflated probabilities and invalid perplexity evaluations `(Jurafsky & Martin Ch 3, p. 8)`. |
-| **Out-of-Vocabulary (OOV)** | Words encountered in test or evaluation data that were never observed in the training corpus vocabulary, assigned a default unknown token symbol (`<unk>`) `(Slide 78)`. |
-| **Laplace Smoothing** | A smoothing technique that adds a constant $k$ (typically $1$) to all $N$-gram counts and adjusts the denominator by the vocabulary size $|V|$ to eliminate zero probabilities `(Slide 81)`. |
-| **Back-off Smoothing** | A hierarchical smoothing strategy that resorts to lower-order $N$-gram models (e.g., bigram or unigram) when higher-order conditional probabilities evaluate to zero `(Slide 86)`. |
-| **Interpolation Smoothing** | A smoothing technique that combines probability estimates from unigram, bigram, and trigram models using linear interpolation weights that sum to 1 `(Slide 86)`. |
-
----
-
-## 3. Structural Architecture & Systems Dynamics
+The title slide's toy example shows the idea: after "This is", the model sends probability .75 to "good" and .25 to "bad" ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=14|S14]]).
 
 ```mermaid
-graph TD
-    A["Original Text Corpus"] --> B["Data Splitting Pipeline"]
-    B --> C["Training Set"]
-    B --> D["Development Set Devset"]
-    B --> E["Testing Set Held-out"]
-    
-    C --> F["Parameter Estimation MLE"]
-    F --> G["Raw N-Gram Counts C(w_n-1 w_n)"]
-    G --> H["Normalization by Prefix C(w_n-1)"]
-    
-    H --> I["Zero Probability / Sparsity Issue"]
-    I --> J["Smoothing Mechanics"]
-    J --> J1["Laplace Add-k Smoothing"]
-    J --> J2["Back-off Hierarchical Fallback"]
-    J --> J3["Linear Interpolation"]
-    
-    E --> K["Intrinsic Evaluation via Perplexity"]
-    J1 & J2 & J3 --> K
-    K --> L["Final Log-Probability & PP Score Calculation"]
+flowchart LR
+    A["This"] -->|1| B["is"]
+    B -->|.75| C["good"]
+    B -->|.25| D["bad"]
 ```
 
----
+([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=14|S14]])
 
-## 4. Quantitative & Statistical Formalism
+### Why bother
 
-### 1. Unigram Probability
-$$P(w_t) = \frac{C(w_t)}{\sum_{w \in V} C(w)} = \frac{C(w_t)}{\text{Size of Corpus}}$$
+There are theoretical and applied motivations. Theoretically, language models help us understand language and cognition by asking what can be learned from the statistics of language: grammar, meaning, reasoning ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=17|S17]]). Practically, they serve downstream tasks such as auto-correct, speech recognition, machine translation and assistive technology ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=17|S17]]).
 
-### 2. Bigram Conditional Probability (MLE)
-$$P(w_t | w_{t-1}) = \frac{C(w_{t-1} w_t)}{C(w_{t-1})}$$
+### Where n-grams sit
 
-### 3. General $N$-gram Conditional Probability (MLE)
-$$P(w_n | w_{n-N+1 : n-1}) = \frac{C(w_{n-N+1 : n-1} w_n)}{C(w_{n-N+1 : n-1})}$$
+All approaches to language modeling revolve around statistical learning. N-gram models are one family of statistical language models; "neural" models are another family, containing RNNs and Transformers, with ChatGPT inside the Transformers ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=18|S18]]). Today's focus is the n-gram family ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=19|S19]]).
 
-### 4. Chain Rule for Word Sequences
-$$P(w_{1:n}) = \prod_{k=1}^{n} P(w_k | w_1^{k-1}) \approx \prod_{k=1}^{n} P(w_k | w_{k-N+1 : k-1})$$
+```mermaid
+flowchart TB
+    subgraph SLM["Statistical language models"]
+        NG["n-gram models"]
+        subgraph NEU["neural models"]
+            RNN["RNNs"]
+            subgraph TR["Transformers"]
+                CG["ChatGPT"]
+            end
+        end
+    end
+```
 
-### 5. Log-Probability Transformation
-$$\log P(w_{1:n}) \approx \sum_{k=1}^{n} \log P(w_k | w_{k-N+1 : k-1})$$
+([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=18|S18]])
 
-### 6. Perplexity (PP)
-$$\text{Perplexity}(W) = P(w_1 w_2 \dots w_N)^{-\frac{1}{N}} = \left( \prod_{i=1}^{N} P(w_i | w_1 \dots w_{i-1}) \right)^{-\frac{1}{N}}$$
+## Unigrams: the simplest model
 
-### 7. Laplace (Add-1) Smoothing Formulation
-$$P_{Laplace}(w_n | w_{n-1}) = \frac{C(w_{n-1} w_n) + 1}{C(w_{n-1}) + |V|}$$
+In a unigram model, the probability of a word $w_t$ is simply the probability of that word occurring in isolation, that is, its relative frequency. It is the simplest and least successful approach to language modeling ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=21|S21]]).
 
----
+To score the last word of "Please turn your homework in." or "Please turn your homework over.", count how often the word occurs and divide by how many words there are in total ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=22|S22]]):
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+$$P(\text{"}in\text{"}) = \frac{count(\text{"}in\text{"})}{Size\ of\ corpus}$$ [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=22|S22]]
 
-> [!question] Drill 1: Bigram Probability Calculation
-> Given a training corpus where the word `"homework"` appears $350,000$ times, and the bigram `"homework in"` appears $6,000$ times, while the bigram `"homework refrigerator"` appears $30$ times. What is the bigram conditional probability $P(\text{"in"} \mid \text{"homework"})$ under Maximum Likelihood Estimation?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:**
-> > Using the MLE bigram formula:
-> > $$P(w_t | w_{t-1}) = \frac{C(w_{t-1} w_t)}{C(w_{t-1})}$$
-> > Substitute the given corpus counts:
-> > $$P(\text{"in"} \mid \text{"homework"}) = \frac{C(\text{"homework in"})}{C(\text{"homework vectorized"}) or C(\text{"homework"})}$$
-> > $$P(\text{"in"} \mid \text{"homework"}) = \frac{6,000}{350,000} \approx 0.017 \text{ (or } 1.7\% \text{)}$$
-> > *Explanation:* The numerator is the joint frequency of the bigram, and the denominator is the unigram count of the conditioning history word.
+Here $count("in")$ is how often "in" occurs and $Size\ of\ corpus$ is how many words there are in total. A corpus is a large body of text, for example all of Wikipedia ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=22|S22]]).
 
----
+The flaw is that neither $P(\text{"}in\text{"})$ nor $P(\text{"}over\text{"})$ takes context into account ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=24|S24]]). Scoring a whole sequence makes the problem sharper, because a unigram model treats each word as independent, so the sequence probability is a plain product ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=26|S26]]):
 
-> [!question] Drill 2: Perplexity Interpretation
-> Model A achieves a perplexity of $45$ on a held-out test set, whereas Model B achieves a perplexity of $120$ on the exact same test set. Which model is superior, and what does this metric signify regarding model uncertainty?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:**
-> > **Model A is superior.** 
-> > *Explanation:* Perplexity measures the inverse probability of the test set normalized by word count. A lower perplexity score indicates that the language model assigns higher probabilities to the actual observed test sequences. Conceptually, Model B is more "perplexed" (surprised and uncertain) when encountering the test data than Model A.
+$$P(w_{1:n}) = p(w_1) * \cdots * p(w_n)$$ [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=26|S26]]
 
----
+Here $w_{1:n}$ is the word sequence from the first word to the $n$th and $p(w_i)$ is the unigram probability of each word. Unigram models aren't very good because the same word isn't always equally likely ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=26|S26]]).
 
-> [!question] Drill 3: The Necessity of End-of-Sentence Tokens
-> Why must language models incorporate a special end-of-sequence token (`</s>`) during training and probability estimation?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:**
-> > Without an end-of-sequence token, the sentence probabilities of all valid sentences would not sum to 1 globally. Instead, the sentence probabilities would sum to 1 *only within groups of identical sentence lengths*, resulting in an infinite set of probability distributions defined per sentence length rather than a valid probability distribution over all possible text sequences.
+## Bigrams: condition on the previous word
 
----
+A bigram (2-gram) model conditions the probability of a word $w_t$ on the preceding word $w_{t-1}$ ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=27|S27]]). Take "Please turn your homework ____." and ask how likely "in" is versus "refrigerator" right here ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=27|S27]]).
 
-> [!question] Drill 4: Addressing Zero Probabilities via Laplace Smoothing
-> Suppose a bigram model encounters a bigram with a zero count $C(w_{n-1} w_n) = 0$ in training. If the vocabulary size is $|V| = 10,000$, the conditioning word count is $C(w_{n-1}) = 50$, and Laplace (Add-1) smoothing is applied, calculate the smoothed conditional probability $P_{Laplace}(w_n \mid w_{n-1})$.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:**
-> > Using the Laplace smoothing formula:
-> > $$P_{Laplace}(w_n | w_{n-1}) = \frac{C(w_{n-1} w_n) + 1}{C(w_{n-1}) + |V|}$$
-> > Substitute the values:
-> > $$P_{Laplace}(w_n | w_{n-1}) = \frac{0 + 1}{50 + 10,000} = \frac{1}{10,050} \approx 0.0000995$$
-> > *Explanation:* Laplace smoothing adds 1 to the numerator to eliminate zero probabilities and adds the vocabulary size $|V|$ to the denominator to properly renormalize the probability distribution across all possible vocabulary items.
+The general bigram estimate is a ratio of counts ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=38|S38]]):
+
+$$P(w_t|w_{t-1}) = \frac{C(w_{t-1}w_t)}{C(w_{t-1})}$$ [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=38|S38]]
+
+Here $C(w_{t-1}w_t)$ is the number of times the two-word sequence occurs in the corpus, and $C(w_{t-1})$ is the number of times the preceding word occurs ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=38|S38]], [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=30|S30]], [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=31|S31]]). This is a conditional probability ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=28|S28]]).
+
+Why is the denominator the count of the previous word? Out of all the times "homework" appears, the ratio asks what percentage are followed by "in" ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=32|S32]]). Formally, divide the bigram count by the sum of bigram counts sharing the same first word, which equals that word's unigram count ([[Jurafsky & Martin (2026) Ch 3 N-Grams.pdf#page=4&selection=125,17,126,34|Jurafsky-2026 p. 4]] %%q: normalizing means dividing by some total count so that the resulting probabilities fall between 0 and 1%%).
+
+Why condition on "homework in" and not the whole phrase "please turn your homework in"? A bigram model only cares about the immediately preceding word ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=30|S30]]). That is the **Markov assumption**: knowing only $w_{t-1}$, we can make pretty good predictions about $w_t$ ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=38|S38]]). The motivation is that any particular long context might never have occurred before, so the history is approximated by just the last few words ([[Jurafsky & Martin (2026) Ch 3 N-Grams.pdf#page=3&selection=173,31,178,5|Jurafsky-2026 p. 3]] %%q: we can approximate the history by just the last few words%%).
+
+> [!definition] Markov assumption
+> The probability of the next word is predicted from only the preceding word (for a bigram model), not from the whole history ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=38|S38]]). Stated plainly, it is the assumption that the probability of a word depends only on the previous word ([[Jurafsky & Martin (2026) Ch 3 N-Grams.pdf#page=3&selection=263,0,263,79|Jurafsky-2026 p. 3]] %%q: The assumption that the probability of a word depends only on the previous word%%).
+
+### Worked example: "in" versus "refrigerator"
+
+Counts for the two bigrams come from a corpus; the example uses roughly 350M occurrences of "homework" ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=34|S34]]).
+
+| Step | "in" | "refrigerator" |
+| --- | --- | --- |
+| Count of the bigram, C("homework in") or C("homework refrigerator") | ~6M | 0.03M |
+| Count of "homework" | ~350M | ~350M |
+| Probability | .017 | .0001 |
+
+([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=34|S34]], [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=36|S36]])
+
+Read that as: out of all the words that could occur, "in" is about 1.7% likely after "homework" ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=34|S34]]). Set side by side, the bigram model puts "in" at 1.7% and "refrigerator" at .01%, making "in" about 170x more likely than "refrigerator" here ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=37|S37]]).
+
+### Start and end symbols
+
+To train on a corpus, mark where each sequence starts and ends with special characters, <s> and </s>. Some words are especially likely at the start or end, and the markers will be important for measuring the probability of an entire sequence ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=40|S40]]). The mini-corpus is a very small corpus of three sentences ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=40|S40]]):
+
+```
+<s> I am Sam </s>
+<s> Sam I am </s>
+<s> I do not like green eggs and ham </s>
+```
+
+Counting from it gives part of a simple bigram model "trained" on a very small corpus ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=41|S41]]):
+
+| Probability | Value |
+| --- | --- |
+| $P(\text{I}\mid\text{<s>})$ = 2/3 | .67 [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=41\|S41]] |
+| $P(\text{Sam}\mid\text{<s>})$ = 1/3 | .33 [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=41\|S41]] |
+| $P(\text{am}\mid\text{I})$ = 2/3 | .67 [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=41\|S41]] |
+| $P(\text{</s>}\mid\text{Sam})$ = 1/2 | 0.5 [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=41\|S41]] |
+| $P(\text{Sam}\mid\text{am})$ = 1/2 | .5 [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=41\|S41]] |
+| $P(\text{do}\mid\text{I})$ = 1/3 | .33 [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=41\|S41]] |
+
+([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=41|S41]])
+
+### Probability of a whole sequence
+
+Using the chain rule, the probability of an entire sequence decomposes into a product ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=43|S43]]):
+
+$$P(w_{1:n}) = P(w_1)P(w_2|w_1)P(w_3|w_{1:2})\ldots P(w_n|w_{1:n-1}) = \prod_{k=1}^{n} P(w_k|w_{1:k-1})$$ [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=43|S43]]
+
+Here $w_{1:n}$ is the word sequence, $P(w_k|w_{1:k-1})$ is the probability of the $k$th word given all the words before it, and the big product runs $k$ from 1 to $n$ ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=43|S43]]). The chain rule alone doesn't help much, because we can't count what follows every long string; the Markov assumption is what makes each factor computable ([[Jurafsky & Martin (2026) Ch 3 N-Grams.pdf#page=3&selection=166,0,166,56|Jurafsky-2026 p. 3]] %%q: any particular context might have never occurred before!%%).
+
+> [!example] Worked example
+> Score <s> I am Sam </s> with the bigram probabilities above. Multiply one factor per word: $P(\text{<s>}) * P(\text{I}\mid\text{<s>}) * P(\text{am}\mid\text{I}) * P(\text{Sam}\mid\text{am}) * P(\text{</s>}\mid\text{Sam})$, which is 1 * 0.67 * 0.67 * 0.5 * 0.5 = 0.11 ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=43|S43]]).
+
+### Log probabilities
+
+In practice, models add log probabilities instead of multiplying raw ones, because the product of raw probabilities tends to be very small and causes underflow on computers ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=44|S44]]). Adding in log space is equivalent to multiplying in linear space ([[Jurafsky & Martin (2026) Ch 3 N-Grams.pdf#page=6&selection=340,23,341,54|Jurafsky-2026 p. 6]] %%q: Adding in log space is equivalent to multiplying in linear space, so we combine log probabilities by adding them.%%).
+
+A reminder of how the log behaves ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=45|S45]]):
+
+- log of $x>1$ is positive, and increases more slowly than $x$. [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=45|S45]]
+- log of $x<1$ is negative. [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=45|S45]]
+- log of $x=1$ is 0. [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=45|S45]]
+- log approaches $-\infty$ as $x$ approaches 0. [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=45|S45]]
+
+> [!figure] Line plot: the log curve
+> A curve that crosses zero at $x=1$, rises slowly for larger $x$, and plunges steeply toward negative values as $x$ shrinks toward 0. ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=45|S45]])
+
+The last fact matters later, when a zero probability turns into an infinitely negative log ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=76|S76]]).
+
+### Generating text from a bigram model
+
+A 2-gram model can also generate text: picture moving through a graph, choosing each next word by the edge probabilities ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=46|S46]]).
+
+```mermaid
+flowchart LR
+    S["#lt;s#gt;"] -->|.67| I1["I"]
+    S -->|.33| Sam["Sam"]
+    I1 -->|.67| am["am"]
+    I1 -->|.33| do["do"]
+    Sam -->|.5| I2["I"]
+    Sam -->|.5| E["#lt;/s#gt;"]
+```
+
+([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=46|S46]])
+
+Any walk through this graph is just one possible path ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=49|S49]]).
+
+### Strengths and limits of bigrams
+
+The key question is how far back is far enough. A bigram model is pretty simple to build and interpret, but looking only at the preceding word doesn't always work well, because sometimes you need more context ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=50|S50]]).
+
+## Generalizing to N-grams
+
+An N-gram model conditions the probability of word $w_t$ on the preceding $N-1$ words, so it models the probability of sequences of size $N$ ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=51|S51]]).
+
+$$P(w_t|w_{t-1}) = \frac{C(w_{t-1}w_t)}{C(w_{t-1})} \quad \text{(bigram)}$$ [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=51|S51]]
+
+$$P(w_t|w_{t-N+1:t-1}) = \frac{C(w_{t-N+1:t-1}w_t)}{C(w_{t-N+1:t-1})} \quad \text{(N-gram)}$$ [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=51|S51]]
+
+The subscript $t-N+1:t-1$ spans the words from the one $N-1$ words behind the current word up to the word just before it, and $w_t$ is the current word ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=52|S52]], [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=51|S51]]).
+
+An n-gram is a sequence of n words: a bigram has two, a trigram three ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=51|S51]], [[Jurafsky & Martin (2026) Ch 3 N-Grams.pdf#page=2&selection=18,16,22,5|Jurafsky-2026 p. 2]] %%q: An n-gram is a sequence of n words%%). With a trigram model, the first words of a sentence need two start pseudo-words ([[Jurafsky & Martin (2026) Ch 3 N-Grams.pdf#page=7&selection=46,0,46,31|Jurafsky-2026 p. 7]] %%q: we use two pseudo-words for the first trigram%%).
+
+### Trade-offs of a larger N
+
+| Larger N helps | Larger N hurts |
+| --- | --- |
+| More accurate predictions | Data sparsity |
+| Better handling of long-distance dependencies | Issues with generalization |
+| | Requires more memory |
+
+([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=53|S53]])
+
+**More accurate predictions.** As N increases, the model has more context, so it should predict the next word better. In the limit, an LM would just recreate the exact sentences it has seen ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=55|S55]]). That is the same thing that leads to data sparsity.
+
+**Data sparsity.** As N increases, there are many more possible sequences of length N, so a specific sequence is less likely to have been observed before. Data sparsity occurs when an N-gram model must evaluate a sequence it hasn't observed. An 18-word sentence such as the "Today in COGS 150 ..." example is unlikely to have been observed exactly ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=57|S57]]).
+
+**Long-distance dependencies.** Take "The dog that you are watching for your sisters ____ (eat/eats)". The question is how big N needs to be to correctly predict the relative probabilities of the next words ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=58|S58]]).
+
+> [!warning] Common confusion
+> The letter N has two uses. In an N-gram model it is the size of the sequence ($N-1$ words of context) ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=51|S51]]). In the perplexity formula it is the number of words in the sequence ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=64|S64]]), and in the Laplace formula it is the unnamed $N$ in the denominator ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=83|S83]]). Check which one a formula means.
+
+## Evaluating language models
+
+A language model assigns probabilities to sequences of words, so the key insight is that a good language model should assign higher probabilities to actual sequences of words. A good LM should give the real sentence ("I saw three people standing on the sidewalk") higher probability than the scrambled one ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=60|S60]]).
+
+### Perplexity
+
+Perplexity is the inverse probability an LM assigns to sequences of words, normalized by the number of words, and it is used to evaluate LMs ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=64|S64]]).
+
+$$\text{perplexity}(W) = P(w_1w_2\ldots w_N)^{-\frac{1}{N}} = \sqrt[N]{\frac{1}{P(w_1w_2\ldots w_N)}}$$ [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=64|S64]]
+
+Here $W$ is the evaluation sequence, $w_1 \ldots w_N$ are its words, $P(w_1w_2\ldots w_N)$ is the probability the LM assigns to the whole sequence (the product of the probabilities of its words), and $N$ is the number of words ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=64|S64]], [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=61|S61]]). Build it in three moves: take the product of the probabilities assigned to each word, take the inverse of that product, then normalize by $N$ ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=63|S63]]).
+
+A better LM has lower perplexity. A better LM assigns higher probability to actual sequences, and so its inverse probability, the perplexity, is lower. A worse LM is more "perplexed" (confused) by actual sequences of words ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=64|S64]]). The higher the probability of the word sequence, the lower the perplexity ([[Jurafsky & Martin (2026) Ch 3 N-Grams.pdf#page=9&selection=169,46,170,35|Jurafsky-2026 p. 9]] %%q: the higher the probability of the word sequence, the lower the perplexity.%%).
+
+Normalizing by $N$ matters because raw probability shrinks as the text gets longer, so a per-word metric lets you compare across texts of different lengths ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=63|S63]], [[Jurafsky & Martin (2026) Ch 3 N-Grams.pdf#page=9&selection=34,48,35,27|Jurafsky-2026 p. 9]] %%q: the probability of a test set gets smaller the longer the text%%).
+
+**Perplexity and N.** Usually more context (larger N) gives better predictions and lower perplexity, so a trigram model is usually better than a unigram model. The exception is when N is so large that it causes problems with generalization ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=66|S66]]).
+
+### Training and testing
+
+Which sequences should you evaluate on? Train the LM on one part of a corpus, then test it on another part it hasn't seen. The two parts must not overlap. If an LM is tested on data it was trained on, its performance may be artificially high, which is called **data contamination** ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=68|S68]]).
+
+```mermaid
+flowchart TB
+    A["Original corpus"] --> B["Training set"]
+    A --> C["Testing set"]
+```
+
+No overlap between the two sets ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=68|S68]]).
+
+The training set is used to learn the probabilities for an N-gram model. The test set is used to evaluate whether that model generalizes well ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=69|S69]]). For some purposes you might also carve out a validation set to tune hyperparameters ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=69|S69]]). Test sentences that leak into the training corpus get an artificially high probability ([[Jurafsky & Martin (2026) Ch 3 N-Grams.pdf#page=8&selection=71,61,72,25|Jurafsky-2026 p. 8]] %%q: we will mistakenly assign it an artificially high probability when it occurs in the test set%%). Testing again and again after each change tunes the model to the test set, so use a development set for that and run the test set once or very few times ([[Jurafsky & Martin (2026) Ch 3 N-Grams.pdf#page=8&selection=92,8,93,5|Jurafsky-2026 p. 8]] %%q: we only want to run our model on the test set once, or a very few number of times%%).
+
+So the evaluation recipe is: measure perplexity (lower is better), fit the LM on a training set and evaluate it on a test set. The same principle applies to other machine learning models ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=70|S70]]).
+
+> [!definition] Entropy
+> A measure of information: the number of bits of information needed to encode a particular language decision, like picking a word ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=71|S71]]).
+
+## Zeros: when the model meets the unseen
+
+Any language model depends in part on its training corpus, and any corpus is limited: it won't contain every possible combination of words ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=73|S73]]). This is where the problem of generalization comes in ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=72|S72]]).
+
+> [!example] Worked example
+> In the Wall Street Journal corpus, the words seen after "denied the" are allegations (4), speculation (2), rumors (1) and report (1), eight in all, so the conditional probabilities are 4/8, 2/8, 1/8 and 1/8. Words never seen there (loan, offer, claim, opportunity) each have count 0, so each gets conditional probability 0 ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=73|S73]], [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=74|S74]]).
+
+| Word after "denied the" | Count | Conditional probability |
+| --- | --- | --- |
+| allegations | 4 | P(allegations \| denied the) = 4/8 |
+| speculation | 2 | P(speculation \| denied the) = 2/8 |
+| rumors | 1 | P(rumors \| denied the) = 1/8 |
+| report | 1 | P(report \| denied the) = 1/8 |
+| loan, offer, claim, opportunity | 0 | 0 |
+
+([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=74|S74]])
+
+Why are zeros a problem? If any word in the test set is assigned 0%, the probability of the entire test set becomes 0, and you can't divide by zero when computing perplexity. Log probabilities fail too, since log(0) = $-\infty$ ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=76|S76]]). Having zeros messes up lots of things for the model, so we need a way to deal with words and sequences we haven't seen ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=77|S77]]).
+
+There are two sources of zeros ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=77|S77]]): sequences that never occurred in training, and out-of-vocabulary words that weren't seen at all.
+
+### Unknown words
+
+Some words, especially rare ones, may by chance occur only in the test set. These are out of vocabulary (OOV) words. If an LM hasn't observed a word before, p(word) = 0. A common fix is to replace them with an unknown word symbol, <unk> ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=78|S78]]). The approach has three steps ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=79|S79]]):
+
+1. Set your vocabulary in advance ("V").
+2. Convert any words not in V to <unk>.
+3. Estimate p(<unk>) like any normal word.
+
+The size of the vocabulary determines LM perplexity, so you can only compare LMs with an equivalent $|V|$ ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=79|S79]]).
+
+### Known word, unseen context: smoothing
+
+Another case is a word we know that has never been seen in a particular context $c$, so $p(w|c) = 0$ ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=81|S81]]). The common solution is **smoothing**: removing probability from more frequent events and re-assigning it to events we haven't seen ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=81|S81]]).
+
+The simplest approach is Laplace smoothing, which adds one to each possible N-gram. It is illustrated here with the unigram case ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=81|S81]]):
+
+$$P(w_i) = \frac{c_i}{N} \longrightarrow P_{\text{Laplace}}(w_i) = \frac{c_i + 1}{N + V}$$ [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=81|S81]]
+
+Here $V$ is the size of the vocabulary; $c_i$ and $N$ are not defined on the slides ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=83|S83]]). Why add $V$ to the denominator? Because 1 is added to each word in the vocabulary, the total count has to grow by the size of the vocabulary ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=83|S83]]). Often this results in too much smoothing, so there is a range of other techniques ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=84|S84]]).
+
+The goal of every smoothing method is to redistribute probability to rare or unseen events ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=86|S86]]):
+
+| Technique | How it works |
+| --- | --- |
+| Laplace smoothing | Add some parameter $k$ to each N-gram count; a larger $k$ redistributes more probability mass [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=86\|S86]] |
+| Back-off | If $p(w\|c)=0$, "back off" to a context that is known, e.g. if the trigram isn't known, look at the bigram probability [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=86\|S86]] |
+| Interpolation | Combine estimates from unigram, bigram, etc., using some weight parameter to combine probabilities from multiple N-gram models [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=86\|S86]] |
+| Kneser-Ney | Modify probabilities using contextual information; updates are based on how often "w" appears in different contexts [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=86\|S86]] |
+
+([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=86|S86]])
+
+Predicting the next word starts to seem pretty complicated ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=87|S87]]).
+
+## Summary and what comes next
+
+- A language model (LM) assigns probabilities to sequences of words.
+- An N-gram LM assigns probabilities to a word given the previous N - 1 words.
+- LMs are evaluated using perplexity: fit on a training set, evaluate on a test set ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=88|S88]]).
+- Larger N tends to give more accurate predictions but can cause data sparsity ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=88|S88]]).
+- Various smoothing techniques deal with unknown words or unknown sequences.
+
+([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=88|S88]])
+
+Lab 1 on n-gram models comes next, and the next lecture covers Transformers, attention, fine tuning and RLHF ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=92|S92]]). Distributional semantics, vector semantics and word embeddings are also listed as topics for the course meeting; they are not developed here ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=2|S2]]).
+
+## Know for the exam
+
+- [ ] Define a language model and give the two contrasts that show what it should do: word order and the final word in a fixed context ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=13|S13]]).
+- [ ] Place n-gram models in the taxonomy of statistical, neural, RNN and Transformer models ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=18|S18]]).
+- [ ] Compute a unigram probability and explain why unigrams ignore context ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=22|S22]], [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=24|S24]]).
+- [ ] Compute a bigram probability from counts and state the Markov assumption ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=38|S38]]).
+- [ ] Explain why <s> and </s> are added, and compute a sentence probability with the chain rule, as in the 0.11 example ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=43|S43]]).
+- [ ] Explain why log probabilities are used (underflow) and recall the log facts ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=44|S44]], [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=45|S45]]).
+- [ ] Write the N-gram estimate and list the advantages and disadvantages of larger N ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=51|S51]], [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=53|S53]]).
+- [ ] Define perplexity, say why lower is better, and relate it to N ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=64|S64]], [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=66|S66]]).
+- [ ] Explain training versus test sets and data contamination ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=68|S68]]).
+- [ ] Explain why zeros and OOV words break a model, and how <unk> handles OOV words ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=76|S76]], [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=79|S79]]).
+- [ ] Apply Laplace smoothing, explain the $+V$, and distinguish Laplace, back-off, interpolation and Kneser-Ney ([[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=83|S83]], [[COGS 150 Lecture 02 Slides - Language Modeling.pdf#page=86|S86]]).

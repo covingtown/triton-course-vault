@@ -1,146 +1,274 @@
-# COGS 17 — Lecture 07: Control of Movement
+# COGS 17 Lecture 07: Motor Processes
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture provides a comprehensive neurobiological and physiological breakdown of motor control, tracing the architecture from peripheral muscle mechanics to subcortical regulation and cortical planning. Striate (skeletal) muscles operate via sliding actin-myosin filaments activated by calcium influx triggered at the neuromuscular junction by acetylcholine (ACh). Movement execution is mediated by spinal reflexes (ranging from the monosynaptic stretch reflex to polysynaptic Golgi and withdrawal reflexes) and two major descending tracts: the fast, contralateral Cortico-Spinal (Pyramidal) system for precise peripheral control, and the ipsilateral/bilateral Ventro-Medial system for posture and trunk coordination. Subcortically, the Cerebellum handles rapid, ballistic, and timed motor programs via Purkinje-deep nuclei arrays, while the Basal Ganglia orchestrate task sequences and behavioral selection through re-entrant loops (with dopamine depletion driving Parkinson's disease). Finally, the motor hierarchy culminates in the Primary Motor Cortex (precentral gyrus) and secondary motor areas (Premotor, Supplementary, and Broca's area), which integrate topological body maps and mirror cell systems for action planning and social simulation.
+## What this lecture is about
 
----
+The order is bottom up. First the muscle itself: how a motor neuron's signal becomes a contraction. Then the spinal reflexes that act without the brain, the two big descending pathways, and the two subcortical structures that shape movement (the cerebellum and the basal ganglia). It ends with the motor areas of the cortex. ([[COGS 17 Lecture 07 Slides.pdf#page=1|S2.1]])
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Three kinds of muscle
 
-### Muscle Types & Striate Muscle Mechanics
-- **Three Muscle Types:** 
-  - *Smooth Muscles:* Located in internal organs; capable of sustained contraction; mostly autonomically controlled `(Slides 1–2; Notes p. 1)`
-  - *Cardiac Muscles:* Located in the heart; exhibit intrinsic, endogenous rhythm of activity modified by neural inputs `(Slides 1–2; Notes p. 1)`
-  - *Striate (Skeletal/Facial) Muscles:* Bands of parallel fibers attached by tendons to bones for voluntary movements; operate in *Antagonistic Pairs* where a *Flexor* moves a bone toward the body and an *Extensor* moves the same bone away `(Slides 2–3; Notes p. 1)`
-- **Neuromuscular Junction & Contraction Cycle:**
-  - Motor neurons (specifically Alpha Motor Neurons, $\alpha$) exit the ventral root of the spine and synapse directly onto muscle fibers, releasing **Acetylcholine (ACh)**, which is always sufficient to trigger a depolarization response `(Notes p. 1, Slide 4)`
-  - Muscle fiber depolarization operates on an all-or-none basis: sodium ($\text{Na}^+$) gates open, causing $\text{Na}^+$ influx; this polarity change opens calcium ($\text{Ca}^{2+}$) gates, allowing $\text{Ca}^{2+}$ to enter `(Notes p. 1, Slide 4)`
-  - Inside each fiber are strings of **Sarcomeres** (contractile units) bounded by Z disks, containing two key proteins: **Actin** (thin, coiled double-strand coils secured at Z disks) and **Myosin** (thick filaments with knobby bead-like *Cross Bridges*) `(Notes p. 1, Slides 5–6)`
-  - Entering $\text{Ca}^{2+}$ activates Myosin Cross Bridges to "row" into pairs of Actin coils, pulling them closer together (contraction). Muscle relaxation requires active ATP-driven pumping of $\text{Ca}^{2+}$ out of the cell and $\text{Na}^+/\text{K}^+$ pump repolarization `(Notes p. 1, Slide 6)`
+| Type | Where | Key properties |
+| --- | --- | --- |
+| Striate (skeletal) | Attached by tendons to bones (facial muscles too) | Voluntary movements ([[COGS 17 Lecture 07 Slides.pdf#page=2\|S2.2]]; [[COGS 17 Lecture 07 Notes.pdf#page=1\|S1.1]]) |
+| Cardiac | Heart | Endogenous rhythm of activity, modified by neurons ([[COGS 17 Lecture 07 Slides.pdf#page=2\|S2.2]]) |
+| Smooth | Internal organs | Can sustain contraction; mostly autonomically controlled ([[COGS 17 Lecture 07 Slides.pdf#page=2\|S2.2]]) |
 
-### Spinal Reflex Circuits
-- **Stretch Reflex (The Only Monosynaptic Reflex):**
-  - Proprioceptors called **Muscle Spindles** embedded in the muscle detect passive stretch (e.g., during walking, weight shifts, or doctor knee-taps) `(Notes p. 1, Slide 8)`
-  - The spindle's sensory axon synapses directly onto an $\alpha$-motor neuron in the spinal cord, which stimulates the *same* muscle to contract and counter the stretch `(Notes p. 1, Slide 8)`
-- **Golgi Tendon Reflex:**
-  - **Golgi Tendon Organs** located in tendons monitor the intensity of muscle contraction to prevent tearing `(Notes p. 1, Slides 9–10)`
-  - Excessive contraction activates an inhibitory interneuron in the spinal cord that suppresses the motor neuron of the contracting muscle, while simultaneously activating an excitatory interneuron to contract the antagonistic muscle `(Notes p. 1, Slides 9–10)`
-- **Pain Withdrawal & Scratch Reflexes:**
-  - *Pain Withdrawal Reflex:* Nociceptors detect noxious stimuli and synapse on excitatory interneurons in the spinal cord, activating flexor motor neurons to pull away before pain signals even reach the brain `(Notes p. 1, Slide 11)`
-  - *Scratch Reflex:* Governed by Central Pattern Generators and oscillator circuits in the spinal cord, producing rhythmic outputs (analogous to the human tongue-vibration "raspberry" or learned dances/writing) `(Notes p. 1, Slide 12)`
-- **Infant Reflexes:**
-  - Includes the *Babkin Reflex* (palm pressure causes finger grasp and mouth opening, vestigial fur-clinging) and the *Rooting Reflex* (cheek touch causes head turn and suckling), which can reappear in profoundly intoxicated or brain-damaged adults when cerebellar inhibition is lifted `(Notes p. 1, Slides 13–14)`
+Striate muscle is the focus from here on. It is a band of parallel fibers; each fiber is made of many cells but acts as a unit ([[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]).
 
-### Major Motor Pathways & Tracts
-- **Cortico-Spinal (Pyramidal) Tracts:**
-  - Originates from large pyramidal cells in the Motor Cortex; most fibers cross over at the medullary pyramids to descend contralaterally, while corticobulbar fibers cross in the pons to cranial nerves (e.g., Trigeminal) for facial control `(Notes p. 1, Slide 15)`
-  - Fast, heavily myelinated tracts dedicated to precise, voluntary movements of peripheral structures (hands, fingers, limbs, face) `(Notes p. 1, Slide 15)`
-- **Ventro-Medial Tracts:**
-  - Subcortical origins that make multiple synaptic connections in the tectum, vestibular nucleus, and reticular formation before descending to the spinal cord `(Notes p. 1)`
-  - Primarily ipsilateral and bilateral pathways controlling posture, neck, shoulders, and trunk movements that require tight bilateral coordination (such as walking and balance) `(Notes p. 1, Slide 16)`
+### Antagonistic pairs
 
-### Subcortical Motor Regulators: Cerebellum & Basal Ganglia
-- **Cerebellum ("Little Brain"):**
-  - Contains ~50 billion neurons (~13% of brain mass, more than the rest of the brain combined) `(Notes p. 1, Slide 21)`
-  - Coordinates rapid, ballistic movements (e.g., ocular saccades, precise athletic actions) and learned motor programs dependent on real-time sensori-motor feedback `(Notes p. 1, Slide 19)`
-  - *Microcircuitry:* Parallel fibers run across rows of Purkinje cells like wires on telephone poles. Action potentials traveling along parallel fibers excite Purkinje cells, which send tonic inhibition down to Deep Nuclei. Release from inhibition commands motor nuclei in the brain, with timing coded by the distance signals travel along the Purkinje array `(Notes p. 2, Slide 22)`
-  - Highly sensitive to alcohol intoxication, disrupting sobriety tests (heel-to-toe walking, finger-to-nose) `(Notes p. 2, Slide 23)`
-- **Basal Ganglia Complex:**
-  - A re-entrant subcortical system (Caudate Nucleus, Putamen/Striatum, Globus Pallidus, Claustrum) that organizes behavior into task sequences, automates sequential processes (e.g., driving), and selects appropriate behavioral outputs `(Notes p. 2, Slide 24)`
-  - *Pathological Dysfunction:* Overactive prefrontal links cause Obsessive-Compulsive Disorder (OCD); deficits in other links relate to Attention Deficit Disorder (ADD) `(Notes p. 2)`
-  - *Parkinson's Disease:* Caused by degeneration of dopaminergic axons from the Substantia Nigra (tegmentum) to the striatum, leading to increased inhibition from the globus Pallidus to the thalamus (VLP) and reduced cortical excitation. Symptoms include tremors, rigidity, movement initiation deficits, and cognitive decline; treated with the dopamine precursor L-Dopa or triggered by environmental toxins like MPTP `(Notes p. 2, Slides 25–26)`
+Skeletal muscles come in antagonistic pairs. A **flexor** moves a bone toward the body, and the paired **extensor** moves the same bone away from the body ([[COGS 17 Lecture 07 Slides.pdf#page=3|S2.3]]). This pairing returns in the Golgi reflex below.
 
-### Cortical Motor Hierarchies
-- **Primary Motor Cortex:** Located in the frontal lobe on the precentral gyrus just anterior to the central sulcus; contains a topological body map (motor homunculus) with disproportionately large representation for the hands `(Notes p. 2, Slides 27–29)`
-- **Secondary Motor Areas & Planning:**
-  - *Premotor Cortex:* Anterior to primary motor cortex; active during movement preparation and houses the **Mirror Cell System** (which fires both when performing an action and when observing another perform the same familiar action) `(Notes p. 2, Slides 30–31)`
-  - *Supplementary Motor Cortex:* Dorsal to premotor cortex; specializes in planning rapid sequences of movements based on somatosensory and proprioceptive feedback `(Notes p. 2)`
-  - *Broca's Area:* Situated within the frontal motor system, essential for the motor production of grammatical speech `(Notes p. 2)`
+## From motor neuron to contraction
 
----
+The link between nerve and muscle is the **neuro-muscular junction**.
 
-## 2. Key Terminology & Comparative Taxonomy
+1. A motor neuron (an "alpha motor neuron") leaves the spine through the ventral root and synapses directly onto striate muscle. It releases acetylcholine (ACh), which is always sufficient to trigger a response ([[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]; [[COGS 17 Lecture 07 Slides.pdf#page=4|S2.4]]).
+2. The muscle fiber responds the way a neuron would: all-or-nothing depolarization, with Na+ gates opening (Na+ enters) and then K+ gates ([[COGS 17 Lecture 07 Slides.pdf#page=4|S2.4]]; [[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]).
+3. The change in polarity opens Ca++ gates, and Ca++ enters the cell ([[COGS 17 Lecture 07 Slides.pdf#page=4|S2.4]]).
+4. In a neuron, Ca++ entry would cause neurotransmitter release. In muscle, Ca++ instead activates the sarcomeres and the muscle contracts ([[COGS 17 Lecture 07 Slides.pdf#page=4|S2.4]]).
+5. Afterward Ca++ is actively pumped out, and a Na+/K+ pump repolarizes the fiber for the next contraction ([[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]).
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Striate Muscle** | Skeletal muscle composed of parallel fibers attached via tendons to bones; contracts exclusively via sliding actin-myosin filaments activated by calcium influx following acetylcholine binding at the neuromuscular junction `(Notes p. 1, Slides 2–6)` |
-| **Muscle Spindle** | An intramuscular proprioceptor that detects passive muscle stretch and directly excites $\alpha$-motor neurons in the spinal cord via a monosynaptic circuit to trigger a counter-contraction `(Notes p. 1, Slide 8)` |
-| **Golgi Tendon Organ** | A tendon-based proprioceptor that measures contraction intensity, activating inhibitory interneurons in the spinal cord to suppress overly forceful motor neuron firing and protect muscles from tearing `(Notes p. 1, Slides 9–10)` |
-| **Cortico-Spinal Tract** | A fast, myelinated pyramidal pathway originating in the motor cortex that crosses over at the medullary pyramids to mediate precise contralateral peripheral movements of limbs, hands, and fingers `(Notes p. 1, Slide 15)` |
-| **Ventro-Medial Tract** | A multi-synaptic, primarily ipsilateral/bilateral descending pathway originating in subcortical structures (tectum, vestibular nuclei) that coordinates bilateral posture, trunk movements, and walking `(Notes p. 1, Slide 16)` |
-| **Purkinje Cell** | A major cerebellar neuron acting as a "telephone pole" receiving excitatory signals from parallel fibers; sends tonic inhibitory outputs to deep cerebellar nuclei to temporally coordinate motor execution `(Notes p. 2, Slides 20–22)` |
-| **Basal Ganglia** | A re-entrant subcortical loop (including the Striatum and Globus Pallidus) that organizes behavioral tasks, automates sequential actions, and regulates movement amplitude and direction `(Notes p. 2, Slide 24)` |
-| **Parkinson's Disease** | A neurodegenerative motor disorder caused by the loss of dopaminergic input from the substantia nigra to the striatum, resulting in excessive globus Pallidus inhibition on the thalamus, tremors, and rigidity `(Notes p. 2, Slides 25–26)` |
-| **Primary Motor Cortex** | Located on the precentral gyrus of the frontal lobe; contains a topological motor homunculus that issues final execution commands to brainstem and spinal motor neurons via descending tracts `(Notes p. 2, Slides 27–29)` |
-| **Mirror Cell System** | A network spanning the premotor cortex and parietal lobe whose neurons fire both during the execution of goal-directed manual actions and during the visual observation of others performing those same acts `(Notes p. 2, Slide 31)` |
+One axon usually branches to many muscle fibers. The fewer fibers per axon, the more precise the control ([[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]).
 
----
+### The sarcomere
 
-## 3. Structural Architecture & Systems Dynamics
+Each fiber contains a string of **sarcomeres**, the contractile units. Two proteins do the work ([[COGS 17 Lecture 07 Slides.pdf#page=5|S2.5]]; [[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]):
+
+> [!definition] Myosin and actin
+> **Myosin** is the thick filament, with knobby bead-like clusters (cross bridges) along it. **Actin** is the thin filament, a coiled double-strand braid anchored to the muscle at the Z disk. ([[COGS 17 Lecture 07 Slides.pdf#page=6|S2.6]]; [[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]])
+
+When Ca++ enters, the cross bridges activate. They "row" into pairs of actin coils, hooking in, bending to tighten the coil, releasing and repeating, which pulls the actin closer together ([[COGS 17 Lecture 07 Slides.pdf#page=6|S2.6]]; [[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]).
+
+> [!figure] Diagram: a sarcomere between two Z disks
+> Z disks bound the sarcomere on each side. Actin strands (marked + at the Z disk end, - toward the middle) are attached to the Z disks, and rows of myosin sit in the middle, overlapping the inner ends of the actin. A larger drawing above shows the sarcomere inside a myofibril inside a muscle fiber. ([[COGS 17 Lecture 07 Slides.pdf#page=5|S2.5]])
+
+The only active muscle response is contraction. Stretch is always passive ([[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]).
+
+## Spinal reflexes
+
+Most reflexes run through spinal cord circuits, with no brain participation ([[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]).
+
+### Stretch reflex
+
+A **muscle spindle**, a proprioceptor in the muscle, detects passive stretch (a doctor's hammer on the knee, or a shift of weight while walking). Its axon goes to the spinal cord and excites a motor neuron back to the same muscle, which contracts and counters the stretch ([[COGS 17 Lecture 07 Slides.pdf#page=8|S2.8]]; [[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]).
 
 ```mermaid
-graph TD
-    A["Sensory & Cortical Input Plans"] --> B["Secondary Motor Cortex (Premotor & Supplementary)"]
-    B --> C["Primary Motor Cortex (Precentral Gyrus)"]
-    C --> D["Descending Motor Tracts"]
-    
-    D --> E["Cortico-Spinal Pyramidal Tract"]
-    D --> F["Ventro-Medial Tract"]
-    
-    E -->|"Contralateral Precise Control"| G["Peripheral Limbs, Hands, & Fingers"]
-    F -->|"Bilateral Postural Control"| H["Trunk, Neck, & Walking Coordination"]
-    
-    subgraph Subcortical["Modulators"]
-        I["Cerebellum (Purkinje & Deep Nuclei)"] -.->|"Timing & Ballistic Execution"| C
-        J["Basal Ganglia (Striatum & Globus Pallidus)"] -.->|"Task Sequencing & Selection"| C
-    end
+flowchart LR
+    A["Muscle Spindle (a Proprioceptor) detects passive stretch"] --> B["Motor Neuron in Spinal Cord"]
+    B --> C["Same muscle contracts, counters passive stretch"]
 ```
+([[COGS 17 Lecture 07 Slides.pdf#page=8|S2.8]])
 
----
+This is the only one-synapse (mono-synaptic) reflex ([[COGS 17 Lecture 07 Slides.pdf#page=8|S2.8]]; [[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]). The Golgi and pain withdrawal reflexes below each pass through an interneuron.
 
-## 4. Quantitative & Statistical Formalism
-*(Note: As Lecture 07 focuses entirely on neuroanatomical structures, biomechanical muscle contraction, and reflex pathways, no quantitative or mathematical equations are presented in the source text corpus).*
+### Golgi reflex
 
----
+The **Golgi tendon organ**, a proprioceptor in the tendon, detects how hard a muscle is contracting. If the muscle pulls so hard that it threatens to tear, the Golgi tendon organ signals the spinal cord ([[COGS 17 Lecture 07 Slides.pdf#page=9|S2.9]]; [[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]). Two parallel circuits then reduce the contraction ([[COGS 17 Lecture 07 Slides.pdf#page=10|S2.10]]):
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+```mermaid
+flowchart TD
+    G["Golgi Tendon Organ signals Spinal Cord"] --> I1["Inhibitory Inter-Neuron"]
+    G --> I2["Excitatory Inter-Neuron"]
+    I1 --> M1["inhibits Motor Neuron to original muscle, reducing contraction"]
+    I2 --> M2["excites Motor Neuron to Antagonistic muscle, increasing its contraction"]
+    M2 --> R["decreases original's contraction"]
+```
+([[COGS 17 Lecture 07 Slides.pdf#page=10|S2.10]])
 
-> [!question] Drill 1: Monosynaptic Reflex Circuitry
-> Which of the following spinal reflexes features a single synaptic connection between sensory afferents and motor efferents, and what is its primary physiological function?
-> A) The Golgi Tendon Reflex, which prevents muscle tearing through inhibitory interneurons.
-> B) The Pain Withdrawal Reflex, which contracts flexor muscles via nociceptive interneurons.
-> C) The Stretch Reflex, which uses muscle spindles to detect passive stretch and contract the same muscle to counter it.
-> D) The Scratch Reflex, which operates via central pattern generators in the spinal cord.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **C**
-> > **Explanation:** The stretch reflex is explicitly noted as the *only* monosynaptic reflex in the nervous system. Muscle spindles (proprioceptors) detect passive stretch (e.g., from walking or a doctor's knee tap) and synapse directly onto the motor neuron for that exact muscle, triggering a contraction to oppose the stretch. Option A involves inhibitory interneurons (polysynaptic); Option B involves nociceptors and interneurons; Option D relies on oscillator circuits.
+The antagonistic pairing explains the second branch: inhibiting a flexor usually also excites its paired extensor, and inhibiting an extensor excites its flexor ([[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]).
 
-> [!question] Drill 2: Cerebellar Microcircuitry & Timing
-> During cerebellar processing, how is the precise timing of rapid motor programs encoded by the interaction between parallel fibers and Purkinje cells?
-> A) By the chemical concentration of dopamine released directly onto the Z-disks of sarcomeres.
-> B) By the distance action potentials travel along the parallel fiber array as they excite specific Purkinje cells that inhibit deep nuclei.
-> C) By the speed of retrograde axonal transport along the pyramidal tract crossing at the medullary pyramids.
-> D) By direct monosynaptic stimulation of antagonistic muscle pairs without subcortical feedback.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **B**
-> > **Explanation:** As detailed in the cerebellar microcircuitry notes and slides, parallel fibers act like wires running across rows of Purkinje cells ("telephone poles"). Action potentials travel down the parallel fibers, exciting Purkinje cells which in turn send inhibition down to the deep nuclei. The *timing* of motor output releases is precisely coded by the distance the signals travel along the Purkinje array.
+> [!figure] Anatomical drawing: the Golgi reflex at the knee
+> A leg drawing labels the quadriceps (extensor) and hamstrings (flexor), the Golgi tendon organ at the tendon, and the afferent and efferent fibers meeting interneurons in the spinal cord. ([[COGS 17 Lecture 07 Slides.pdf#page=10|S2.10]])
 
-> [!question] Drill 3: Pathophysiology of Parkinson's Disease
-> A patient presents with resting tremors, muscular rigidity, and severe difficulty in initiating voluntary movements. Neuroimaging and pathological analysis reveal a degeneration of dopaminergic axons projecting from the substantia nigra. Based on basal ganglia circuitry, what is the direct downstream consequence of this neural loss?
-> A) Decreased inhibition from the globus pallidus to the thalamus, leading to hyperkinetic motor storms.
-> B) Increased inhibition from the globus pallidus to the thalamus (VLP), resulting in decreased thalamic excitation of the motor cortex.
-> C) Complete regeneration of actin-myosin cross-bridges within the striate muscle sarcomeres.
-> D) Uncontrolled overactivation of the mirror cell system in the parietal lobe.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **B**
-> > **Explanation:** Parkinson's disease is caused by insufficient dopamine from the substantia Nigra (tegmentum) to the striatum. This deficit leads to *greater inhibition* from the globus Pallidus to the motor nucleus (VLP) of the thalamus, which consequently reduces thalamic excitation of the motor cortex, producing tremors, rigidity, and initiation deficits.
+### Pain withdrawal reflex
 
----
+A **nociceptor** (pain receptor) detects a noxious stimulus and synapses in the spinal cord on an excitatory interneuron. That interneuron excites a motor neuron, which contracts a flexor muscle to pull the body part away, as when you jerk your hand off a hot stove ([[COGS 17 Lecture 07 Slides.pdf#page=11|S2.11]]; [[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]). Signals along myelinated motor neurons reach the muscle before the pain signal even reaches the brain ([[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]).
 
-# Target File Delivery Confirmation
-The completed study guide has been successfully compiled and written to:
-1. `/Users/ericcovington/Documents/Dev/LLM Wiki/projects/cognitive_science/courses/COGS 17/Lectures/Lecture 07/COGS 17 Lecture 07 Study Guide.md`
-2. `/Users/ericcovington/Documents/Research/Cognitive Science/courses/COGS 17/Lectures/Lecture 07/COGS 17 Lecture 07 Study Guide.md`
+### Scratch reflex and oscillator circuits
+
+A dog's rhythmic scratch with a hind leg is an **oscillator circuit**, like the human "raspberry" (tongue/lip vibration). Such circuits can be reflexive or controlled, as in clapping ([[COGS 17 Lecture 07 Slides.pdf#page=12|S2.12]]). The rate is relatively fixed and mediated by the spinal cord, and it stays the same even if the cord is severed from the brain ([[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]).
+
+Oscillator circuits are produced by central pattern generators in the cord, the cerebellum and elsewhere. In humans they probably underlie many learned motor programs, including dance, speech and writing ([[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]). The scratch reflex is labeled a cerebellar reflex ([[COGS 17 Lecture 07 Slides.pdf#page=12|S2.12]]), though its rate is set in the spinal cord ([[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]).
+
+> [!figure] Photo: a dog scratching with a hind leg
+> A dog sits scratching at its neck with a raised hind leg, illustrating the rhythmic oscillator circuit. ([[COGS 17 Lecture 07 Slides.pdf#page=12|S2.12]])
+
+### Infant reflexes
+
+| Reflex | Trigger and response | Notes |
+| --- | --- | --- |
+| Babkin | Press the palms and the fingers grasp and the mouth opens | A vestigial attempt to cling to fur; labeled a cerebellar reflex ([[COGS 17 Lecture 07 Slides.pdf#page=13\|S2.13]]) |
+| Rooting | Touch the cheek and the head turns and the infant suckles | Can reappear in very drunk adults, if the cerebellum is suppressed by alcohol ([[COGS 17 Lecture 07 Slides.pdf#page=14\|S2.14]]) |
+| Grasping | Touch the hand and it grabs | Can support weight for the first few days of life, then lost; vestigial from furry primate ancestors ([[COGS 17 Lecture 07 Notes.pdf#page=1\|S1.1]]) |
+
+These reflexes can also reappear after brain damage, and they are in part mediated by the cerebellum ([[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]).
+
+### Reflex comparison
+
+| Reflex | Sensor | Spinal circuit | Result |
+| --- | --- | --- | --- |
+| Stretch | Muscle spindle | Directly to motor neuron (one synapse) | Same muscle contracts ([[COGS 17 Lecture 07 Slides.pdf#page=8\|S2.8]]) |
+| Golgi | Golgi tendon organ | Inhibitory interneuron and excitatory interneuron | Original muscle inhibited, antagonist excited ([[COGS 17 Lecture 07 Slides.pdf#page=10\|S2.10]]) |
+| Pain withdrawal | Nociceptor | Excitatory interneuron | Flexor contracts, body part pulled away ([[COGS 17 Lecture 07 Slides.pdf#page=11\|S2.11]]) |
+
+> [!warning] Common confusion
+> Only the stretch reflex is mono-synaptic ([[COGS 17 Lecture 07 Slides.pdf#page=8|S2.8]]). The Golgi reflex is not a second version of the stretch reflex. It does the opposite: the stretch reflex makes the muscle contract more, while the Golgi reflex works on an over-contracting muscle by reducing contraction ([[COGS 17 Lecture 07 Slides.pdf#page=8|S2.8]]; [[COGS 17 Lecture 07 Slides.pdf#page=9|S2.9]]).
+
+## Two descending pathways
+
+There are many complex motor pathways. Two major ones are the cortico-spinal and the ventro-medial tracts ([[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]).
+
+| | Cortico-spinal (pyramidal) | Ventro-medial |
+| --- | --- | --- |
+| Controls | Voluntary motion on the contralateral side, especially precise peripheral movements (hands, fingers, limbs, face) ([[COGS 17 Lecture 07 Slides.pdf#page=15\|S2.15]]; [[COGS 17 Lecture 07 Notes.pdf#page=1\|S1.1]]) | Posture, neck, shoulders and trunk, where one side cannot move separately from the other; includes walking ([[COGS 17 Lecture 07 Slides.pdf#page=16\|S2.16]]) |
+| Side | Contralateral: most fibers cross in the medulla ([[COGS 17 Lecture 07 Slides.pdf#page=15\|S2.15]]) | Bilateral and ipsi-lateral ([[COGS 17 Lecture 07 Slides.pdf#page=16\|S2.16]]) |
+| Origin and path | Large pyramid cells in Motor Cortex, synapsing in the spinal cord on interneurons or motor neurons ([[COGS 17 Lecture 07 Notes.pdf#page=1\|S1.1]]) | Several sub-paths from sub-cortex, making multiple connections in the Tectum, Vestibular Nucleus and Reticular Formation, then to the cord ([[COGS 17 Lecture 07 Notes.pdf#page=1\|S1.1]]) |
+
+Sources for the table: cortico-spinal ([[COGS 17 Lecture 07 Slides.pdf#page=15\|S2.15]]; [[COGS 17 Lecture 07 Notes.pdf#page=1\|S1.1]]), ventro-medial ([[COGS 17 Lecture 07 Slides.pdf#page=16\|S2.16]]; [[COGS 17 Lecture 07 Notes.pdf#page=1\|S1.1]]).
+
+The cortico-spinal route is fast and myelinated ([[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]). Some fibers synapse first at the red nucleus, where they integrate with vestibular and cerebellar information, but most go straight to the cord ([[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]). The corticobulbar tract carries face movements, crosses over in the pons and reaches the face through the trigeminal nerve ([[COGS 17 Lecture 07 Slides.pdf#page=15|S2.15]]; [[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]).
+
+The ventro-medial tracts are primarily ipsi-lateral, though some collaterals cross over in the brain stem. They work together with sensory activity (for example head and eye movement) and with gross body movement such as walking, and all of these involve both sides at once ([[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]; [[COGS 17 Lecture 07 Slides.pdf#page=16|S2.16]]).
+
+> [!figure] Anatomical drawing: the cortico-spinal and corticobulbar paths
+> A stack of brain-stem and cord cross-sections runs from cortex down to spinal cord. The arm path (cortico-spinal) descends and crosses to the contralateral spinal cord in the medulla. The face path (corticobulbar) crosses in the pons and ends at the trigeminal nerve. ([[COGS 17 Lecture 07 Slides.pdf#page=15|S2.15]])
+
+> [!warning] Common confusion
+> Contralateral control: most cortico-spinal fibers cross in the medulla, and the face path crosses in the pons. The ventro-medial system is the exception: it is bilateral and mainly ipsi-lateral ([[COGS 17 Lecture 07 Slides.pdf#page=15|S2.15]]; [[COGS 17 Lecture 07 Slides.pdf#page=16|S2.16]]).
+
+## The cerebellum
+
+The cerebellum is the "little brain": 13% of brain mass, yet it holds more neurons (about 50 billion) than the rest of the brain combined. Its functions are still being discovered ([[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]; [[COGS 17 Lecture 07 Slides.pdf#page=21|S2.21]]). A mnemonic: Sarah the ballerina has a hell of a cerebellum ([[COGS 17 Lecture 07 Slides.pdf#page=18|S2.18]]).
+
+### What it does
+
+The cerebellum handles rapid, well-coordinated, often **ballistic** movements that need precise aiming and timing, the "motor programs" ([[COGS 17 Lecture 07 Slides.pdf#page=19|S2.19]]; [[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]). These include:
+
+- **Saccades**, the ballistic jump of the eyes from one focus point to another. Once begun, a saccade cannot be stopped ([[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]; [[COGS 17 Lecture 07 Slides.pdf#page=19|S2.19]]).
+- Learned, well-practiced behaviors, from clapping to complex athletic or manual skills ([[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]; [[COGS 17 Lecture 07 Slides.pdf#page=19|S2.19]]).
+- Judging and responding to the speed of moving stimuli, auditory intervals, and the timing of cued attention shifts ([[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]; [[COGS 17 Lecture 07 Slides.pdf#page=19|S2.19]]).
+
+These behaviors often depend on real-time sensori-motor feedback, and are often executed with minimum cognitive intervention ([[COGS 17 Lecture 07 Slides.pdf#page=19|S2.19]]; [[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]).
+
+### Inputs and outputs
+
+The cerebellum receives proprioception from the spinal cord and sensory information (especially visual and vestibular) through the cranial nerves. It also receives information from the cortex about planned and initiated movements, and it computes the details of the required muscle outputs ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]). It projects to all major motor structures in the brain, including the ventrolateral thalamus (VLN) and on to the cortex. It has no direct projections to motor neurons, so it works by influencing the signals sent down the tracts above ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]).
+
+### The circuit that codes time
+
+In the cerebellar cortex, parallel fibers run like wires along long rows of "telephone poles", the Purkinje cells ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]; [[COGS 17 Lecture 07 Slides.pdf#page=22|S2.22]]).
+
+1. Action potentials travel along the parallel fibers and excite the Purkinje cells ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]).
+2. The Purkinje cells send inhibition down to the deep nuclei ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]).
+3. When released from inhibition, the deep nuclei spontaneously command motor nuclei in the brain, ultimately activating antagonistic muscle groups to start and stop each movement ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]).
+
+```mermaid
+flowchart LR
+    P["Parallel Fibers (telephone lines)"] -->|excite| PC["Purkinje Cells (telephone poles)"]
+    PC -->|inhibition| D["Deep Nuclei"]
+    D -->|"send info up motor pathway"| M["motor nuclei"]
+```
+([[COGS 17 Lecture 07 Slides.pdf#page=22|S2.22]]; [[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]])
+
+The key idea is that this circuit codes TIME as DISTANCE: the timing of the outputs is coded by how far the signals travel along the Purkinje array ([[COGS 17 Lecture 07 Slides.pdf#page=22|S2.22]]; [[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]). Different Purkinje cells correspond to different muscle groups, and activity along the parallel tracts represents the timing of different moves through changes in Purkinje output at different places along the array ([[COGS 17 Lecture 07 Slides.pdf#page=22|S2.22]]).
+
+> [!figure] Diagram: cerebellar circuit
+> A three-dimensional drawing of rows of Purkinje cells crossed by parallel fibers, with sensory and motor feedback entering from below and the deep nuclei sending output. The parallel fibers are labeled "telephone lines" and the Purkinje cells "telephone poles". ([[COGS 17 Lecture 07 Slides.pdf#page=22|S2.22]])
+
+### Alcohol and the sobriety test
+
+Cerebellar neurons are particularly sensitive to alcohol ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]; [[COGS 17 Lecture 07 Slides.pdf#page=23|S2.23]]). Sobriety tests therefore use cerebellar-controlled actions: a smooth ballistic motion of the hand to the face, and walking a straight line, which requires balance and integration of vestibular input ([[COGS 17 Lecture 07 Slides.pdf#page=23|S2.23]]; [[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]). The same suppression explains why the rooting reflex can come back in a very drunk adult ([[COGS 17 Lecture 07 Slides.pdf#page=14|S2.14]]).
+
+## The basal ganglia
+
+The **basal ganglia** (BG) are a complex set of large subcortical structures that organize behavior, especially learned, task-based sequences ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]; [[COGS 17 Lecture 07 Slides.pdf#page=24|S2.24]]).
+
+### Structure
+
+- The caudate nucleus, putamen, globus pallidus and claustrum all exchange information with each other ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]).
+- The caudate nucleus plus the putamen form the **striatum**, the input side. It mainly receives sensori-motor information from the thalamus, tegmentum and cortex ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]; [[COGS 17 Lecture 07 Slides.pdf#page=24|S2.24]]).
+- The **globus pallidus** (G.P.) is the output side. It sends output up to the motor cortex via the thalamus, and down via the red nucleus to the cerebellum and cord ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]; [[COGS 17 Lecture 07 Slides.pdf#page=24|S2.24]]).
+- The claustrum lies just below the cortex at the insula and connects with the cortex, especially frontal and sensory areas ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]).
+
+The BG are a **re-entrant** system: information cycles from the cortex to subcortical structures and back again ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]). The system also keeps track of the status of "sub-goals" ([[COGS 17 Lecture 07 Slides.pdf#page=24|S2.24]]).
+
+> [!figure] Anatomical drawing: the basal ganglia
+> A brain with the basal ganglia highlighted inside it. The caudate nucleus and putamen are bracketed as the striatum (input), and the globus pallidus is bracketed as G.P. (output). The thalamus and amygdala are labeled nearby. ([[COGS 17 Lecture 07 Slides.pdf#page=24|S2.24]])
+
+### Motor and more
+
+- BG are involved in the direction and amplitude of slow, smooth-changing voluntary movements, such as posture and walking ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]).
+- They may "automate" complex sequential processes such as driving, and "select" what is appropriate when. That means using stored information to guide use, and producing a habit when conditions are judged to be met ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]; [[COGS 17 Lecture 07 Slides.pdf#page=24|S2.24]]).
+- Overactive links with prefrontal cortex lead to obsessive-compulsive disorder (OCD): behavior is repeated with no task satisfaction ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]).
+- Other prefrontal links are implicated in attention deficit disorder (ADD): difficulty staying on task ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]).
+- BG also connect directly with the limbic system, including the amygdala (emotion) and nucleus accumbens (reinforcement) ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]).
+
+### Parkinson's disease
+
+**Symptoms:** rigidity, tremors, difficulty initiating and stopping movement, and memory and other cognitive deficits ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]). It eventually leads to paralysis and death ([[COGS 17 Lecture 07 Slides.pdf#page=25|S2.25]]).
+
+**Cause, step by step:**
+
+```mermaid
+flowchart TD
+    A["Dopaminergic axons from Substantia Nigra (Tegmentum) to Striatum degenerate"] --> B["Insufficient DOPAMINE to Striatum"]
+    B --> C["Greater inhibition from Globus Pallidus to motor nucleus of Thalamus"]
+    C --> D["Less Thalamic excitation of Cortex"]
+    D --> E["Tremors, difficulty with smooth execution, cognitive deficits"]
+```
+([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]; [[COGS 17 Lecture 07 Slides.pdf#page=25|S2.25]])
+
+**Treatment:** L-dopa, a dopamine precursor that crosses the blood-brain barrier. It reduces symptoms but does not prevent continued neural degeneration, and can have serious side effects ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]). The side effects arise because dopamine is so widespread and multi-functioned in the brain ([[COGS 17 Lecture 07 Slides.pdf#page=26|S2.26]]).
+
+**Causes:** head trauma and environmental toxins can cause it ([[COGS 17 Lecture 07 Slides.pdf#page=26|S2.26]]). Some cases are traced to pesticides: ingested MPTP is converted to MPP+, which accumulates in the substantia nigra ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]).
+
+> [!figure] Anatomical drawing: brain regions affected by Parkinson's disease
+> A cut-away brain with the motor cortex, striatum (caudate nucleus and putamen), substantia nigra, globus pallidus, thalamus, locus ceruleus, raphe nuclei and brainstem labeled. A small inset repeats the basal ganglia drawing. ([[COGS 17 Lecture 07 Slides.pdf#page=25|S2.25]])
+
+> [!warning] Common confusion
+> The loss in Parkinson's is of dopamine input to the striatum, from the substantia nigra. The result is more inhibition from the globus pallidus onto the thalamus, so the cortex gets less excitation and movement is harder to start. It is not extra excitation of the cortex ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]; [[COGS 17 Lecture 07 Slides.pdf#page=25|S2.25]]).
+
+## The motor cortex
+
+### Primary motor cortex
+
+The primary motor cortex sits in the frontal lobe on the precentral gyrus, just anterior to the central sulcus. It contains a topological map of the body and receives from the corresponding map in the nearby somatosensory cortex ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]; [[COGS 17 Lecture 07 Slides.pdf#page=27|S2.27]]; [[COGS 17 Lecture 07 Slides.pdf#page=28|S2.28]]). It has no direct connection to muscles. It sends commands to motor neurons in the brain stem and spinal cord ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]).
+
+Motor cortex is the pre-central gyrus; somatosensory cortex is the post-central gyrus ([[COGS 17 Lecture 07 Slides.pdf#page=28|S2.28]]).
+
+> [!figure] Anatomical drawing: topological maps in motor and somatosensory cortex
+> Two side-by-side body maps. On the left, the motor cortex (pre-central gyrus) is laid out from toes and ankle at the top to hand, face, lips, tongue and pharynx lower down. On the right, the somatosensory cortex (post-central gyrus) is laid out the same way. A caption says the motor map is aligned with the topological map of body surface in the adjacent somatosensory cortex. ([[COGS 17 Lecture 07 Slides.pdf#page=28|S2.28]])
+
+> [!figure] Sculpture: the motor homunculus
+> A model of a small body with a large mouth and tongue and huge hands. The hands are particularly magnified even compared to the somatosensory map. ([[COGS 17 Lecture 07 Slides.pdf#page=29|S2.29]])
+
+### Secondary motor cortex: planning
+
+The secondary motor cortex is involved in planning movement ([[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]).
+
+| Area | Location | What it does |
+| --- | --- | --- |
+| Premotor cortex | Frontal lobe, anterior to primary motor cortex | Active during "preparation to move", just before primary motor cortex activity. Includes much of Broca's area, involved in producing grammatical speech (more later) ([[COGS 17 Lecture 07 Notes.pdf#page=2\|S1.2]]; [[COGS 17 Lecture 07 Slides.pdf#page=30\|S2.30]]) |
+| Supplementary motor cortex | Frontal lobe, anterior to primary motor and dorsal to premotor cortex | Like premotor, active during preparation, but especially for rapid sequences of movements. Receives from parietal cortex, including somato- (especially proprioceptive) and posterior visio-spatial maps ([[COGS 17 Lecture 07 Notes.pdf#page=2\|S1.2]]) |
+
+> [!figure] Anatomical drawing: Broca's area as "prepare to speak"
+> A side view of the brain with Broca's area circled in the frontal lobe and labeled "Prepare to Speak", with Wernicke's area marked farther back. A small inset locates the primary motor, supplementary motor and premotor cortex and posterior parietal cortex. ([[COGS 17 Lecture 07 Slides.pdf#page=30|S2.30]])
+
+### Mirror cell system
+
+The premotor cortex also contains a mirror cell system working with the visio-spatial parietal cortex. Mirror cells respond when you see or feel yourself performing a familiar act, and the same cells respond when you see another person perform that act. This is a simulation of the observed action, integrated with the activity of mirror cells in the parietal lobe ([[COGS 17 Lecture 07 Slides.pdf#page=31|S2.31]]; [[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]).
+
+## Know for the exam
+
+- [ ] Name the three muscle types and say which one gets the focus ([[COGS 17 Lecture 07 Slides.pdf#page=2|S2.2]]).
+- [ ] Define flexor and extensor and explain antagonistic pairs ([[COGS 17 Lecture 07 Slides.pdf#page=3|S2.3]]).
+- [ ] Walk through the neuro-muscular junction: ACh, Na+, Ca++, sarcomere contraction, then the pumps that reset the fiber ([[COGS 17 Lecture 07 Slides.pdf#page=4|S2.4]]; [[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]).
+- [ ] Describe how actin and myosin produce contraction, and state that only contraction is active ([[COGS 17 Lecture 07 Slides.pdf#page=6|S2.6]]; [[COGS 17 Lecture 07 Notes.pdf#page=1|S1.1]]).
+- [ ] For the stretch, Golgi and pain withdrawal reflexes, give the sensor, the spinal circuit and the result; say which is the only mono-synaptic reflex ([[COGS 17 Lecture 07 Slides.pdf#page=8|S2.8]]; [[COGS 17 Lecture 07 Slides.pdf#page=10|S2.10]]; [[COGS 17 Lecture 07 Slides.pdf#page=11|S2.11]]).
+- [ ] Explain why a Golgi reflex also excites the antagonist ([[COGS 17 Lecture 07 Slides.pdf#page=10|S2.10]]).
+- [ ] Compare the cortico-spinal and ventro-medial tracts by function and by side of the body, and say where each crosses ([[COGS 17 Lecture 07 Slides.pdf#page=15|S2.15]]; [[COGS 17 Lecture 07 Slides.pdf#page=16|S2.16]]).
+- [ ] List what the cerebellum does and explain how time is coded as distance in the Purkinje and parallel fiber circuit ([[COGS 17 Lecture 07 Slides.pdf#page=19|S2.19]]; [[COGS 17 Lecture 07 Slides.pdf#page=22|S2.22]]).
+- [ ] Give the cerebellar sobriety tests and why alcohol affects them ([[COGS 17 Lecture 07 Slides.pdf#page=23|S2.23]]).
+- [ ] Describe the basal ganglia's parts (striatum as input, globus pallidus as output), their functions and their pathologies (OCD, ADD, Parkinson's) ([[COGS 17 Lecture 07 Slides.pdf#page=24|S2.24]]; [[COGS 17 Lecture 07 Notes.pdf#page=2|S1.2]]).
+- [ ] Explain the dopamine to globus pallidus to thalamus chain in Parkinson's disease, L-dopa and its limits ([[COGS 17 Lecture 07 Slides.pdf#page=25|S2.25]]; [[COGS 17 Lecture 07 Slides.pdf#page=26|S2.26]]).
+- [ ] Locate primary, premotor and supplementary motor cortex, and describe the motor map, the premotor role with Broca's area, and mirror cells ([[COGS 17 Lecture 07 Slides.pdf#page=27|S2.27]]; [[COGS 17 Lecture 07 Slides.pdf#page=30|S2.30]]; [[COGS 17 Lecture 07 Slides.pdf#page=31|S2.31]]).
