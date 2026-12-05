@@ -36,7 +36,7 @@ What the instructor said aloud about exams: [COGS 118A Exam Notes](COGS%20118A%2
 | 14 | Thu Nov 12 | Support vector machine | [Slides](Lectures/Lecture%2014/COGS%20118A%20Lecture%2014%20Slides.pdf) | [Guide](Lectures/Lecture%2014/COGS%20118A%20Lecture%2014%20Study%20Guide.md) | [Quiz](Lectures/Lecture%2014/COGS%20118A%20Lecture%2014%20Quiz.md) | — |
 | 15 | Tue Nov 17 | SVM and kernels, cross-validation | [Slides](Lectures/Lecture%2015/COGS%20118A%20Lecture%2015%20Slides.pdf) | [Guide](Lectures/Lecture%2015/COGS%20118A%20Lecture%2015%20Study%20Guide.md) | [Quiz](Lectures/Lecture%2015/COGS%20118A%20Lecture%2015%20Quiz.md) | — |
 | 16 | Tue Nov 24 | Complexity: linear models recap, kernels and non-parametric models, VC dimension | [Slides](Lectures/Lecture%2016/COGS%20118A%20Lecture%2016%20Slides.pdf) | [Guide](Lectures/Lecture%2016/COGS%20118A%20Lecture%2016%20Study%20Guide.md) | [Quiz](Lectures/Lecture%2016/COGS%20118A%20Lecture%2016%20Quiz.md) | — |
-| 17 | Thu Dec 3 | Ensemble classifiers: boosting, random forest | — | — | — | — |
+| 17 | Tue Dec 1 | VC dimension and cross-validation | [Slides](Lectures/Lecture%2017/COGS%20118A%20Lecture%2017%20Slides.pdf) | [Guide](Lectures/Lecture%2017/COGS%20118A%20Lecture%2017%20Study%20Guide.md) | [Quiz](Lectures/Lecture%2017/COGS%20118A%20Lecture%2017%20Quiz.md) | — |
 
 ## Readings
 
