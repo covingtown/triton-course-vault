@@ -1,86 +1,101 @@
-# COGS 14B — Lecture 03: Shape and Skew
+# COGS 14B Lecture 03: Shape and Skew
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture establishes the fundamental geometric properties of frequency distribution graphs in descriptive statistics, specifically focusing on distribution **shape**, **symmetry**, and **skewness** `(Slides 1–29)`. Mastery of these concepts requires understanding how graphical representations of data reveal underlying population or sample characteristics. A distribution is defined as **symmetric** if one half is a mirror image of the other across a central axis `(Slides 3–4)`. When distributions lack symmetry, they are **asymmetric** and exhibit **skew**, categorized empirically by the direction of their elongated "tails" `(Slides 15–26)`. **Positive skew** (skewed to the right) features a tail extending toward higher values, whereas **negative skew** (skewed to the left) features a tail extending toward lower values `(Slides 17–26)`. These visual descriptions are critical for selecting appropriate measures of central tendency and dispersion in subsequent statistical analyses.
+## What this lecture is about
 
----
+Once data are in a frequency distribution graph, you can describe the picture in words. Two vocabulary words do most of the work: symmetry and skew ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=14|S14]], [[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=16|S16]]). You learn to tell a symmetric distribution from an asymmetric one, and to name an asymmetric one as positively or negatively skewed ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=26|S26]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Symmetry
 
-### Introduction to Distribution Shape
-* **Core Subject Matter**: Describing the visual and mathematical characteristics of frequency distribution graphs `(Slides 1–2)`.
-* **Primary Dimensions**: The shape of a distribution is evaluated primarily through its symmetry and asymmetry, the latter of which encompasses skewness `(Slides 2–3, 16)`.
+> [!definition] Symmetric distribution
+> A distribution is symmetric if one side of the distribution can be exactly reflected onto the other, across an axis of symmetry. ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=4|S4]])
 
-### Symmetry in Frequency Distributions
-* **Definition of Symmetry**: A distribution is classified as symmetric if one side of the distribution can be exactly reflected onto the other side across an axis of symmetry `(Slides 3–4)`.
-* **Visual Representation via Frequency Graphs**:
-  * Frequency distribution graphs display the frequency ($f$) on the vertical axis against values or categories of a variable on the horizontal axis (e.g., "Cups of Coffee" or "Population of City (thousands)") `(Slides 5–11)`.
-  * Visual inspection of un-grouped and grouped frequency distribution graphs allows researchers to evaluate whether data points balance evenly around a central midpoint `(Slides 5–11, 14–15)`.
+So there are two possibilities: a distribution is symmetric or asymmetric ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=15|S15]]).
 
-### Asymmetry and Skewness
-* **Categorization of Shape**: Distributions are broadly divided into two structural categories regarding symmetry:
-  1. **Symmetric Distributions**: Mirror-image balance across the central axis `(Slides 15–16)`.
-  2. **Asymmetric Distributions**: Lack of mirror-image balance, often characterized by a pronounced directional slant or skew `(Slides 15–16)`.
-* **Directional Taxonomy of Skew**:
-  * **Positive Skew (Skewed to the Right)**: Characterized visually by a "tail" that is dragged off to the right (toward higher numeric values on the horizontal axis) `(Slides 17–19, 26)`. Most scores are clustered on the left, with fewer extreme high scores pulling the tail outward.
-  * **Negative Skew (Skewed to the Left)**: Characterized visually by a "tail" that is dragged off to the left (toward lower numeric values on the horizontal axis) `(Slides 21–23, 26)`. Most scores are clustered on the right, with fewer extreme low scores pulling the tail outward.
+### Testing a small distribution
 
----
+A frequency graph of cups of coffee, with the values 0 to 4 on the horizontal axis and frequency (f) on the vertical axis, is used to practice the fold test ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=5|S5]]).
 
-## 2. Key Terminology & Comparative Taxonomy
+> [!figure] Bar graph: frequency distribution of cups of coffee
+> Five touching bars over the values 0, 1, 2, 3 and 4. The bar over 2 is the tallest, the bars over 1, 3 and 4 are lower, and the bar over 0 is the lowest. A vertical line is drawn through the middle of the bar over 2 as a candidate axis of symmetry. ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=5|S5]])
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Symmetric Distribution** | A distribution configuration in which one side of the frequency graph can be exactly reflected onto the other side across a central vertical axis of symmetry `(Slides 3–4)`. |
-| **Asymmetric Distribution** | A distribution configuration that lacks mirror-image symmetry across its central axis, indicating an uneven spread of frequencies across the measurement scale `(Slides 15–16)`. |
-| **Skew** | A measure of the asymmetry of a probability or frequency distribution, determined by the relative position of the elongated tail relative to the bulk of the data `(Slides 16, 26)`. |
-| **Positive Skew (Right-Skewed)** | An asymmetric distribution where the bulk of the scores are piled up on the lower end of the scale, and the graph features a pronounced "tail" dragged off to the right `(Slides 17–19, 26)`. |
-| **Negative Skew (Left-Skewed)** | An asymmetric distribution where the bulk of the scores are piled up on the higher end of the scale, and the graph features a pronounced "tail" dragged off to the left `(Slides 21–23, 26)`. |
-| **Frequency Distribution Graph** | A graphical representation plotting the frequency ($f$) of observations against score values or measurement categories (e.g., cups of coffee, city population) to reveal distributional shape `(Slides 5–11)`. |
+With the axis drawn at 2, the two sides do not match. The bar over 0 is lower than the bar over 4, so reflecting the left side onto the right does not reproduce the right side ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=5|S5]], [[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=6|S6]]). A different axis is tried at 3 and fails too ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=8|S8]]). A graph that fails the fold test at every axis is asymmetric.
 
----
+### Testing a grouped distribution
 
-## 3. Structural Architecture & Systems Dynamics
+The same test applies when values are grouped into intervals. The example is the populations of cities in thousands, grouped in intervals of 400 from 0 - 399 up to 4000-4399 ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=9|S9]]).
+
+> [!figure] Histogram: population of cities (thousands), grouped
+> Bars start tall on the left, with the tallest bar at 800-1199, then drop off quickly over 1200-1599 and 1600-1999 and flatten to nearly nothing. A few isolated short bars sit far out on the right, at 3200-3599 and 4000-4399. Vertical lines are drawn at three different positions as candidate axes. ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=9|S9]], [[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=10|S10]], [[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=11|S11]])
+
+None of the three candidate axes works. The right side is a long stretch of low bars with no counterpart on the left, so this distribution is asymmetric ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=11|S11]]).
+
+### A symmetric example
+
+The symmetric picture is a bell-shaped histogram of values from about -4 to 3 and beyond, centered at 0 ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=12|S12]]). A vertical line at 0 splits it into two halves that mirror each other ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=13|S13]]).
+
+> [!figure] Histogram: bell-shaped, with the axis of symmetry at 0
+> The bars rise to a single peak at 0 and fall away on both sides at the same rate, from about -4 on the left to about 3 on the right. A vertical line at 0 marks the axis of symmetry, and the left half is the mirror image of the right half. ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=12|S12]], [[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=13|S13]])
+
+## Skew
+
+Skew is the second part of describing shape, alongside symmetry ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=16|S16]]). The two kinds are named for the direction in which the tail is dragged off ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=17|S17]], [[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=21|S21]]).
+
+> [!definition] Positive skew
+> A distribution is positively skewed when its "tail" is dragged off to the right. It is also called skewed to the right. ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=17|S17]], [[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=26|S26]])
+
+> [!definition] Negative skew
+> A distribution is negatively skewed when its "tail" is dragged off to the left. It is also called skewed to the left. ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=21|S21]], [[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=26|S26]])
+
+| Name | Also called | Tail dragged off to the |
+| --- | --- | --- |
+| Positive skew | skewed to the right | right |
+| Negative skew | skewed to the left | left |
+
+The table summarizes ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=26|S26]]).
+
+> [!warning] Common confusion
+> The skew is named for the tail, not for where the bulk of the data sits. A positively skewed distribution has most of its bars on the left and a tail stretching right; a negatively skewed one has most of its bars on the right and a tail stretching left ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=19|S19]], [[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=23|S23]]). The word "dragged" is the cue: the tail is what gets dragged.
+
+### Positive skew
+
+> [!figure] Smooth curve: positive skew
+> The curve rises steeply on the left to a single peak, then slopes down gradually and trails off along the horizontal axis to the right. ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=18|S18]])
+
+> [!figure] Histogram: positive skew
+> The first bar is tallest, and each bar to its right is shorter, so the bars step down toward the right and the right end is a long, low tail. ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=19|S19]])
+
+### Negative skew
+
+> [!figure] Smooth curve: negative skew
+> The mirror image of the positive case. The curve climbs slowly from the left, peaks toward the right, and then falls sharply at the right edge. The long, low tail runs off to the left. ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=22|S22]])
+
+> [!figure] Histogram: negative skew
+> Many short bars on the left grow steadily taller toward a peak near the right, then drop at the right edge. The tail is on the left. ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=23|S23]])
+
+## Putting it together
+
+Describing the shape of a distribution has two parts: symmetry (symmetric or asymmetric), and, for an asymmetric one, skew (positive, skewed to the right, or negative, skewed to the left) ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=26|S26]]).
+
+## Check your understanding
+
+The Progress Check asks you to classify an employee salary histogram as positively or negatively skewed ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=27|S27]], [[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=28|S28]]). The printed counts are 46, 10, 23, 15, 8, 2, 2, 0, 0, 0 and 1.
 
 ```mermaid
-graph TD
-    A["Frequency Distribution Graph"] --> B["Evaluate Symmetry"]
-    B -->|"Left and right sides match perfectly"| C["Symmetric Distribution"]
-    B -->|"Left and right sides do not match"| D["Asymmetric Distribution"]
-    D -->|"Tail extends toward higher values"| E["Positive Skew (Skewed to the Right)"]
-    D -->|"Tail extends toward lower values"| F["Negative Skew (Skewed to the Left)"]
+xychart-beta
+    title "Employee Salary Histogram"
+    x-axis ["2100 - 4290", "4290 - 6480", "6480 - 8670", "8670 - 10860", "10860 - 13050", "13050 - 15240", "15240 - 17430", "17430 - 19620", "19620 - 21810", "21810 - 24000", "24000 - 26190"]
+    y-axis "Frequency" 0 --> 50
+    bar [46, 10, 23, 15, 8, 2, 2, 0, 0, 0, 1]
 ```
 
----
+([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=28|S28]])
 
-## 4. Quantitative & Statistical Formalism
-*(Note: No complex mathematical or statistical formulas were introduced in this introductory lecture; focus remains entirely on qualitative visual shape description and categorical skew classification across `Slides 1–29`.)*
+Most employees are in the lowest salary interval, and the counts trail off toward high salaries, down to a single employee in the highest interval. The tail is dragged off to the right, so the distribution is positively skewed (skewed to the right), answer A ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=29|S29]]).
 
----
+## Know for the exam
 
-## 5. Exam-Ready Active Recall & Scenario Drills
-
-> [!question] Drill 1: Identifying Distribution Symmetry
-> A researcher plots a frequency distribution of exam scores where the left half of the graph is an exact mirror image of the right half. How is this distribution formally classified?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **Symmetric Distribution** `(Slides 3–4)`.
-> > *Explanation:* By definition, a distribution is symmetric when one side of the distribution can be exactly reflected onto the other side across an axis of symmetry.
-
----
-
-> [!question] Drill 2: Interpreting Positive Skew
-> If a dataset representing household income shows a high concentration of low-to-moderate income households and a long, stretched-out tail of extremely high-income households, how is the distribution skewed?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **Positively Skewed (Skewed to the right)** `(Slides 17–19, 26)`.
-> > *Explanation:* A positive skew occurs when the "tail" of the distribution is dragged off to the right (toward higher values on the horizontal axis). The bulk of the scores reside on the left.
-
----
-
-> [!question] Drill 3: Visualizing Negative Skew
-> In a cognitive reaction time study, most participants perform very quickly with scores clustering on the right side of the measurement scale, while a few participants have extremely slow reaction times stretching the distribution toward the lower numeric values on the left. What shape does this graph exhibit?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **Negatively Skewed (Skewed to the left)** `(Slides 21–23, 26)`.
-> > *Explanation:* A negative skew is defined by a "tail" dragged off to the left (toward lower values), even though the primary cluster of high-frequency scores sits on the right side of the graph.
+- [ ] Define a symmetric distribution and use the fold test across an axis of symmetry ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=4|S4]]).
+- [ ] Say whether a frequency or grouped frequency graph is symmetric or asymmetric ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=11|S11]], [[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=13|S13]]).
+- [ ] Define positive skew as the tail dragged off to the right, also called skewed to the right ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=17|S17]], [[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=26|S26]]).
+- [ ] Define negative skew as the tail dragged off to the left, also called skewed to the left ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=21|S21]], [[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=26|S26]]).
+- [ ] Classify a histogram's skew from the direction of its tail, as in the salary histogram ([[COGS 14B Lecture 03 Slides - Shape and Skew.pdf#page=29|S29]]).

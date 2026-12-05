@@ -1,171 +1,181 @@
-# COGS 14B — Lecture 07: The Normal Distribution & Z-Scores
+# COGS 14B Lecture 07: The Normal Distribution and Z-Score Practice
 
-> [!abstract] Executive Summary & Scope
-> This study guide provides a comprehensive, 100% source-grounded analysis of COGS 14B Lecture 07, covering the mathematical foundations and applied mechanics of the **Normal Distribution** (Gaussian Distribution), the **Z Distribution** (Unit Normal Distribution), **Z-score transformations**, **area-under-the-curve probability calculations**, **p-values (one-tailed and two-tailed)**, and the **normal approximation to the binomial distribution**. The text integrates material from three core slide decks (Normal Distribution, Z-Score Exercises, and Z-Scores Practice) spanning 81 source pages. Emphasis is placed on step-by-step probabilistic problem solving, standardization formulas, and empirical interpretation of continuous probability density functions.
+## What this lecture is about
 
----
+The normal distribution, also called the Gaussian distribution, is a bell-shaped curve with a formula involving $\mu$ and $\sigma$ ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=3|S1.3]]). The Z distribution is the version with $\mu = 0$ and $\sigma = 1$ ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=4|S1.4]]), and its areas are tabulated in the Unit Normal Table ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=16|S1.16]]). Those areas answer how large a proportion falls in a region ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=10|S1.10]]) and, in the backward direction, which score cuts off a given proportion ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=2|S2.2]]). The p-value is introduced here too ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=12|S2.12]]), and practice with the Unit Normal Table fills the last deck ([[COGS 14B Lecture 07 Slides - Z-Scores Practice.pdf#page=29|S3.29]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## The normal distribution
 
-### Historical Origins & The Gaussian Form
-- **Historical Attribution:** The normal distribution—famously known as the Gaussian Distribution—bears the name of Carl Friedrich Gauss and Pierre-Simon Laplace `(Normal Distribution Slides 1–3)`.
-- **Mathematical Function:** The distribution is defined by the probability density function formula:
-  $$\frac{1}{\sqrt{2\pi\sigma^2}} e^{-\frac{(X-\mu)^2}{2\sigma^2}}$$
-  where $\mu$ represents the population mean, $\sigma$ represents the population standard deviation, $\pi$ is the mathematical constant pi ($3.14159\dots$), and $e$ is Euler's number ($2.71828\dots$) `(Normal Distribution Slide 3)`.
-- **Key Parameters:** The shape and location of any normal curve are entirely determined by two parameters:
-  1. Mean ($\mu$): Determines the central tendency and location of the peak along the horizontal axis `(Normal Distribution Slide 3)`.
-  2. Standard Deviation ($\sigma$): Determines the dispersion, spread, or width of the curve `(Normal Distribution Slide 3)`.
+The normal distribution, also called the Gaussian distribution, has the density
 
-### The Z Distribution (Unit Normal Distribution)
-- **Standardization:** To simplify probability calculations across distributions with varying means and standard deviations, raw scores ($X$) are converted into standardized scores ($z$) `(Normal Distribution Slide 4)`.
-- **Parameters of the Unit Normal Distribution:** The Z distribution is a standardized normal distribution where the mean is fixed at $\mu = 0$ and the standard deviation is fixed at $\sigma = 1$ `(Normal Distribution Slide 4)`.
-- **Total Area Under the Curve:** The total area under the probability density curve for any valid probability distribution (including the Z distribution) is exactly $1.00$ (or $100\%$) `(Normal Distribution Slides 5–6)`. Because the normal distribution is perfectly symmetrical:
-  - Exactly $0.50$ ($50\%$) of the area lies above the mean ($z > 0$) `(Normal Distribution Slides 5–11)`.
-  - Exactly $0.50$ ($50\%$) of the area lies below the mean ($z < 0$).
-- **Empirical Proportions & Approximations:** Approximate proportions in standard deviation bands include:
-  - Between $z = 0$ and $z = 1$, the proportion is approximately $0.34$ ($34\%$) `(Normal Distribution Slide 7)`.
-  - Between $z = 1$ and $z = 2$, the proportion is approximately $0.14$ ($14\%$) `(Normal Distribution Slide 7)`.
-  - In the tail beyond $z = 2$, the proportion is approximately $0.02$ ($2\%$) `(Normal Distribution Slide 7)`.
-  - Total area between $z = -1$ and $z = 1$ equals $0.68$ ($68\%$) `(Normal Distribution Slide 12)`.
+$$\frac{1}{\sqrt{2\pi\sigma^2}}\,e^{-\frac{(X-\mu)^2}{2\sigma^2}}$$ ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=3|S1.3]])
 
-### Step-by-Step Protocols for Finding Area Under the Normal Curve
-- **Protocol for Finding Area from Raw Scores or Z-Scores:**
-  1. *Sketch distribution:* Draw the normal curve, labeling the mean ($\mu$) and standard deviation ($\sigma$) or $z = 0$ `(Normal Distribution Slide 15; Z-Score Exercises Slide 10; Z-Scores Practice Slide 13)`.
-  2. *Shade area:* Shade in the exact region corresponding to the target probability or proportion `(Normal Distribution Slide 15; Z-Score Exercises Slide 10; Z-Scores Practice Slide 13)`.
-  3. *Restate in terms of z:* Convert raw scores ($X$) into z-scores using the transformation formula:
-     $$z_i = \frac{X_i - \mu}{\sigma}$$
-     `(Normal Distribution Slide 15, 24; Z-Score Exercises Slide 10; Z-Scores Practice Slide 13)`.
-  4. *Use Unit Normal Table:* Look up the corresponding proportions (body, tail, or between mean and $z$) from the Unit Normal Table to calculate the final probability `(Normal Distribution Slide 15–16; Z-Score Exercises Slide 10; Z-Scores Practice Slide 13)`.
+where $X$, $\mu$ and $\sigma$ appear in the density formula ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=3|S1.3]]). Not explained in lecture: what each symbol in the formula means.
 
-### Core Transformation Formulas
-- **Z-Score Formula (Raw to Z):**
-  $$z_i = \frac{X_i - \mu}{\sigma}$$
-  *(Example from source: For $\mu = 100$, $\sigma = 15$, and $X = 110$, $z = \frac{110 - 100}{15} = \frac{10}{15} = 0.667$) `(Normal Distribution Slides 23–24)`.*
-- **Raw Score Formula (Z to Raw):**
-  $$X_i = \mu + z_i\sigma$$
-  *(Example from source: For $\mu = 100$, $\sigma = 15$, and $z = 0.84$, $X_i = 100 + 0.84(15) = 100 + 12.6 = 112.6$) `(Z-Score Exercises Slide 8)`.*
+> [!definition]
+> The **Z distribution** (also called the **unit normal distribution**) is the normal distribution with $\mu = 0$ and $\sigma = 1$ ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=4|S1.4]]).
 
-### P-Values and Extreme Scores
-- **Definition of a P-Value:** A p-value is a way of describing how extreme a score is within a distribution. Specifically, it represents the proportion of the distribution that is *more extreme* than a given score `(Z-Score Exercises Slides 12, 14)`.
-- **One-Tailed P-Value:** The proportion of the distribution more extreme in *one* specified tail (e.g., $p(X > 112.6)$ or $p(z > 0.84) = 0.20$) `(Z-Score Exercises Slides 12–13)`.
-- **Two-Tailed P-Value:** The proportion of the distribution more extreme in *both* tails combined. For a symmetrical normal distribution, this is calculated by doubling the one-tailed p-value `(Z-Score Exercises Slides 14–15)`:
-  $$\text{Two-Tailed P-Value} = 2 \times (\text{One-Tailed P-Value})$$
-  *(Example from source: For $z = 0.84$, one-tailed tail proportion is $0.20$, so the two-tailed p-value is $0.20 + 0.20 = 0.40$) `(Z-Score Exercises Slide 15)`.*
+0.50 of the area under the curve lies on each side of the mean ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=5|S1.5]]).
 
-### Normal Approximation to the Binomial Distribution
-- **Application:** When dealing with discrete outcomes like coin flips (e.g., number of heads out of 100 coin flips), the binomial distribution can be approximated using a normal distribution when sample size is sufficiently large `(Z-Score Exercises Slides 16, 18)`.
-- **Worked Example:** For 100 coin flips where expected mean is $\mu = 50$ heads and standard deviation is $\sigma = 5$ heads:
-  - Finding the probability of getting 60 or more heads: $p(\text{Heads} > 60)$ `(Z-Score Exercises Slide 16)`.
-  - Convert 60 to a z-score: $z = \frac{60 - 50}{5} = \frac{10}{5} = 2.0$.
-  - One-tailed p-value for $z > 2.0$ is $0.0228$ `(Z-Score Exercises Slide 18)`.
-  - Two-tailed p-value is $2 \times 0.0228 = 0.0456$ `(Z-Score Exercises Slide 18)`.
-- **Critical Assumption Warning:** Proportions, z-scores, and probability lookups derived from the Unit Normal Table are **correct only for normally distributed data** `(Z-Score Exercises Slide 19; Z-Scores Practice Slide 31)`.
+### The area bands
 
----
-
-## 2. Key Terminology & Comparative Taxonomy
-
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Normal Distribution** | A continuous, bell-shaped probability distribution defined mathematically by the mean ($\mu$) and standard deviation ($\sigma$), symmetric about its peak. |
-| **Z Distribution (Unit Normal)** | A standardized normal distribution where $\mu = 0$ and $\sigma = 1$, allowing universal probability lookups across disparate datasets. |
-| **Z-Score ($z_i$)** | A standardized metric representing the exact number of standard deviations a raw score ($X_i$) lies above ($\text{positive}$) or below ($\text{negative}$) the mean ($\mu$), calculated as $z_i = \frac{X_i - \mu}{\sigma}$. |
-| **Raw Score ($X_i$)** | An original, unstandardized data point from a distribution, which can be recovered from a z-score using $X_i = \mu + z_i\sigma$. |
-| **Unit Normal Table** | A statistical reference table providing the exact proportions of area under the standard normal curve corresponding to specific z-scores (broken into body, tail, and mean-to-z proportions). |
-| **P-Value** | The proportion of a distribution that is more extreme than a given score, quantifying the rarity or extremity of an observed value. |
-| **One-Tailed P-Value** | The proportion of a distribution located in a single, specified tail beyond an observed score (e.g., $p(z > z_{obs})$). |
-| **Two-Tailed P-Value** | The combined proportion of a distribution located in both extreme tails beyond an observed score, calculated as twice the one-tailed p-value. |
-| **Normal Approximation to the Binomial** | A statistical method using continuous normal distribution z-scores to approximate discrete binomial probabilities (such as coin flip outcomes) when parameters $\mu$ and $\sigma$ are known. |
-
----
-
-## 3. Structural Architecture & Systems Dynamics
+Cut the Z distribution at whole standard deviations and the areas are the proportions shown; they are approximate ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=7|S1.7]]).
 
 ```mermaid
-graph TD
-    A["Raw Score X_i"] -->|"Apply Standardization Formula: z = (X_i - mu) / sigma"| B["Z-Score (Unit Normal z)"]
-    B -->|"Consult Unit Normal Table"| C["Identify Proportions"]
-    C -->|"Body Proportion"| D["Cumulative Area from Tail to Point"]
-    C -->|"Tail Proportion"| E["Extreme Probability p(z > z_crit)"]
-    C -->|"Mean-to-Z Proportion"| F["Central Area Between Mean and Z"]
-    
-    G["Target Probability / Area"] -->|"Look up Z-boundary in Table"| H["Find Critical Z-Score"]
-    H -->|"Apply Raw Score Formula: X_i = mu + z*sigma"| I["Recover Raw Score X_i"]
-    
-    E -->|"One-Tailed Extreme Proportion"| J["One-Tailed P-Value"]
-    E -->|"Multiply by 2 for Both Tails"| K["Two-Tailed P-Value"]
+xychart-beta
+    title "Area Under The Curve (bands left to right)"
+    x-axis ["band 1", "band 2", "band 3", "band 4", "band 5", "band 6"]
+    y-axis "Area" 0 --> 0.4
+    bar [0.02, 0.14, 0.34, 0.34, 0.14, 0.02]
 ```
 
----
+([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=7|S1.7]])
 
-## 4. Quantitative & Statistical Formalism
+The same distribution can carry raw scores on a second axis. A raw-score axis (62.5, 70, 77.5, 85, 92.5, 107.5, 115, 122.5, 130, 137.5) lines up under z-values from -2.5 to 2.5 in steps of .5 ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=9|S1.9]]). The problems below use $\mu = 100$ and $\sigma = 15$ ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=12|S1.12]]).
 
-- **Gaussian Probability Density Function:**
-  $$f(X) = \frac{1}{\sigma \sqrt{2\pi}} e^{-\frac{1}{2}\left(\frac{X - \mu}{\sigma}\right)^2}$$
-  *(Defines the theoretical height of the normal curve at any raw score $X$ given mean $\mu$ and standard deviation $\sigma$.)*
+> [!figure] Curve with two axes: raw scores X above, z-scores Z below
+> One bell curve is labeled twice. The X axis runs 62.5 to 137.5 and the Z axis runs -2.5 to 2.5 with $\mu = 0$ and $\sigma = 1$; each raw-score tick sits under a z tick. ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=9|S1.9]])
 
-- **Z-Score Transformation (Standardization):**
-  $$z_i = \frac{X_i - \mu}{\sigma}$$
-  *(Converts any raw observation $X_i$ into standard deviation units relative to the population mean and spread.)*
+## Finding the area under the curve
 
-- **Raw Score Recovery Formula:**
-  $$X_i = \mu + z_i\sigma$$
-  *(Isolates and computes the original raw score from a given z-score, mean, and standard deviation.)*
+A raw-score question is the same question as a z-score question. $p(X > 100)$ with $\mu = 100$ is $p(z > 0)$, which is 0.50 ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=11|S1.11]]). $p(85 < X < 115)$ is $p(-1 < z < 1)$: two bands of 0.34 give 0.68 total ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=12|S1.12]]).
 
-- **Two-Tailed P-Value Calculation:**
-  $$p_{\text{two-tailed}} = 2 \times p_{\text{one-tailed}}$$
-  *(Combines tail probabilities symmetrically across both extremes of the distribution.)*
+The procedure ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=15|S1.15]]):
 
----
+1. Sketch the distribution.
+2. Shade in the area to be found.
+3. Restate the problem in terms of z.
+4. Use known proportions to find the area.
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+On the practice deck, step 4 reads "Use proportions from Unit Normal Table to find area in shaded region" ([[COGS 14B Lecture 07 Slides - Z-Scores Practice.pdf#page=13|S3.13]]).
 
-> [!question] Drill 1: Z-Score Calculation and Probability
-> Given a normal distribution of IQ scores with a mean $\mu = 100$ and standard deviation $\sigma = 15$, calculate the z-score for a raw score of $X = 110$ and determine whether the z-score is positive or negative and why.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > 1. Apply the z-score formula: $z = \frac{X - \mu}{\sigma} = \frac{110 - 100}{15} = \frac{10}{15} = 0.667$.
-> > 2. **Explanation:** The z-score is **positive** ($+0.667$) because the raw score ($110$) is greater than the population mean ($100$). This indicates the score lies $0.667$ standard deviations *above* the mean `(Normal Distribution Slides 23–24)`.
+### Worked example: $p(X < 115)$
 
----
+With $\mu = 100$ and $\sigma = 15$, $X = 115$ is $z = 1$. The area below it is the half below the mean (0.50) plus the band from 0 to 1 (0.34), for a total of 0.84 ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=14|S1.14]]). The poll on this problem lists .16, .50, .34, .84 and .68, and the marked answer is .84 ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=13|S1.13]]).
 
-> [!question] Drill 2: Converting Z-Score Back to Raw Score
-> Suppose you are working with a normal distribution where $\mu = 100$ and $\sigma = 15$. You are given a target tail proportion where the critical z-score is $z = 0.84$. What is the corresponding raw score $X$?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > 1. Apply the raw score recovery formula: $X_i = \mu + z_i\sigma$.
-> > 2. Substitute the given values: $X_i = 100 + 0.84(15) = 100 + 12.6 = 112.6$.
-> > 3. **Explanation:** A raw score of $112.6$ corresponds exactly to a z-score of $0.84$ in this distribution `(Z-Score Exercises Slide 8)`.
+> [!warning] Common confusion
+> .34 is the area between the mean and z = 1, not the area below it. "Less than" includes the whole lower half, so add the 0.50 ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=14|S1.14]]).
 
----
+### Worked example: $p(70 < X < 85)$
 
-> [!question] Drill 3: One-Tailed vs. Two-Tailed P-Values
-> An experimental result yields a standardized z-score of $z = 0.84$, which corresponds to a one-tailed tail proportion (p-value) of $0.20$. What is the two-tailed p-value for this score, and what does it conceptually represent?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > 1. Calculate the two-tailed p-value by doubling the one-tailed p-value: $2 \times 0.20 = 0.40$.
-> > 2. **Explanation:** The one-tailed p-value ($0.20$) represents the proportion of the distribution more extreme in *one* tail ($z > 0.84$). The two-tailed p-value ($0.40$) represents the total proportion of the distribution more extreme in *both* tails combined ($z > 0.84$ or $z < -0.84$) `(Z-Score Exercises Slides 14–15)`.
+This is $p(-2 < z < -1)$ ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=17|S1.17]]). The area between the mean and z = -2 is .48 and between the mean and z = -1 is .34; the strip between them is .14 ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=19|S1.19]]), so $p(-2 < z < -1) = .14$ ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=20|S1.20]]).
 
----
+## The Unit Normal Table
 
-> [!question] Drill 4: Normal Approximation to Binomial Coin Flips
-> You flip a fair coin 100 times and obtain 60 heads. Given a binomial expected mean of $\mu = 50$ heads and a standard deviation of $\sigma = 5$ heads, what is the one-tailed p-value of obtaining 60 or more heads?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > 1. Convert the raw head count ($X = 60$) to a z-score: $z = \frac{60 - 50}{5} = \frac{10}{5} = 2.0$.
-> > 2. Look up the tail proportion for $z = 2.0$ in the Unit Normal Table, which yields $0.0228$.
-> > 3. **Explanation:** The one-tailed p-value is $0.0228$ ($2.28\%$), indicating that getting 60 or more heads out of 100 flips by chance is a relatively rare event (`p < 0.05`) `(Z-Score Exercises Slides 16, 18)`.
+The table lists, for each z, three proportions: the **body** (the larger section), the **tail** (the smaller section), and the area between the mean and z. Negative z-scores use the same proportions as positive ones ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=27|S1.27]]). The three rows used so far:
 
----
+| z | Proportion in Body | Proportion in Tail | Proportion between mean and Z |
+| --- | --- | --- | --- |
+| 0 | .50 | .50 | .00 |
+| ± 1 | .84 | .16 | .34 |
+| ± 2 | .98 | .02 | .48 |
 
-> [!question] Drill 5: Methodological Assumptions
-> Can you safely use the Unit Normal Table and z-score proportions to calculate exact probabilities for any arbitrary dataset (e.g., heavily skewed reaction time data or bimodal attitude ratings)? Why or why not?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > **Answer:** **No.** 
-> > **Explanation:** Proportions and probability lookups from the Unit Normal Table are **correct only for normally distributed data** `(Z-Score Exercises Slide 19; Z-Scores Practice Slide 31)`. If the underlying data violate normality (e.g., skewness or kurtosis), standard z-score table lookups will yield inaccurate probability estimates.
+([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=16|S1.16]])
+
+The full printed table carries four decimals: z = 0.00 gives .5000, .5000, .0000; z = 1.00 gives .8413, .1587, .3413; z = 2.00 gives .9772, .0228, .4772 ([[COGS 14B Lecture 07 Slides - Z-Scores Practice.pdf#page=7|S3.7]]).
+
+> [!figure] Photo: pages of the Unit Normal Table (textbook Appendix B)
+> A stack of table pages, each listing z in the left column with the proportion in the body, the proportion in the tail, and the proportion between the mean and z. ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=27|S1.27]])
+
+## From a raw score to a z-score
+
+To use the table, convert a raw score to z ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=24|S1.24]]):
+
+$$z_i = \frac{X_i - \mu}{\sigma}$$ ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=24|S1.24]])
+
+where $X_i$ is the raw score, $\mu$ the mean and $\sigma$ the standard deviation ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=24|S1.24]]).
+
+> [!example] Worked example: $p(X > 110)$ with $\mu = 100$, $\sigma = 15$
+> 1. Convert: $z_i = \frac{110-100}{15} = \frac{10}{15} = \frac{2}{3} = .667$ ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=24|S1.24]]).
+> 2. Restate: $p(X > 110)$ becomes $p(z > .667)$ ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=25|S1.25]]).
+> 3. Look up the tail for z = .667: $p(z > .667) = .253$, so $p(X > 110) = .253$ ([[COGS 14B Lecture 07 Slides - Z-Scores Practice.pdf#page=11|S3.11]], [[COGS 14B Lecture 07 Slides - Z-Scores Practice.pdf#page=12|S3.12]]).
+
+The poll on this conversion offers z = 0.667, 1, 6.667, -0.667 and 1.5; the marked answer is $z = (10 \div 15) = 0.667$ ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=23|S1.23]]).
+
+> [!warning] Common confusion
+> Divide the distance from the mean by $\sigma$ (15). The poll's wrong options include 100 ÷ 15 and 15 ÷ 10, and one with the sign flipped (-10 ÷ 15) ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=23|S1.23]]).
+
+### A range that straddles an off-grid boundary: $p(77.5 < X < 92.5)$
+
+Convert each boundary. For $X = 92.5$: $z_i = \frac{92.5-100}{15} = \frac{-7.5}{15} = -0.5$ ([[COGS 14B Lecture 07 Slides - Z-Scores Practice.pdf#page=15|S3.15]]). The other boundary, 77.5, gives -1.5, so the problem is $p(-1.5 < z < -.5)$ ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=1|S2.1]], [[COGS 14B Lecture 07 Slides - Z-Scores Practice.pdf#page=16|S3.16]]).
+
+The table gives:
+
+| z | Proportion in Body | Proportion in Tail | Proportion between mean and Z |
+| --- | --- | --- | --- |
+| -0.5 | .6915 | .3085 | .1915 |
+| -1.5 | .9332 | .0668 | .4332 |
+
+([[COGS 14B Lecture 07 Slides - Z-Scores Practice.pdf#page=17|S3.17]])
+
+The area between -1.5 and -.5 is a difference of two table entries, and there are three equivalent ways to take it. Each gives about .24 ([[COGS 14B Lecture 07 Slides - Z-Scores Practice.pdf#page=20|S3.20]]):
+
+| Route | Subtraction | What it removes |
+| --- | --- | --- |
+| Mean-to-z areas | .4332 - .1915 | the inner strip (mean to -.5) from the outer strip (mean to -1.5) ([[COGS 14B Lecture 07 Slides - Z-Scores Practice.pdf#page=20\|S3.20]]) |
+| Body areas | .9332 - .6915 | the smaller body from the larger body ([[COGS 14B Lecture 07 Slides - Z-Scores Practice.pdf#page=20\|S3.20]]) |
+| Tail areas | .3085 - .0668 | the smaller tail from the larger tail ([[COGS 14B Lecture 07 Slides - Z-Scores Practice.pdf#page=20\|S3.20]]) |
+
+In the poll on this problem, options B (0.4332 - 0.1915), C (0.9332 - 0.6915) and D (0.3085 - 0.0668) are marked ([[COGS 14B Lecture 07 Slides - Z-Scores Practice.pdf#page=19|S3.19]]).
+
+> [!figure] Shaded curves: three subtractions that give the same strip
+> Three rows of curves, each a subtraction that ends in the same shaded strip labeled .24. Row 1 shows .43 minus .19; row 2 shows .93 minus .69; row 3 shows .31 minus .07. ([[COGS 14B Lecture 07 Slides - Z-Scores Practice.pdf#page=20|S3.20]])
+
+> [!warning] Common confusion
+> Do not subtract entries from different columns. The poll's wrong options mix columns (for example .9332 - .0668 pairs a body with a tail), which does not isolate the strip ([[COGS 14B Lecture 07 Slides - Z-Scores Practice.pdf#page=18|S3.18]]).
+
+### Table-lookup practice
+
+- The proportion between the mean and z = 0.67 is .2486, read from the column for the area between the mean and z; the marked answer among 0.7486, 0.2514 and 0.2486 is 0.2486 ([[COGS 14B Lecture 07 Slides - Z-Scores Practice.pdf#page=23|S3.23]]). The other options are the body (.7486) and the tail (.2514) for the same row ([[COGS 14B Lecture 07 Slides - Z-Scores Practice.pdf#page=22|S3.22]]).
+- "Less than 0.65 standard deviations from the mean" means both sides of the mean. The mean-to-z area at 0.65 is .2422, and doubling it for both sides gives .4844 ([[COGS 14B Lecture 07 Slides - Z-Scores Practice.pdf#page=29|S3.29]]). The marked answer is 0.4844, not .2422 ([[COGS 14B Lecture 07 Slides - Z-Scores Practice.pdf#page=25|S3.25]]).
+
+## From area back to a raw score
+
+The same machinery runs backward. The question "$p(X > ?) = .20$" gives the area and asks for the boundary ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=2|S2.2]]). The procedure ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=10|S2.10]]):
+
+1. Sketch the distribution.
+2. Shade in the approximate area to be found.
+3. Use proportions from the Unit Normal Table to find the z-boundaries.
+4. Restate the problem in terms of X.
+
+> [!example] Worked example: $p(X > ?) = .20$ with $\mu = 100$, $\sigma = 15$
+> 1. Restate in z: $p(z > ?) = .20$ ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=4|S2.4]]).
+> 2. The table gives $p(z > .84) = .20$, so $z = .84$ ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=6|S2.6]]).
+> 3. Convert back with $X_i = \mu + z_i\sigma$: $X_i = 100 + .84(15)$, so $X_i = 100 + 12.6$ ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=8|S2.8]]).
+> 4. Result: $p(X > 112.6) = .20$ ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=9|S2.9]]).
+
+Here $X_i$ is the raw score, $\mu$ the mean, $z_i$ the z-score and $\sigma$ the standard deviation ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=8|S2.8]]).
+
+## The p-value
+
+> [!definition]
+> A **p-value** describes how extreme a score is in a distribution: it is the proportion of the distribution more extreme than a given score ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=12|S2.12]]).
+
+- A **one-tailed p-value** is the proportion of the distribution more extreme in one tail ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=12|S2.12]]).
+- A **two-tailed p-value** is the proportion more extreme in both tails ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=14|S2.14]]).
+
+For $X = 112.6$ (or $z = 0.84$) the one-tailed p-value is 0.20, matching $p(X > 112.6) = .20$ and $p(z > .84) = .20$ ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=13|S2.13]]). Adding the mirror-image tail, $p(z < -0.84)$, gives a two-tailed p-value of 0.40 ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=15|S2.15]]).
+
+### Normal approximation to the binomial
+
+The number of heads in 100 coin flips is approximated by a normal distribution with $\mu = 50$ heads and $\sigma = 5$ heads. Getting 60 heads is $z = 2$, so the one-tailed p-value is $p(\text{Heads} > 60) = p(Z > 2)$ ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=16|S2.16]]). Here the one-tailed p-value is 0.0228 and the two-tailed p-value is 0.0456 ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=18|S2.18]]).
+
+> [!figure] Normal curve: number of heads out of 100 coin flips
+> A bell curve centered on 50 heads, with X marked 40 to 60 and Z marked -2.5 to 2.5. The right tail beyond 60 heads (z = 2) is shaded, showing the one-tailed p-value. ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=16|S2.16]])
+
+## The limit: the data must be normal
+
+The proportions from the table are correct only for normally distributed data ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=19|S2.19]]). The closing slides compare two quiz-score histograms plotted on a numeric axis, each with a normal curve over it: Quiz 1 has $\mu = 10.5$ and $\sigma = 3$, Quiz 2 has $\mu = 13.5$ and $\sigma = 1.5$ ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=20|S2.20]]). The interpretation is not given.
+
+> [!figure] Histograms: two quiz-score distributions with normal curves overlaid
+> Quiz 1 (axis from -1.5 to 1.5, frequency axis up to 12) and Quiz 2 (axis from -5 to 1) each show gray bars with a curve drawn over them; the curves and bars do not line up closely in either. Not explained in lecture. ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=20|S2.20]])
+
+## Know for the exam
+
+- [ ] State the four steps for finding area under the normal curve: sketch, shade, restate in z, use the table ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=15|S1.15]]).
+- [ ] State the four steps for finding a score from an area: sketch, shade, find z-boundaries from the table, restate in X ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=10|S2.10]]).
+- [ ] Convert a raw score to z with $z_i = \frac{X_i-\mu}{\sigma}$ and back with $X_i = \mu + z_i\sigma$ ([[COGS 14B Lecture 07 Slides - Normal Distribution.pdf#page=24|S1.24]], [[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=8|S2.8]]).
+- [ ] Read body, tail and mean-to-z proportions from the Unit Normal Table, including for negative z ([[COGS 14B Lecture 07 Slides - Z-Scores Practice.pdf#page=17|S3.17]]).
+- [ ] Find the area between two z-values by subtracting table entries from the same column ([[COGS 14B Lecture 07 Slides - Z-Scores Practice.pdf#page=20|S3.20]]).
+- [ ] Define a p-value, and distinguish one-tailed from two-tailed ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=14|S2.14]]).
+- [ ] Remember that the proportions apply only to normally distributed data ([[COGS 14B Lecture 07 Slides - Z-Score Exercises.pdf#page=19|S2.19]]).

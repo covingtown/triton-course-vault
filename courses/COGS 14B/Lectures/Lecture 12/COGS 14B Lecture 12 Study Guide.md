@@ -1,117 +1,154 @@
-# COGS 14B — Lecture 12: Dependent Samples t-Test
+# COGS 14B Lecture 12: Dependent t-Test
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture introduces the **dependent samples t-test** (encompassing both repeated-measures and matched-pairs experimental designs) used to analyze data when measurements are correlated across conditions. The guide details the structural differences between independent and dependent designs, the four-step hypothesis testing framework, degrees of freedom calculations ($df = n - 1$), critical region determination via t-tables, test statistic computation, and decision rules for statistical inference.
+## What this lecture is about
 
----
+The dependent-samples (repeated-measures) t-test compares two scores that come from the same people, or from matched pairs of people. The dependent-samples test has the same form as the single-sample test, with the mean difference D in place of the raw scores ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=27|S27]]). The Swearing Study ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=5|S5]]) is the running example.
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Two designs, one test
 
-### Repeated-Measures and Matched-Pair Designs (Slides 1–3)
-- **Repeated-Measures (Within-Subject) Design**:
-  - Defined as a research design in which the dependent variable is measured two or more times for each individual in a single sample `(Slides 1–2)`.
-  - The exact same group of subjects is utilized across all experimental treatment conditions `(Slides 1–2)`.
-- **Matched-Pair Design**:
-  - In a matched-pair design, each individual in one sample is paired/matched with a specific individual in the other sample `(Slides 1, 3)`.
-  - Matching is executed so that the two paired individuals are equivalent (or nearly equivalent) with respect to a confounding variable that the researcher wishes to control `(Slides 1, 3)`.
-  - **Statistical Equivalence**: Statistically, matched-pair designs are treated identically to repeated-measures designs `(Slides 1, 3)`.
+In a **repeated-measures (within-subject) design**, the dependent variable is measured two or more times for each individual in a single sample, so the same group is used in every treatment condition ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=2|S2]]).
 
-### Experimental Paradigm: The Swearing Study (Slides 4–6)
-- **Independent Variable**: Participants either swear or utter neutral words while holding their hand immersed in cold water `(Slides 4–6)`.
-- **Dependent Variable**: Pain reported by participants on a numeric scale ranging from 1 to 10 `(Slides 4–6)`.
-- **Experimental Structure**: Implements a repeated-measures design where two distinct scores (pain under swearing condition, pain under neutral condition) are obtained for each individual `(Slides 4–6)`.
+In a **matched-pair design**, each individual in one sample is matched with an individual in the other sample. The two are equivalent, or nearly so, on the variable the researcher wants to control ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=3|S3]]). Statistically, a matched-pair design is treated the same as a repeated-measures design ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=3|S3]]).
 
-### General Form of the t-Statistic (Slide 7)
-- The fundamental structural logic of the t-statistic under the null hypothesis ($H_0$ is true / no effect):
-  $$\text{t} = \frac{\text{sample statistic} - \text{population parameter}}{\text{estimated standard error of statistic}}$$ `(Slide 7)`
+> [!definition] Dependent (repeated-measures) design
+> Two scores are obtained for each individual. ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=5|S5]])
 
-### The Four Steps of Hypothesis Testing (Slides 8–12)
-1. **Step 1**: State the Null Hypothesis ($H_0$) and Alternative Hypothesis ($H_1$) `(Slides 8–9, 12)`.
-2. **Step 2**: Determine the criteria and critical regions for rejecting the null hypothesis `(Slides 9, 12, 13)`.
-3. **Step 3**: Obtain a random sample of size $n$ from the population, administer the treatment(s) across conditions, and collect data to compute the test statistic `(Slides 10, 12, 20)`.
-4. **Step 4**: Make a statistical decision. If the value of the test statistic is more extreme than the critical values, reject $H_0$; otherwise, fail to reject $H_0$ `(Slides 12, 23–26)`.
+## The running example: the Swearing Study
 
-### Step 2: Defining Critical Regions & Degrees of Freedom (Slides 13–19)
-- **Degrees of Freedom**: For dependent measures designs with sample size $n$, degrees of freedom are calculated as:
-  $$df = n - 1$$ `(Slides 11, 16, 18, 21, 22)`
-- **Critical Region Determination**: Using the $t$ Table with $df = n - 1$ (e.g., for $n = 9$, $df = 9 - 1 = 8$), critical $t$ thresholds are established for a given $\alpha$-level (e.g., two-tailed $\alpha = 0.05$ splits into 2.5% in each tail: $t_{\text{critical}} = \pm 2.306$) `(Slides 13–19)`.
+- Independent variable: swearing or neutral words while holding a hand in cold water ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=5|S5]]).
+- Dependent variable: pain reported on a 1-10 scale ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=5|S5]]).
+- Design: repeated measures, so two scores are obtained for each individual ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=5|S5]]).
 
-### Step 3 & Step 4: Computation and Decision Rules (Slides 20–27)
-- **Step 3 Execution**: Collect data and compute the observed test statistic $t_{\text{observed}}$ `(Slides 20–22)`.
-- **Step 4 Decision Criteria**:
-  - If $|t_{\text{observed}}| > t_{\text{critical}}$, **Reject $H_0$** `(Slides 24–26)`.
-  - If $|t_{\text{observed}}| < t_{\text{critical}}$, **Fail to Reject $H_0$** `(Slides 24–25)`.
-- *Example from Swearing Study*: With $t_{\text{observed}} = -3.00$ and $t_{\text{critical}} = \pm 2.306$, since $|-3.00| > 2.306$, the researcher rejects the null hypothesis $H_0$ `(Slides 24–26)`.
+The data for the nine participants, with D as the difference for each person ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=6|S6]]). Every D equals the Swearing score minus the Neutral Word score:
 
----
+| Participant | Neutral Word | Swearing | D |
+| --- | --- | --- | --- |
+| A | 9 | 7 | -2 |
+| B | 8 | 7 | -1 |
+| C | 7 | 3 | -4 |
+| D | 7 | 8 | 1 |
+| E | 8 | 6 | -2 |
+| F | 9 | 4 | -5 |
+| G | 7 | 6 | -1 |
+| H | 7 | 7 | 0 |
+| I | 8 | 4 | -4 |
 
-## 2. Key Terminology & Comparative Taxonomy
+Everything after this point uses the D column only, and the dependent row of the formula table has the single-sample form with D. ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=27|S27]])
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Repeated-Measures Design** | A within-subject experimental design where the dependent variable is measured two or more times for every individual within a single sample, utilizing the exact same group of subjects across all treatment conditions `(Slides 1–2)`. |
-| **Matched-Pair Design** | A design where each individual in one sample is paired with an equivalent individual in a second sample to control for specific confounding variables; treated statistically identical to a repeated-measures design `(Slides 1, 3)`. |
-| **Null Hypothesis ($H_0$)** | The baseline statistical assumption stating that there is no treatment effect or difference between experimental conditions in the population `(Slides 7–9)`. |
-| **Alternative Hypothesis ($H_1$)** | The hypothesis stating that there is a significant treatment effect or difference between conditions in the population `(Slides 8–9)`. |
-| **Degrees of Freedom ($df$)** | The number of independent values that can vary in a statistical calculation; calculated for dependent t-tests as $df = n - 1$, where $n$ is the number of pairs or participants `(Slides 11, 16, 18, 21, 22)`. |
-| **Critical Region ($t_{\text{critical}}$)** | The boundary region(s) in a sampling distribution representing extreme outcomes unlikely to occur by chance if $H_0$ is true; values falling here result in rejection of $H_0$ `(Slides 13, 19, 24)`. |
-| **Observed t-Statistic ($t_{\text{observed}}$)** | The computed test statistic derived from sample data, representing the standardized distance between the sample statistic and hypothesized population parameter `(Slides 7, 20, 24)` |
+## The general form of a t statistic
 
----
+Every t test has the same shape ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=7|S7]]):
 
-## 3. Structural Architecture & Systems Dynamics
+$$t = \frac{\text{sample statistic} - \text{population parameter}}{\text{estimated standard error of statistic}}$$ ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=7|S7]])
+
+The population parameter is the value expected if H0 is true, that is, if there is no effect ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=7|S7]]). The table below places the dependent-samples test next to the other two tests ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=27|S27]]):
+
+| Test | Sample statistic | Population parameter | Estimated standard error | Sample variance |
+| --- | --- | --- | --- | --- |
+| Single sample t-test | $\bar{X}$ | $\mu$ | $\sqrt{\frac{s^2}{n}}$ | $s^2 = \frac{SS}{df}$  ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=27\|S27]]) |
+| Independent samples t-test | $(\bar{X}_1 - \bar{X}_2)$ | $(\mu_1 - \mu_2)$ | $\sqrt{\frac{s_p^2}{n_1}+\frac{s_p^2}{n_2}}$ | $s_p^2 = \frac{SS_1+SS_2}{df_1+df_2}$  ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=27\|S27]]) |
+| Dependent samples t-test | $\bar{X}_D$ | $\mu_D$ | $\sqrt{\frac{s_D^2}{n}}$ | $s_D^2 = \frac{SS_D}{df}$  ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=27\|S27]]) |
+
+([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=27|S27]]) The dependent row has the single-sample form, with D in place of the raw scores.
+
+## The four steps
+
+1. State H0 and H1.
+2. Determine the criteria for rejecting the null hypothesis ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=12|S12]]).
+3. Obtain a random sample of size n from the population and treat them once (or more) in each condition ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=12|S12]]).
+4. Make a decision. If the test statistic is more extreme than the critical values, reject H0; otherwise, fail to reject H0 ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=12|S12]]).
+
+([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=12|S12]])
+
+### Step 1: State the hypotheses
+
+$$H_0: \mu_D = 0$$ ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=8|S8]])
+$$H_1: \mu_D \neq 0$$ ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=8|S8]])
+
+([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=8|S8]]) H0 is $\mu_D = 0$ and H1 is $\mu_D \neq 0$.
+
+### The test statistic and its parts
+
+$$t_{\bar{X}_D} = \frac{\bar{X}_D}{s_{\bar{X}_D}}$$ ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=10|S10]])
+
+([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=10|S10]]) $\bar{X}_D$ is the mean of the difference scores D and $s_{\bar{X}_D}$ is the estimated standard error. In the general form the numerator is the sample statistic minus the population parameter, which is the value expected if H0 is true ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=7|S7]]).
+
+The standard error, the variance and the degrees of freedom are ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=11|S11]]):
+
+$$s_{\bar{X}_D} = \sqrt{\frac{s_D^2}{n}}$$ ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=11|S11]])
+$$s_D^2 = \frac{SS_D}{df}$$ ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=11|S11]])
+$$df = (n-1)$$ ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=11|S11]])
+
+Here $s_D^2$ is the variance of the difference scores, $SS_D$ is their sum of squared deviations, $n$ is the sample size, and $df$ is the degrees of freedom. The example uses df = (n-1) = 9 - 1 = 8 ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=16|S16]]). ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=11|S11]])
+
+> [!warning] Common confusion
+> There are nine participants with two scores each ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=5|S5]], [[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=6|S6]]), and df = 9 - 1 = 8 ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=16|S16]]).
+
+### Step 2: Define the critical regions
+
+Look up the critical t in the t table using df and the two-tailed proportion ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=17|S17]]). With df = 9 - 1 = 8 and 0.05 in two tails combined (0.025 in one tail), the table gives 2.306 ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=18|S18]]).
+
+| df | One tail 0.05 | One tail 0.025 | One tail 0.01 |
+| --- | --- | --- | --- |
+| 8 | 1.860 | 2.306 | 2.896 |
+
+The row for df = 8 and the 0.025 / 0.05 column are the two boxes highlighted ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=18|S18]]).
+
+> [!figure] Curve: t distribution with two critical regions
+> A bell-shaped t distribution labeled "High Probability Values of t if H0 is True", with 2.5% shaded in each tail, cut off at tcritical = -2.306 and tcritical = +2.306. ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=19|S19]])
+
+So the rule is: reject H0 if t falls beyond -2.306 or +2.306 ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=19|S19]]).
+
+### Step 3: Collect data and compute the test statistic
+
+Find the mean of D, deviations from it, squared deviations, and their sum ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=14|S14]], [[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=15|S15]]):
+
+| Participant | Neutral Word | Swearing | D | Deviation | Squared Deviation |
+| --- | --- | --- | --- | --- | --- |
+| A | 9 | 7 | -2 | 0 | 0 |
+| B | 8 | 7 | -1 | 1 | 1 |
+| C | 7 | 3 | -4 | -2 | 4 |
+| D | 7 | 8 | 1 | 3 | 9 |
+| E | 8 | 6 | -2 | 0 | 0 |
+| F | 9 | 4 | -5 | -3 | 9 |
+| G | 7 | 6 | -1 | 1 | 1 |
+| H | 7 | 7 | 0 | 2 | 4 |
+| I | 8 | 4 | -4 | -2 | 4 |
+
+mean of D = -2 and SS = 32 ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=15|S15]]).
+
+> [!example] Worked example
+> 1. Mean of D: $\bar{X}_D = -2$ ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=15|S15]]).
+> 2. Variance of D: $s_D^2 = \frac{SS_D}{df} = \frac{32}{8} = 4$ ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=15|S15]], [[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=16|S16]]) with the formula from ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=22|S22]]).
+> 3. Standard error: $s_{\bar{X}_D} = \sqrt{\frac{s_D^2}{n}} = \sqrt{\frac{4}{9}}$ ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=16|S16]], [[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=22|S22]]).
+> 4. t statistic: $t_{\bar{X}_D} = \frac{-2}{\sqrt{4/9}} = -3.0$ ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=26|S26]]).
+
+### Step 4: Make the decision
+
+The rule is to compare absolute values ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=25|S25]]):
+
+$$|t_{\bar{X}_D}| > |t_{critical}| \Rightarrow \text{Reject } H_0$$ ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=25|S25]])
+$$|t_{\bar{X}_D}| < |t_{critical}| \Rightarrow \text{Fail to Reject } H_0$$ ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=25|S25]])
 
 ```mermaid
-graph TD
-    A["Begin Hypothesis Testing"] --> B["Step 1: State H0 and H1"]
-    B --> C["Step 2: Determine Criteria & Critical Regions (df = n - 1)"]
-    C --> D["Step 3: Collect Data & Compute Test Statistic (t_observed)"]
-    D --> E["Step 4: Compare t_observed with t_critical"]
-    E --> F{"Is |t_observed| > t_critical?"}
-    F -->|"Yes"| G["Reject Null Hypothesis (H0)"]
-    F -->|"No"| H["Fail to Reject Null Hypothesis (H0)"]
+flowchart TD
+    A["t = X̄_D / s_X̄_D"] --> B["|t| > |t critical|"]
+    A --> C["|t| < |t critical|"]
+    B --> D["Reject H0"]
+    C --> E["Fail to Reject H0"]
 ```
 
----
+([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=25|S25]])
 
-## 4. Quantitative & Statistical Formalism
+For the Swearing Study, $t_{observed} = -3.00$ falls in the shaded rejection region below -2.306 ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=24|S24]]), and 3 > 2.306, so the decision is to reject the null hypothesis ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=26|S26]]).
 
-- **General Form of the t-Statistic**:
-  $$\text{t} = \frac{\text{sample statistic} - \text{population parameter}}{\text{estimated standard error of statistic}}$$ `(Slide 7, 27)`
+> [!warning] Common confusion
+> The decision compares |t| with |tcritical|, so 3 beats 2.306. ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=26|S26]])
 
-- **Degrees of Freedom Formula**:
-  $$df = n - 1$$ `(Slides 11, 16, 18, 21, 22)`
+## Know for the exam
 
-- **Decision Rule**:
-  $$\text{If } |t_{\text{observed}}| > t_{\text{critical}} \implies \text{Reject } H_0$$ `(Slides 24–26)`
-
----
-
-## 5. Exam-Ready Active Recall & Scenario Drills
-
-> [!question] Drill 1: Experimental Design Identification
-> > [!abstract] Question
-> > A researcher compares anxiety scores between two separate groups of participants: Group A receives cognitive behavioral therapy, and Group B receives pharmacotherapy. Each participant is in only one group. Is this a repeated-measures design, a matched-pair design, or an independent-measures design?
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** This is an independent-measures design (or between-subjects design), because different, un-matched participants are used in each treatment condition. In contrast, a repeated-measures design uses the *same* individuals across all conditions, and a matched-pair design pairs *different* individuals who are equivalent on a controlled variable `(Slides 1–3)`.
-
----
-
-> [!question] Drill 2: Degrees of Freedom Calculation
-> > [!abstract] Question
-> > In a repeated-measures swearing study with $N = 10$ participants, each tested under both neutral and swearing conditions, what is the degrees of freedom ($df$) used to look up the critical $t$ value?
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** $df = 9$. 
-> > **Explanation:** For dependent measures designs, degrees of freedom are calculated as $df = n - 1$. With $n = 10$ participants, $df = 10 - 1 = 9$ `(Slides 11, 16, 18, 21, 22)`.
-
----
-
-> [!question] Drill 3: Statistical Decision Making
-> > [!abstract] Question
-> > For a two-tailed dependent samples t-test at $\alpha = 0.05$ with $df = 8$, the critical $t$ values are $t_{\text{critical}} = \pm 2.306$. If a researcher calculates an observed test statistic of $t_{\text{observed}} = -3.00$, what statistical decision should be made regarding the null hypothesis ($H_0$)?
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** Reject the Null Hypothesis ($H_0$).
-> > **Explanation:** The absolute value of the observed statistic ($|-3.00| = 3.00$) is greater than the critical threshold ($3.00 > 2.306$). Therefore, the test statistic falls into the critical rejection region, leading to the rejection of $H_0$ `(Slides 24–26)`.
+- [ ] Distinguish a repeated-measures design from a matched-pair design, and explain why both are analyzed the same way ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=2|S2]], [[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=3|S3]]).
+- [ ] State H0: $\mu_D = 0$ and H1: $\mu_D \neq 0$ ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=8|S8]]).
+- [ ] Compute D for each pair, then the mean of D, SS, $s_D^2$, the standard error and t ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=11|S11]], [[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=15|S15]]).
+- [ ] Find df = n - 1 and look up the critical t in the t table ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=18|S18]]).
+- [ ] State the decision rule and reach a conclusion: reject H0 when |t| > |tcritical| ([[COGS 14B Lecture 12 Slides - Dependent t-Test.pdf#page=25|S25]]).

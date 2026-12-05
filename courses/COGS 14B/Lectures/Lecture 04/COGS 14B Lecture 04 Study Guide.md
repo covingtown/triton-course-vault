@@ -1,134 +1,155 @@
-# COGS 14B — Lecture 04: Describing Distributions & Central Tendency
+# COGS 14B Lecture 04: Central Tendency
 
-> [!abstract] Executive Summary & Scope
-> This lecture explores quantitative metrics for describing distributions through measures of central tendency: the **Mean**, **Median**, and **Mode**. We examine population versus sample notation, summation calculus, the physical center of mass interpretation of the arithmetic mean, positional rules for calculating the median across odd and even sample sizes, frequency-based mode identification, and decision rules for selecting the optimal measure of central tendency based on measurement scales and distributional skewness (Slides 1–41).
+## What this lecture is about
 
----
+Central tendency answers the question of where the middle of a distribution is ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=2|S2]]). Three measures answer it in different ways: the mean, the median and the mode ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=4|S4]]). You learn how to calculate each one, including the summation notation behind the mean, and how to choose among them depending on the scale of measurement and the shape of the data ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=37|S37]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Where is the middle?
 
-### Introduction to Central Tendency & Intuitive Middle
-- **Visualizing the Middle**: Initial polling tasks demonstrate that identifying "the middle" of a distribution depends entirely on mathematical criteria (Slides 2–3).
-- **Core Triad**: The three primary measures of central tendency are the **Mean**, **Median**, and **Mode** (Slide 4).
+A distribution can be summarized by a single value near its center, and different distributions make "the middle" harder or easier to pin down. A skewed histogram and a two-peaked histogram each raise the question of which score deserves to be called the middle ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=2|S2]], [[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=3|S3]]). The three typical measures of central tendency are the mean, the median and the mode ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=4|S4]]).
 
-### The Mean: Notation and Calculation
-- **Parameter vs. Statistic**:
-  - Population Mean: Symbolized by the Greek letter $\mu$ (pronounced "mew") (Slide 5).
-  - Sample Mean: Symbolized by $M$ or $\bar{X}$ ("X bar") (Slide 5).
-- **Population Formula**: Calculated as the sum of all scores divided by the total number of scores in the population (Slides 6–7).
-- **Summation Notation ($\sum$)**: Instructs the researcher to "take the sum of" specified values (Slides 8, 18).
-- **Index Number and Working Tables**:
-  - Utilizing index values ($i$) mapped to scores ($X$) for rigorous mathematical tracking (Slides 10–15). For example, given a dataset where $i \in \{1, 2, 3, 4\}$ and $X \in \{8, 6, 7, 9\}$, summation operations aggregate individual data points systematically (Slides 10–14).
-  - Check your understanding exercises reinforce the summation of specific indexed variables (e.g., $X_1 = 0, X_2 = 3, X_3 = 8, X_4 = 3$, yielding a sum of $14$) (Slides 16–17).
+## The mean
 
-### The Mean as Center of Mass
-- **Visualizing the Mean**: For a distribution of scores such as $2, 2, 6, 10$, the sum is $20$, and the mean is $20 / 4 = 5$ (Slide 21).
-- **Signed Distances**: 
-  - Calculating deviations from the mean ($X - \bar{X}$) yields signed distances. For $2, 2, 6, 10$ with $\bar{X} = 5$:
-    - $2 - 5 = -3$
-    - $2 - 5 = -3$
-    - $6 - 5 = +1$
-    - $10 - 5 = +5$
-  - Summing the signed distances: $(-3) + (-3) + (+1) + (+5) = 0$ (Slide 22).
-- **Physical Interpretation**: The mean acts as the **center of mass** (balance point) of a distribution; it is the exact location where the sum of all signed deviations equals zero (Slide 22).
+The mean has its own symbol depending on whether you describe a population or a sample ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=5|S5]]).
 
-### The Median: Positional Division
-- **Definition**: The median is the score that divides a distribution such that 50% of individuals fall at or below that value (Slide 24).
-- **Key Characteristics**:
-  - Based on the *number of observations*, not physical mass or distance (Slide 24).
-  - Appropriate for **ordinal**, **interval**, or **ratio** scale data; **not valid for nominal data** (Slide 24).
-- **Computational Rules**:
-  - **Odd Number of Scores**:
-    1. Order scores from lowest to highest (Slide 27).
-    2. Identify median position via index $i = \frac{N + 1}{2}$ (Slides 26–27). For example, with $N = 5$ scores ($1, 5, 6, 8, 8$), $i = \frac{5 + 1}{2} = 3$, meaning the median is the 3rd score ($6$) (Slide 26).
-  - **Even Number of Scores**:
-    1. Order scores from lowest to highest (Slide 28).
-    2. Identify middle positions via $i = \frac{N}{2}$ and $i = \frac{N}{2} + 1$ (Slide 28). For example, with $N = 6$ scores ($1, 5, 6, 8, 8, 11$), $\frac{6}{2} = 3$ and $\frac{6}{2} + 1 = 4$, making the median the mean of the 3rd and 4th scores ($6$ and $8$), resulting in $\frac{6 + 8}{2} = 7$ (Slides 28–30).
+| | Symbol | Read as |
+| --- | --- | --- |
+| Population | $\mu$ | "mu", pronounced "mew" ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=5\|S5]]) |
+| Sample | $M$ or $\overline{X}$ | "M" or "X bar" ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=5\|S5]]) |
 
-### The Mode: Frequency Maximization
-- **Definition**: The mode is the score or category that possesses the **greatest frequency** ($f$) within the dataset (Slides 32, 34).
-- **Scale Applicability**: Appropriate for **all measurement scales** (nominal, ordinal, interval, ratio) (Slide 32).
-- **Distributional Variations**: Can feature single peaks (unimodal), dual peaks (**bimodal distribution**, Slide 35), or multiple peaks. Real-world examples include counting "Pets my Friends Have" (Slide 36).
+In words, the mean is the sum of scores divided by the number of scores ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=6|S6]]). In symbols, the population version is:
 
-### Measure Selection Criteria and Skewness Effects
-- **Decision Matrix**:
-  - **Mean**: Use for interval/ratio data by default unless substantial reasons dictate otherwise (Slide 37, 41).
-  - **Median**: Use for ordinal data, or when interval/ratio data are **highly skewed** or contain extreme outliers (Slide 37, 41).
-  - **Mode**: Use for nominal data, or when the most common score is the most meaningful descriptor (Slide 37, 41).
-- **Impact of Skewness on the Mean**:
-  - Because the mean incorporates the exact numerical value of *every* observation, it is highly sensitive to extreme observations (outliers) and is "dragged out" in the direction of the skew (Slide 39).
-  - In heavily skewed distributions, the mean may fall in a region with zero actual observations, failing to describe the typical dataset center effectively (Slide 40).
+$$\mu = \frac{\Sigma X}{N}$$ ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=7|S7]])
 
----
+$\mu$ is the population mean, $\Sigma X$ is the sum of the scores, and $N$ is the number of scores ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=7|S7]]). The sample version uses the same recipe with different symbols ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=19|S19]]):
 
-## 2. Key Terminology & Comparative Taxonomy
+$$\overline{X} = \frac{\Sigma X_i}{n}$$ ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=19|S19]])
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Population Mean ($\mu$)** | The arithmetic average of an entire population, calculated by summing all population scores ($\sum X$) and dividing by the total population size ($N$). |
-| **Sample Mean ($M$ or $\bar{X}$)** | The arithmetic average of a subset (sample) drawn from a population, calculated by summing sample scores and dividing by sample size ($n$). |
-| **Summation Notation ($\sum$)** | A mathematical operator directing the researcher to sum a sequence of indexed numerical values. |
-| **Center of Mass** | The mechanical property of the arithmetic mean where the sum of all signed deviations of scores from the mean equals zero ($\sum (X - \bar{X}) = 0$). |
-| **Median** | The positional score dividing a rank-ordered distribution such that exactly 50% of observations fall at or below that value; appropriate for ordinal, interval, and ratio data. |
-| **Mode** | The category or score with the highest absolute frequency ($f$) in a dataset; the only measure of central tendency valid for nominal data. |
-| **Bimodal Distribution** | A frequency distribution exhibiting two distinct modal peaks of high frequency. |
-| **Distributional Skew** | Asymmetry in a frequency distribution that pulls the arithmetic mean toward the tail, necessitating the use of the median as a robust measure of central tendency. |
+Here $\overline{X}$ is the sample mean, $\Sigma X_i$ is the sum of the scores, and $n$ is the number of scores in the sample. The population formula on the same slide is $\mu = \frac{\Sigma X_i}{N}$, with a capital $N$ ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=19|S19]]).
 
----
+### Summation notation
 
-## 3. Structural Architecture & Systems Dynamics
+The symbol $\Sigma$ means "take the sum of" ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=8|S8]]). To work with it, you need an index. Each score in a list is labeled with an index number $i$ ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=10|S10]]).
+
+| Index (i) | X |
+| --- | --- |
+| 1 | 8 |
+| 2 | 6 |
+| 3 | 7 |
+| 4 | 9 |
+
+([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=10\|S10]])
+
+With these scores, $\Sigma X_i = X_1 + X_2 + X_3 + X_4$, so $\Sigma X = 30$ ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=10|S10]]).
+
+The order of operations matters when squares are involved. Two expressions look alike but differ ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=14|S14]]):
+
+- **Sum of squares:** square each score first, then add. $\Sigma(X_i^2) = X_1^2 + X_2^2 + X_3^2 + X_4^2 = 8^2 + 6^2 + 7^2 + 9^2 = 230$ ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=11|S11]], [[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=12|S12]]).
+- **Square of the sum:** add first, then square. $(\Sigma X_i)^2 = (8 + 6 + 7 + 9)^2 = 900$ ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=13|S13]], [[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=14|S14]]).
+
+> [!warning] Common confusion
+> $\Sigma(X_i^2) = 230$ and $(\Sigma X_i)^2 = 900$ are different numbers for the same four scores. Parentheses tell you whether to square before or after summing ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=14|S14]]).
+
+A more precise form also exists, $\Sigma X_i \equiv \sum_{i=1}^{4} X_i$, with the starting and ending index written above and below the sigma. It is flagged as "mathematically more precise, not what we will do," so the shorter $\Sigma X_i$ is the notation you use ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=15|S15]]).
+
+> [!example] Worked example
+> Find $\Sigma(X_i + 2)$ for the scores 0, 3, 8, 3 ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=16|S16]]). Add 2 to each score, then sum ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=17|S17]]):
+>
+> 1. $(X_1 + 2) + (X_2 + 2) + (X_3 + 2) + (X_4 + 2)$
+> 2. $(0 + 2) + (3 + 2) + (8 + 2) + (3 + 2)$
+> 3. $(2) + (5) + (10) + (5)$
+> 4. $22$
+>
+> The answer is 22 ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=17|S17]]).
+
+### Visualizing the mean
+
+Take the scores 2, 2, 6 and 10. Their sum is 2 + 2 + 6 + 10 = 20, and 20 / 4 = 5, so the mean is 5 ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=21|S21]]).
+
+Picture the distribution as weights on a balance board. Each score sits at its position and the mean is the balance point. Its distance from each score, with sign, is: -3 and -3 for the two 2s, +1 for the 6 and +5 for the 10 ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=22|S22]]).
 
 ```mermaid
-graph TD
-    A["Dataset / Variable Scale"] --> B{"Measurement Scale"}
-    B -->|"Nominal Scale"| C["The Mode Only"]
-    B -->|"Ordinal Scale"| D["The Median or Mode"]
-    B -->|"Interval / Ratio Scale"| E{"Distribution Shape"}
-    E -->|"Symmetrical / Unskewed"| F["The Mean (Standard Choice)"]
-    E -->|"Highly Skewed / Outliers Present"| G["The Median (Robust Center)"]
-    E -->|"Multi-peaked Frequency"| H["The Mode (Bimodal / Multimodal)"]
+flowchart LR
+  A["Score 2: -3"] --- B["Score 2: -3"] --- M["mean (balance point)"] --- C["Score 6: +1"] --- D["Score 10: +5"]
 ```
 
----
+([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=22|S22]])
 
-## 4. Quantitative & Statistical Formalism
+Those signed distances sum to zero: $(-3) + (-3) + (1) + (5) = 0$ ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=22|S22]]). Two facts follow:
 
-- **Population Mean Formula**:
-  $$\mu = \frac{\sum_{i=1}^{N} X_i}{N}$$
+- The mean is the center of mass ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=22|S22]]).
+- It is the only place in the distribution where the sum of the signed distances is 0 ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=22|S22]]).
 
-- **Sample Mean Formula**:
-  $$\bar{X} = \frac{\sum_{i=1}^{n} X_i}{n}$$
+> [!figure] Diagram: balance board with scores 2, 2, 6 and 10
+> A board numbered 1 to 10 rests on a pivot at the mean, $\mu$. The two scores at 2 are stacked and marked -3 each, the score at 6 is marked +1 and the score at 10 is marked +5. The board balances because the signed distances cancel. ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=22|S22]])
 
-- **Center of Mass (Zero-Sum Deviation Property)**:
-  $$\sum_{i=1}^{n} (X_i - \bar{X}) = 0$$
+## The median
 
-- **Median Index Formulas**:
-  - *Odd $N$*: 
-    $$i = \frac{N + 1}{2}$$
-  - *Even $N$*: 
-    $$\text{Median} = \frac{X_{(N/2)} + X_{(N/2) + 1}}{2}$$
+The median is the score that divides a distribution so that 50% of individuals are at or below that value ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=24|S24]]). It counts observations, not mass: it depends on how many scores lie on each side, not on how far away they are ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=24|S24]]). It is appropriate for ordinal, interval or ratio scale data and is not valid for nominal data ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=24|S24]]).
 
----
+### Odd number of scores
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+1. Order scores from lowest to highest ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=27|S27]]).
+2. $Median = X_i$, where $i = (N+1)/2$ ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=27|S27]]).
 
-> [!question] Drill 1: Center of Mass Property
-> A researcher calculates the mean of a sample of reaction time scores to be $\bar{X} = 450\text{ ms}$. If four specific participants have raw scores of $420$, $440$, $460$, and $480$, what is the sum of their signed deviations from the mean, $\sum (X - \bar{X})$?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The sum of the signed deviations is **0**.
-> > *Explanation:* By mathematical definition, the arithmetic mean acts as the center of mass for any distribution. The sum of all signed distances from the mean ($\sum (X - \bar{X})$) is always exactly zero, regardless of the specific values or sample size.
 
-> [!question] Drill 2: Calculating the Median for Even $N$
-> Given the following ordered set of ratio-scale test scores ($N = 6$): $\{12, 15, 22, 28, 35, 40\}$, compute the median.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The median is **25**.
-> > *Explanation:* Because $N = 6$ is even, we locate the two middle positions using $i = \frac{N}{2} = \frac{6}{2} = 3$ and $i = \frac{N}{2} + 1 = 4$. The 3rd score is $22$ and the 4th score is $28$. Taking the mean of these two middle numbers yields $\frac{22 + 28}{2} = \frac{50}{2} = 25$.
+> [!example] Worked example
+> For the ordered scores 1, 5, 6, 8, 8, there are $N = 5$ scores, so $i = (N+1)/2 = (5+1)/2 = 6/2 = 3$. The third score is 6, so the median is 6 ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=26|S26]]).
 
-> [!question] Drill 3: Measure Selection under Skewness
-> A cognitive psychology experiment measures household income and reaction time on a highly skewed cognitive task featuring extreme outlier participants. Which measure of central tendency is most appropriate, and why?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The **Median** is the most appropriate measure.
-> > *Explanation:* When interval or ratio data are highly skewed or contain extreme outliers, the arithmetic mean is heavily influenced ("dragged out") in the direction of the tail and may fall in a region with few or zero observations. The median is robust against extreme scores because it is based on positional frequency (50th percentile) rather than exact numerical values and total mass.
+### Even number of scores
+
+1. Order scores from lowest to highest ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=28|S28]]).
+2. $Median$ = mean of the two middle numbers, found at $i = N/2$ and $i = (N/2)+1$ ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=28|S28]]).
+
+> [!example] Worked example
+> For the ordered scores 1, 5, 6, 8, 8, 11, there are $N = 6$ scores. The two middle positions are $N/2 = 6/2 = 3$ and $(N/2)+1 = (6/2)+1 = 3+1 = 4$ ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=29|S29]]). The third score is 6 and the fourth is 8. The median is their mean: $\frac{6+8}{2} = 7$ ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=30|S30]]).
+
+## The mode
+
+The mode is the score or category that has the greatest frequency ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=32|S32]]). It is appropriate for all scales ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=32|S32]]). In the scores 1, 5, 6, 8, 8, 11, the score 8 appears twice and every other score once, so the mode is 8 ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=33|S33]]).
+
+> [!figure] Histogram: frequencies of the scores 0 to 4
+> The tallest bar sits over the score 2, which is the mode of that distribution ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=34|S34]]).
+
+A distribution can have more than one peak. A distribution with two peaks, here at 2 and 8, is called bimodal ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=35|S35]]).
+
+> [!figure] Histogram: a bimodal distribution
+> Two equally tall stacks of blocks sit over 2 and 8, with a gap of empty scores (4, 5 and 6) between them. Both 2 and 8 are boxed. ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=35|S35]])
+
+The mode is the measure to use when data are nominal ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=37|S37]]). A bar chart of the kinds of pets a person's friends have is an example of a category count ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=36|S36]]).
+
+> [!figure] Bar chart: pets my friends have
+> Bars for Dogs, Cats, Goldfish, Birds and Hamsters. Dogs has the tallest bar and is marked as the category with the greatest frequency, so Dogs is the mode ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=36|S36]]).
+
+## When to use each measure
+
+| Mean | Median | Mode |
+| --- | --- | --- |
+| 1. When data are interval/ratio scale. 2. Use unless there is a substantial reason *not* to. | 1. When data are ordinal. 2. When interval/ratio data is highly skewed or there are extreme scores (outliers). | 1. When data are nominal. 2. When the most common score is the most meaningful way to describe the data. |
+
+([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=37\|S37]])
+
+### Why extreme scores favor the median
+
+The mean is calculated using the value of every observation, so extreme observations influence it heavily and pull it in the direction of the skew ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=39|S39]]). The median counts observations rather than mass ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=24|S24]]).
+
+> [!figure] Histogram: a right-skewed distribution with mode, median and mean marked
+> The tallest bar holds the mode. The median lies to its right and the mean lies further right still, pulled toward the long tail. The order from left to right is mode, median, mean. ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=39|S39]])
+
+> [!figure] Histogram: a cluster of low scores plus one score near 100
+> The mode and median sit near the cluster of low scores. The mean sits further right, at a place where there are no observations at all. A mean that lands where no data exist does not describe the dataset very well ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=40|S40]]).
+
+> [!warning] Common confusion
+> The mean is the default measure for interval/ratio data, but it is not always the best summary. With a highly skewed distribution or outliers, the median describes the data better ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=37|S37]], [[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=40|S40]]).
+
+## Know for the exam
+
+- [ ] Name the three measures of central tendency: mean, median and mode ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=4|S4]]).
+- [ ] Use the right symbols: $\mu$ for a population mean, $\overline{X}$ or $M$ for a sample mean, $N$ for a population size and $n$ for a sample size ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=5|S5]], [[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=19|S19]]).
+- [ ] Calculate a mean from $\Sigma X$ and the number of scores ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=7|S7]]).
+- [ ] Evaluate summation expressions, including $\Sigma(X_i^2)$, $(\Sigma X_i)^2$ and $\Sigma(X_i + 2)$ ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=14|S14]], [[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=17|S17]]).
+- [ ] Explain why the mean is the center of mass, with signed distances summing to 0 ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=22|S22]]).
+- [ ] Find the median for an odd and an even number of scores ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=27|S27]], [[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=28|S28]]).
+- [ ] Find the mode, and recognize a bimodal distribution ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=32|S32]], [[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=35|S35]]).
+- [ ] State which measures are valid for which scales: median for ordinal, interval or ratio, not nominal; mode for all scales ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=24|S24]], [[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=32|S32]]).
+- [ ] Choose a measure using the "When to Use Each Measure" rules, and explain why skew and outliers pull the mean ([[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=37|S37]], [[COGS 14B Lecture 04 Slides - Central Tendency.pdf#page=39|S39]]).

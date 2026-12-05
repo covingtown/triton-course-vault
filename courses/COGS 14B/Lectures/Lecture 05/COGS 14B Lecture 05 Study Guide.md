@@ -1,186 +1,251 @@
-# COGS 14B — Lecture 05: Measures of Variability
+# COGS 14B Lecture 05: Measures of Variability
 
-> [!abstract] Executive Summary & Scope
-> This study guide provides a comprehensive, 100% source-grounded breakdown of statistical variability, covering the conceptual foundations of spread, the mathematics of dispersion, and the critical distinction between population parameters and sample statistics. It details the mechanics of the range, variance, and standard deviation, explaining why squared deviations are preferred over absolute deviations and why Bessel's correction ($N-1$) is necessary to eliminate estimation bias in sample variance. All formulas, historical methodological notes, and worked examples from the lecture slides are synthesized below.
+## What this lecture is about
 
----
+A mean alone does not describe a distribution; you also need to know how spread out the scores are around it. Variability is the degree to which scores are spread out or clustered together, and it tells you how much difference to expect from score to score, how well the mean represents the scores on the whole, and how well an individual score would represent the whole ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=2|S2]]). Two measures are built here: the range, which is quick but crude, and the standard deviation (with its square, the variance), which is the workhorse. The second half explains why the formula for a *sample* standard deviation divides by something different from the formula for a *population* standard deviation.
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Why the mean is not enough
 
-### Conceptual Foundations of Variability
-* **Definition of Variability:** Variability refers to the degree to which scores in a distribution are spread out or clustered together `(Slides 1–2)`.
-* **Core Functions of Variability Metrics:**
-  * Quantifies how much difference to expect from score to score `(Slide 2)`.
-  * Evaluates how well the mean ($\mu$ or $\bar{X}$) represents the scores on the whole `(Slide 2)`.
-  * Determines how well an individual score represents the entire distribution `(Slide 2)`.
-* **Empirical Comparison Examples:**
-  * *Commute Times:* Comparing two routes to campus where both have nearly identical means (e.g., Gilman Drive $\bar{X} = 15.2$ vs. La Jolla Village Drive $\bar{X} = 14.6$), but drastically different spreads ($s = 0.9$ vs. $s = 2.9$), showing that central tendency alone is insufficient to describe a dataset `(Slides 4–5, 105–106)`.
-  * *Clinical Drug Effects:* Comparing blood pressure reductions for 200 patients under Drug A ($\bar{X} = -6.1, s = 2.0$) versus Drug B ($\bar{X} = -5.8, s = 1.2$), illustrating how variability reflects patient-to-patient consistency in treatment response `(Slides 6–7, 107–108)`.
+Two distributions can have nearly the same mean and still be very different to live with. Two driving routes to campus have means of 15.2 minutes (Gilman Drive) and 14.6 minutes (La Jolla Village Drive) ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=5|S5]]). Two drugs lowering blood pressure in 200 patients each have means of -6.1 (Drug A) and -5.8 (Drug B) ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=7|S7]]).
 
-### Primary Measures of Variability
-* **The Range:**
-  * Defined as the difference between the highest and lowest value in a data set: $\text{Range} = X_{\text{max}} - X_{\text{min}}$ `(Slides 8–9)`.
-  * *Examples:* 
-    * For dataset $\{0, 1, 2, 3, 9\}$, range is $9 - 0 = 9$; for dataset $\{2, 2, 6, 13, 22\}$, range is $22 - 2 = 20$ `(Slide 10)`.
-    * For drug effect datasets, calculating differences like $0.7 - (-13.2) = 13.9$ versus $-2.3 - (-9.5) = 7.2$ `(Slides 11–13)`.
-* **Standard Deviation and Variance:**
-  * Standard deviation ($\sigma$ or $s$) represents the standard (typical) amount that scores deviate from the mean `(Slides 8, 14–15, 46)`.
-  * Variance represents the mean squared deviation (the average squared distance of scores to the mean) `(Slides 31–32)`.
+> [!figure] Histograms: time to campus by two routes
+> Two histograms on the same 8-to-24 minute axis. The Gilman Drive times (mean 15.2) are bunched tightly around 13 to 17 minutes; the La Jolla Village Drive times (mean 14.6) are scattered widely, from about 8 to 22 minutes. The means are close, but the spread is very different. ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=5|S5]])
 
-### Mechanics of Deviation and Sum of Squares (SS)
-* **Deviation Score ($d_i$):**
-  * Defined as the signed distance a particular score is from the mean: $X_i - \mu$ (for populations) or $X_i - \bar{X}$ (for samples) `(Slide 20)`.
-  * *Fundamental Mathematical Rule:* The sum of all signed deviations around the mean always equals zero by definition: $\sum (X_i - \mu) = 0$ `(Slides 22–23)`.
-* **Addressing Signed Cancellation:**
-  * Because raw signed deviations sum to zero, variability cannot be measured by simply averaging them. Two historical solutions exist: **absolute deviation** and **squared deviation** `(Slide 24)`.
-  * *Methodological Note (Sir Arthur Eddington vs. Sir Ronald Fisher):* There is no simple theoretical reason why one is strictly superior, and both function in theory. However, squared deviations result in simpler mathematics and provide a more efficient estimator when data are normally distributed (though efficiency can reverse if data possess heavy tails). Ultimately, Fisher's version prevails due to mathematical convenience `(Slide 24)`.
-* **Sum of Squares (SS):**
-  * The sum of the squared deviations, abbreviated as SS or $\sum(X_i - \mu)^2$ `(Slides 25–28)`.
-  * SS on its own is not a practical measure of variability because absolute sums grow larger simply by adding more observations `(Slide 29)`.
+> [!figure] Histograms: effect of Drug A and Drug B on blood pressure
+> Two histograms for 200 patients each, on the same axis from -14 to 2. Drug A (mean -6.1) forms a wide, low hill; Drug B (mean -5.8) forms a narrow, tall hill around the same center. ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=7|S7]])
 
-### Population Variance and Standard Deviation
-* **Population Variance ($\sigma^2$):**
-  * Calculated by dividing the Sum of Squares by the total population size ($N$):
-    $$\sigma^2 = \frac{\sum(X_i - \mu)^2}{N}$$
-  * Represents the mean squared deviation `(Slides 30–32)`.
-* **Population Standard Deviation ($\sigma$):**
-  * Calculated by taking the square root of the population variance:
-    $$\sigma = \sqrt{\frac{\sum(X_i - \mu)^2}{N}}$$
-  * Represents the typical (though not technically average) distance of scores to the mean `(Slides 34–38)`.
-* **Complete Step-by-Step Procedure (Population):**
-  1. Find each deviation score ($X_i - \mu$) `(Slide 37)`.
-  2. Square each deviation score ($(X_i - \mu)^2$) `(Slide 37)`.
-  3. Sum the squared deviations to get $\text{SS}$ `(Slide 37)`.
-  4. Divide $\text{SS}$ by $N$ to get variance ($\sigma^2$) `(Slide 37)`.
-  5. Take the square root of the result to get standard deviation ($\sigma$) `(Slide 37)`.
+Later slides put a number on each spread (below; [[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=106|S106]], [[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=108|S108]]).
 
-### Sample Variance, Estimation, and Bias
-* **Parameters vs. Statistics:**
-  * *Population Parameters (Unknown / Target):* Mean ($\mu$), Standard Deviation ($\sigma$) `(Slides 48–53)`.
-  * *Sample Statistics (Observed / Estimators):* Mean ($\bar{X}$), Standard Deviation ($s$) `(Slides 48–53)`.
-* **Estimation and Sampling Error:**
-  * *Estimation:* The process of estimating parameter values based on empirical data containing a random component `(Slide 54)`.
-  * *Sampling Error:* The discrepancy existing between a sample statistic and its corresponding population parameter `(Slide 55)`.
-* **Properties of Statistical Estimators:**
-  1. *Consistency:* Does the estimator get better with more data? `(Slide 56)`
-  2. *(Relative) Efficiency:* Does it err less than alternative estimators? `(Slide 57)`
-  3. *Sufficiency:* Does it utilize all available data points? `(Slide 58)`
-  4. *Bias:* Does it systematically over- or under-estimate the true parameter value on average? `(Slide 59)`
-* **Definition of Bias:**
-  * *Biased Estimator:* An estimator that, on average across repeated sampling, overestimates or underestimates the population parameter `(Slide 60)`.
-  * *Unbiased Estimator:* An estimator that, on average, equals its corresponding population parameter `(Slide 61)`.
-* **Empirical Demonstration of Bias via Simulation:**
-  * Drawing 10 samples from a population ($N = 20,000, \mu = 100, \sigma = 15$) and calculating standard deviations using the uncorrected population formula ($\sigma = \sqrt{\text{SS}/N}$) yields an average sample $\sigma$ of $12.65$, which is systematically lower than the true population parameter of $15$ `(Slides 62–71)`.
-  * *Conclusion:* Using the population formula on a sample leads to a systematic **underestimation** of the true population standard deviation `(Slide 72)`.
-* **Bessel's Correction (Sample Standard Deviation, $s$):**
-  * To correct for this underestimation and produce an unbiased estimator of population variance, the sum of squares is divided by degrees of freedom ($N - 1$) rather than $N$:
-    $$s^2 = \frac{\sum(X_i - \bar{X})^2}{N - 1}, \quad s = \sqrt{\frac{\sum(X_i - \bar{X})^2}{N - 1}}$$
-  * When applying this corrected formula to the same 10 samples, the average sample $s$ rises to $15.18$, accurately approximating the true population parameter ($\sigma = 15$) `(Slides 83–89)`.
+## The range
 
----
+The range is the difference between the highest and the lowest value in the data set ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=9|S9]]).
 
-## 2. Key Terminology & Comparative Taxonomy
+| Data set | Values (X) | Range |
+| --- | --- | --- |
+| First | 9, 3, 2, 1, 0 | 9 - 0 = 9 |
+| Second | 4, 13, 22, 6, 2 | 22 - 2 = 20 |
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Variability** | The degree to which scores in a distribution are spread out or clustered together, quantifying score-to-score differences and how well central tendency represents the dataset `(Slides 2, 4–5)`. |
-| **Range** | The difference between the highest and lowest value in a dataset ($X_{\text{max}} - X_{\text{min}}$), providing a crude measure of total spread sensitive to extreme outliers `(Slides 9–10)`. |
-| **Deviation Score** | The signed distance of a particular score from the mean ($X_i - \mu$ or $X_i - \bar{X}$). By mathematical definition, the sum of all signed deviations in any distribution equals zero `(Slides 20, 22–23)`. |
-| **Sum of Squares (SS)** | The sum of the squared deviation scores ($\sum(X_i - \mu)^2$ or $\sum(X_i - \bar{X})^2$), serving as the fundamental numerator and base unit for calculating variance and standard deviation `(Slides 25–28)`. |
-| **Population Variance ($\sigma^2$)** | The mean squared deviation of population scores from the population mean, calculated by dividing the sum of squares by the total population size $N$ (`(Slides 30–32)`). |
-| **Population Standard Deviation ($\sigma$)** | The square root of population variance ($\sqrt{\text{SS}/N}$), representing the typical distance of population scores from the mean `(Slides 34–38)`. |
-| **Parameter** | A numerical value describing a characteristic of an entire population (e.g., population mean $\mu$, population standard deviation $\sigma$) `(Slides 48–53)`. |
-| **Statistic** | A numerical value calculated from sample data used to describe the sample or estimate population parameters (e.g., sample mean $\bar{X}$, sample standard deviation $s$) `(Slides 48–53)`. |
-| **Sampling Error** | The inherent discrepancy or error existing between a sample statistic and its corresponding population parameter due to random sampling fluctuation `(Slide 55)`. |
-| **Biased Estimator** | An estimator that, on average across repeated sampling, systematically overestimates or underestimates the true population parameter (e.g., using $N$ instead of $N-1$ for sample standard deviation) `(Slides 60, 71–72)`. |
-| **Unbiased Estimator** | An estimator whose expected value across repeated random samples equals the true population parameter it is designed to estimate (e.g., sample variance $s^2$ dividing by $N-1$) `(Slides 61, 91)`. |
-| **Sample Standard Deviation ($s$)** | An estimate of the population standard deviation calculated from sample data using $N-1$ in the denominator to correct for downward estimation bias `(Slides 45–47, 76–77)`. |
+([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=10|S10]])
 
----
+For the blood-pressure example, Drug A's range is 0.7 - -13.2 = 13.9 and Drug B's is -2.3 - -9.5 = 7.2 ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=11|S11]]).
 
-## 3. Structural Architecture & Systems Dynamics
+The range uses only two scores, so it ignores everything in between ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=9|S9]]). Two data sets can share the same range and look completely different:
+
+> [!figure] Histograms: two distributions with the same range of 13.9
+> Both histograms span 0.7 - -13.2 = 13.9. The top one has scores spread fairly evenly across the whole interval. The bottom one has almost all of its scores in a middle block, with two small bars (circled) at each far end that stretch the range. ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=13|S13]])
+
+Two better measures are standard deviation and variance ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=14|S14]]).
+
+## Standard deviation: the idea
+
+The standard deviation is the standard (typical) amount scores deviate from the mean ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=15|S15]]). It has two symbols: $\sigma$ ("sigma") for a population and $s$ for a sample ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=16|S16]]). The population version comes first, then the sample version.
+
+## Population standard deviation, step by step
+
+The running example is cups of coffee consumed each day by N = 10 individuals: 2, 4, 3, 2, 2, 3, 1, 0, 2, 1 ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=19|S19]]).
+
+### Step 1: deviations
+
+A deviation is the signed distance a particular score is from the mean ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=20|S20]]):
+
+$$deviation_i = X_i - \mu$$ [[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=21|S21]]
+
+where $X_i$ is the $i$-th score and $\mu$ is the population mean ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=21|S21]]). Here $\mu = 20 / 10 = 2$ ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=22|S22]]).
+
+The signs matter: a score below the mean has a negative deviation. This creates a problem. The signed deviations always add up to zero, by definition ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=23|S23]]), so you cannot average them to measure spread.
+
+### Step 2: square the deviations
+
+Squaring the deviations removes the signs. The squared deviation is the base unit of variability in statistics ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=25|S25]]).
+
+> [!definition] Absolute versus squared deviation
+> Taking absolute values (associated with Sir Arthur Eddington) and squaring (associated with Sir Ronald Fisher) are both ways to remove the sign. There is no simple answer why one is better; both work in theory. The math ends up simpler with squared deviations, and squaring is the more efficient estimator when data are normally distributed, though efficiency can reverse if the data have heavy tails. ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=24|S24]])
+
+### Step 3: sum the squared deviations
+
+| i | X | X_i - μ | (X_i - μ)^2 | 
+| --- | --- | --- | --- |
+| 1 | 2 | 0 | 0 |
+| 2 | 4 | 2 | 4 |
+| 3 | 3 | 1 | 1 |
+| 4 | 2 | 0 | 0 |
+| 5 | 2 | 0 | 0 |
+| 6 | 3 | 1 | 1 |
+| 7 | 1 | -1 | 1 |
+| 8 | 0 | -2 | 4 |
+| 9 | 2 | 0 | 0 |
+| 10 | 1 | -1 | 1 |
+| Total | 20 | 0 | 12 |
+
+([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=26|S26]])
+
+The total of the last column is the sum of the squared deviations, also called the sum of squares, "SS" ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=28|S28]]). SS by itself is not a great measure of variability, because sums get larger as you add more observations ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=29|S29]]).
+
+### Step 4: divide by N
+
+Dividing SS by the number of scores gives the mean squared deviation, which is the population variance $\sigma^2$: $\frac{SS}{N} = \frac{12}{10} = 1.2$ ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=30|S30]], [[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=35|S35]]). The population variance is the mean squared distance of scores to the mean ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=32|S32]]).
+
+### Step 5: take the square root
+
+$$\sigma = \sqrt{\sigma^2} = \sqrt{1.2} = 1.10 \text{ cups of coffee}$$ [[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=35|S35]]
+
+([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=35|S35]])
+
+The square root returns the answer to the original units (cups of coffee). The population standard deviation is the typical, though not technically the average, distance of scores to the mean ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=34|S34]]).
+
+### The whole recipe
 
 ```mermaid
-graph TD
-    A["Raw Empirical Data Dataset"] --> B{"Parameter or Sample?"}
-    
-    B -->|"Population Data (Complete)"| C["Calculate Population Mean (mu)"]
-    C --> D["Compute Deviations: Xi - mu"]
-    D --> E["Square Deviations: (Xi - mu)^2"]
-    E --> F["Sum of Squares: SS = sum((Xi - mu)^2)"]
-    F --> G["Divide by N (Population Variance sigma^2)"]
-    G --> H["Square Root: Population SD (sigma)"]
-
-    B -->|"Sample Data (Subset)"| I["Calculate Sample Mean (X-bar)"]
-    I --> J["Compute Deviations: Xi - X-bar"]
-    J --> K["Square Deviations: (Xi - X-bar)^2"]
-    K --> L["Sum of Squares: SS = sum((Xi - X-bar)^2)"]
-    L --> M["Divide by N - 1 (Bessel Correction for s^2)"]
-    M --> N["Square Root: Unbiased Sample SD (s)"]
-
-    style A fill:#f9f,stroke:#333,stroke-width:2px
-    style H fill:#bbf,stroke:#333,stroke-width:2px
-    style N fill:#bbf,stroke:#333,stroke-width:2px
+flowchart TD
+    A["Find each deviation score"] --> B["Square each deviation score"]
+    B --> C["Sum the squared deviations"]
+    C --> D["Divide SS by the number of scores"]
+    D --> E["Take the square root of the result"]
 ```
 
----
+([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=37|S37]])
 
-## 4. Quantitative & Statistical Formalism
+In symbols:
 
-* **Population Variance:**
-  $$\sigma^2 = \frac{\sum_{i=1}^{N}(X_i - \mu)^2}{N}$$
+$$SS = \Sigma(X_i - \mu)^2 \qquad \sigma = \sqrt{\frac{SS}{N}}$$ [[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=39|S39]]
 
-* **Population Standard Deviation:**
-  $$\sigma = \sqrt{\frac{\sum_{i=1}^{N}(X_i - \mu)^2}{N}}$$
+$X_i$ is each score, $\mu$ is the population mean, $SS$ is the sum of squares, $N$ is the number of scores in the population, and $\sigma$ is the population standard deviation ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=39|S39]]).
 
-* **Sum of Signed Deviations Identity:**
-  $$\sum_{i=1}^{N}(X_i - \mu) = 0$$
+> [!warning] Common confusion
+> The standard deviation is the typical distance of scores from the mean, but it is not technically the average distance ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=34|S34]]). Do not skip the squaring: the plain signed deviations always sum to zero ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=23|S23]]).
 
-* **Sample Variance (Unbiased Estimator):**
-  $$s^2 = \frac{\sum_{i=1}^{n}(X_i - \bar{X})^2}{n - 1}$$
+### Check your understanding: SS for a small sample
 
-* **Sample Standard Deviation:**
-  $$s = \sqrt{\frac{\sum_{i=1}^{n}(X_i - \bar{X})^2}{n - 1}}$$
+The data are X = 4, 8, 3, 1, with a mean of 4 ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=41|S41]]).
 
----
-
-## 5. Exam-Ready Active Recall & Scenario Drills
-
-> [!question] Drill 1: Sum of Signed Deviations
-> If you calculate the deviation score for every individual observation in a dataset relative to its mean ($X_i - \mu$), what will the sum of all these deviation scores always equal, and why?
+> [!example] Worked example
+> | i | X | deviation | deviation squared |
+> | --- | --- | --- | --- |
+> | 1 | 4 | 0 | 0 |
+> | 2 | 8 | 4 | 16 |
+> | 3 | 3 | -1 | 1 |
+> | 4 | 1 | -3 | 9 |
 >
-> > [!faq]- Click to reveal solution
-> > **Answer:** The sum of all signed deviations around the mean will **always equal zero** ($\sum(X_i - \mu) = 0$). 
-> > *Explanation:* Mathematically, the mean is the balancing point (center of mass) of a distribution. The sum of the negative distances (scores below the mean) perfectly offsets the sum of the positive distances (scores above the mean). This exact property is why raw deviations cannot be averaged directly to measure variability, necessitating squaring or absolute values.
+> SS = 26 ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=42|S42]]). The same calculation written as $d_i$: $4-4 = 0$ gives $0^2 = 0$; $8-4 = 4$ gives $4^2 = 16$; $3-4 = -1$ gives $-1^2 = 1$; $1-4 = -3$ gives $-3^2 = 9$; so $\sum(X_i - \bar{X})^2 = 26$ ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=43|S43]]).
 
----
+## Sample standard deviation
 
-> [!question] Drill 2: Historical Methodological Choice
-> When avoiding the zero-sum problem of raw deviations, statisticians considered both absolute deviations and squared deviations. Why did Sir Ronald Fisher's squared deviation convention become standard practice in statistics?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** Squared deviations were chosen primarily because the **mathematics ends up much simpler**, and squared deviation acts as a more efficient estimator when data are normally distributed. 
-> > *Explanation:* While there is no simple theoretical proof that squared deviation is universally superior in all contexts (and efficiency can reverse if distributions have heavy tails), Fisher's version yields cleaner analytical properties and algebraic tractability in inferential statistics.
+A sample standard deviation is an estimate, based on sample data, of the standard deviation of the population from which the sample was drawn ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=47|S47]]). It is still the standard (typical) amount scores deviate from the mean ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=46|S46]]); what changes is the formula.
 
----
+### Parameters, statistics and estimation
 
-> [!question] Drill 3: Calculating Sum of Squares (SS)
-> Given a sample of 4 scores: $X \in \{4, 8, 3, 1\}$, with a mean ($\mu$ or $\bar{X}$) of $4$, calculate the Sum of Squares ($\text{SS}$).
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** $\text{SS} = 26$.
-> > *Explanation:* 
-> > 1. For $X_1 = 4$: deviation $= 4 - 4 = 0$, squared deviation $= 0^2 = 0$.
-> > 2. For $X_2 = 8$: deviation $= 8 - 4 = 4$, squared deviation $= 4^2 = 16$.
-> > 3. For $X_3 = 3$: deviation $= 3 - 4 = -1$, squared deviation $= (-1)^2 = 1$.
-> > 4. For $X_4 = 1$: deviation $= 1 - 4 = -3$, squared deviation $= (-3)^2 = 9$.
-> > Summing these squared deviations: $0 + 16 + 1 + 9 = 26$.
+> [!definition] Parameters and statistics
+> Population values are **parameters** ($\mu$ and $\sigma$). Sample values are **statistics** ($\bar{X}$ and $s$). ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=48|S48]])
 
----
+You usually do not know $\mu$ and $\sigma$; the sample statistics $\bar{X}$ and $s$ are used to estimate them, so they are called estimates ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=53|S53]]).
 
-> [!question] Drill 4: Estimator Bias and Bessel's Correction
-> Why does dividing the Sum of Squares by $N$ (the population formula $\sigma = \sqrt{\text{SS}/N}$) when applied to sample data result in a biased estimator, and how does Bessel's correction fix this?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** Dividing by $N$ when calculating standard deviation from a sample produces a **biased estimator that systematically underestimates** the true population standard deviation.
-> > *Explanation:* Sample data naturally cluster closer around the sample mean $\bar{X}$ than the true population mean $\mu$ (because the sample mean is calculated directly from those exact sample points, minimizing squared error). Consequently, sample deviations are smaller on average. Dividing by $N-1$ (degrees of freedom) instead of $N$ slightly increases the resulting value, perfectly correcting for this downward estimation bias on average across repeated sampling.
+> [!definition] Estimation
+> Estimation is the process of estimating the values of parameters based on measured/empirical data that has a random component. ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=54|S54]])
+
+> [!definition] Sampling error
+> Sampling error is the discrepancy (or amount of error) that exists between a sample statistic and the corresponding population parameter. ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=55|S55]])
+
+### What makes an estimator good
+
+Four questions are used to judge an estimator ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=59|S59]]):
+
+| Property | The question it asks |
+| --- | --- |
+| Consistency | "Does it get better with more data?" |
+| (Relative) Efficiency | "Does it err less than other estimators?" |
+| Sufficiency | "Does it use all the data?" |
+| Bias | "Does it over- or under-estimate the true value on average?" |
+
+([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=59|S59]])
+
+An estimator is biased if on average it overestimates or underestimates its corresponding population parameter ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=60|S60]]). It is unbiased if on average it is expected to equal its corresponding population parameter ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=61|S61]]).
+
+### The demonstration: the $\sigma$ formula underestimates
+
+The population is N = 20,000 with $\mu = 100$ and $\sigma = 15$ ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=62|S62]]).
+
+> [!figure] Histogram: the population of 20,000 scores
+> A bell-shaped histogram on an axis running to about 130, centered at 100, labeled N = 20,000, $\mu$ = 100, $\sigma$ = 15. ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=62|S62]])
+
+Ten samples are drawn, and the standard deviation of each is computed using the population formula (the formula for $\sigma$): [[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=69|S69]]
+
+| Sample | σ (population formula) |
+| --- | --- |
+| 01 | 13.43 |
+| 02 | 11.86 |
+| 03 | 11.87 |
+| 04 | 13.12 |
+| 05 | 13.96 |
+| 06 | 11.97 |
+| 07 | 13.05 |
+| 08 | 9.65 |
+| 09 | 15.25 |
+| 10 | 12.34 |
+
+The average is 126.5 / 10 = 12.65 ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=69|S69]]). That is below the true $\sigma$ of 15, so this is a biased estimator: on average the sample estimate does not equal the population parameter ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=71|S71]]).
+
+> [!warning] Common confusion
+> If you calculate the standard deviation of a sample using the formula for $\sigma$ and then use it to infer the standard deviation of the population the sample is from, you will tend to underestimate the true value of $\sigma$ ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=72|S72]]).
+
+### The correction
+
+The sample standard deviation is corrected for the purpose of estimation, to correct for underestimation ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=77|S77]]). The only change is in the denominator:
+
+$$SS = \Sigma(X_i - \bar{X})^2 \qquad s = \sqrt{\frac{SS}{n-1}}$$ [[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=81|S81]]
+
+$X_i$ is each score, $\bar{X}$ is the sample mean, $SS$ is the sum of squares, $n$ is the sample size, and $s$ is the sample standard deviation. The population formula is $SS = \Sigma(X_i - \mu)^2$ and $\sigma = \sqrt{\frac{SS}{N}}$, so the boxed difference is $N$ versus $n - 1$ ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=81|S81]]).
+
+The denominator is $n - 1$ ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=81|S81]]). Running the same ten samples through the corrected formula: [[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=89|S89]]
+
+| Sample | σ (population formula) | s (corrected formula) |
+| --- | --- | --- |
+| 01 | 13.43 | 16.12 |
+| 02 | 11.86 | 14.23 |
+| 03 | 11.87 | 14.24 |
+| 04 | 13.12 | 15.75 |
+| 05 | 13.96 | 16.75 |
+| 06 | 11.97 | 14.39 |
+| 07 | 13.05 | 15.66 |
+| 08 | 9.65 | 11.58 |
+| 09 | 15.25 | 18.30 |
+| 10 | 12.34 | 14.81 |
+| Average | 126.5 / 10 = 12.65 | 151.83 / 10 = 15.18 |
+
+([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=89|S89]])
+
+The corrected average, 15.18, sits close to the true $\sigma$ of 15 ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=89|S89]]).
+
+$s^2$ is an unbiased estimator of $\sigma^2$ ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=91|S91]]); the final slide also pairs $\bar{X}$ with $\mu$ and $s^2$ with $\sigma^2$ using a hat over the equals sign ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=92|S92]]).
+
+### Worked sample example
+
+The four-score data set (4, 8, 3, 1) is now treated as a sample ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=94|S94]]). The sum of squares is the same as before: $\sum(X_i - \bar{X})^2 = 26$, with $\bar{X} = 16/4 = 4$ ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=97|S97]]). Using the sample formula gives $s = 2.94$ ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=100|S100]]).
+
+That value is an estimate of the population $\sigma$ ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=101|S101]]).
+
+## Back to the examples: how variability separates them
+
+Adding $s$ to the earlier examples shows what the means hid ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=106|S106]], [[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=108|S108]]):
+
+| Example | Mean | s |
+| --- | --- | --- |
+| Time to campus via Gilman Drive | X̄ = 15.2 | 0.9 |
+| Time to campus via La Jolla Village Drive | X̄ = 14.6 | 2.9 |
+| Drug A, blood pressure effect | X̄ = -6.1 | 2.0 |
+| Drug B, blood pressure effect | X̄ = -5.8 | 1.2 |
+
+([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=106|S106]], [[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=108|S108]])
+
+The route with the slightly longer average (Gilman Drive) has the much smaller standard deviation, and variability is how much difference to expect from score to score ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=2|S2]]). For the drugs, Drug B's smaller $s$ matches its narrower histogram. [[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=106|S106]]
+
+## Know for the exam
+
+- [ ] Define variability and say what it tells you about a distribution ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=2|S2]]).
+- [ ] Compute the range and explain why it is a weak measure ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=9|S9]], [[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=13|S13]]).
+- [ ] Define a deviation, and explain why signed deviations sum to zero ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=20|S20]], [[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=23|S23]]).
+- [ ] Compute SS, the population variance and the population standard deviation, in the five steps ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=37|S37]], [[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=39|S39]]).
+- [ ] State the symbols for population and sample ($\mu$, $\sigma$, $\bar{X}$, $s$) and which are parameters and which are statistics ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=48|S48]]).
+- [ ] Define estimation, sampling error, biased and unbiased estimators ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=54|S54]], [[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=55|S55]], [[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=60|S60]], [[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=61|S61]]).
+- [ ] Name the four properties of estimators: consistency, efficiency, sufficiency, bias ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=59|S59]]).
+- [ ] Explain why the $\sigma$ formula underestimates when applied to a sample, and how dividing by $n - 1$ corrects it ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=72|S72]], [[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=81|S81]]).
+- [ ] Compute $s$ for a small sample and interpret it as an estimate of $\sigma$ ([[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=100|S100]], [[COGS 14B Lecture 05 Slides - Measures of Variability.pdf#page=101|S101]]).

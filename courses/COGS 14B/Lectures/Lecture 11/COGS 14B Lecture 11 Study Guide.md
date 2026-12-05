@@ -1,168 +1,232 @@
-# COGS 14B — Lecture 11: Independent t-Test
+# COGS 14B Lecture 11: Independent Samples t-test
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This study guide covers the foundational mechanics, theoretical derivations, and computational steps of the **Independent Samples t-Test** across three sequential slide decks (Parts 1–3). The independent samples $t$-test is used to evaluate whether two separate populations—randomly assigned to two different treatment conditions—differ significantly on a dependent variable. 
-> 
-> Key conceptual pillars include:
-> 1. Extending the single-sample $t$-statistic structure to two-sample mean differences `(Slides 1–20, Part 1)`.
-> 2. Constructing the sampling distribution of the mean difference and calculating the pooled variance when sample sizes are equal or unequal `(Slides 1–15, Part 2)`.
-> 3. Executing the four-step null hypothesis significance testing (NHST) procedure using empirical blood pressure data `(Slides 1–28, Part 3)`.
+## What this lecture is about
 
----
+The independent samples t-test compares the means of two separate groups to decide whether a treatment had an effect ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 1.pdf#page=3|S1.3]]). It extends the one-sample t-test: the same structure of an effect divided by an estimated standard error applies, but now the effect is a difference between two sample means ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 1.pdf#page=10|S1.10]]). The test statistic is built piece by piece, shows why the standard error needs a pooled variance, and finishes with a full blood pressure example run through the four steps of hypothesis testing ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=4|S3.4]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Which t-test: independent or dependent
 
-### Part 1: Structural Foundations of the Independent Samples t-Test
-- **Core Experimental Design:**
-  - In a two-sample experiment, a single population is sampled, and participants are randomly assigned to either **Treatment 1** (sample size $n_1$, sample mean $\overline{X}_1$, sample variance $s_1^2$) or **Treatment 2** (sample size $n_2$, sample mean $\overline{X}_2$, sample variance $s_2^2$) `(Slides 4, 14–15, Part 1)`.
-  - The independent variable is the experimental manipulation (e.g., drug administration vs. placebo), and the dependent variable is the measured outcome (e.g., blood pressure after two weeks) `(Slide 6, Part 1)`.
-- **Evolution of the t-Statistic Structure:**
-  - *Single-Sample t-Statistic (Null True):* Evaluates the distance between a sample mean and a population mean relative to the estimated standard error of the mean `(Slides 8–9, Part 1)`:
-    $$t = \frac{\overline{X} - \mu}{s_{\overline{X}}}$$
-  - *Two-Sample Mean Difference t-Statistic (Null True):* Compares the observed sample mean difference $(\overline{X}_1 - \overline{X}_2)$ against the hypothesized population mean difference $(\mu_1 - \mu_2)$, scaled by the estimated standard error of the mean difference `(Slides 10, 13, 16, Part 1)`:
-    $$t = \frac{(\overline{X}_1 - \overline{X}_2) - (\mu_1 - \mu_2)}{s_{(\overline{X}_1 - \overline{X}_2)}}$$
-  - Under the null hypothesis ($H_0$), there is no effect, meaning $(\mu_1 - \mu_2) = 0$. Thus, the numerator simplifies to raw observed effect $(\overline{X}_1 - \overline{X}_2)$ minus zero `(Slides 18–19, Part 1)`.
-- **The Independent Samples t-Statistic Formula:**
-  - Defined as the ratio of the sample mean difference to the estimate of the standard deviation of the sampling distribution of the sample mean difference `(Slide 20, Part 1)`:
-    $$t_{(\overline{X}_1 - \overline{X}_2)} = \frac{(\overline{X}_1 - \overline{X}_2)}{s_{(\overline{X}_1 - \overline{X}_2)}}$$
+Two versions of the t-test are in the toolbox: the independent samples t-test and the dependent samples t-test ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 1.pdf#page=3|S1.3]]). The independent version is the focus here, where two separate samples receive different treatments.
 
-### Part 2: Sampling Distributions & Pooled Variance Mechanics
-- **Sampling Distribution of $(\overline{X}_1 - \overline{X}_2)$:**
-  - Represents the distribution of differences between sample means drawn repeatedly from two populations `(Slide 3, Part 2)`.
-  - The spread of this distribution is directly influenced by sample size: larger sample sizes (e.g., $N = 120$ vs. $N = 2$) yield narrower, less variable sampling distributions `(Slide 6, Part 2)`.
-- **Standard Error Estimates:**
-  - For individual sample means, the estimated variance of the sampling distribution is $s_{\overline{X}}^2 = \frac{s^2}{n}$ `(Slide 8, Part 2)`.
-  - Adding variances yields the standard error of the difference:
-    $$s_{(\overline{X}_1 - \overline{X}_2)} = \sqrt{\frac{s_1^2}{n_1} + \frac{s_2^2}{n_2}}$$
-    *(Note: This additive formula is strictly correct only when sample sizes are equal, $n_1 = n_2$ `(Slide 9, Part 2)`).*
-- **Pooled Variance ($s_p^2$):**
-  - When sample sizes differ or to properly weight both samples' contributions to estimate the common population variance $\sigma^2$, we calculate the **pooled variance** `(Slides 12, 14–15, Part 2)`:
-    $$s_p^2 = \frac{SS_1 + SS_2}{df_1 + df_2}$$
-    where degrees of freedom for each sample are $df_1 = (n_1 - 1)$ and $df_2 = (n_2 - 1)$.
-  - The estimated standard error of the mean difference using pooled variance is:
-    $$s_{(\overline{X}_1 - \overline{X}_2)} = \sqrt{\frac{s_p^2}{n_1} + \frac{s_p^2}{n_2}}$$
+## The two-sample experiment
 
-### Part 3: Four-Step Hypothesis Testing & Blood Pressure Example Calculations
-- **The Four Steps of Hypothesis Testing:**
-  1. State $H_0$ and $H_1$ `(Slide 4, Part 3)`.
-  2. Determine criteria for rejecting the null hypothesis (critical regions/alpha level) `(Slide 4, Part 3)`.
-  3. Obtain random samples, assign to treatments, and compute the test statistic `(Slide 4, Part 3)`.
-  4. Make a decision: Reject $H_0$ if the test statistic exceeds critical values; otherwise, fail to reject $H_0$ `(Slide 4, Part 3)`.
-- **Step 1: Statistical Hypotheses:**
-  - Null Hypothesis ($H_0$): $\mu_1 = \mu_2 \implies (\mu_1 - \mu_2) = 0$ `(Slides 5–6, Part 3)`.
-  - Alternative Hypothesis ($H_1$): $\mu_1 \neq \mu_2 \implies (\mu_1 - \mu_2) \neq 0$ `(Slides 5–6, Part 3)`.
-- **Step 2: Define Critical Regions of t:**
-  - Calculate total degrees of freedom: $df_{total} = (n_1 - 1) + (n_2 - 1)$ `(Slides 9–10, Part 3)`. For $n_1 = 100$ and $n_2 = 100$, $df_{total} = 99 + 99 = 198$ `(Slide 9, Part 3)`.
-  - If an exact $df$ is not in the $t$-table, always choose the smaller $df$ listed, which yields a more conservative, larger critical $t$ value `(Slide 10, Part 3)`.
-  - For a two-tailed test with $\alpha = 0.05$, critical values are split across tails (2.5% in each tail), resulting in $t_{critical} = -1.98$ and $+1.98$ `(Slide 11, Part 3)`.
-- **Step 3: Collect Data & Compute Test Statistic:**
-  - *Empirical Data:* Treatment Group ($n_1 = 100, \overline{X}_1 = 122\text{ mmHg}, SS_1 = 1089, s_1^2 = 11$), Placebo Group ($n_2 = 100, \overline{X}_2 = 127\text{ mmHg}, SS_2 = 1188, s_2^2 = 12$) `(Slide 13, Part 3)`.
-  - *Sub-step 1a (Sum of Squares):* $SS_1 = 1089$, $SS_2 = 1188$ `(Slide 19, Part 3)`.
-  - *Sub-step 1b (Pooled Variance):* 
-    $$s_p^2 = \frac{1089 + 1188}{(100 - 1) + (100 - 1)} = \frac{2277}{198} = 11.5$$ `(Slide 19, Part 3)`
-  - *Sub-step 1c (Estimated Standard Error):*
-    $$s_{(\overline{X}_1 - \overline{X}_2)} = \sqrt{\frac{11.5}{100} + \frac{11.5}{100}} = \sqrt{0.115 + 0.115} = \sqrt{0.23} = 0.480$$ `(Slide 21, Part 3)`
-  - *Sub-step 2 (Raw Effect):*
-    $$\overline{X}_1 - \overline{X}_2 = 122 - 127 = -5$$ `(Slide 23, Part 3)`
-  - *Sub-step 3 (Test Statistic):*
-    $$t_{(\overline{X}_1 - \overline{X}_2)} = \frac{-5}{0.480} = -10.42$$ `(Slide 25, Part 3)`
-- **Step 4: Make Decision:**
-  - Compare $|t_{observed}|$ to $t_{critical}$: $|-10.42| = 10.42 > 1.980$ `(Slide 28, Part 3)`.
-  - **Decision:** Reject the Null Hypothesis ($H_0$) because the observed test statistic is more extreme than the critical value `(Slides 27–28, Part 3)`.
-
----
-
-## 2. Key Terminology & Comparative Taxonomy
-
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Independent Samples t-Test** | A parametric inferential statistical test used to determine whether two independent population means differ significantly from one another based on sample data `(Slides 3–4, Part 1)`. |
-| **Pooled Variance ($s_p^2$)** | A weighted average of two sample variances used to estimate the common population variance $\sigma^2$ when calculating standard error: $s_p^2 = \frac{SS_1 + SS_2}{(n_1 - 1) + (n_2 - 1)}$ `(Slides 12, 14, Part 2)`. |
-| **Sampling Distribution of $(\overline{X}_1 - \overline{X}_2)$** | The theoretical probability distribution of all possible differences between pairs of sample means drawn from two independent populations `(Slide 3, Part 2)`. |
-| **Standard Error of the Mean Difference ($s_{(\overline{X}_1 - \overline{X}_2)}$)** | The estimated standard deviation of the sampling distribution of mean differences, calculated as $\sqrt{\frac{s_p^2}{n_1} + \frac{s_p^2}{n_2}}$ `(Slide 12, Part 2; Slide 21, Part 3)`. |
-| **Null Hypothesis ($H_0$)** | The statistical assumption that there is no true difference between population means ($\mu_1 = \mu_2$ or $\mu_1 - \mu_2 = 0$) `(Slides 5–6, Part 3)`. |
-| **Alternative Hypothesis ($H_1$)** | The statistical hypothesis that a true difference exists between population means ($\mu_1 \neq \mu_2$ or $\mu_1 - \mu_2 \neq 0$) `(Slides 5–6, Part 3)`. |
-| **Total Degrees of Freedom ($df_{total}$)** | The sum of degrees of freedom across both independent samples, calculated as $df_{total} = (n_1 - 1) + (n_2 - 1)$ `(Slide 9, Part 3; Slide 14, Part 2)`. |
-
----
-
-## 3. Structural Architecture & Systems Dynamics
+A population is randomly assigned into two samples, of sizes n₁ and n₂. Each sample gets its own treatment, and each yields a sample mean and a sample variance ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 1.pdf#page=4|S1.4]]).
 
 ```mermaid
-graph TD
-    A["Two-Sample Experiment Design"] --> B["Step 1: State Hypotheses"]
-    B --> C["H0: mu1 = mu2 (Difference = 0)"]
-    B --> D["H1: mu1 != mu2 (Difference != 0)"]
-    A --> E["Step 2: Define Critical Regions"]
-    E --> F["Calculate dftotal = (n1 - 1) + (n2 - 1)"]
-    F --> G["Select Alpha Level (alpha = 0.05, Two-Tailed)"]
-    G --> H["Determine t_critical (e.g., +/- 1.98)"]
-    A --> I["Step 3: Compute Test Statistic"]
-    I --> J["Sub-step 1a: Compute SS1 and SS2"]
-    J --> K["Sub-step 1b: Compute Pooled Variance sp^2"]
-    K --> L["Sub-step 1c: Compute Standard Error s_(X1 - X2)"]
-    I --> M["Sub-step 2: Compute Raw Effect (X1 - X2)"]
-    L & M --> N["Sub-step 3: Compute t = (X1 - X2) / s_(X1 - X2)"]
-    A --> O["Step 4: Make Statistical Decision"]
-    N & H --> O
-    O --> P["If |t_observed| > t_critical: Reject H0"]
-    O --> Q["If |t_observed| <= t_critical: Fail to Reject H0"]
+flowchart LR
+    P[Population] --> R[Random Assignment]
+    R --> S1["Sample 1 (n1)"]
+    R --> S2["Sample 2 (n2)"]
+    S1 --> T1[Treatment 1]
+    S2 --> T2[Treatment 2]
+    T1 --> D1["X̄1, s1²"]
+    T2 --> D2["X̄2, s2²"]
+    D1 --- D2
 ```
 
----
+([[COGS 14B Lecture 11 Slides - Independent t-Test Part 1.pdf#page=4|S1.4]])
 
-## 4. Quantitative & Statistical Formalism
+The running example is a blood pressure study. The independent variable is the drug given to participants, and the dependent variable is blood pressure after two weeks. Sample 1 is the treatment group, Sample 2 is the placebo group, and each has n = 100 ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 1.pdf#page=6|S1.6]]).
 
-- **Estimated Variance of a Single Sample Mean:**
-  $$s_{\overline{X}}^2 = \frac{s^2}{n}$$
+Because the two groups are compared directly, the **measure of effect** is the difference between the sample means, (X̄₁ − X̄₂) ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 1.pdf#page=12|S1.12]]).
 
-- **Additive Standard Error of the Mean Difference (Equal Sample Sizes):**
-  $$s_{(\overline{X}_1 - \overline{X}_2)} = \sqrt{\frac{s_1^2}{n_1} + \frac{s_2^2}{n_2}}$$
+## Building the test statistic
 
-- **Pooled Variance Formula:**
-  $$s_p^2 = \frac{SS_1 + SS_2}{df_1 + df_2} \quad \text{where} \quad df_1 = (n_1 - 1), \; df_2 = (n_2 - 1)$$
+### Start from the one-sample t
 
-- **Standard Error Using Pooled Variance:**
-  $$s_{(\overline{X}_1 - \overline{X}_2)} = \sqrt{\frac{s_p^2}{n_1} + \frac{s_p^2}{n_2}}$$
+The structure of a t statistic is always the same: the sample mean minus the population mean (the value expected if H₀ is true, that is, if there is no effect), divided by the estimated standard error of the mean ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 1.pdf#page=8|S1.8]]). For one mean:
 
-- **Independent Samples t-Statistic Formula:**
-  $$t_{(\overline{X}_1 - \overline{X}_2)} = \frac{(\overline{X}_1 - \overline{X}_2) - (\mu_1 - \mu_2)}{s_{(\overline{X}_1 - \overline{X}_2)}} = \frac{\overline{X}_1 - \overline{X}_2}{s_{(\overline{X}_1 - \overline{X}_2)}} \quad (\text{when } H_0: \mu_1 - \mu_2 = 0)$$
+$$t_{\bar X} = \frac{\bar X - \mu}{s_{\bar X}}$$
+Here X̄ is the sample mean, μ the population mean if H₀ is true, and s_X̄ the estimated standard error of the mean ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 1.pdf#page=9|S1.9]]).
 
-- **Degrees of Freedom Total:**
-  $$df_{total} = (n_1 - 1) + (n_2 - 1)$$
+### Move to two means
 
----
+For two means, every piece becomes a "difference": the sample mean difference minus the population mean difference (if H₀ is true), divided by the estimated standard error of the mean difference ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 1.pdf#page=10|S1.10]]). The sample mean difference is the effect, (X̄₁ − X̄₂) ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 1.pdf#page=13|S1.13]]).
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+### What goes in the population mean difference
 
-> [!question] Drill 1: Null Hypothesis Formulation
-> In an independent samples t-test evaluating the impact of a new cognitive training regimen on memory scores, what are the correct null and alternative hypotheses expressed in terms of population means?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > - Null Hypothesis ($H_0$): $\mu_1 = \mu_2$ (or $\mu_1 - \mu_2 = 0$), stating that the cognitive training has no effect on the population mean memory score.
-> > - Alternative Hypothesis ($H_1$): $\mu_1 \neq \mu_2$ (or $\mu_1 - \mu_2 \neq 0$), stating that the training produces a difference in population mean memory scores `(Slides 5–6, Part 3)`.
+To state the population difference, picture a hypothetical world. The same population is given Treatment 1, giving a population with mean μ₁, and given Treatment 2, giving a population with mean μ₂. Sample 1 is drawn from the first and Sample 2 from the second ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 1.pdf#page=15|S1.15]]).
 
-> [!question] Drill 2: Degrees of Freedom Selection
-> Suppose you conduct an independent samples t-test with $n_1 = 45$ participants in the treatment group and $n_2 = 60$ participants in the control group. If the exact $df_{total}$ is not listed in your statistical table, how should you select your critical $t$ value?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > First, calculate total degrees of freedom: $df_{total} = (n_1 - 1) + (n_2 - 1) = (45 - 1) + (60 - 1) = 44 + 59 = 103$ `(Slide 9, Part 3)`. If $df = 103$ is not in the $t$-table, you must **always choose the smaller $df$ listed** in the table, which results in a larger critical $t$ value and a more conservative test threshold `(Slide 10, Part 3)`.
+```mermaid
+flowchart LR
+    P[Population] --> A[Treatment 1]
+    P --> B[Treatment 2]
+    A --> PA["Population with Treatment 1 (μ1)"]
+    B --> PB["Population with Treatment 2 (μ2)"]
+    PA --> S1["Sample 1 (n1): X̄1, s1²"]
+    PB --> S2["Sample 2 (n2): X̄2, s2²"]
+```
 
-> [!question] Drill 3: Pooled Variance Computation Mechanics
-> Given two independent samples where $SS_1 = 400$, $SS_2 = 600$, $n_1 = 26$, and $n_2 = 26$, calculate the pooled variance ($s_p^2$).
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > 1. Calculate degrees of freedom for each sample: $df_1 = 26 - 1 = 25$, $df_2 = 26 - 1 = 25$ `(Slide 14, Part 2)`.
-> > 2. Apply the pooled variance formula: 
-> >    $$s_p^2 = \frac{SS_1 + SS_2}{df_1 + df_2} = \frac{400 + 600}{25 + 25} = \frac{1000}{50} = 20$$ `(Slide 14, Part 2; Slide 19, Part 3)`.
+A dashed box labelled Hypothetical encloses the two treatments, the two treated populations and the two samples. ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 1.pdf#page=15|S1.15]])
 
-> [!question] Drill 4: Decision Making in NHST
-> An independent samples $t$-test yields an observed test statistic of $t = -2.65$. For a two-tailed test with $\alpha = 0.05$ and $df = 198$, the critical $t$ values are $\pm 1.98$. What is your statistical decision regarding $H_0$?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > **Reject the Null Hypothesis ($H_0$).** 
-> > *Explanation:* You compare the absolute value of the observed test statistic to the critical threshold: $|-2.65| = 2.65$. Because $2.65 > 1.98$ ($t_{observed} > t_{critical}$), the result falls into the rejection region, indicating that the observed mean difference is statistically significant at the $\alpha = 0.05$ level `(Slides 27–28, Part 3)`.
+The statistic with the population difference written out is:
+
+$$t = \frac{(\bar X_1 - \bar X_2) - (\mu_1 - \mu_2)}{\text{estimated standard error of the mean difference}}$$
+([[COGS 14B Lecture 11 Slides - Independent t-Test Part 1.pdf#page=16|S1.16]])
+
+If H₀ is true, the treatment has no effect, so (μ₁ − μ₂) = 0 ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 1.pdf#page=18|S1.18]]). The numerator then reduces to the raw difference (X̄₁ − X̄₂) − (0) ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 1.pdf#page=19|S1.19]]).
+
+### The finished formula
+
+$$t_{(\bar X_1 - \bar X_2)} = \frac{(\bar X_1 - \bar X_2)}{s_{(\bar X_1 - \bar X_2)}}$$
+([[COGS 14B Lecture 11 Slides - Independent t-Test Part 1.pdf#page=20|S1.20]])
+
+- t₍X̄₁−X̄₂₎ is the independent samples t statistic.
+- (X̄₁ − X̄₂) is the difference between the two sample means.
+- s₍X̄₁−X̄₂₎ is the estimate of the standard deviation of the sampling distribution of the sample mean difference.
+
+([[COGS 14B Lecture 11 Slides - Independent t-Test Part 1.pdf#page=20|S1.20]])
+
+> [!definition]
+> The denominator, s₍X̄₁−X̄₂₎, is the **estimated standard error of the mean difference**: an estimate of the standard deviation of the sampling distribution of the sample mean difference ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 1.pdf#page=20|S1.20]]).
+
+## The sampling distribution of the mean difference
+
+The denominator estimates the spread of a sampling distribution, so it helps to see that distribution form. Take a population with μ = 100 and σ² = 225, and draw two samples of n = 2 ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 2.pdf#page=4|S2.4]]).
+
+- Draw 1 gives sample means whose difference is (X̄₁ − X̄₂) = (70 − 107) = −37 ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 2.pdf#page=4|S2.4]]).
+- Draw 2 gives (X̄₁ − X̄₂) = (108 − 88) = +20 ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 2.pdf#page=5|S2.5]]).
+
+Each draw adds one bar to the sampling distribution of the mean difference.
+
+> [!figure] Histograms: building the sampling distribution of (X̄₁ − X̄₂)
+> A population histogram (N = 100000, μ = 100, σ² = 225) sits above two tiny sample histograms of two values each and a sampling-distribution histogram that gains one bar per draw. Draw 1 lands near −37 and draw 2 near +20. ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 2.pdf#page=4|S2.4]], [[COGS 14B Lecture 11 Slides - Independent t-Test Part 2.pdf#page=5|S2.5]])
+
+Repeating the draw many times, with sample sizes of 2, 20 and 120, shows how sample size matters ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 2.pdf#page=6|S2.6]]).
+
+> [!figure] Histograms: sampling distribution of the mean difference at three sample sizes
+> Three stacked panels on the same x-range (−40 to 40), labelled sample sizes = 2, 20 and 120. All are centered near 0, and the spread narrows as sample size grows: wide for 2, narrower for 20, narrowest for 120. ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 2.pdf#page=6|S2.6]])
+
+This is why the standard error shrinks with larger samples: the denominator of t is built from s²/n terms.
+
+## Estimating the standard error
+
+### One sample mean
+
+Each sample mean has its own estimated standard error:
+
+$$s_{\bar X_1} = \sqrt{\frac{s_1^2}{n_1}} \qquad s_{\bar X_2} = \sqrt{\frac{s_2^2}{n_2}}$$
+Each is an estimate of the standard deviation of the sampling distribution of that sample mean ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 2.pdf#page=8|S2.8]]).
+
+### First attempt for the difference
+
+Combining the two gives:
+
+$$s_{(\bar X_1 - \bar X_2)} = \sqrt{\frac{s_1^2}{n_1} + \frac{s_2^2}{n_2}}$$
+This is correct only when the sample sizes are equal, n₁ = n₂ ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 2.pdf#page=9|S2.9]]).
+
+> [!warning] Common confusion
+> The formula with s₁² and s₂² separately under each n is valid only for equal sample sizes. For unequal sizes the pooled version below is needed ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 2.pdf#page=9|S2.9]]).
+
+### The fix: pool the variances
+
+Both samples come from one population with variance σ² ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 2.pdf#page=11|S2.11]]). So instead of using s₁² and s₂² separately, use one pooled estimate of that population variance, s_p²:
+
+$$s_{(\bar X_1 - \bar X_2)} = \sqrt{\frac{s_p^2}{n_1} + \frac{s_p^2}{n_2}}$$
+s_p² is the pooled estimate of the population variance ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 2.pdf#page=12|S2.12]]).
+
+The pooled variance is computed from each sample's sum of squares and degrees of freedom:
+
+$$s_p^2 = \frac{SS_1 + SS_2}{df_1 + df_2}, \qquad df_1 = (n_1 - 1),\; df_2 = (n_2 - 1)$$
+SS₁ and SS₂ are the sums of squares of the two samples, and df₁ and df₂ their degrees of freedom ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 2.pdf#page=14|S2.14]]). The two formulas together give the full standard error ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 2.pdf#page=15|S2.15]]).
+
+## Worked example: the blood pressure study
+
+### Step 1: state the hypotheses
+
+H₀: μ₁ = μ₂. H₁: μ₁ ≠ μ₂ ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=5|S3.5]]). Equivalently, H₀: (μ₁ − μ₂) = 0 and H₁: (μ₁ − μ₂) ≠ 0 ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=6|S3.6]]).
+
+### Step 2: define the critical regions
+
+Degrees of freedom for the test:
+
+df_total = (n₁ − 1) + (n₂ − 1) = 99 + 99 = 198 ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=9|S3.9]])
+
+The t table lists critical values by df, for one tail or two tails combined. A two-tailed test with 0.05 in the two tails combined uses the 0.05 column. The table has no row for df = 198, so the rows near it matter:
+
+| df | One tail 0.25 | 0.10 | 0.05 | 0.025 | 0.01 | 0.005 |
+| --- | --- | --- | --- | --- | --- | --- |
+| *Two tails combined* | *0.50* | *0.20* | *0.10* | *0.05* | *0.02* | *0.01* |
+| 60 | 0.679 | 1.296 | 1.671 | 2.000 | 2.390 | 2.660 |
+| 120 | 0.677 | 1.289 | 1.658 | 1.980 | 2.358 | 2.617 |
+| ∞ | 0.674 | 1.282 | 1.645 | 1.960 | 2.326 | 2.576 |
+
+([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=9|S3.9]])
+
+The rule: always choose the smaller df; the larger critical t ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=10|S3.10]]). With df = 198, the smaller listed df is 120, so the critical value is 1.980.
+
+> [!figure] Curve: distribution of t if H₀ is true
+> A bell-shaped t distribution with 2.5% shaded in each tail. The cutoffs are t_critical = −1.98 and t_critical = +1.98, and the central region holds the high-probability values of t if H₀ is true. ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=11|S3.11]])
+
+### Step 3: collect data and compute the test statistic
+
+Data ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=13|S3.13]]):
+
+| | Treatment (Sample 1) | Placebo (Sample 2) |
+| --- | --- | --- |
+| Mean | X̄₁ = 122 mmHg | X̄₂ = 127 mmHg |
+| s² | s₁² = 11 mmHg | s₂² = 12 mmHg |
+| SS | SS₁ = 1089 | SS₂ = 1188 |
+| n | n₁ = 100 | n₂ = 100 |
+
+The procedure has three parts ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=15|S3.15]]):
+
+```mermaid
+flowchart TD
+    A["1. Compute estimated standard error"] --> A1["a. Compute SS for each sample"]
+    A1 --> A2["b. Compute pooled variance"]
+    A2 --> A3["c. Compute estimated standard error"]
+    A3 --> B["2. Compute raw effect (X̄1 – X̄2)"]
+    B --> C["3. Compute test statistic"]
+```
+
+([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=15|S3.15]])
+
+**1a. Sum of squares.** SS is computed from deviations: for a population SS = Σ(Xᵢ − μ) squared and σ² = SS/N; for a sample SS = Σ(Xᵢ − X̄) squared and s² = SS/(n − 1) ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=18|S3.18]]). Here the SS values are given: SS₁ = 1089 and SS₂ = 1188 ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=13|S3.13]]).
+
+**1b. Pooled variance.** df₁ = 100 − 1 = 99 and df₂ = 100 − 1 = 99:
+
+$$s_p^2 = \frac{SS_1 + SS_2}{df_1 + df_2} = \frac{2277}{198} = 11.5$$
+([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=19|S3.19]])
+
+**1c. Estimated standard error.** With s_p² = 11.5, n₁ = 100 and n₂ = 100:
+
+$$s_{(\bar X_1 - \bar X_2)} = \sqrt{\frac{s_p^2}{n_1} + \frac{s_p^2}{n_2}} = \sqrt{0.23} = 0.480$$
+([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=21|S3.21]])
+
+**2. Raw effect.** X̄₁ − X̄₂ = 122 − 127 = −5 ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=23|S3.23]]).
+
+**3. Test statistic.**
+
+$$t_{(\bar X_1 - \bar X_2)} = \frac{(\bar X_1 - \bar X_2)}{s_{(\bar X_1 - \bar X_2)}} = \frac{-5}{0.480} = -10.42$$
+([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=25|S3.25]])
+
+### Step 4: make the decision
+
+If the absolute value of the test statistic is greater than the absolute value of the critical value, reject H₀. If it is smaller, fail to reject H₀ ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=27|S3.27]]).
+
+```mermaid
+flowchart TD
+    T["t = (X̄1 − X̄2) / s(X̄1−X̄2)"] --> R["|t| > |t critical|"]
+    T --> F["|t| < |t critical|"]
+    R --> RR["Reject H0"]
+    F --> FF["Fail to Reject H0"]
+```
+
+([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=27|S3.27]])
+
+In the example, |−10.42| = 10.42 > 1.980, so the null hypothesis is rejected ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=28|S3.28]]).
+
+> [!example] Worked example
+> Treatment mean 122 vs. placebo mean 127 gives a raw effect of −5. Dividing by the standard error 0.480 gives t = −10.42. The critical value for df = 198 (read at df = 120) is ±1.980. Since 10.42 > 1.980, reject H₀ ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=28|S3.28]]).
+
+## Know for the exam
+
+- [ ] State the four steps of hypothesis testing for an independent samples test: state H₀ and H₁; determine the criteria for rejecting H₀; obtain a random sample, randomly assign n₁ to group 1 and n₂ to group 2, and compute the test statistic; make the decision ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=4|S3.4]]).
+- [ ] Write H₀ and H₁ as μ₁ = μ₂ vs. μ₁ ≠ μ₂, and as (μ₁ − μ₂) = 0 vs. (μ₁ − μ₂) ≠ 0 ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=6|S3.6]]).
+- [ ] Explain why the numerator is (X̄₁ − X̄₂) under H₀: the hypothesized population difference (μ₁ − μ₂) is 0 ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 1.pdf#page=19|S1.19]]).
+- [ ] Write the independent samples t statistic and say what the denominator estimates ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 1.pdf#page=20|S1.20]]).
+- [ ] Explain why the s₁²/n₁ + s₂²/n₂ form works only when n₁ = n₂, and use the pooled variance otherwise ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 2.pdf#page=9|S2.9]]).
+- [ ] Compute s_p² = (SS₁ + SS₂)/(df₁ + df₂) and the standard error from it ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 2.pdf#page=15|S2.15]]).
+- [ ] Compute df_total = (n₁ − 1) + (n₂ − 1) and look up the critical t, choosing the smaller df when the exact df is not listed ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=10|S3.10]]).
+- [ ] Carry the blood pressure example through to the decision: s_p² = 11.5, standard error 0.480, t = −10.42, reject H₀ ([[COGS 14B Lecture 11 Slides - Independent t-Test Part 3.pdf#page=28|S3.28]]).
