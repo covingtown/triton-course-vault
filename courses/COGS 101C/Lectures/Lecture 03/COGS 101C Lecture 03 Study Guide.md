@@ -1,168 +1,274 @@
-# COGS 101C — Lecture 03: Phonology
+# COGS 101C Lecture 03: Phonology
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture explores **phonology**, the cognitive and structural organization of sound systems in human language. Moving beyond raw physical acoustics (**phonetics**), phonology investigates how continuous acoustic variations are mapped onto discrete mental categories (**phonemes**). Key topics include contrastive versus complementary distribution, allophonic variation, formal phonological rules (assimilation, dissimilation, aspiration, deletion, insertion), the psychological reality of categorical perception via Voice Onset Time (VOT), and language-specific **phonotactic constraints** governing legal syllable structures and consonant clusters `(Slides 1–52)`.
+## What this lecture is about
 
----
+Phonetics describes the physical speech sounds of all human language, while phonology asks how the sounds of one language are organized and how they interact ([[COGS 101C Lecture 03 Slides.pdf#page=3|S3]]). Each language uses only a subset of all possible sounds to make words, so each has its own inventory ([[COGS 101C Lecture 03 Slides.pdf#page=4|S4]]). By the end you should be able to define phone and phoneme, find minimal pairs, recognize complementary distribution, explain categorical perception and define phonotactic constraints ([[COGS 101C Lecture 03 Slides.pdf#page=51|S51]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Phones and phonemes
 
-### Phonetics vs. Phonology & Phonemic Inventories `(Slides 3–7)`
-- **Phonetics:** The study of physical speech sounds, describing all potential sounds producible by the human vocal tract. Represents the minimal unit of language `(Slide 3)`.
-- **Phonology:** The study of how sounds are organized within a language, how they interact, and how sound systems differ cross-linguistically. Defined formally as *"The study of the sound system of a language, how the particular sounds contrast in each language to form an integrated system for encoding information, and how such systems differ from one language to another"* `(Slide 3)`.
-- **Phonemic Inventory:** Each human language selects a restricted subset of all possible phones to encode words. These mental units are **phonemes** `(Slide 4)`.
-- **Phoneme:** The smallest unit of speech that leads to meaningful contrasts between words; it is a **mental category/representation** denoted by slashes (e.g., `/t/`) `(Slides 5, 7)`. Two sounds are distinct phonemes if substituting one for the other in the same phonetic environment changes word meaning (e.g., *tank* `/tæŋk/` vs. *dank* `/dæŋk/`) `(Slide 5)`.
-- **Phone:** The actual **physical sound** being produced and literally pronounced, denoted by square brackets (e.g., `[t]`) `(Slide 7)`.
-- **Minimal Pairs:** Two or more words that are identical in sound except for one phoneme occurring in the exact same position (e.g., *pain*, *bane*, *main* proving `/p/`, `/b/`, and `/m/` are distinct English phonemes). Orthography is ignored; analysis relies strictly on acoustic/phonetic sound structure `(Slide 6)`.
-- **Contrastive vs. Noncontrastive:** 
-  - **Contrastive:** Sounds used to differentiate word meanings in a language `(Slide 7)`.
-  - **Noncontrastive:** Sounds not used to differentiate word meanings `(Slide 7)`.
+A **phoneme** is the smallest unit of speech that leads to meaningful contrasts between words in a language, and it is a mental category ([[COGS 101C Lecture 03 Slides.pdf#page=5|S5]]). Two sounds are phonemes if they occur in the same position and change the meaning of the word: *tank* and *dank* differ only in /t/ versus /d/, so /t/ and /d/ are distinct phonemes in English ([[COGS 101C Lecture 03 Slides.pdf#page=5|S5]]).
 
-### Cross-Linguistic Variation & Allophones `(Slides 8–12)`
-- **Allophones:** Different physical pronunciations of the *same* underlying phoneme. They are noncontrastive, create no meaning differences, and lack minimal pairs `(Slide 12)`.
-- **Analogy:** Allophones are functionally equivalent to upper- and lower-case letters ("Apple" vs. "apple" use different physical glyphs "A" and "a" for the same abstract letter), or Clark Kent and Superman `(Slide 12)`.
-- **Cross-Linguistic Phoneme Mapping (`Slides 8–11`):**
-  - **Korean:** The sounds `[l]` and `[r]` (specifically the alveolar tap `[ɾ]`) are allophones of a *single* phoneme `/l/` (e.g., `[pul]` for fire, `[puɾi]` for nominative fire). Conversely, English treats `/l/` and `/r/` as separate, contrastive phonemes `(Slides 8–9)`.
-  - **Hindi:** The sounds `[p]` and `[pʰ]` (aspirated bilabial stop) are allophones of a *single* phoneme in English (e.g., *pat* `[pʰæt]` vs. *stop* `[stɑp]`), but represent **separate, contrastive phonemes** in Hindi (e.g., *phal* `[pʰəl]` for fruit vs. *pal* `[pəl]` for moment) `(Slides 10–11)`.
+> [!definition] Phone vs. phoneme
+> Slashes mark phonemes, e.g. /t/, the MENTAL representation or category. Brackets mark phones, e.g. [t], the actual PHYSICAL sound being made, how it is literally pronounced ([[COGS 101C Lecture 03 Slides.pdf#page=7|S7]]).
+> *Contrastive* sounds can be used to differentiate words in a language; *noncontrastive* sounds cannot ([[COGS 101C Lecture 03 Slides.pdf#page=7|S7]]).
 
-### Distributional Analysis: Contrastive vs. Complementary `(Slides 13–15)`
-- **Contrastive Distribution:** The occurrence of sounds in a language such that their use distinguishes word meanings, indicating they are phones of **separate phonemes** `(Slide 13)`.
-- **Complementary Distribution:** The occurrence of sounds in a language such that they are **never found in the same phonetic environment** and their occurrence can be predicted entirely by specific phonetic contexts. They are **allophones of the same phoneme** `(Slide 13)`.
-- **Methodology for Phonological Problem Solving (`Slide 14`):**
-  1. Read instructions and identify target phones.
-  2. Inspect the dataset for minimal pairs.
-  3. If minimal pairs are found $\rightarrow$ **Contrastive distribution** $\rightarrow$ Separate phonemes.
-  4. If no minimal pairs exist $\rightarrow$ Test for **complementary distribution** and derive conditioning environments/rules.
+### Minimal pairs
 
-### English Plural Morphology & Phonological Conditioning `(Slides 16–21)`
-- The English plural morpheme `/s/` undergoes predictable allophonic variation based on the voicing and place of the preceding segment `(Slide 16)`:
-  - Pronounced `[s]` after voiceless obstruents (e.g., *cats*, *hats*, *weeks*) `(Slide 19)`.
-  - Pronounced `[z]` after voiced sonorants and obstruents (e.g., *dogs*, *dads*, *webs*) `(Slide 19)`.
-  - Pronounced `[əz]` after sibilants (e.g., *glasses*, *mazes*, *places*) `(Slide 19)`.
-- **Natural Classes:** Phonemes that share a common set of distinctive features (derived from rows/columns of the IPA chart), used to write maximally general phonological rules rather than long itemized lists `(Slide 20)`.
+To find out which sounds are phonemes, look for **minimal pairs**: two or more words identical except for one phoneme in the same position in each word ([[COGS 101C Lecture 03 Slides.pdf#page=6|S6]]). *pain*, *bane* and *main* show that /p/, /b/ and /m/ are distinct phonemes in English ([[COGS 101C Lecture 03 Slides.pdf#page=6|S6]]). Ignore the spelling and think about how the word sounds ([[COGS 101C Lecture 03 Slides.pdf#page=6|S6]]).
 
-### Types of Phonological Rules `(Slides 22–27)`
-1. **Assimilation:** A phoneme becomes *more similar* to neighboring phonemes. 
-   - *Voicing Assimilation:* English plural suffix matches the voicing of the preceding segment `(Slide 23)`.
-   - *Place Assimilation:* English prefix *in-* assimilates its nasal place of articulation to following consonants (`/n/` $\rightarrow$ `[m]` before bilabials like *impossible*; remains `[n]` before alveolars like *indeed*) `(Slide 23)`.
-2. **Dissimilation:** A phoneme becomes *less similar* to neighboring phonemes.
-   - *Greek Example:* Stops become fricatives when followed by other stops (`/epta/` $\rightarrow$ `[efta]`; `/p/` $\rightarrow$ `[f]` / `___ t`) `(Slide 24)`.
-3. **Aspiration:** Voiceless stop consonants are produced with a puff of breath (breathy release) at the beginning of stressed syllables in English (*pat* `[pʰæt]`, *top* `[tʰap]`, contrasted with unaspirated `[p]` in *stop*) `(Slide 25)`.
-4. **Deletion:** Phonemes are omitted in rapid or unstressed speech (e.g., `/h/` deletion in unstressed pronouns: *"He handed her his hat"* $\rightarrow$ `[hi hændəd r̩ ɪz æt]`) `(Slide 26)`.
-5. **Insertion:** A phoneme is inserted between adjacent phonemes, typically to ease articulatory transition between difficult clusters.
-   - *Nasals + Fricatives:* Insert a voiceless stop sharing the nasal's place of articulation (*dance* `/dæns/` $\rightarrow$ `[dænts]`; *strength* `/stɹɛŋθ/` $\rightarrow$ `[stɹɛŋkθ]`) `(Slide 27)`.
+### Allophones
 
-### Perception of Phonemes & Categorical Perception `(Slides 28–39)`
-- **The Perception Problem:** Human vocal tracts produce an infinite, continuous physical space of phones. Language requires mapping this continuous physical continuum onto discrete mental categories (**phonemes**) `(Slide 28)`.
-- **Psychological Reality:** The phoneme functions as an abstract, platonic mental ideal (slashes `/t/`), whereas allophones represent physically variable instantiations affected by speaker pitch, voice, and accent `(Slide 29)`.
-- **Categorical Perception:** A phenomenon where continuous physical stimuli are perceived as belonging to discrete categories. Differences *within* a category are compressed, while differences *across* category boundaries are sharply expanded `(Slide 30)`. Infants are born capable of perceiving all global phonetic distinctions, but specialize by losing non-native allophonic boundaries `(Slide 30)`.
-- **Empirical Evidence (Voice Onset Time - VOT):**
-  - VOT measures the precise temporal lag between the release of a stop consonant and the onset of vocal fold vibration `(Slide 31)`.
-  - For example, voiced `[g]` has a short VOT, whereas voiceless `[k]` has a longer VOT `(Slide 31)`.
-  - Synthetic speech experiments varying VOT along a continuum (e.g., 0ms to 60ms) demonstrate that listeners do not perceive a linear acoustic gradient; instead, identification curves show a sharp step-function at the **phonemic category boundary** `(Slides 32–38)`.
-  - Non-human animals (e.g., chinchillas) and other sensory domains (e.g., color perception) also exhibit categorical perception `(Slide 39)`.
+Allophones are different pronunciations of the same phoneme. They do not create meaning differences, so they are noncontrastive, and there are no minimal pairs for them ([[COGS 101C Lecture 03 Slides.pdf#page=12|S12]]). Think of capital and lower-case letters: "Apple" and "apple" are the same word because "A" and "a" are the same letter. Superman and Clark Kent is another analogy ([[COGS 101C Lecture 03 Slides.pdf#page=12|S12]]).
 
-### Phonotactics `(Slides 40–50)`
-- **Phonotactics:** Language-specific rules governing the permissible sequential ordering and combination of phones and syllables `(Slide 42)`.
-- **Phonotactic Constraints:** Constraints dictating which sound sequences are legal versus illegal in a given language. Native speakers show high consensus on accidental gaps versus true phonotactic violations `(Slide 42)`.
-- **English Syllable Structure & Cluster Rules (`Slides 46–47`):**
-  - **CC Onsets:** First consonant must be a stop or fricative; second must be a liquid or glide (e.g., *flew*, *crafts*) `(Slide 46)`.
-  - **CCC Onsets:** First consonant *must* be `[s]`, second must be a voiceless stop, third must be a liquid or glide (e.g., *strengths*) `(Slide 46)`.
-  - **Codas:** The velar nasal `[ŋ]` is strictly restricted to coda position (e.g., *king*) `(Slide 46)`.
-  - **Illegal Clusters (Examples):** `*mbotto` (illegal initial nasal cluster), `*psore` (illegal initial stop-sibilant cluster), `*flezk` (illegal coda cluster) `(Slide 47)`.
-- **Cross-Linguistic Variation:** Other languages permit massive consonant clusters (e.g., Polish allows 5–6 initial consonants like `/zvzgl/`, `/mpstf/`; Georgian permits 6+ like `/gvprtskvni/`, `/mts'vrtneli/ "trainer") `(Slide 49)`.
-- **Foreign Accents & Transfer:** Native phonotactic constraints strongly influence L2 acquisition. For instance, Spanish phonotactics prohibit initial `[s]` before stops, causing native Spanish speakers to insert an epenthetic vowel (*string* $\rightarrow$ *estring*) `(Slide 50)`.
+The same two sounds can be one phoneme in one language and two in another ([[COGS 101C Lecture 03 Slides.pdf#page=9|S9]]).
 
----
+**Korean [l] and [r].** In these words [l] appears at the end of the word and [r] between vowels ([[COGS 101C Lecture 03 Slides.pdf#page=9|S9]]).
 
-## 2. Key Terminology & Comparative Taxonomy
+| citation form | nominative case | gloss |
+| --- | --- | --- |
+| 불 bul [pul] | 불이 buri [puɾi] | 'fire' |
+| 말 mal [mal] | 말이 mari [maɾi] | 'horse' |
+| 달 dal [tal] | 달이 dari [taɾi] | 'moon' |
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Phonetics** | The study of physical speech sounds, describing all potential acoustic and articulatory sounds producible by the human vocal tract as the minimal unit of language. |
-| **Phonology** | The study of the abstract sound system of a language, how particular sounds contrast to encode information, and how sound systems differ cross-linguistically. |
-| **Phoneme** | The smallest mental unit of speech that leads to meaningful contrasts between words; an abstract mental category denoted by slashes (e.g., `/t/`). |
-| **Phone** | The actual, physical speech sound produced in the real world during utterance, denoted by square brackets (e.g., `[t]`). |
-| **Minimal Pairs** | Two or more words that are identical in sound except for a single phoneme occurring in the exact same phonetic position, proving contrastive phonemic status. |
-| **Contrastive Distribution** | The occurrence of speech sounds in a language such that substituting one for the other changes word meaning, proving they belong to separate phonemes. |
-| **Complementary Distribution** | The occurrence of speech sounds such that they never appear in the same phonetic environment and their occurrence is strictly predictable by context (allophones). |
-| **Allophones** | Predictable, physically distinct pronunciations of the same underlying phoneme that do not alter word meaning and lack minimal pairs. |
-| **Natural Classes** | Groups of phonemes that share common distinctive features derived from IPA chart rows and columns, enabling generalized phonological rules. |
-| **Assimilation** | A phonological process where a phoneme becomes physically more similar to a neighboring phoneme (e.g., voicing or place assimilation). |
-| **Dissimilation** | A phonological process where a phoneme becomes less similar to a neighboring phoneme (e.g., Greek stops becoming fricatives before stops). |
-| **Aspiration** | The production of a voiceless stop consonant with an audible breathy release (puff of air) at the beginning of stressed syllables in English (`[pʰ]`). |
-| **Categorical Perception** | A perceptual phenomenon where continuous physical stimuli (like VOT) are perceived as discrete categories, compressing intra-category differences and expanding inter-category boundaries. |
-| **Voice Onset Time (VOT)** | The precise temporal duration (measured in milliseconds) between the release of a stop consonant and the onset of vocal fold vibration. |
-| **Phonotactics** | Language-specific structural rules and constraints governing permissible sequential combinations and orderings of phones and syllables. |
+([[COGS 101C Lecture 03 Slides.pdf#page=9|S9]])
 
----
-
-## 3. Structural Architecture & Systems Dynamics
+Korean treats [l] and [r] as allophones of one phoneme /l/, while English treats /l/ and /r/ as separate phonemes ([[COGS 101C Lecture 03 Slides.pdf#page=9|S9]]).
 
 ```mermaid
-graph TD
-    A["Continuous Acoustic Speech Signal"] --> B["Perceptual System Input"]
-    B --> C{"Phonological Analysis"}
-    C -->|"Minimal Pairs Found"| D["Contrastive Distribution"]
-    C -->|"Mutually Exclusive Environments"| E["Complementary Distribution"]
-    
-    D --> F["Separate Phonemes <br> (e.g., /t/ vs /d/)"]
-    E --> G["Allophones of Same Phoneme <br> (e.g., [p] vs [pʰ])"]
-    
-    H["Voice Onset Time (VOT) Continuum"] --> I["Categorical Perception Mechanism"]
-    I --> J["Perceptual Boundary Threshold"]
-    J -->|"Below Threshold"| K["Perceived as Voiced /b/ or /g/"]
-    J -->|"Above Threshold"| L["Perceived as Voiceless /p/ or /k/"]
-    
-    M["Phonotactic Constraints"] --> N["Syllable Structure Rules"]
-    N --> O["Onset Rules <br> (CC, CCC restrictions)"]
-    N --> P["Coda Rules <br> (e.g., [ŋ] restriction)"]
+flowchart TD
+  K["Korean: /l/"] --> K1["[l]"]
+  K["Korean: /l/"] --> K2["[r]"]
+  E1["English: /l/"] --> E3["[l]"]
+  E2["English: /r/"] --> E4["[r]"]
 ```
 
----
+([[COGS 101C Lecture 03 Slides.pdf#page=9|S9]]: one phoneme with two allophones in Korean, two separate phonemes in English)
 
-## 4. Quantitative & Statistical Formalism
+**Hindi [p] and [pʰ].** Here the situation flips.
 
-*(Note: While formal quantitative modeling of speech categorization utilizes logistic psychometric functions, explicit mathematical equations were not introduced in Lecture 3. Below is the standard psychometric identification function modeling categorical perception identification probabilities).*
+| Hindi | gloss |
+| --- | --- |
+| फल phal [pʰəl] | 'fruit' |
+| पल pal [pəl] | 'moment' |
+| बल bal [bəl] | 'strength' |
 
-The probability $P(/p/)$ of identifying a speech token along a Voice Onset Time (VOT) continuum as a voiceless stop is standardly modeled using a logistic function:
+([[COGS 101C Lecture 03 Slides.pdf#page=11|S11]])
 
-$$P(/p/) = \frac{1}{1 + e^{-k(\text{VOT} - \text{VOT}_0)}}$$
+English treats [p] and [pʰ] as allophones of one phoneme /p/, while Hindi has separate phonemes /p/ and /pʰ/ ([[COGS 101C Lecture 03 Slides.pdf#page=11|S11]]). [pʰəl] and [pəl] form a minimal pair in Hindi ([[COGS 101C Lecture 03 Slides.pdf#page=11|S11]]).
 
-Where:
-- $\text{VOT}$ = Voice onset time in milliseconds.
-- $\text{VOT}_0$ = The phonemic category boundary threshold (point of 50% crossover).
-- $k$ = Slope parameter governing the steepness of the categorical perception boundary shift.
+```mermaid
+flowchart TD
+  E["English: /p/"] --> E1["[p]"]
+  E["English: /p/"] --> E2["[pʰ]"]
+  H1["Hindi: /p/"] --> H3["[p]"]
+  H2["Hindi: /pʰ/"] --> H4["[pʰ]"]
+```
 
----
+([[COGS 101C Lecture 03 Slides.pdf#page=11|S11]])
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+## Contrastive vs. complementary distribution
 
-> [!question] Drill 1: Phonemic Analysis & Minimal Pairs
-> A linguist analyzing an unwritten indigenous language discovers the words `[pat]` (meaning "leaf") and `[bat]` (meaning "stone"). Furthermore, `[pat]` and `[patʰ]` (with an aspirated release) are found to occur in free variation with no change in meaning. Based on phonological theory, what is the phonemic status of `[p]` and `[b]`, and what is the status of `[p]` and `[pʰ]`?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > 1. **`[p]` and `[b]` are in contrastive distribution:** Because `[pat]` and `[bat]` form a minimal pair (identical except for the initial segment, which shifts word meaning), `[p]` and `[b]` are distinct phonemes (`/p/` and `/b/`) in this language.
-> > 2. **`[p]` and `[pʰ]` are allophones of the same phoneme:** Because they occur in free variation without altering word meaning (noncontrastive), they represent allophonic variants of a single underlying phoneme (analogous to English /p/ allophones).
+Two sounds are either in **contrastive distribution** (their use distinguishes word meanings, so they are phones of separate phonemes) or in **complementary distribution** (never found in the same phonetic environment, and predictable from the context, so they are allophones of the same phoneme) ([[COGS 101C Lecture 03 Slides.pdf#page=13|S13]]).
 
-> [!question] Drill 2: Complementary Distribution vs. Contrastive Distribution
-> You are given a dataset where phone `[x]` always appears immediately before high vowels (`[i]`, `[u]`), while phone `[h]` never appears before high vowels and only appears before low vowels (`[a]`, `[æ]`). The two sounds never occur in identical phonetic environments. Are `[x]` and `[h]` allophones of the same phoneme or separate phonemes, and what distribution do they exhibit?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > They are in **complementary distribution** and represent **allophones of the same phoneme**. Because they are never found in the same phonetic environment and their occurrences are strictly predictable by context (high vs. low vowels), they do not form minimal pairs and do not contrastively signal differences in word meaning.
+| | Contrastive distribution | Complementary distribution |
+| --- | --- | --- |
+| Sounds occur | in the same environment, and swapping them changes the word | never in the same phonetic environment ([[COGS 101C Lecture 03 Slides.pdf#page=13\|S13]]) |
+| Predictable from context? | no | yes |
+| What we say | "They are phones of separate phonemes" ([[COGS 101C Lecture 03 Slides.pdf#page=13\|S13]]) | "They are allophones of the same phoneme" ([[COGS 101C Lecture 03 Slides.pdf#page=13\|S13]]) |
 
-> [!question] Drill 3: Categorical Perception & Voice Onset Time
-> In a categorical perception experiment using synthesized speech along a VOT continuum from 0ms to 60ms, a monolingual English speaker hears stimuli at 10ms, 15ms, 40ms, and 45ms. If 10ms and 15ms are judged as identical sounding, but 15ms and 40ms are judged as categorically different sounds, what psychological phenomenon explains this, and what happens to within-category acoustic differences?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > This demonstrates **categorical perception**. Differences *within* a category (e.g., 10ms vs. 15ms) are perceptually compressed, causing listeners to hear them as the same phoneme. Differences *across* the category boundary (e.g., 15ms vs. 40ms, straddling the phonemic boundary) are sharply expanded, allowing listeners to effortlessly map continuous acoustic inputs onto discrete mental phonemes (`/b/` vs. `/p/`).
+([[COGS 101C Lecture 03 Slides.pdf#page=13|S13]])
 
-> [!question] Drill 4: Phonotactic Constraints & Syllable Structure
-> A native English speaker is asked to evaluate two nonsense words as potential English vocabulary items: `[spɹɪŋk]` and `[ŋbɪt]`. The speaker immediately rejects `[ŋbɪt]` as impossible, while accepting `[spɹɪŋk]` as phonotactically legal. Using your knowledge of English phonotactics, explain why `[ŋbɪt]` violates English phonotactic constraints.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > `[ŋbɪt]` violates English **phonotactic constraints** regarding the distribution of the velar nasal `[ŋ]`. In English, the phone `[ŋ]` can **only** occur in syllable coda position (e.g., *king*, *strength*), never as an onset at the beginning of a syllable. Placing `[ŋ]` in onset position before a vowel violates the language-specific structural rules governing permissible phone sequences.
+### Solving a phonology problem
+
+1. Read the instructions: which sounds are you investigating?
+2. Look over the dataset for minimal pairs.
+3. If you find minimal pairs, the sounds are in contrastive distribution and are phones of separate phonemes. You are done ([[COGS 101C Lecture 03 Slides.pdf#page=14|S14]]).
+
+What to do without minimal pairs is posed as an open question ([[COGS 101C Lecture 03 Slides.pdf#page=14|S14]]); the English plural below is the worked case.
+
+A practice problem asks about Spanish [d] and [ð]: decide whether they are allophones of one phoneme or of separate phonemes, name the distribution type, state a rule if they are in complementary distribution, and give minimal pairs if they are separate phonemes ([[COGS 101C Lecture 03 Slides.pdf#page=15|S15]]). The dataset and its answer are not given.
+
+## Environments and phonological rules: the English plural
+
+Adding the plural to an English noun means adding the phoneme /s/, but it is not always pronounced the same ([[COGS 101C Lecture 03 Slides.pdf#page=16|S16]]):
+
+| [s] | [z] | [əz] |
+| --- | --- | --- |
+| cats [kats] | dogs [dɒgz] | glasses [glasəz] |
+| hats [hats] | dads [dadz] | mazes [maɪzəz] |
+| weeks [wiks] | webs [wɛbz] | places [plasəz] |
+| cheeks [tʃiks] | fans [fanz] | slices [slaɪsəz] |
+| briefs [brifs] | bells [bɛlz] | blazes [bleɪzəz] |
+| chiefs [tʃifs] | jars [jɒrz] | wishes [wɪʃəz] |
+| months [mənθs] | bags [bagz] | edges [ɛdʒəz] |
+
+([[COGS 101C Lecture 03 Slides.pdf#page=17|S17]])
+
+To see why, list each phone's **phonetic environment**: the sounds before and after it. The convention is a blank ___ for the sound in question with the adjacent sounds written around it, and # marks a word boundary, the start or end of the word ([[COGS 101C Lecture 03 Slides.pdf#page=18|S18]]).
+
+| Plural pronounced | Environments (word-final sound before the plural) |
+| --- | --- |
+| [s] | t_# (cats, hats), k_# (weeks, cheeks), f_# (briefs, chiefs), θ_# (months) |
+| [z] | g_# (dogs, bags), d_# (dads), b_# (webs), n_# (fans), l_# (bells), r_# (jars) |
+| [əz] | s_# (glasses, places, slices), z_# (mazes, blazes), ʃ_# (wishes), ʒ_# (edges) |
+
+([[COGS 101C Lecture 03 Slides.pdf#page=18|S18]])
+
+The environment predicts the pronunciation ([[COGS 101C Lecture 03 Slides.pdf#page=19|S19]]):
+
+1. Pronounce [s] if the word ends in (f, k, t, or θ)
+2. Pronounce [z] if the word ends in (b, d, g, n, l, or r)
+3. Pronounce [əz] if the word ends in (s, z, ʃ, or ʒ)
+
+These are conventionally written as rules ([[COGS 101C Lecture 03 Slides.pdf#page=19|S19]]):
+
+$$/s/ \rightarrow [s] \;/\; (f, k, t, \theta)\ \_\_\_\ \#$$ ([[COGS 101C Lecture 03 Slides.pdf#page=19|S19]])
+$$/s/ \rightarrow [z] \;/\; (b, d, g, n, l, r)\ \_\_\_\ \#$$ ([[COGS 101C Lecture 03 Slides.pdf#page=19|S19]])
+$$/s/ \rightarrow [əz] \;/\; (s, z, ʃ)\ \_\_\_\ \#$$ ([[COGS 101C Lecture 03 Slides.pdf#page=19|S19]])
+
+Read each rule as: the phoneme (/s/) becomes (→) the allophone ([s], [z] or [əz]) in the environment (/) of the preceding sound(s), a BLANK SPACE for the sound itself, and the following sound(s); # is a word boundary ([[COGS 101C Lecture 03 Slides.pdf#page=19|S19]]).
+
+### Generalizing with natural classes
+
+Listing every phone is clumsy. Rules are made as general as possible by defining the environment in terms of **natural classes**, phonemes that share features, which shows the overall pattern in how people pronounce phonemes and words. To find natural classes, look at the rows and columns of the IPA chart ([[COGS 101C Lecture 03 Slides.pdf#page=20|S20]]). The final set of rules for the English plural ([[COGS 101C Lecture 03 Slides.pdf#page=21|S21]]):
+
+1. Pronounce [s] if the word ends in a voiceless sound: /s/ → [s] / Voiceless Sound ___ #
+2. Pronounce [z] if the word ends in a voiced sound: /s/ → [z] / Voiced Sound ___ #
+3. Pronounce [əz] if the word ends in [s] or [z] or [ʃ] or [ʒ]: /s/ → [əz] / (Post)Alveolar Fricative ___ # ([[COGS 101C Lecture 03 Slides.pdf#page=21|S21]])
+
+The general template is: /phoneme/ becomes [allophone] in-the-environment between *description of preceding sound* __blank__ *description of following sound* ([[COGS 101C Lecture 03 Slides.pdf#page=21|S21]]).
+
+## Types of phonological rules
+
+Phonology has five types of rule ([[COGS 101C Lecture 03 Slides.pdf#page=22|S22]]).
+
+| Type | What happens | Example |
+| --- | --- | --- |
+| Assimilation | a phoneme becomes more similar to neighboring phonemes | English plural voicing; *impossible* [ɪm] vs. *indeed* [ɪn] ([[COGS 101C Lecture 03 Slides.pdf#page=23\|S23]]) |
+| Dissimilation | a phoneme becomes less similar than neighboring phonemes | Greek /epta/ pronounced [efta] ([[COGS 101C Lecture 03 Slides.pdf#page=24\|S24]]) |
+| Aspiration | voiceless stops become aspirated at the beginning of a stressed syllable in English | pat [pʰæt], top [tʰap] ([[COGS 101C Lecture 03 Slides.pdf#page=25\|S25]]) |
+| Deletion | phonemes are removed | English /h/ may be deleted in unstressed syllables ([[COGS 101C Lecture 03 Slides.pdf#page=26\|S26]]) |
+| Insertion | a phoneme is inserted between other phonemes | dance /dæns/ → [dænts] ([[COGS 101C Lecture 03 Slides.pdf#page=27\|S27]]) |
+
+**Assimilation.** The English plural rule assimilates the voicing of the sound that preceded it, which is why it is called voicing assimilation. The nasal in the prefix *in-* assimilates the place of the sound after it ([[COGS 101C Lecture 03 Slides.pdf#page=23|S23]]):
+
+$$/n/ \rightarrow [m] \;/\; \_\_\_\ \text{Bilabial Consonant}$$ ([[COGS 101C Lecture 03 Slides.pdf#page=23|S23]])
+$$/n/ \rightarrow [n] \;/\; \_\_\_\ \text{Alveolar Consonant}$$ ([[COGS 101C Lecture 03 Slides.pdf#page=23|S23]])
+
+There can also be manner assimilation ([[COGS 101C Lecture 03 Slides.pdf#page=23|S23]]); no example is given.
+
+**Dissimilation.** In Greek, stops become fricatives when followed by other stops: /epta/ is pronounced [efta] and /ktizma/ is pronounced [xtizma] ([[COGS 101C Lecture 03 Slides.pdf#page=24|S24]]). The general rule is:
+
+$$\text{Stop} \rightarrow \text{Fricative} \;/\; \_\_\_\ \text{Stop}$$ ([[COGS 101C Lecture 03 Slides.pdf#page=24|S24]])
+
+Specific cases are /p/ → [f] / ___t and /k/ → [x] / ___t ([[COGS 101C Lecture 03 Slides.pdf#page=24|S24]]).
+
+**Aspiration.** Stop consonants are sometimes breathy (aspirated) near the end of pronouncing them. In English, voiceless stops become aspirated at the beginning of a stressed syllable ([[COGS 101C Lecture 03 Slides.pdf#page=25|S25]]). *stop* appears as an example word with no transcription given ([[COGS 101C Lecture 03 Slides.pdf#page=25|S25]]).
+
+**Deletion.** "He handed her his hat" could be pronounced "He handed 'er 'is 'at", [hi hændəd r̩ ɪz æt] ([[COGS 101C Lecture 03 Slides.pdf#page=26|S26]]).
+
+**Insertion.** Insertion usually occurs when neighboring sounds are very similar and hard to say back-to-back. If a nasal is followed by a voiceless fricative, a voiceless stop with the same place of articulation as the nasal is inserted between them: dance /dæns/ → [dænts] and strength /stɹɛŋθ/ → [stɹɛŋkθ] ([[COGS 101C Lecture 03 Slides.pdf#page=27|S27]]).
+
+$$\emptyset \rightarrow \text{Voiceless Stop} \;/\; \text{Nasal}\ \_\_\_\ \text{Voiceless Fricative}$$ ([[COGS 101C Lecture 03 Slides.pdf#page=27|S27]])
+
+
+
+## Perceiving phonemes
+
+Contrast is essential for language to work, which links back to "discreteness" as a design feature. Humans can make an infinite number of phones that vary continuously, and languages turn this continuous variety into a set of discrete elements, the phonemes. Speakers learn to pay attention to the contrasts that matter in their native language (phonemes) and ignore the ones that don't (allophones) ([[COGS 101C Lecture 03 Slides.pdf#page=28|S28]]).
+
+The phoneme is a "platonic ideal" of a speech sound, written with slashes. The ways speakers actually pronounce it, the physical things in the world, are allophones, and a speaker's voice, pitch and accent also shape the actual pronunciation. So production is highly variable, yet we perceive speech sounds easily ([[COGS 101C Lecture 03 Slides.pdf#page=29|S29]]).
+
+> [!definition] Categorical perception
+> People perceive entities differently after learning to categorize them: differences within categories are compressed, and differences across categories are expanded. Items along a continuum are perceived as more or less similar than they really are, because of how they are categorized ([[COGS 101C Lecture 03 Slides.pdf#page=30|S30]]).
+
+Speakers have categorical perception of the phonemes of their native language, and literally lose the ability to hear allophonic variation. A newborn can perceive differences between all phones and loses that ability while specializing in the native language ([[COGS 101C Lecture 03 Slides.pdf#page=30|S30]]). Language development is covered later in the course.
+
+### The VOT evidence
+
+The voiced/voiceless distinction between stops lies in the precise timing of when the vocal folds start vibrating, the **voice onset time (VOT)**. [g] and [k] differ only in voicing, and [k] has a longer VOT: with a hand on your throat, vibration takes longer to feel for [ka] than for [ga] ([[COGS 101C Lecture 03 Slides.pdf#page=31|S31]]).
+
+Experiment: synthesize velar stops with varying VOTs (10, 20, 30, 40 or 50 ms, followed by the same vowel) and ask listeners whether they heard [ga] or [ka]. The question is whether intermediate VOTs sound like /g/, /k/ or something in between ([[COGS 101C Lecture 03 Slides.pdf#page=32|S32]]).
+
+> [!figure] Waveforms and spectrograms: stops at 0, 30 and 60 ms VOT
+> Three waveforms (a, b, c) with matching spectrograms, labelled 0ms VOT, 30ms VOT and 60ms VOT, illustrate the stimuli that differ only in VOT. ([[COGS 101C Lecture 03 Slides.pdf#page=32|S32]])
+
+Two competing predictions are drawn as identification curves, with VOT in milliseconds from 0 to 60 on the horizontal axis and /g/-identification in % on the vertical axis ([[COGS 101C Lecture 03 Slides.pdf#page=35|S35]]).
+
+> [!figure] Line graphs: continuous vs. categorical perception in an identification task
+> Continuous perception: /g/-identification falls in a straight line from 100% at 0 ms VOT to 0% at 60 ms. Categorical perception: identification stays at 100% ("ga") over the first stretch of the axis, drops steeply between roughly the 20 and 40 ms ticks, then stays near 0% ("ka") out to 60 ms (bend positions read from the graph). *Schematic sketch, not real data.* ([[COGS 101C Lecture 03 Slides.pdf#page=35|S35]])
+
+The bad-bat demo plays sounds along a continuum between BAD and BAT, then plays pairs of adjacent sounds and asks whether the two in each pair are the same or different ([[COGS 101C Lecture 03 Slides.pdf#page=36|S36]]). The demo's answers for the ten pairs are ([[COGS 101C Lecture 03 Slides.pdf#page=37|S37]]):
+
+| Pair | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Answer | Same | Same | Different | Different | Same | Different | Different | Same | Same | Different |
+
+The identification curve from the demo has a steep drop between two plateaus, with the **phonemic boundary / category boundary** at the steep part ([[COGS 101C Lecture 03 Slides.pdf#page=38|S38]]).
+
+> [!figure] Line graph: percent identification as /b/ against VOT (ms)
+> The horizontal axis runs from 10 to 40 ms VOT and the vertical axis from 0 to 100% identification as /b/. Identification stays high ("sounds like /b/") at short VOTs, falls steeply around 20 to 30 ms, and stays low ("sounds like /p/") at longer VOTs. A dashed vertical line marks the phonemic boundary / category boundary. ([[COGS 101C Lecture 03 Slides.pdf#page=38|S38]])
+
+Other thoughts: other animal species also perceive speech sounds categorically (chinchillas, Kuhl & Miller, 1976), and we perceive other continuous stimuli categorically too, such as color ([[COGS 101C Lecture 03 Slides.pdf#page=39|S39]]).
+
+> [!warning] Common confusion
+> Phones vary continuously (like VOT), but phonemes are discrete categories. Allophones are different physical pronunciations of one phoneme, and speakers of the language cannot easily hear the difference. Phonemes vary across languages ([[COGS 101C Lecture 03 Slides.pdf#page=40|S40]]).
+
+Takeaways: phonemes are discrete categories of speech sounds in our minds; speech sounds are actually continuous in their features, but languages carve up that continuous space differently; allophones of a phoneme occur in predictable environments; and speech is messy and continuous but largely perceived as tidy and categorical ([[COGS 101C Lecture 03 Slides.pdf#page=40|S40]]).
+
+## Phonotactics
+
+**Phonotactics** are the rules on how phones can be combined with each other. **Phonotactic constraints** say what sound sequences are possible, and not possible, in a given language. For example, the velar nasal [ŋ] ("ng") only happens at the end of syllables in English ([[COGS 101C Lecture 03 Slides.pdf#page=42|S42]]). The constraints come from examining which sequences occur and which don't, and native speakers agree strongly about which combinations COULD be words in their language ([[COGS 101C Lecture 03 Slides.pdf#page=42|S42]]).
+
+The question is which of Timp, Flezk, Rog, Beh, Mbotto, Spink, Psore and Bod could be words in English ([[COGS 101C Lecture 03 Slides.pdf#page=43|S43]]).
+
+> [!figure] Bar chart: "Sounds like English" ratings for eight words
+> The bars for bod, timp, rog and spink are tall (shaded); the bars for beh, psore, flezk and mbotto (hatched) are shorter, with mbotto the lowest. The vertical axis runs from 0 to 5; the bars carry no value labels. ([[COGS 101C Lecture 03 Slides.pdf#page=44|S44]])
+
+### English syllable types
+
+In the table, the example words (a, at, ask; no, not, ramp) show each pattern, where V stands for a vowel position and C for a consonant position ([[COGS 101C Lecture 03 Slides.pdf#page=45|S45]]).
+
+| V-initial | CV | CCV | CCCV |
+| --- | --- | --- | --- |
+| V: a | CV: no | CCV: flew | CCCV: spree |
+| VC: at | CVC: not | CCVC: flute | CCCVC: spleen |
+| VCC: ask | CVCC: ramp | CCVCC: flutes | CCCVCC: strength |
+| VCCC: asked | CVCCC: ramps | CCVCCC: crafts | CCCVCCC: strengths |
+
+([[COGS 101C Lecture 03 Slides.pdf#page=45|S45]])
+
+English allows up to 3 consonants in an onset or coda, but there are rules about which ones work ([[COGS 101C Lecture 03 Slides.pdf#page=46|S46]]):
+
+- In CC onsets, the first C must be a stop or a fricative and the second C a liquid or glide (flew, crafts). ([[COGS 101C Lecture 03 Slides.pdf#page=46|S46]])
+- In CCC onsets, the first C must be [s], the second a voiceless stop and the third a liquid or glide (strengths). ([[COGS 101C Lecture 03 Slides.pdf#page=46|S46]])
+- Some sounds only occur in codas: [ŋ] can only happen in coda position (king). ([[COGS 101C Lecture 03 Slides.pdf#page=46|S46]])
+
+These rules explain why some of the non-words sounded wrong: *mbotto (mb is not a possible onset), *psore (ps is not a possible onset), *flezk (zk is not a possible coda) ([[COGS 101C Lecture 03 Slides.pdf#page=47|S47]]).
+
+### Other languages
+
+| Korean | Japanese | Hawaiian |
+| --- | --- | --- |
+| V | V | V |
+| CV | CV | CV |
+| CVC | CVC (this coda has to be a nasal) | |
+| VCC | | |
+| CVCC | | |
+
+([[COGS 101C Lecture 03 Slides.pdf#page=48|S48]]). Some Korean dialects do not allow CC clusters, for example [ilk ta] or [ik ta] "to read" ([[COGS 101C Lecture 03 Slides.pdf#page=48|S48]]).
+
+Consonant clusters differ too. Polish allows up to 5 or 6 in a row (CCCCC, CCCCCC, e.g. /zvzgl/, /mpstf/, /ntʂzvj/), and Georgian 6+ (e.g. /gvprtskvni/, /mts'vrtneli/, "trainer") ([[COGS 101C Lecture 03 Slides.pdf#page=49|S49]]).
+
+### Phonotactics and foreign accents
+
+Spanish does not allow [s] to precede a stop as an onset. Speakers internalize their native phonotactics and often struggle to change them in a second language, so native Spanish speakers often pronounce English words like *string* with an "e" in front (*estring*) ([[COGS 101C Lecture 03 Slides.pdf#page=50|S50]]).
+
+## Know for the exam
+
+- [ ] Define the terms phone and phoneme and explain how they are conceptually different ([[COGS 101C Lecture 03 Slides.pdf#page=51|S51]])
+- [ ] Identify minimal pairs from a dataset and describe what the presence of minimal pairs in a language demonstrates about its phonemic inventory ([[COGS 101C Lecture 03 Slides.pdf#page=51|S51]])
+- [ ] Identify phones that are in complementary distribution from a dataset and explain what this distribution demonstrates about a language's phonemic inventory ([[COGS 101C Lecture 03 Slides.pdf#page=51|S51]])
+- [ ] Understand what the categorical perception of speech is and how it relates to phonemes ([[COGS 101C Lecture 03 Slides.pdf#page=51|S51]])
+- [ ] Define phonotactic constraints ([[COGS 101C Lecture 03 Slides.pdf#page=51|S51]])
+- [ ] Name the five types of phonological rule ([[COGS 101C Lecture 03 Slides.pdf#page=22|S22]])

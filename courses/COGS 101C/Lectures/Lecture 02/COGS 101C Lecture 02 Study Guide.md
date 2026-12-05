@@ -1,170 +1,270 @@
-# COGS 101C — Lecture 02: Phonetics
+# COGS 101C Lecture 02: Phonetics
 
-> [!abstract] Executive Summary & Scope
-> This lecture introduces **phonetics**, the scientific subfield of linguistics dedicated to the systematic study of human speech sounds across three core branches: articulatory, acoustic, and auditory phonetics. Because standard writing systems (orthography) exhibit opaque, many-to-many mappings between letters and sounds, linguists utilize the **International Phonetic Alphabet (IPA)** to establish a standardized, one-to-one correspondence between phonetic symbols and physical speech sounds. The lecture details the articulatory mechanics of consonants (classified by place of articulation, manner of articulation, and voicing) and vowels (classified by height, backness, and rounding), while also examining suprasegmental features such as length, stress, pitch, intonation, and tone that modulate speech utterances.
+## What this lecture is about
 
----
+Phonetics is the subfield of linguistics that systematically studies the sounds of human speech ([[COGS 101C Lecture 02 Slides.pdf#page=3|S3]]). It sits first in the list of levels of linguistic analysis, ahead of phonology, morphology, syntax, semantics and pragmatics ([[COGS 101C Lecture 02 Slides.pdf#page=2|S2]]). You learn to describe a speech sound three ways: how it is produced, how it travels, and how it is received. Then you learn the International Phonetic Alphabet (IPA), which is based on the way sounds are produced in the human vocal tract ([[COGS 101C Lecture 02 Slides.pdf#page=16|S16]]), and the suprasegmental features such as stress and tone that go on top of phones ([[COGS 101C Lecture 02 Slides.pdf#page=32|S32]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Three branches, one speech chain
 
-### Levels of Linguistic Analysis & Branches of Phonetics
-* **Hierarchy of Linguistic Analysis:** Language structure is hierarchically organized across distinct levels:
-  * **Phonetics:** Study of raw, physical speech sounds `(Slides 2–3)`.
-  * **Phonology:** Study of how sounds function systematically within a particular language `(Slide 2)`.
-  * **Morphology:** Study of word formation and internal structure `(Slide 2)`.
-  * **Syntax:** Study of sentence structure and grammatical rules `(Slide 2)`.
-  * **Semantics:** Study of literal meaning in language `(Slide 2)`.
-  * **Pragmatics:** Study of meaning in context and language use `(Slide 2)`.
-* **The Three Branches of Phonetics:** Phonetics analyzes speech via three specialized domains `(Slide 3)`:
-  * **Articulatory Phonetics:** Investigates how speech sounds are physically produced by the vocal tract.
-  * **Acoustic Phonetics:** Investigates how speech sounds are transmitted through the air as physical waves.
-  * **Auditory Phonetics:** Investigates how speech sounds are perceived and received by the human ear and auditory cortex.
+Phonetics splits by what part of the journey of a sound you study ([[COGS 101C Lecture 02 Slides.pdf#page=3|S3]]):
 
-### Acoustic & Physiological Foundations of Speech
-* **Physical Nature of Sound:** Sound is formally defined as the mechanical movement of air molecules `(Slide 5)`.
-* **Spectrographic Analysis:** 
-  * A spectrogram visualizes speech sounds as frequency spectra over time `(Slide 7)`.
-  * Distinct speech sounds generate characteristic frequency spectra patterns known by linguists as **formants** `(Slide 8)`.
-* **Vocal Tract Physiology:** 
-  * Articulators responsible for shaping speech include the tongue, upper lip, lower lip, upper teeth, alveolar ridge (upper gum ridge), hard palate, velum (soft palate), uvula, pharyngeal wall, and glottis (the space between the vocal cords) `(Slide 9)`.
-  * Air driven upward from the lungs passes through the larynx, where vocal folds may or may not vibrate, before being dynamically shaped by supralaryngeal articulators `(Slides 10, 11, 41)`.
+| Branch | What it studies |
+| --- | --- |
+| Articulatory phonetics | How speech sounds are produced |
+| Acoustic phonetics | How speech sounds are transmitted |
+| Auditory phonetics | How speech sounds are received |
 
-### Orthography vs. The International Phonetic Alphabet (IPA)
-* **Orthography Limitations:** 
-  * Orthography refers to the conventional spelling system of a language `(Slide 15)`.
-  * English orthography lacks transparency, resulting in non-obvious, many-to-many mappings between letters and sounds `(Slides 14–15)`:
-    * *Example 1:* The words "cake" and "certain" begin with the identical letter "c", but represent entirely different phones—`[k]` and `[s]` `(Slide 15)`.
-    * *Example 2:* The words "sea" and "see" are spelled with different letters but share identical phones `[si]` `(Slide 15)`.
-* **International Phonetic Alphabet (IPA):**
-  * Provides a standardized written representation of speech sounds `(Slide 16)`.
-  * Maintains a strict **one-to-one correspondence** between phonetic symbols and physical speech sounds `(Slides 15–16, 29)`.
-  * Is structurally grounded in human vocal tract production mechanics `(Slide 16)`.
-  * Highlights that different natural languages draw upon vastly different sound inventories `(Slide 18)`.
-
-### Phonetic Classification: Consonants
-* **Consonant Definition:** Speech sounds produced with a significant constriction or closure somewhere in the vocal tract `(Slides 19–20)`. Consonants are classified along three independent phonetic parameters `(Slide 19)`:
-1. **Place of Articulation (Where is the constriction?):**
-   * **Bilabial:** Produced by contact between both lips `[b]`, `[m]` `(Slide 21)`.
-   * **Labiodental:** Produced by upper teeth touching the lower lip `[f]`, `[v]` `(Slides 21, 41)`.
-   * **Dental:** Produced by the tongue touching the upper teeth `[θ]` ("th") `(Slides 21, 41)`.
-   * **Alveolar:** Produced by the tongue touching the alveolar ridge `[d]`, `[n]`, `[l]`, `[t]`, `[s]`, `[z]` `(Slides 21, 41)`.
-   * **Post-Alveolar:** Produced by the tongue touching just behind the alveolar ridge `[ʃ]` ("sh") `(Slide 21)`.
-   * **Retroflex:** Produced by curling the tongue tip backward so its underside touches the post-alveolar region `(Slide 21)`.
-   * **Palatal:** Produced by raising the tongue toward the hard palate `[j]` ("yuh") `(Slides 21, 41)`.
-   * **Velar:** Produced by the tongue touching the velum (soft palate) `[k]`, `[g]`, `[ŋ]` `(Slides 21, 41)`.
-   * **Uvular:** Produced by the tongue touching the uvula `(Slides 21, 41)`.
-   * **Pharyngeal:** Produced by the tongue contacting the back of the pharyngeal wall `(Slides 21, 41)`.
-   * **Glottal:** Produced at the glottis via vocal fold action `[ʔ]` ("uh-oh") `(Slide 21)`.
-2. **Manner of Articulation (What type of constriction?):**
-   * **Stops / Plosives:** Total closure of the vocal tract, completely arresting airflow `(Slides 24–25)`. Stops feature many different frequencies present and occur rapidly `(Slide 24)`.
-   * **Fricatives:** Very constricted airflow causing turbulent friction `(Slide 25)`. Fricatives feature limited frequency presence and can be sustained continuously `(Slide 24)`.
-   * **Affricates:** A complete stop immediately followed by a fricative release, such as `[tʃ]` ("church") and `[dʒ]` ("judge") `(Slide 25)`.
-   * **Nasals:** Complete oral closure combined with a lowered velum, allowing air to escape exclusively through the nasal cavity `[m]`, `[n]`, `[ŋ]` `(Slides 25, 41)`.
-   * **Taps / Flaps:** Rapid ballistic movement where the tongue briefly strikes the roof of the mouth `[ɾ]` (as in "butter") `(Slide 25)`.
-   * **Trills:** A series of rapid, short bursts of aerodynamic vibration `[ʙ]`, `[r]` `(Slide 25)`.
-   * **Liquids (Lateral Approximants):** Incomplete oral closure featuring lateral side passages around the tongue for airflow `(Slide 25)`.
-   * **Glides:** Minimal oral constriction, acting as semivowels `[w]`, `[j]` `(Slide 25)`.
-   * **Click Consonants:** Special pulmonic/velaric suction stops found in language families such as Khoisan `(Slide 30)`.
-3. **Voicing (Vocal Cord Vibration):**
-   * **Voiced:** Produced while the vocal folds are held in close approximation, resulting in periodic vibration `(Slide 26)`.
-   * **Voiceless (Unvoiced):** Produced while the vocal folds remain apart, allowing air to pass freely without vibration `(Slide 26)`.
-   * English features minimal pairs distinguished solely by voicing, such as `[s]` vs. `[z]` and `[θ]` vs. `[ð]` `(Slide 26)`.
-
-### Phonetic Classification: Vowels
-* **Vowel Definition:** Speech sounds produced without any significant constriction or turbulence in the vocal tract; shaped entirely by static or dynamic tongue and lip postures `(Slides 27, 29)`. Vowels are defined by three geometric parameters `(Slide 27)`:
-  1. **Height:** Vertical displacement of the tongue relative to the roof of the mouth (high/close vs. low/open) `(Slide 27)`.
-  2. **Backness:** Horizontal tongue position within the oral cavity (front vs. central vs. back) `(Slide 27)`.
-  3. **Rounding:** Degree of lip protrusion and circular constriction (rounded vs. unrounded) `(Slide 27)`.
-* **Nasal Vowels:** Vowels articulated concurrently with a lowered velum, allowing simultaneous nasal resonance, denoted in IPA with a tilde `[ã]` `(Slide 41)`.
-
-### Suprasegmental Features
-* **Suprasegmental Definition:** Phonetic features that operate "on top" of individual phones, modifying the overarching acoustic style and prosody of utterances `(Slide 32)`.
-* **Core Suprasegmental Parameters:**
-  * **Length:** Temporal duration of a phone, denoted in IPA with the length mark `ː` `(Slide 33)`. Some languages use length contrastively to alter lexical meaning (e.g., Finnish `[muta]` meaning "mud" vs. `[muːta]` meaning "some other") `(Slide 33)`.
-  * **Stress:** Relative prominence assigned to syllables within a word, marked in IPA using primary `[ˈ]` and secondary `[ˌ]` stress diacritics `(Slide 35)`. Stress patterns can alter lexical meaning or grammatical category in English (e.g., noun `REH-kerd` vs. verb `ruh-CORDed`) `(Slide 36)`.
-  * **Pitch & Intonation:** Variation in fundamental frequency (`FO`) across the length of an utterance, signaling syntactic structure or pragmatic intent (e.g., statements vs. questions) `(Slides 35, 37)`.
-  * **Tones:** Pitch contours applied systematically to individual syllables to create contrastive lexical meanings in tonal languages like Thai (5 distinct tones) and Mandarin Chinese `(Slides 38–40)`.
-
----
-
-## 2. Key Terminology & Comparative Taxonomy
-
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Phonetics** | The scientific subfield of linguistics dedicated to the systematic study of human speech sounds across articulatory, acoustic, and auditory dimensions `(Slide 3)`. |
-| **Orthography** | The conventional writing and spelling system of a particular language, characterized by non-transparent, many-to-many letter-to-sound mappings `(Slide 15)`. |
-| **International Phonetic Alphabet (IPA)** | A standardized phonetic notation system designed to provide a strict one-to-one correspondence between written symbols and human speech sounds based on vocal tract mechanics `(Slides 15–16)`. |
-| **Phone** | An individual, distinct physical speech sound produced by the human vocal apparatus `(Slides 12, 15)`. |
-| **Formants** | Characteristic bands of frequency spectra displayed on a spectrogram that correspond to the resonant acoustic properties of specific speech sounds `(Slide 8)`. |
-| **Place of Articulation** | The anatomical location within the vocal tract where a consonantal constriction or closure is executed (e.g., bilabial, alveolar, velar) `(Slides 19, 21)`. |
-| **Manner of Articulation** | The specific aerodynamic configuration and degree of constriction imparted to airflow in the vocal tract (e.g., stop, fricative, nasal) `(Slides 23, 25)`. |
-| **Voicing** | The acoustic parameter indicating whether the vocal cords are held in a vibrating (`voiced`) or non-vibrating (`voiceless`) state during phone production `(Slide 26)`. |
-| **Stop / Plosive** | A consonant produced by complete oral closure that totally arrests airflow, followed by a sudden acoustic release burst `(Slide 25)`. |
-| **Fricative** | A consonant produced by a narrow vocal tract constriction that generates continuous turbulent airflow and friction noise `(Slides 24–25)`. |
-| **Affricate** | A complex consonant composed of an immediate sequence of a complete stop followed directly by a fricative release (e.g., `[tʃ]`, `[dʒ]`) `(Slide 25)`. |
-| **Nasal** | A speech sound produced with complete oral closure and a lowered velum, routing airflow entirely through the nasal cavity `(Slides 25, 41)`. |
-| **Lateral Approximant (Liquid)** | A consonant produced with incomplete oral closure that leaves open side passages around the tongue for air to escape `(Slide 25)`. |
-| **Vowel** | A speech sound produced without vocal tract constriction, classified exclusively along three acoustic-articulatory dimensions: height, backness, and rounding `(Slide 27)`. |
-| **Suprasegmental** | Phonetic properties such as length, stress, tone, and intonation that overlay individual segmental phones to modulate utterance prosody `(Slide 32)`. |
-
----
-
-## 3. Structural Architecture & Systems Dynamics
+The speech chain pictures the whole journey from speaker to listener. The speaker's brain sends commands along motor nerves to the vocal muscles. The sound waves travel through the air. A feedback link carries the sound back to the speaker's own ear, and the listener's ear sends the signal along sensory nerves to the listener's brain ([[COGS 101C Lecture 02 Slides.pdf#page=4|S4]]).
 
 ```mermaid
-graph TD
-    A["Human Speech Production"] --> B["Suprasegmental Modulation"]
-    A --> C["Segmental Phones"]
-    
-    B --> B1["Length (Duration: ː)"]
-    B --> B2["Stress (Prosodic Prominence: ˈ / ˌ)"]
-    B --> B3["Pitch & Intonation (Contour Dynamics)"]
-    B --> B4["Tone (Lexical Pitch Contrast)"]
-    
-    C --> D["Consonants (Vocal Tract Constriction)"]
-    C --> E["Vowels (Unobstructed Airflow)"]
-    
-    D --> D1["Place of Articulation (Bilabial to Glottal)"]
-    D --> D2["Manner of Articulation (Stops, Fricatives, Nasals, etc.)"]
-    D --> D3["Voicing (Voiced vs. Voiceless)"]
-    
-    E --> E1["Height (High vs. Low Tongue Position)"]
-    E --> E2["Backness (Front vs. Back Tongue Position)"]
-    E --> E3["Rounding (Rounded vs. Unrounded Lips)"]
+flowchart LR
+    A["Linguistic level (speaker)"] --> B["Physiological level (speaker)"]
+    B --> C["Acoustic level"]
+    C --> D["Physiological level (listener)"]
+    D --> E["Linguistic level (listener)"]
 ```
 
----
+([[COGS 101C Lecture 02 Slides.pdf#page=4|S4]])
 
-## 4. Quantitative & Statistical Formalism
-*(Note: Lecture 02 focuses on qualitative articulatory, acoustic, and phonetic taxonomies. No mathematical or statistical formalisms are introduced in the source slide deck.)*
+## Acoustic phonetics: sound and spectrograms
 
----
+Sound is the movement of air molecules: regions where molecules are bunched together alternate with regions where they are spread out, and that pattern travels to the ear ([[COGS 101C Lecture 02 Slides.pdf#page=5|S5]]).
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+> [!figure] Diagram: air molecules and the matching wave
+> Bunched-up and spread-out bands of dots travel toward an ear, with a repeating wave drawn beneath them. Each bunched band lines up with a peak of the wave, so the wave is a picture of air movement. ([[COGS 101C Lecture 02 Slides.pdf#page=5|S5]])
 
-> [!question] Drill 1: Orthographic Opacity vs. IPA
-> Why is English orthography considered inadequate for linguistic analysis, and how does the International Phonetic Alphabet (IPA) resolve this limitation?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** English orthography exhibits an opaque, non-transparent mapping where letters and sounds lack a direct one-to-one relationship (e.g., the letter "c" maps to `[k]` in "cake" and `[s]` in "certain", whereas "sea" and "see" use different spellings for identical phones `[si]`). The IPA resolves this by establishing a strict, standardized **one-to-one correspondence** between written symbols and physical speech sounds based directly on human vocal tract production mechanics.
+Two displays turn a recording of speech into a picture. A **waveform** plots amplitude against time. A **spectrogram** plots frequency against time ([[COGS 101C Lecture 02 Slides.pdf#page=6|S6]]).
 
-> [!question] Drill 2: Consonant Classification Parameters
-> A linguist analyzes an unfamiliar consonant sound produced by complete airflow closure in the oral cavity, lowered velum allowing nasal resonance, and active vocal fold vibration. Classify this phone across its three defining consonantal parameters.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > 1. **Manner:** Nasal (because airflow is routed through the nasal cavity via a lowered velum).
-> > 2. **Voicing:** Voiced (because the vocal cords are actively vibrating).
-> > 3. **Place:** Requires specific articulatory contact information (e.g., bilabial for `[m]` or alveolar for `[n]`), but the combination of nasal manner and voicing is fully specified by the prompt's aerodynamic description.
+> [!definition] Spectrogram
+> A display with time along the horizontal axis and frequency up the vertical axis. A darker color means higher amplitude/intensity ([[COGS 101C Lecture 02 Slides.pdf#page=7|S7]]).
 
-> [!question] Drill 3: Vowel vs. Consonant Production Mechanics
-> Contrast the physical production mechanics of vowels versus consonants according to vocal tract geometry.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** Consonants are defined by the presence of a **constriction or closure** somewhere in the vocal tract and are classified by place of articulation, manner of articulation, and voicing. In contrast, vowels are produced **without constriction**, relying entirely on static or dynamic tongue positioning (height and backness) combined with lip posture (rounding).
+Why bother? Speech sounds have distinctive patterns of frequency spectra, which linguists call **formants**. The stripes in a spectrogram are the frequency spectra present in a given sound ([[COGS 101C Lecture 02 Slides.pdf#page=8|S8]]). That is what lets you recognize a sound, and even tell vowels apart, from its spectrogram.
 
-> [!question] Drill 4: Suprasegmental Contrast in Natural Language
-> Explain how suprasegmental features function in human speech, providing an example of how length or stress changes linguistic meaning.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** Suprasegmental features operate "on top" of individual segmental phones as prosodic styling elements (including length, stress, intonation, and tone). For example, **stress** can change lexical meaning and grammatical category in English (e.g., noun `REH-kerd` vs. verb `ruh-CORDed`), while **length** can be contrastive in languages like Finnish, where `[muta]` means "mud" and `[muːta]` means "some other."
+> [!figure] Spectrograms: formants of vowels
+> Eight small spectrograms, one per vowel ([i], [ɪ], [ɛ], [æ], [ɑ], [ɔ], [ʊ], [u]), each show dark horizontal bands at different heights, marked with arrows. A second pair of larger spectrograms has red dots tracing the bands. Each vowel has its own arrangement of bands. ([[COGS 101C Lecture 02 Slides.pdf#page=8|S8]])
+
+> [!figure] Waveform above a spectrogram of one utterance
+> The top panel plots amplitude over about 2.6 seconds, and the bottom panel plots frequency (up to about 5000 Hz) over the same time. Bursts of energy in the waveform line up with dark patches in the spectrogram. ([[COGS 101C Lecture 02 Slides.pdf#page=6|S6]])
+
+## Articulatory phonetics: how speech is produced
+
+Humans produce speech by bringing air from the lungs through the larynx, where the vocal folds might or might not vibrate. The articulators then shape that airflow ([[COGS 101C Lecture 02 Slides.pdf#page=41|S41]]). The articulators are the tongue, upper and lower lips, upper teeth, alveolar ridge (upper gum ridge), hard palate, velum (soft palate), uvula, pharyngeal wall and glottis (the space between the vocal cords). You do not need to memorize this list ([[COGS 101C Lecture 02 Slides.pdf#page=9|S9]]).
+
+> [!figure] Photo and MRI: vocal folds and vocal tract
+> One slide shows the vocal folds seen from above, and another shows an MRI of the vocal tract as someone speaks. Both link to videos. ([[COGS 101C Lecture 02 Slides.pdf#page=10|S10]], [[COGS 101C Lecture 02 Slides.pdf#page=11|S11]])
+
+> [!figure] Diagram: side view of the vocal tract
+> A cutaway of the head labels the nasal cavity, tongue, spine, vocal folds, esophagus (food) and trachea (air), with air flowing up from the trachea through the mouth. ([[COGS 101C Lecture 02 Slides.pdf#page=12|S12]])
+
+A hands-on walk-through of the tract, from the front to the back ([[COGS 101C Lecture 02 Slides.pdf#page=41|S41]]):
+
+- Lips: rounding your lips while saying "aaaaa" changes the vowel. Blocking airflow with the lips gives the consonants [b] and [p]. [[COGS 101C Lecture 02 Slides.pdf#page=41|S41]]
+- Teeth: the tip of the tongue between the teeth gives [θ] and [ð]. The top teeth against the bottom lip give [f] and [v]. [[COGS 101C Lecture 02 Slides.pdf#page=41|S41]]
+- Hard palate (the bony roof of the mouth): English has few palatal sounds, but the tongue rises toward the palate for the glide [j]. [[COGS 101C Lecture 02 Slides.pdf#page=41|S41]]
+- Alveolar ridge: the tip of the tongue blocking airflow here gives [t] and [d]. [l] and [n] are also made here, and some people make [s] and [z] here too. [[COGS 101C Lecture 02 Slides.pdf#page=41|S41]]
+- Velum (soft palate): when airflow is blocked in the mouth but allowed through the nasal cavity, you get the nasals [m], [n] and [ŋ]. Pulling the velum away from the back of the throat lets air into the nose. [[COGS 101C Lecture 02 Slides.pdf#page=41|S41]]
+- Tongue body against the velum gives [k] and [ɡ].
+- Uvula and pharynx: English doesn't use these articulators in its set of speech sounds. [[COGS 101C Lecture 02 Slides.pdf#page=41|S41]]
+
+Every different configuration of the articulators leads to a different acoustic output ([[COGS 101C Lecture 02 Slides.pdf#page=41|S41]]).
+
+## Phones and why we need the IPA
+
+**Phones** are speech sounds ([[COGS 101C Lecture 02 Slides.pdf#page=12|S12]]). Ordinary spelling is a poor way to write them down, because English orthography is not very transparent: the mappings between letters and sounds are not obvious ([[COGS 101C Lecture 02 Slides.pdf#page=14|S14]]).
+
+> [!definition] Orthography
+> The conventional spelling system of a language ([[COGS 101C Lecture 02 Slides.pdf#page=15|S15]]).
+
+A phonetic alphabet would have a one-to-one correspondence between symbol and sound, and English orthography does not do this ([[COGS 101C Lecture 02 Slides.pdf#page=15|S15]]):
+
+- "cake" and "certain" both start with the same letter but start with different phones, [k] and [s]. [[COGS 101C Lecture 02 Slides.pdf#page=15|S15]]
+- "sea" and "see" are spelled with different letters but have the same phones, [si]. [[COGS 101C Lecture 02 Slides.pdf#page=15|S15]]
+
+> [!figure] Cartoon: "ghoti"
+> A cartoon fish captioned "ghoti" makes the point about spelling. Beneath it, the underlined letters in Enough ("gh" as "f"), Women ("o" as "i") and Nation ("ti" as "sh") show how letters can stand for unexpected sounds. ([[COGS 101C Lecture 02 Slides.pdf#page=14|S14]])
+
+> [!definition] International Phonetic Alphabet (IPA)
+> A standardized representation of speech sounds in written form, with a 1-to-1 sound-to-symbol correspondence, based on the way sounds are produced in the human vocal tract ([[COGS 101C Lecture 02 Slides.pdf#page=16|S16]]).
+
+Every "letter" on the IPA chart is a symbol for a speech sound ([[COGS 101C Lecture 02 Slides.pdf#page=29|S29]]).
+
+> [!figure] Chart: the IPA consonant table and vowel diagram
+> On the left, a grid with places of articulation as columns (Bilabial, Labiodental, Dental, Alveolar, Post-alveolar, Retroflex, Palatal, Velar, Uvular, Pharyngeal, Glottal) and manners as rows (Plosive, Nasal, Trill, Tap or flap, Fricative, Lateral fricative, Approximant, Lateral approximant). On the right, a vowel diagram arranged front to back and high to low. Some cells are shaded grey; shading marks articulations judged to be impossible ([[COGS 101C Lecture 02 Slides.pdf#page=18|S18]]). ([[COGS 101C Lecture 02 Slides.pdf#page=17|S17]], [[COGS 101C Lecture 02 Slides.pdf#page=22|S22]])
+
+Different languages have different inventories of sounds. A version of the consonant chart highlights which consonants English uses, which Mandarin uses, and which both use ([[COGS 101C Lecture 02 Slides.pdf#page=18|S18]]).
+
+> [!figure] Chart: consonants used in English, Mandarin, or both
+> The same consonant grid is color-coded: red marks English consonants, blue marks Mandarin, purple marks both. Many cells are purple (for example [m], [p], [b], [k], [g], [f], [s], [j], [l]), while some are English only (for example [θ], [ð], [h]) or Mandarin only (for example [ʂ], [ʐ]). ([[COGS 101C Lecture 02 Slides.pdf#page=18|S18]])
+
+## Consonants
+
+> [!definition] Consonant
+> A speech sound produced with constriction/closure somewhere in the vocal tract. Three features define it: **place** (where is the constriction?), **manner** (what type of constriction?) and **voicing** (are the vocal cords vibrating?) ([[COGS 101C Lecture 02 Slides.pdf#page=19|S19]]).
+
+Place and manner correspond to the chart's layout: places are the columns and manners are the rows ([[COGS 101C Lecture 02 Slides.pdf#page=21|S21]], [[COGS 101C Lecture 02 Slides.pdf#page=25|S25]]). Neither list needs to be memorized.
+
+### Place of articulation
+
+Place is where the constriction is made ([[COGS 101C Lecture 02 Slides.pdf#page=20|S20]]).
+
+| Place | How it is made | Examples |
+| --- | --- | --- |
+| Bilabial | two lips touch each other | [b] [m] |
+| Labiodental | lips touch teeth | [f] [v] |
+| Dental | tongue touches teeth | [θ] "th" |
+| Alveolar | tongue touches alveolar ridge | [d] [n] |
+| Post-Alveolar | tongue touches behind ridge | [ʃ] "sh" |
+| Retroflex | tongue is curled so the bottom of it touches the post-alveolar region [[COGS 101C Lecture 02 Slides.pdf#page=21\|S21]] | |
+| Palatal | tongue touches hard palate | [ j ] "yuh" |
+| Velar | tongue touches velum (soft part near the back) | [k] [g] [ŋ] |
+| Uvular | tongue touches back of velum | |
+| Pharyngeal | tongue touches back of throat | |
+| Glottal | produced by your vocal chords | [ʔ] "uh-oh" |
+
+([[COGS 101C Lecture 02 Slides.pdf#page=21|S21]])
+
+> [!figure] Vocal-tract sketches and spectrograms: /ba/, /da/, /ga/
+> Three side-view sketches of the mouth with a red arrow at the point of constriction (lips for /ba/, further back for /da/, back of the mouth for /ga/), each above its spectrogram. Changing the place of constriction changes the spectrogram. ([[COGS 101C Lecture 02 Slides.pdf#page=20|S20]])
+
+### Manner of articulation
+
+Manner is the type of constriction ([[COGS 101C Lecture 02 Slides.pdf#page=23|S23]]).
+
+| Manner | What happens | Examples |
+| --- | --- | --- |
+| Stops / Plosives | closure, totally stop airflow | |
+| Fricatives | very constricted airflow | |
+| Affricates | a stop immediately followed by a fricative | [tʃ] "church", [dʒ] judge |
+| Nasals | vocal tract is completely closed and air comes out the nose [[COGS 101C Lecture 02 Slides.pdf#page=25\|S25]] | [m] [n] [ŋ] |
+| Taps / Flaps | tongue quickly touches roof | [ɾ], as in "butter" |
+| Trills | series of short bursts of air | [ʙ] [r] |
+| Liquids (aka lateral approximates) | closure is not complete (there are "side passages" for air to go through) [[COGS 101C Lecture 02 Slides.pdf#page=25\|S25]] | |
+| Glides | slight closure, almost vowels | [w] [j] |
+
+([[COGS 101C Lecture 02 Slides.pdf#page=25|S25]])
+
+Manner shows up acoustically. Fricatives have only a few frequencies present and can continue for a long time. Stops have many different frequencies present and happen very quickly ([[COGS 101C Lecture 02 Slides.pdf#page=24|S24]]).
+
+> [!figure] 3-D spectrograms: fricatives versus stops
+> The left panel shows broad horizontal bands that persist for a stretch of time (fricatives). The right panel shows tall, narrow vertical bursts spread across many frequencies (stops). ([[COGS 101C Lecture 02 Slides.pdf#page=24|S24]])
+
+### Voicing
+
+Consonants are also distinguished by voicing, whether or not your vocal chords are vibrating. "Voiced" means with vibration; "voiceless" (or unvoiced) means without. Voiced sounds are on the right within each pair of cells on the IPA chart ([[COGS 101C Lecture 02 Slides.pdf#page=26|S26]]).
+
+English has many voiced/voiceless pairs, such as [s] and [z], and [θ] and [ð] (as in "three" and "there") ([[COGS 101C Lecture 02 Slides.pdf#page=26|S26]]).
+
+> [!example] Worked example: naming features of a phone
+> To place [θ]: the tongue touches the teeth, so its place is dental ([[COGS 101C Lecture 02 Slides.pdf#page=21|S21]]). Its voicing is the other half of a pair: [θ] and [ð] are a voiceless/voiced pair, as in "three" and "there" ([[COGS 101C Lecture 02 Slides.pdf#page=26|S26]]). To place [m]: the two lips touch, so it is bilabial ([[COGS 101C Lecture 02 Slides.pdf#page=21|S21]]), and the vocal tract is completely closed with air coming out the nose, so it is a nasal ([[COGS 101C Lecture 02 Slides.pdf#page=25|S25]]).
+
+Not every language's sounds look like English's. Khoisan, for instance, has click consonants, and the word Khoisan is written in IPA as [kxʰoesaːn] ([[COGS 101C Lecture 02 Slides.pdf#page=30|S30]]).
+
+## Vowels
+
+> [!definition] Vowel
+> A speech sound produced without constriction (just tongue position). Three features define it: **height** (how close is the tongue to the roof of the mouth?), **backness** (how close is the tongue to the front or back of the mouth?) and **rounding** (are the lips rounded or not?) ([[COGS 101C Lecture 02 Slides.pdf#page=27|S27]]).
+
+The English vowel chart lays vowels out by height (high, mid, low) and backness (front, central, back). All the back vowels shown except the lowest one are marked rounded ([[COGS 101C Lecture 02 Slides.pdf#page=28|S28]]).
+
+| Height | Front | Central | Back (rounded vowels boxed on slide) |
+| --- | --- | --- | --- |
+| High | [i] Beat | | [u] Food |
+| High | [ɪ] Bit | | [ʊ] Foot |
+| Mid | [e] Bait | [ə] "uh" (sofa) | [o] Foe |
+| Mid | [ɛ] Bet | | [ɔ] Fraught |
+| Low | [æ] Bat | | [ɑ] Frog |
+
+([[COGS 101C Lecture 02 Slides.pdf#page=28|S28]])
+
+> [!figure] Diagram: tongue positions for English vowels
+> Two side views of the mouth show a colored line for the tongue shape of each vowel. For the front vowels ([i], [e], [ɛ], [a]) and the back vowels ([u], [o], [ɔ], [ɑ]) the tongue's highest point moves lower as you go down the list. ([[COGS 101C Lecture 02 Slides.pdf#page=28|S28]])
+
+Some languages also have nasal vowels: say an "aaaaa" vowel, then make it nasal, [ããããã] ([[COGS 101C Lecture 02 Slides.pdf#page=41|S41]]).
+
+> [!warning] Common confusion: consonant features versus vowel features
+> Consonants vary in place, manner and voicing. Vowels vary in height, backness and rounding. The reason is that consonants involve a constriction or closure of airflow, whereas vowels involve no constriction and differ only in tongue position ([[COGS 101C Lecture 02 Slides.pdf#page=29|S29]]).
+
+## Suprasegmental features
+
+Suprasegmental features go "on top" of phones. They are like the "style" of production. There are four: length, stress, intonation and tone ([[COGS 101C Lecture 02 Slides.pdf#page=32|S32]]).
+
+### Length
+
+Some phones can be produced for a long time, and the IPA symbol for this is ː. Notice how long the [i] sound is when you say beat, bead, bees, in IPA [bit], [bid], [bis] ([[COGS 101C Lecture 02 Slides.pdf#page=33|S33]]).
+
+Some languages use vowel length contrastively, meaning it contributes to a meaning difference. In Finnish, [muta] means "mud" and [muːta] means "some other", while [tapan] means "I kill" and [tapaːn] means "I meet" ([[COGS 101C Lecture 02 Slides.pdf#page=33|S33]]).
+
+### Syllable structure (a detour)
+
+A syllable has internal structure. It splits into an onset and a rhyme, and the rhyme splits into a nucleus and a coda ([[COGS 101C Lecture 02 Slides.pdf#page=34|S34]]). This detour is marked "not on quiz" ([[COGS 101C Lecture 02 Slides.pdf#page=34|S34]]).
+
+```mermaid
+flowchart TD
+    S["σ"] --> O[Onset]
+    S --> R[Rhyme]
+    R --> N[Nucleus]
+    R --> C[Coda]
+```
+
+([[COGS 101C Lecture 02 Slides.pdf#page=34|S34]])
+
+### Stress
+
+Syllables may be more or less stressed, written in IPA as ˈ and ˌ. The acoustic and articulatory correlates of stress are complex (length, loudness, more extreme vowels, and so on) ([[COGS 101C Lecture 02 Slides.pdf#page=35|S35]]). Compare FO-tuh-graf with fuh-TAH-grafee: the stressed syllable moves ([[COGS 101C Lecture 02 Slides.pdf#page=35|S35]]).
+
+Stress patterns can also be used contrastively, changing the meaning of the word. In English they often distinguish nouns from verbs ([[COGS 101C Lecture 02 Slides.pdf#page=36|S36]]):
+
+| Nouns | Verbs |
+| --- | --- |
+| She broke a world REH-kerd | She ruh-CORDed the play |
+| The CON-vickt was innocent | They kun-VICKTed him yesterday |
+
+([[COGS 101C Lecture 02 Slides.pdf#page=36|S36]])
+
+### Pitch and intonation
+
+We can talk in relatively higher and lower pitches, and pitch varies across the length of an utterance. In English, statements and questions typically have different pitch contours ([[COGS 101C Lecture 02 Slides.pdf#page=37|S37]]).
+
+### Tone
+
+Some languages use the pitch contours of individual syllables contrastively, so the contour changes the meaning of the word ([[COGS 101C Lecture 02 Slides.pdf#page=38|S38]]).
+
+> [!warning] Common confusion: intonation versus tone
+> Both involve pitch. Intonation is pitch across a whole utterance (in English, statements versus questions). Tone is the pitch contour of an individual syllable, used to tell words apart ([[COGS 101C Lecture 02 Slides.pdf#page=37|S37]], [[COGS 101C Lecture 02 Slides.pdf#page=38|S38]]).
+
+Thai has 5 tones that create meaning differences ([[COGS 101C Lecture 02 Slides.pdf#page=38|S38]]):
+
+| Tone | Example |
+| --- | --- |
+| MID | khā: 'to be stuck' |
+| LOW | khà: 'galangal' |
+| FALLING | khâ: 'value' |
+| HIGH | khá: 'to trade' |
+| RISING | khǎ: 'leg' |
+
+([[COGS 101C Lecture 02 Slides.pdf#page=38|S38]])
+
+Mandarin Chinese also uses tone contrastively ([[COGS 101C Lecture 02 Slides.pdf#page=40|S40]]):
+
+| Syllable | Meaning | Tone |
+| --- | --- | --- |
+| mā | mother | First tone (flat) |
+| má | numb | second tone (going up) |
+| mǎ | horse | third tone (down and up) |
+| mà | scold | fourth tone (going down) |
+| ma | question word | neutral tone (light) |
+
+([[COGS 101C Lecture 02 Slides.pdf#page=40|S40]])
+
+> [!figure] Pitch-contour plots: Thai and Mandarin tones
+> For Thai, a line plot shows five pitch curves (falling, high, mid, rising, low) over time. For Mandarin, a plot of pitch against time shows Tone 1 as a flat high bar, Tone 2 rising, Tone 3 dipping then rising, and Tone 4 falling steeply. ([[COGS 101C Lecture 02 Slides.pdf#page=38|S38]], [[COGS 101C Lecture 02 Slides.pdf#page=40|S40]])
+
+## Know for the exam
+
+- [ ] Define the branches of phonetics: articulatory (production), acoustic (transmission), auditory (reception) ([[COGS 101C Lecture 02 Slides.pdf#page=43|S43]], [[COGS 101C Lecture 02 Slides.pdf#page=3|S3]])
+- [ ] Recognize a spectrogram, and know that time runs along the horizontal axis, frequency up the vertical axis, and darker color means higher amplitude ([[COGS 101C Lecture 02 Slides.pdf#page=43|S43]], [[COGS 101C Lecture 02 Slides.pdf#page=7|S7]])
+- [ ] Use an IPA chart to name the features of a given phone, and to name a phone from listed features ([[COGS 101C Lecture 02 Slides.pdf#page=43|S43]])
+- [ ] Explain that consonants are classified by place and manner of articulation and voicing, and vowels by height, backness and roundness ([[COGS 101C Lecture 02 Slides.pdf#page=43|S43]], [[COGS 101C Lecture 02 Slides.pdf#page=29|S29]])
+- [ ] Name and give examples of suprasegmental features: length, stress, intonation, tone ([[COGS 101C Lecture 02 Slides.pdf#page=43|S43]], [[COGS 101C Lecture 02 Slides.pdf#page=32|S32]])
+- [ ] Explain why English spelling is a poor phonetic alphabet and what the IPA fixes ([[COGS 101C Lecture 02 Slides.pdf#page=15|S15]], [[COGS 101C Lecture 02 Slides.pdf#page=16|S16]])
+- [ ] Know that the list of articulators, the places of articulation and the manners of articulation do not need to be memorized, and that syllable structure is not on the quiz ([[COGS 101C Lecture 02 Slides.pdf#page=9|S9]], [[COGS 101C Lecture 02 Slides.pdf#page=21|S21]], [[COGS 101C Lecture 02 Slides.pdf#page=25|S25]], [[COGS 101C Lecture 02 Slides.pdf#page=34|S34]])
