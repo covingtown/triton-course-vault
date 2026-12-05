@@ -1,151 +1,166 @@
-# COGS 101C — Lecture 08: Bilingualism
+# COGS 101C Lecture 08: Bilingualism
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture explores the cognitive science of bilingualism, challenging historical misconceptions and establishing bilingualism as the global linguistic norm (representing over half of the world's population; Bialystok et al., 2012). It deconstructs the structural definitions and individual differences inherent in bilingualism—distinguishing simultaneous versus sequential acquisition, early versus late acquisition, and balanced versus dominant or passive proficiencies. The lecture addresses the controversial "Limited Capacity Hypothesis" and Proposition 227, demonstrating that apparent monolingual vocabulary advantages are artifacts of tests failing to account for vocabulary split across two linguistic contexts (Bialystok et al., 2010). Crucially, the module details the robust empirical phenomenon of **parallel activation** (or joint activation), where both languages remain active regardless of immediate communicative requirements, supported by cross-linguistic homograph/homophone studies (Friesen & Jared, 2012) and eye-tracking visual world paradigms (Blumenfeld & Marian, 2013). Finally, the lecture evaluates the **"bilingual advantage"** in executive function, cognitive flexibility, card-sorting performance (Bialystok et al., 2004; 2005), and delayed onset of Alzheimer's disease pathology (Bialystok, 2007; Schweizer et al., 2012).
+## What this lecture is about
 
----
+Bilingualism is the norm worldwide, but "bilingual" covers many different people, so researchers have to say which kind they mean ([[COGS 101C Lecture 08 Slides.pdf#page=2|S2]], [[COGS 101C Lecture 08 Slides.pdf#page=4|S4]]). Bilinguals differ by type, and outside and inside factors shape a bilingual child's development. An old pessimistic view, the Limited Capacity Hypothesis, is undercut by the evidence ([[COGS 101C Lecture 08 Slides.pdf#page=14|S14]], [[COGS 101C Lecture 08 Slides.pdf#page=17|S17]]). Both languages stay active at once (parallel activation), and the final topic is the "bilingual advantage" in executive function and its limits ([[COGS 101C Lecture 08 Slides.pdf#page=18|S18]], [[COGS 101C Lecture 08 Slides.pdf#page=39|S39]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Bilingualism is common, and hard to define
 
-### Defining Bilingualism & Typologies `(Slides 2–8)`
-- **Global Prevalence & Definitions:** 
-  - Bilingualism is the global norm rather than an exception; estimates indicate that more than half of the world's population is bilingual `(Bialystok et al., 2012, Slide 2)`.
-  - Grosjean (1989) defines bilinguals as individuals who "use two or more languages in everyday activities" `(Slide 3)`.
-  - Valdés (1988) emphasizes that bilingualism is a relative condition rather than an absolute state; individuals range from slightly bilingual to very bilingual `(Slide 3)`.
-- **Acquisition Timelines & Classifications:**
-  - *Simultaneous vs. Sequential:* Differentiates whether two languages were acquired concurrently from birth or learned one after the other `(Slide 4)`.
-  - *Early vs. Late:* Acquisition timing; *late* bilingualism is formally classified as acquisition occurring after 7 years of age `(Slide 5)`.
-  - *Language Acquisition vs. Language Learning:* Terminological distinction reflecting age of acquisition and explicitness—acquisition implies early, natural exposure, whereas learning denotes later, more explicit instructional acquisition `(Slide 7)`.
-- **Proficiency & Functional Status:**
-  - *Balanced:* Equally high proficiency in both languages `(Slide 6)`.
-  - *Dominant vs. Non-Dominant:* Dominant refers to the language of higher proficiency; non-dominant refers to the language of lower proficiency `(Slide 6)`.
-  - *Passive / Receptive Bilingual:* Individuals capable of understanding a second language without being able to speak or produce it `(Slide 6)`.
-- **Individual Differences & Contexts:**
-  - Encompasses variations in birth exposure, equal vs. skewed home environments, immersion, self-study, classroom contexts, and fluctuating relative dominance `(Slide 8)`.
+More than half of the world's population is generally believed to be bilingual ([[COGS 101C Lecture 08 Slides.pdf#page=2|S2]]).
 
-### Factors in Bilingual Language Development `(Slides 10–13)`
-- **External Factors:**
-  - *Context for each language:* Family use patterns and the total number of communication partners (e.g., a parent exclusively speaking a specific language to a child for the first 3 years of life) `(Slide 11)`.
-  - *Social attitudes and policies:* Institutional language use in school systems, official settings, majority vs. minority language status, and historical contexts of banned languages (Muted Tongues timeline) `(Slide 12)`.
-- **Internal Factors:**
-  - Age of acquisition, method of acquisition, personal attitudes toward L1 and L2, individual motivation, and innate language aptitude `(Slide 13)`.
+> [!definition]
+> A **bilingual** is someone who "use[s] two or more languages in everyday activities" (Grosjean, 1989). **L1** is the first language and **L2** the second. Bilingualism is a relative condition, not an absolute one: people can be slightly bilingual or very bilingual (Valdes, 1988). ([[COGS 101C Lecture 08 Slides.pdf#page=3|S3]])
 
-### The Limited Capacity Hypothesis & Vocabulary Metrics `(Slides 14–17)`
-- **Historical Policy & Pessimistic Views:**
-  - In 1998, California passed Proposition 227 (61% of voters) banning transitional bilingual education, mandating "English-only" instruction under the assumption that bilingualism "delays kids' ability to read, write, and speak proper English" `(Slide 14)`. (Note: This law was overturned by California voters in 2016 `(Slide 14)`).
-- **The Vocabulary Debate & Methodological Flaws:**
-  - Early studies frequently reported that bilingual children possessed smaller vocabularies than monolingual peers `(Bialystok et al., 2010, Slides 15–16)`.
-  - *Empirical Resolution:* Bilingual children do not have lower overall vocabularies; rather, their vocabulary is **split across two languages** `(Bialystok et al., 2010, Slide 17)`. Vocabularies partition according to context (e.g., home vs. school domains), resulting in knowing "stapler" in English without knowing "engrapadora" in Spanish, or knowing "escoba" in Spanish without knowing "broom" in English—nuances missed by standardized monolingual tests `(Slide 17)`.
+Because of that, you describe a bilingual along several separate dimensions ([[COGS 101C Lecture 08 Slides.pdf#page=4|S4]], [[COGS 101C Lecture 08 Slides.pdf#page=5|S5]], [[COGS 101C Lecture 08 Slides.pdf#page=6|S6]], [[COGS 101C Lecture 08 Slides.pdf#page=7|S7]]):
 
-### Parallel (Joint) Activation Mechanics `(Slides 18–27)`
-- **Core Theoretical Principle:**
-  - *Parallel Activation (Joint Activation):* L1 is active when using L2, and L2 is active when using L1 `(Slide 18)`. Current research demonstrates that both of a bilingual's languages remain active regardless of the intention or requirement to use only one language `(Kroll & Dussias, 2013, Slide 18)`.
-  - Universal presence: Parallel activation occurs across different written scripts (e.g., Chinese and English; Thierry & Wu, 2007) and distinct modalities (e.g., American Sign Language [ASL] and English; Morford et al., 2011) `(Slide 18)`.
-- **Cross-Language Interaction Methodologies:**
-  - *Homographs:* Words sharing similar orthographic form but different meanings across languages (e.g., "pie" in English vs. "pie" in Spanish) `(Slide 20)`. Homographs interfere with cognitive processing `(Slide 20)`.
-  - *Homophones ("False Friends"):* Words sharing similar auditory sounds across languages without matching meaning or spelling (e.g., "foe" in English and "faux" in French; "ankle" in English and "enkel" in German, which means "grandchild") `(Slide 21)`.
-  - *Empirical Demonstration (Friesen & Jared, 2012):* English-French and French-English bilinguals performed a category verification task in L1 or L2 `(Slide 22)`. When presented with a category like *Vegetables* and hearing "shoe" (where the French word "chou" means "cabbage"), bilinguals exhibited more errors and longer decision latencies on homophones, providing direct evidence for cross-language phonological activation of meaning `(Slide 22)`.
-- **Eye-Tracking Visual World Paradigm (Blumenfeld & Marian, 2013):**
-  - *Participants:* High-proficiency English-Spanish adult bilinguals and English monolinguals `(Slide 23)`.
-  - *Procedure:* Participants viewed pictures matching an auditory stimulus presented in English `(Slide 23)`.
-  - *Key Manipulation:* One distractor item was a partial homophone phonologically related in the non-target language (Spanish), acting as a cross-language competitor (e.g., English target: POOL; Spanish cross-language competitor: PULGAR) `(Slide 24)`.
-  - *Results & Implication:* Bilinguals directed eye-gaze fixations to the cross-language competitor significantly earlier, demonstrating sensitivity to cross-language competitors even during an exclusively English-language task, confirming automatic parallel language activation `(Slides 25–27)`.
+| Dimension | Contrast | What it asks |
+| --- | --- | --- |
+| Order | Simultaneous vs. sequential | Were the languages learned at the same time, or one after the other? ([[COGS 101C Lecture 08 Slides.pdf#page=4\|S4]]) |
+| Age | Early vs. late | When was the language acquired? Late means after 7 years of age. ([[COGS 101C Lecture 08 Slides.pdf#page=5\|S5]]) |
+| Proficiency | Balanced vs. dominant / non-dominant vs. passive | Balanced = equally proficient in both; passive = understands without speaking. ([[COGS 101C Lecture 08 Slides.pdf#page=6\|S6]]) |
+| Mode | Language acquisition vs. language learning | Acquisition = early; learning = later, more explicit. ([[COGS 101C Lecture 08 Slides.pdf#page=7\|S7]]) |
 
-### The "Bilingual Advantage" & Executive Function `(Slides 28–39)`
-- **Card-Sorting Tasks & Executive Control:**
-  - Card-sorting paradigms evaluate rule-switching, attentional set-shifting, and executive function across sorting dimensions (e.g., sorting by color: red bucket vs. blue bucket; shifting to shape: square bucket vs. circle bucket) `(Slides 29–33)`.
-  - *Empirical Study (Bialystok et al., 2004):* Examined 36 monolingual 5-year-olds and 31 Chinese-English bilingual 5-year-olds `(Slide 35)`. Bilingual children significantly outperformed monolinguals, indicating more mature executive function skills `(Slide 36)`.
-- **Cognitive Flexibility (Ambiguous Figures Task):**
-  - *Empirical Study (Bialystok et al., 2005):* Tested 24 bilingual 6-year-olds (English at school + another language at home) and 24 monolingual 6-year-olds `(Slide 38)`. Children viewed four ambiguous figures, identified an initial image, and then identified a secondary image, receiving higher scores for requiring fewer hints `(Slide 38)`. Bilingual children consistently outperformed monolinguals `(Slide 38)`.
-- **Lifespan Consequences & Neuroprotection:**
-  - Continuous, lifelong selective attention and inhibition of the non-target language yields cognitive consequences known as the **"bilingual advantage"** `(Slide 39)`.
-  - Elderly bilinguals demonstrate superior task switching, resistance to irrelevant distractor information, and conflict resolution `(Bialystok et al., 2009, Slide 39)`.
-  - *Clinical Pathology Impact:* Bilinguals are diagnosed with Alzheimer's disease **4–5 years later** than monolinguals (`Bialystok, 2007`, `Slide 39`). Furthermore, in Alzheimer's patients matched for symptom severity, bilinguals exhibit more severely diseased brain tissue than monolinguals (`Schweizer et al., 2012`, `Slide 39`), demonstrating that bilingualism preserves functional cognition longer despite underlying neural pathology rather than preventing disease onset directly.
+The proficiency terms:
 
----
+- **Balanced**: equally proficient in both languages.
+- **Dominant language**: the one you are more proficient in. **Non-dominant**: the one you are less proficient in. ([[COGS 101C Lecture 08 Slides.pdf#page=6|S6]])
+- **Passive** (also called a "receptive bilingual"): able to understand a second language without being able to speak it. ([[COGS 101C Lecture 08 Slides.pdf#page=6|S6]])
 
-## 2. Key Terminology & Comparative Taxonomy
+Acquisition versus learning is just another way of thinking about age of acquisition. ([[COGS 101C Lecture 08 Slides.pdf#page=7|S7]])
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Simultaneous Bilingualism** | Acquisition of two languages concurrently from birth, establishing early parallel linguistic development across both linguistic systems `(Slide 4)`. |
-| **Sequential Bilingualism** | Acquisition of a second language (L2) subsequent to the established acquisition of a first language (L1) `(Slide 4)`. |
-| **Passive / Receptive Bilingual** | An individual who possesses the cognitive capacity to understand a second language without possessing the expressive ability to speak or produce it `(Slide 6)`. |
-| **Limited Capacity Hypothesis** | The pessimistic view that bilingualism overloads cognitive architecture, purportedly delaying children's acquisition of proper English due to time spent processing native languages `(Slides 14–17)`. |
-| **Parallel (Joint) Activation** | The empirical phenomenon wherein both of a bilingual's languages remain simultaneously active regardless of the immediate communicative intention or requirement to use only one language `(Kroll & Dussias, 2013, Slide 18)`. |
-| **Cross-Language Homograph** | Words possessing similar orthographic (spelling) forms but distinct meanings across two languages (e.g., "pie" in English vs. "pie" in Spanish), which actively interfere with cognitive processing `(Slide 20)`. |
-| **Cross-Language Homophone ("False Friend")** | Words sharing similar auditory phonological forms across languages without matching meaning or spelling (e.g., "foe" in English and "faux" in French; "ankle" in English and "enkel" in German), demonstrated to induce processing errors and longer decision latencies `(Friesen & Jared, 2012, Slides 21–22)`. |
-| **Visual World Paradigm** | An eye-tracking methodology utilized to measure real-time spoken language comprehension by tracking gaze fixations toward visual referents and cross-language distractors (Blumenfeld & Marian, 2013, Slides 23–27) |
-| **The Bilingual Advantage** | Enhanced executive function, cognitive flexibility, task-switching proficiency, and distractor inhibition resulting from lifelong management and selective inhibition of two simultaneously active languages `(Bialystok et al., 2004–2009, Slides 28–39)`. |
+On top of the categories there are individual differences. Some people are exposed to two languages from birth (early bilinguals), and the home may use both equally or one more. Others learn L2 after early childhood, in immersive, self-study or classroom settings. Proficiency and relative dominance differ too. ([[COGS 101C Lecture 08 Slides.pdf#page=8|S8]])
 
----
+## What shapes bilingual development
 
-## 3. Structural Architecture & Systems Dynamics
+Factors split into external (the environment) and internal (the learner) ([[COGS 101C Lecture 08 Slides.pdf#page=10|S10]]).
+
+**External factors**
+
+- Context for each language: family use, number of communication partners ([[COGS 101C Lecture 08 Slides.pdf#page=11|S11]])
+- Social attitudes and policies: the language used in the school system and official settings, majority vs. minority languages, banned languages ([[COGS 101C Lecture 08 Slides.pdf#page=12|S12]])
+
+**Internal factors**
+
+- Age of acquisition ([[COGS 101C Lecture 08 Slides.pdf#page=13|S13]])
+- Method of acquisition ([[COGS 101C Lecture 08 Slides.pdf#page=13|S13]])
+- Personal attitude towards L1/L2, with motivation listed under it ([[COGS 101C Lecture 08 Slides.pdf#page=13|S13]])
+- Language aptitude ([[COGS 101C Lecture 08 Slides.pdf#page=13|S13]])
+
+The example for family use is a dad who speaks only Klingon to his son for the first 3 years of life ([[COGS 101C Lecture 08 Slides.pdf#page=11|S11]]). For policies, a timeline of suppressed languages ("Muted Tongues") is the example ([[COGS 101C Lecture 08 Slides.pdf#page=12|S12]]).
+
+## The Limited Capacity Hypothesis (and why vocabulary tests misled)
+
+The **Limited Capacity Hypothesis** is a pessimistic view of bilingualism. In 1998 California became the first state to ban bilingual education, when 61% of voters passed Proposition 227 to end "transitional bilingual education." The law required English-only instruction for all students, including non-native speakers. California voters overturned it in 2016. ([[COGS 101C Lecture 08 Slides.pdf#page=14|S14]])
+
+Opponents of bilingual instruction claim it delays kids' ability to read, write and speak "proper English" because they spend too much time learning in their native language. Their evidence was that studies often reported smaller vocabularies in bilingual participants than in monolinguals. ([[COGS 101C Lecture 08 Slides.pdf#page=14|S14]], [[COGS 101C Lecture 08 Slides.pdf#page=15|S15]])
+
+> [!figure] Line graph: vocabulary scores of monolinguals and bilinguals, ages 3 to 10
+> Mean PPVT standardized score by age group (Bialystok et al., 2010). The monolingual line sits above the bilingual line at every age from 3 to 10 years. Group sizes are printed under each age. ([[COGS 101C Lecture 08 Slides.pdf#page=15|S15]])
+
+The key question is whether bilingual children really have lower vocabularies than monolingual English children. The answer is no: a bilingual child's vocabulary is split across two languages. Some words belong to a home context and others to a school context. A child may know "stapler" in English but not "engrapadora" in Spanish, and know "escoba" in Spanish but not "broom" in English. The original vocabulary tests didn't account for this. ([[COGS 101C Lecture 08 Slides.pdf#page=16|S16]], [[COGS 101C Lecture 08 Slides.pdf#page=17|S17]])
+
+> [!warning] Common confusion
+> A lower score on an English-only vocabulary test does not mean a smaller vocabulary overall. Counting only one language's words undercounts a bilingual child. ([[COGS 101C Lecture 08 Slides.pdf#page=17|S17]])
+
+## Parallel activation: both languages are always on
+
+> [!definition]
+> **Parallel activation** (also called joint activation): L1 is active when using L2, and L2 is active when using L1. ([[COGS 101C Lecture 08 Slides.pdf#page=18|S18]])
+
+Current research shows both languages are active regardless of any intention or requirement to use only one, so both are always active when engaging with either (Kroll & Dussias, 2013). It holds whatever the languages: it occurs when they use different written scripts, such as Chinese and English (Thierry & Wu, 2007), and different modalities, such as ASL and English (Morford et al., 2011). ([[COGS 101C Lecture 08 Slides.pdf#page=18|S18]])
+
+### How it is tested
+
+Cross-linguistic studies compare how language-ambiguous homographs and homophones are processed against control words that belong unambiguously to one language. This is a common method for testing parallel activation. ([[COGS 101C Lecture 08 Slides.pdf#page=19|S19]])
+
+- **Cross-language homographs**: similar orthographic (written) form, different meaning, such as *pie* in English versus *pie* in Spanish. They interfere with processing. ([[COGS 101C Lecture 08 Slides.pdf#page=20|S20]])
+- **Cross-language homophones** ("false friends"): words that sound similar across languages but differ in meaning and spelling, such as *foe* in English and *faux* in French, or *ankle* in English and *enkel* in German (which means "grandchild"). They also interfere with processing. ([[COGS 101C Lecture 08 Slides.pdf#page=21|S21]])
+
+> [!warning] Common confusion
+> Homograph = similar orthographic form. Homophone = shared sound. Both have different meanings across the two languages. ([[COGS 101C Lecture 08 Slides.pdf#page=20|S20]], [[COGS 101C Lecture 08 Slides.pdf#page=21|S21]])
+
+### Experiment 1: category verification (Friesen & Jared, 2012)
+
+1. English-French and French-English bilinguals did a category verification task in either L1 or L2. ([[COGS 101C Lecture 08 Slides.pdf#page=22|S22]])
+2. Example: the category was Vegetables and they heard "shoe" ("chou" in French means "cabbage"). ([[COGS 101C Lecture 08 Slides.pdf#page=22|S22]])
+3. The bilinguals made more errors and had longer decision latencies on homophones. ([[COGS 101C Lecture 08 Slides.pdf#page=22|S22]])
+4. Conclusion: evidence for cross-language phonological activation of meaning.
+
+([[COGS 101C Lecture 08 Slides.pdf#page=22|S22]])
+
+### Experiment 2: eye tracking (Blumenfeld & Marian, 2013)
+
+- **Method:** eye tracking with the visual world paradigm. Participants were high-proficiency English-Spanish adult bilinguals and English monolinguals. They looked at the picture matching an auditory stimulus given in English. ([[COGS 101C Lecture 08 Slides.pdf#page=23|S23]])
+- **Key manipulation:** one distractor picture was phonologically related in the non-target language, Spanish (a partial homophone, so a cross-language competitor). The English target was POOL and the cross-language competitor was PULGAR. ([[COGS 101C Lecture 08 Slides.pdf#page=24|S24]])
+
+> [!figure] Grid of line drawings: the visual-world display for POOL
+> A 3-by-3 grid with a fixation cross in the center and four pictures in the corners: a candle, a swimming pool, a log, and a thumb. The target POOL is heard in English; the thumb is the Spanish competitor (PULGAR). ([[COGS 101C Lecture 08 Slides.pdf#page=24|S24]])
+
+- **Results:** bilinguals look to the competitor early on, even though the task is in English. They are sensitive to the cross-language competitor, which implies parallel activation of the languages, evidence of cross-language interactions. ([[COGS 101C Lecture 08 Slides.pdf#page=27|S27]])
+
+> [!figure] Line graphs: fixations over time for bilinguals and monolinguals
+> Two panels plot the percentage of fixations on target, competitor and filler against time since word onset (ms). For higher-proficiency bilinguals, fixations on the competitor rise early (a green box marks the early window) before target looks peak; for monolinguals, competitor looks stay with the filler. ([[COGS 101C Lecture 08 Slides.pdf#page=25|S25]], [[COGS 101C Lecture 08 Slides.pdf#page=26|S26]])
+
+## Code switching
+
+> [!definition]
+> **Code switching** is switching back and forth between languages when speaking. It is a normal feature of bilingualism. ([[COGS 101C Lecture 08 Slides.pdf#page=34|S34]])
+
+It may be a factor in better performance on cognitive-control tasks (Green & Abutalebi, 2013) and can be influenced by social context (Bailey, 1999). It isn't restricted to different languages: it also covers dialects and levels of formality, which come back in the language variation lecture. ([[COGS 101C Lecture 08 Slides.pdf#page=34|S34]])
+
+## The "bilingual advantage"
+
+The idea is that bilinguals must actively and selectively attend to the language they are using throughout their lives, and this could have cognitive consequences ([[COGS 101C Lecture 08 Slides.pdf#page=39|S39]]).
+
+### Card sorting measures executive function
+
+In a card-sorting task, the first rule is to sort by color (for example, red cards to the red bucket, blue to the blue). The rules come in order: after the first, the post-switch rule is sort by shape (squares to the square bucket, circles to the circle bucket). ([[COGS 101C Lecture 08 Slides.pdf#page=29|S29]], [[COGS 101C Lecture 08 Slides.pdf#page=31|S31]], [[COGS 101C Lecture 08 Slides.pdf#page=33|S33]])
 
 ```mermaid
-graph TD
-    A["Bilingual Individual Processing Input"] --> B["Parallel / Joint Activation System"]
-    B --> C["Target Language (L1 or L2)"]
-    B --> D["Non-Target Language Competitor"]
-    
-    D --> E["Cross-Language Homographs (Orthographic Overlap)"]
-    D --> F["Cross-Language Homophones / False Friends (Phonological Overlap)"]
-    
-    C & D --> G["Executive Control & Inhibitory Mechanism"]
-    G --> H["Cognitive Consequences & Lifespan Benefits"]
-    
-    H --> I["Card-Sorting & Executive Function Superiority"]
-    H --> J["Ambiguous Figures Cognitive Flexibility"]
-    H --> K["Delayed Clinical Diagnosis of Alzheimer's Disease (4 to 5 Years Later)"]
+flowchart TB
+    A["First rule: Sort by color"]
+    B["Post-switch rule: Sort by shape"]
+    A ~~~ B
 ```
 
----
+([[COGS 101C Lecture 08 Slides.pdf#page=31|S31]])
 
-## 4. Quantitative & Statistical Formalism
-*(No mathematical, statistical, or quantitative equations are present in the source lecture slides; this section is intentionally omitted in accordance with grounding rules.)*
+> [!figure] Screenshots: card-sorting task
+> A red square, a blue circle and a blue square sit above two buckets labelled Category 1 and Category 2. Under the color rule the buckets are red and blue; under the shape rule they are square and circle. A final frame shows the blue and red squares in the square bucket and the blue circle in the circle bucket. ([[COGS 101C Lecture 08 Slides.pdf#page=29|S29]], [[COGS 101C Lecture 08 Slides.pdf#page=33|S33]])
 
----
+**Study (Bialystok et al., 2004):** Do bilingual children show more mature executive function than monolingual peers? 36 monolingual and 31 Chinese-English bilingual five-year-olds took part. Bilingual children outperformed the monolingual children, suggesting better executive function skills. ([[COGS 101C Lecture 08 Slides.pdf#page=35|S35]], [[COGS 101C Lecture 08 Slides.pdf#page=36|S36]])
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+### Cognitive flexibility: ambiguous figures (Bialystok et al., 2005)
 
-> [!question] Drill 1: Defining Bilingual Subtypes
-> > [!info] Scenario
-> > A clinical linguistics researcher evaluates an adult immigrant who comprehends spoken Italian fluently when addressed by family members, but cannot speak, read, or write in Italian, communicating exclusively in English. How is this individual classified within bilingual taxonomies?
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > This individual is classified as a **passive bilingual** or **receptive bilingual** `(Slide 6)`. 
-> > *Explanation:* A passive/receptive bilingual is specifically defined as an individual who has the functional ability to understand a second language without possessing the expressive capability to speak it. This individual is not balanced (as they cannot produce Italian) nor sequential/simultaneous in productive terms, making passive/receptive bilingualism the exact taxonomic classification.
+- **Who:** 24 bilingual six-year-olds (English at school plus one other language at home) and 24 monolingual six-year-olds. ([[COGS 101C Lecture 08 Slides.pdf#page=38|S38]])
+- **Procedure:** children viewed four ambiguous figures and identified an image, then identified a second image. Scores were higher when fewer hints were needed to find the second image. ([[COGS 101C Lecture 08 Slides.pdf#page=38|S38]])
+- **Findings:** bilingual children consistently outperformed monolingual children.
 
----
+([[COGS 101C Lecture 08 Slides.pdf#page=38|S38]])
 
-> [!question] Drill 2: Resolving the Vocabulary Debate
-> > [!info] Scenario
-> > A school board member argues against bilingual kindergarten programs, citing standardized vocabulary test data demonstrating that 5-year-old bilingual children score lower on English vocabulary measures than monolingual peers. Based on empirical findings from Bialystok et al. (2010), what is the flaw in this argument?
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > The argument relies on flawed methodology because standard vocabulary tests fail to recognize that a bilingual child's vocabulary is **split across two languages** `(Bialystok et al., 2010, Slide 17)`. 
-> > *Explanation:* Bilingual children acquire vocabulary partitioned by context (e.g., home contexts in one language, school contexts in another). When vocabulary is measured across *both* languages combined, bilingual children possess robust total vocabularies that match or exceed monolingual norms, invalidating the "Limited Capacity Hypothesis" assumption that bilingualism diminishes total lexical capacity.
+> [!figure] Drawings and bar chart: ambiguous figures task
+> A drawing labelled Rat-Man can be read as a rat or as a man ([[COGS 101C Lecture 08 Slides.pdf#page=37|S37]]). The bar chart of mean score has four figures (rat/man, duck/rabbit, vase/face, sax/woman); the bilingual bar is higher than the monolingual bar for each. ([[COGS 101C Lecture 08 Slides.pdf#page=38|S38]])
 
----
+### Consequences across the lifespan
 
-> [!question] Drill 3: Experimental Evidence for Parallel Activation
-> > [!info] Scenario
-> > In an eye-tracking visual world experiment conducted by Blumenfeld and Marian (2013), English-Spanish bilinguals listen to auditory instructions in English and look at pictures on a screen. When the target word is "POOL", bilinguals frequently glance early at a distractor picture of garlic cloves ("pulgar" in Spanish). What cognitive mechanism does this empirical result support?
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > This result provides direct empirical evidence for **parallel activation** (or joint activation) `(Blumenfeld & Marian, 2013, Slides 24–27)`.
-> > *Explanation:* Even though the experimental task is conducted entirely in English, the Spanish phonological competitor ("pulgar") is automatically activated in the non-target language. This causes bilinguals to look prematurely to the cross-language competitor, proving that both languages remain active simultaneously regardless of task requirements or communicative intent `(Slide 18)`.
+- Elderly bilinguals are better at task switching, ignoring irrelevant information, and resolving conflicting alternatives (Bialystok et al., 2009). ([[COGS 101C Lecture 08 Slides.pdf#page=39|S39]])
+- Bilinguals are diagnosed with Alzheimer's disease 4-5 years later than monolinguals (Bialystok, 2007).
+- In Alzheimer's patients matched on symptoms, bilinguals had more diseased brains than monolinguals (Schweizer et al., 2012). ([[COGS 101C Lecture 08 Slides.pdf#page=39|S39]])
+- Bilingualism doesn't prevent Alzheimer's disease; it helps enable functional cognition for a longer period. ([[COGS 101C Lecture 08 Slides.pdf#page=39|S39]])
+- Variability: not all bilinguals experience the same benefits (Kroll & Bialystok, 2013).
 
----
+([[COGS 101C Lecture 08 Slides.pdf#page=39|S39]])
 
-> [!question] Drill 4: Clinical Manifestation of the Bilingual Advantage
-> > [!info] Scenario
-> > Neuropathological autopsies of Alzheimer's disease patients matched for identical behavioral symptom severity reveal that bilingual patients consistently exhibit significantly more advanced, diseased brain tissue damage than monolingual patients (Schweizer et al., 2012). How does bilingualism account for this paradox?
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > Bilingualism does not prevent the underlying neuropathology of Alzheimer's disease; rather, lifelong management and inhibition of two simultaneously active languages builds **cognitive reserve** and executive control infrastructure `(Bialystok, 2007; Schweizer et al., 2012, Slide 39)`.
-> > *Explanation:* Because elderly bilinguals are clinically diagnosed 4–5 years later than monolinguals `(Slide 39)`, their brains continue to support functional cognition despite accumulating severe neurodegeneration. The brain can tolerate more physical disease pathology before clinical symptoms manifest externally.
+> [!warning] Common confusion
+> The advantage is not protection from the disease. Bilinguals' brains were more diseased at the same symptom level, so the benefit is delayed functional impact. ([[COGS 101C Lecture 08 Slides.pdf#page=39|S39]])
+
+## Know for the exam
+
+- [ ] Define bilingual, L1 and L2, and explain why bilingualism is relative rather than absolute ([[COGS 101C Lecture 08 Slides.pdf#page=3|S3]])
+- [ ] Contrast simultaneous vs. sequential, early vs. late (late is after age 7), balanced vs. dominant vs. passive, and acquisition vs. learning ([[COGS 101C Lecture 08 Slides.pdf#page=7|S7]])
+- [ ] List external and internal factors in bilingual development ([[COGS 101C Lecture 08 Slides.pdf#page=13|S13]])
+- [ ] State the Limited Capacity Hypothesis and explain why vocabulary tests misled ([[COGS 101C Lecture 08 Slides.pdf#page=17|S17]])
+- [ ] Define parallel activation and the roles of homographs and homophones ([[COGS 101C Lecture 08 Slides.pdf#page=18|S18]], [[COGS 101C Lecture 08 Slides.pdf#page=21|S21]])
+- [ ] Describe the Friesen & Jared (2012) and Blumenfeld & Marian (2013) experiments and what each shows ([[COGS 101C Lecture 08 Slides.pdf#page=22|S22]], [[COGS 101C Lecture 08 Slides.pdf#page=27|S27]])
+- [ ] Define code switching ([[COGS 101C Lecture 08 Slides.pdf#page=34|S34]])
+- [ ] Describe the card-sorting and ambiguous-figures studies and the "bilingual advantage," including its limits ([[COGS 101C Lecture 08 Slides.pdf#page=36|S36]], [[COGS 101C Lecture 08 Slides.pdf#page=38|S38]], [[COGS 101C Lecture 08 Slides.pdf#page=39|S39]])

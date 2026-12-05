@@ -1,152 +1,183 @@
-# COGS 101C — Lecture 10: Sign Language
+# COGS 101C Lecture 10: Sign Language
 
-> [!abstract] Executive Summary & Scope
-> This study guide provides a comprehensive examination of sign languages, contrasting primary systems (established and emerging sign languages, homesigns) with alternate (auxiliary) sign systems used in specific cultural or functional contexts. It dismantles four pervasive myths regarding sign language universals, pantomime origins, spoken-language translation dependence, and expressive limitations `(Slides 1–10)`. The guide details the structural linguistics of sign languages, covering sign phonology (handshape, location, movement, orientation) and morphology (reduplication, spatial/temporal metaphors, personal deixis), alongside empirical analyses of conversational turn-taking `(Slides 11–21)`. Furthermore, it explores the emergence and diachronic evolution of sign languages—specifically focusing on Nicaraguan Sign Language (NSL)—demonstrating how generational transmission fosters discrete linguistic properties such as the segmentation of manner and path, and investigating manual modality biases toward Subject-Object-Verb (SOV) word order `(Slides 22–43)`.
+## What this lecture is about
 
----
+Four persistent myths about sign language frame the basics ([[COGS 101C Lecture 10 Slides.pdf#page=4|S4]]). Sign languages can be analyzed in terms of their phonology and morphology, and established sign languages are just as expressive and complex as spoken languages ([[COGS 101C Lecture 10 Slides.pdf#page=40|S40]]). Sign languages also take gestures from the surrounding community ([[COGS 101C Lecture 10 Slides.pdf#page=22|S22]]), and emerging sign languages show how a bias toward language-like segmentation slowly emerges over generations ([[COGS 101C Lecture 10 Slides.pdf#page=35|S35]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Kinds of sign systems
 
-### Types of Sign Systems & Persistent Myths
-- **Primary vs. Alternate Sign Systems** `(Slide 2)`:
-  - **Primary Sign Languages**: Established community languages used natively (e.g., American Sign Language [ASL], British Sign Language [BSL]) and emerging sign languages.
-  - **Homesign Systems**: Idiosyncratic gestural communication systems created by deaf individuals without access to a conventional sign language.
-  - **Alternate Sign Languages** (sometimes called secondary or auxiliary): Employed in contexts where speech is taboo (e.g., Aboriginal mourning languages), difficult (e.g., Menominee sawmill languages), or unshared (e.g., Plains Indian Sign Language).
-- **Four Persistent Myths Concerning Sign Language** `(Slides 4–10)`:
-  - **Myth 1: Sign languages are universal** `(Slides 5–7)`: There are approximately 140 living sign languages that differ significantly in lexicon (e.g., signs for 'tree' in ASL, BSL, and Chinese Sign Language) and are not mutually intelligible. While cross-signing enables some limited communication between deaf signers of different systems, sign languages are distinct linguistic entities.
-  - **Myth 2: Signs are just pantomime** `(Slide 8)`: Even iconic signs are fully conventionalized. Sign sequences obey strict combinatorial rules (unlike charades or unstructured pantomime) and utilize a restricted signing space and smaller kinematic movements. However, sign languages exhibit higher iconicity-to-arbitrariness ratios than spoken languages.
-  - **Myth 3: Sign languages are just translations of spoken language** `(Slide 9)`: Sign languages possess independent morphosyntactic structures (e.g., German Sign Language exhibits Subject-Object-Verb [SOV] word order while spoken German is Subject-Verb-Object [SVO]). Furthermore, sign languages typically lack grammatical prepositions. They are influenced by surrounding spoken languages via "mouthings" (silently articulating the spoken equivalent), but remain distinct codes.
-  - **Myth 4: Sign languages cannot convey the same ideas as spoken language** `(Slide 10)`: Sign languages satisfy all design features of human language and express the full range of abstract, complex concepts. Younger sign languages may possess smaller lexicons than historical global languages, but they expand rapidly through regular use.
+Sign systems fall into two broad groups ([[COGS 101C Lecture 10 Slides.pdf#page=2|S2]]):
 
-### Linguistic Structure: Phonology & Morphology
-- **Sign Phonology (Chirology)** `(Slides 11–12)`: Just as spoken languages are analyzed by phonetic parameters (place of articulation, manner of articulation, voicing), sign languages are analyzed by four primary manual parameters:
-  1. **Handshape**: The configuration of the fingers and hand (e.g., differentiating 'yesterday' from 'home' or 'apple' from 'onion').
-  2. **Location**: The spatial placement on or near the body (e.g., forehead, chest, neutral signing space).
-  3. **Movement**: The kinematic trajectory of the hands (e.g., circular, linear, arc).
-  4. **Orientation**: The direction the palm and fingers face (e.g., upward, downward, outward).
-- **Sign Morphology** `(Slides 13–16)`:
-  - Sign languages utilize bound and free grammatical morphemes. For example, ASL converts verbs to nouns (e.g., converting the action verb `sit` into the noun `chair`) via the morphological process of **reduplication**.
-  - **Time & Spatial Metaphors**: Across ASL, BSL, and Japanese Sign Language, temporal concepts are mapped onto spatial axes (e.g., past mapped backward, future mapped forward or via distinct cultural axes).
-- **Pronoun Systems (Person Deixis)** `(Slide 17)`: Personal and possessive pronouns involve spatial pointing directed at referents or loci, while simultaneously incorporating inflectional features for grammatical number (singular vs. plural) and case (subject vs. possessive).
+| Group | Types |
+| --- | --- |
+| Primary sign languages | Established sign languages (e.g. ASL, BSL); emerging sign languages; homesign systems [[COGS 101C Lecture 10 Slides.pdf#page=2\|S2]] |
+| Alternate sign languages (sometimes called "secondary" or "auxiliary") | Aboriginal mourning languages; sawmill languages; Plains Indian Sign [[COGS 101C Lecture 10 Slides.pdf#page=2\|S2]] |
 
-### Conversational Dynamics: Turn-Taking
-- **Empirical Investigation of Turn-Taking** `(De Vos et al., 2015; Slides 18–21)`:
-  - *Research Question*: Prior observations suggested sign language conversations involve significantly more overlap than spoken conversations.
-  - *Methodology*: Analyzed question-answer pairs across an 11-hour corpus of sign language conversation using two analytical metrics:
-    1. **Movement-Based Analysis**: Treating any kinematic movement overlap as an overlap.
-    2. **Stroke-Based Analysis**: Examining structural sub-phases of signs, treating overlap strictly as the coincidence of semantic/kinematic *strokes* (the apex or most meaningful part of the sign).
-  - *Findings*: Although signers' overall kinematic movements frequently overlap, the critical semantic **strokes** follow the universal **"minimal gap, minimal overlap"** timing pattern observed in spoken language conversations `(Slide 21)`.
-- **Gesture-to-Sign Exaptation** `(Slides 22–23)`: Sign languages frequently co-opt spontaneous communicative gestures from the surrounding community for grammatical functions (e.g., utilizing an upward palm orientation—"Palm Ups"—as a non-manual or manual interrogative marker across Swedish, Indo-Pakistani, and Romanian Sign Languages) `(Cooperrider et al., 2018)`.
+The three examples of alternate sign languages map onto the three conditions: speech is taboo (Aboriginal mourning languages), speech is difficult (sawmill languages), speech is not shared (Plains Indian Sign) ([[COGS 101C Lecture 10 Slides.pdf#page=2|S2]]). The Menominee Sawmill Language is the example of a sawmill language, shown through a news video ([[COGS 101C Lecture 10 Slides.pdf#page=3|S3]]).
 
-### Diachronic Evolution & Emerging Sign Languages
-- **The Lifecycle of Sign Language Growth** `(Slides 24–29)`:
-  - Trajectory: `Gesture` $\rightarrow$ `Homesign` $\rightarrow$ `Emerging Sign Language` $\rightarrow$ `Established Sign Language`.
-  - **Nicaraguan Sign Language (NSL / Idioma de Señas de Nicaragua)** `(Slides 26–27)`: A natural laboratory for language genesis. Established in the late 1970s when deaf children were brought together in schools for the first time. Successive cohorts (Cohort 1 through later cohorts) drove the rapid grammaticalization and complexification of the language.
-- **Manner and Path Segmentation** `(Senghas et al., 2004; Slides 32–35)`:
-  - *Research Question*: Do signers of emerging sign languages segment motion events into distinct manner and path components, akin to spoken languages like English or Spanish?
-  - *Procedure*: Spanish-speaking hearing controls and NSL signers from three distinct generational cohorts viewed clips of motion events involving salient manners and paths.
-  - *Findings*: Spanish speakers combined manner and path into single gestures. Cohort 1 NSL signers also predominantly combined manner and path. However, later cohorts systematically *segmented* manner and path into discrete sequential signs. This demonstrates that a structural bias toward linguistic segmentation emerges endogenously over generations of transmission.
-- **Word Order Biases in Manual Communication** `(Goldin-Meadow et al., 2008; Slides 36–39)`:
-  - *Research Question*: Emerging sign languages frequently adopt Subject-Object-Verb (SOV) word order. Is this an innate cognitive/motor bias of the manual-visual modality?
-  - *Procedure*: Hearing speakers of diverse native word orders (English [SVO], Turkish [SOV], Spanish [SVO], Chinese [SVO]) watched videos of simple transitive events and described them using pantomime without speech.
-  - *Findings*: Speakers across all linguistic backgrounds uniformly produced **SOV gesture strings** `(Slide 39)`. This indicates that SOV is an unlearned cognitive baseline or preferred linearization strategy when communicating via manual-visual modalities, rather than a learned grammatical rule that requires intergenerational emergence.
+## Four myths about sign language
 
----
+Four persistent myths frame the basics ([[COGS 101C Lecture 10 Slides.pdf#page=4|S4]]).
 
-## 2. Key Terminology & Comparative Taxonomy
+### Myth 1: sign languages are universal
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Primary Sign Language** | Established natural sign languages (e.g., ASL, BSL) acquired natively by deaf communities, possessing full lexical and grammatical autonomy. |
-| **Alternate Sign Language** | Secondary or auxiliary sign systems used by hearing populations when speech is taboo, physically restricted (e.g., sawmill noise), or unshared between groups. |
-| **Homesign** | An idiosyncratic, non-standardized gestural communication system invented de novo by an isolated deaf individual interacting with hearing family members. |
-| **Emerging Sign Language** | A young, rapidly evolving sign language created when deaf individuals congregate (e.g., Nicaraguan Sign Language), lacking centuries of historical fossilization. |
-| **Handshape** | One of the four core phonological parameters of sign languages; refers to the distinct configuration assumed by the hand during sign articulation. |
-| **Sign Location** | The specific bodily region or locus in neutral signing space where a sign is physically executed. |
-| **Sign Movement** | The kinematic trajectory, path, or internal motion of the hands during sign production. |
-| **Sign Orientation** | The directional heading of the palm and fingers relative to the signer's body or signing space. |
-| **Reduplication** | A morphological process in sign languages where a base sign is repeated cyclically to alter grammatical category (e.g., converting verb `sit` to noun `chair`). |
-| **Stroke (Sign Phase)** | The kinematic and semantic apex of a sign; the critical phase measured in turn-taking studies to assess conversational overlap timing. |
-| **Palm Ups** | A communicative gesture involving upward-facing open palms, frequently exapted across diverse sign languages to serve as a grammatical question marker. |
-| **Manner and Path Segmentation** | The linguistic process of decoupling the description of *how* an action is performed (manner) from the directional trajectory (path) into separate lexical units. |
+There are ~140 living sign languages, and they differ from each other in many ways, for example in the lexicon ([[COGS 101C Lecture 10 Slides.pdf#page=5|S5]]). They are not mutually intelligible ([[COGS 101C Lecture 10 Slides.pdf#page=5|S5]]). Still, they may be more similar to each other than spoken languages are, and Deaf people often report some success in "cross-signing" ([[COGS 101C Lecture 10 Slides.pdf#page=5|S5]]).
 
----
+The word for "tree" shows the differences: ASL, British Sign Language and Chinese Sign Language each have their own sign ([[COGS 101C Lecture 10 Slides.pdf#page=6|S6]]).
 
-## 3. Structural Architecture & Systems Dynamics
+> [!figure] Photos: 'tree' in three sign languages
+> Three video stills, one signer each, labelled American Sign Language, British Sign Language and Chinese Sign Language. The point is that the same concept is signed differently in each. ([[COGS 101C Lecture 10 Slides.pdf#page=6|S6]])
+
+Spoken words are largely arbitrary, while a sign can be more iconic. The comparison lines up "tree", "árbol", "ki (木)", "shù (树)" and "rukha (ਰੁੱ ਖ)" as arbitrary, with a "?" arrow pointing at one of them. The ASL sign for tree sits in the middle as less arbitrary / more iconic, and a drawing of a tree sits at the iconic end ([[COGS 101C Lecture 10 Slides.pdf#page=7|S7]]).
+
+> [!figure] Spectrum: arbitrary to iconic forms for 'tree'
+> Left, labelled "arbitrary": the spoken or written words tree, árbol, ki (木), shù (树), rukha (ਰੁੱ ਖ). Middle, labelled "less arbitrary/ more iconic": a photo of the ASL sign for tree. Right, labelled "iconic": a drawing of a tree. ([[COGS 101C Lecture 10 Slides.pdf#page=7|S7]])
+
+### Myth 2: signs are just pantomime
+
+Even the iconic signs are fully conventional ([[COGS 101C Lecture 10 Slides.pdf#page=8|S8]]). Sign sequences, like words, are combined according to particular rules, unlike pantomime or other gestures ([[COGS 101C Lecture 10 Slides.pdf#page=8|S8]]). Pantomime means trying to communicate ideas without using speech, as in a game of charades ([[COGS 101C Lecture 10 Slides.pdf#page=8|S8]]). Signers also use a restricted space and much smaller movements than pantomime ([[COGS 101C Lecture 10 Slides.pdf#page=8|S8]]).
+
+> [!warning] Common confusion
+> Sign languages appear to be much less arbitrary than spoken languages, but less arbitrary does not mean pantomime. Iconic signs are still conventional and follow combination rules ([[COGS 101C Lecture 10 Slides.pdf#page=8|S8]]).
+
+### Myth 3: sign languages are just translations of spoken language
+
+A sign language often differs from the surrounding spoken language in very basic ways ([[COGS 101C Lecture 10 Slides.pdf#page=9|S9]]):
+
+- **Word order.** German Sign Language is subject-object-verb (SOV), while spoken German is subject-verb-object (SVO) ([[COGS 101C Lecture 10 Slides.pdf#page=9|S9]]).
+- **Prepositions.** Spoken languages make heavy use of prepositions (in, on, between), but sign languages do not have these ([[COGS 101C Lecture 10 Slides.pdf#page=9|S9]]).
+- **Mutual intelligibility.** American Sign Language and British Sign Language are not mutually intelligible ([[COGS 101C Lecture 10 Slides.pdf#page=9|S9]]).
+
+Sign languages are, however, often influenced by the surrounding spoken or written language, for example through "mouthings", when signers silently articulate the spoken-language equivalent of a word while signing ([[COGS 101C Lecture 10 Slides.pdf#page=9|S9]]).
+
+### Myth 4: sign languages can't convey the same ideas
+
+Signers have no trouble communicating about the same range of ideas that speakers communicate about ([[COGS 101C Lecture 10 Slides.pdf#page=10|S10]]). Sign languages are also very young, so they may have smaller lexicons than old, global languages like English and Spanish ([[COGS 101C Lecture 10 Slides.pdf#page=10|S10]]).
+
+## Phonology: the parts of a sign
+
+Spoken sounds vary in place of articulation, manner of articulation and voicing. Signed movements vary in four parameters ([[COGS 101C Lecture 10 Slides.pdf#page=11|S11]]):
+
+| Spoken languages | Sign languages |
+| --- | --- |
+| place of articulation | handshape |
+| manner of articulation | location |
+| voicing | movement |
+| | orientation |
+
+Each parameter is illustrated with a contrasting pair of signs: handshape (yesterday vs. home), location (apple vs. onion), movement (coffee vs. make), orientation (socks vs. star) ([[COGS 101C Lecture 10 Slides.pdf#page=12|S12]]).
+
+> [!figure] Photos: sign pairs that contrast in one parameter
+> Four panels, each with two video stills: handshape (yesterday, home), location (apple, onion), movement (coffee, make), orientation (socks, star). Each pair shows a pair of signs that differ in the labelled parameter. ([[COGS 101C Lecture 10 Slides.pdf#page=12|S12]])
+
+## Morphology
+
+Spoken languages often use grammatical morphemes, some bound and some free, such as plural markers and tense markers. Sign languages also often use grammatical morphemes, some bound and some free ([[COGS 101C Lecture 10 Slides.pdf#page=13|S13]]).
+
+Example: ASL turns verbs into nouns with the morphological process of reduplication, as in sit and chair ([[COGS 101C Lecture 10 Slides.pdf#page=14|S14]]).
+
+> [!figure] Photos: ASL 'sit' and 'chair'
+> Two video stills labelled "sit" and "chair", under the title "ASL verbs → nouns (using the morphological process of reduplication)". The picture is of the verb and its derived noun; the movement itself isn't visible in a still. ([[COGS 101C Lecture 10 Slides.pdf#page=14|S14]])
+
+## Space and time, and pronouns
+
+Sign languages use spatial metaphors for time. Signs for yesterday and tomorrow, and for past and future, in American, British and Japanese Sign Languages ([[COGS 101C Lecture 10 Slides.pdf#page=15|S15]], [[COGS 101C Lecture 10 Slides.pdf#page=16|S16]]). The spatial pattern itself is not explained.
+
+> [!figure] Photos: time signs in three sign languages
+> Two grids of video stills (ASL, BSL, JSL in columns). One grid has rows yesterday and tomorrow, the other has rows past and future. The movements are not explained. ([[COGS 101C Lecture 10 Slides.pdf#page=15|S15]], [[COGS 101C Lecture 10 Slides.pdf#page=16|S16]])
+
+Personal pronouns (person deixis) in sign languages often involve "pointing", but they also have features that signal other properties of pronoun systems, such as singular vs. plural and subject vs. possessive ([[COGS 101C Lecture 10 Slides.pdf#page=17|S17]]). The examples are I and WE (subject pronouns) and MY and OUR (possessive pronouns) ([[COGS 101C Lecture 10 Slides.pdf#page=17|S17]]).
+
+## Turn-taking: do signers overlap more?
+
+**Research question.** Prior studies reported that sign language conversation involves much more overlap than spoken conversation. Is that true? ([[COGS 101C Lecture 10 Slides.pdf#page=18|S18]]) (De Vos et al., 2015)
+
+**Method.** Question-answer pairs were identified from a corpus of sign language conversation (~11 hours of video), following prior studies. Each pair was analyzed two ways ([[COGS 101C Lecture 10 Slides.pdf#page=18|S18]]):
+
+- **Movement-based:** ignores the different components of signs and treats any overlap in movement as an overlap ([[COGS 101C Lecture 10 Slides.pdf#page=18|S18]]).
+- **Stroke-based:** examines the different components of signs and counts only overlap in strokes ([[COGS 101C Lecture 10 Slides.pdf#page=18|S18]]).
+
+A sign has phases: preparation, stroke, an optional hold, and retraction ([[COGS 101C Lecture 10 Slides.pdf#page=19|S19]]).
 
 ```mermaid
-graph TD
-    A["Communication Systems"] --> B["Spoken Languages"]
-    A --> C["Sign Systems"]
-    
-    C --> D["Alternate / Auxiliary Sign Languages"]
-    C --> E["Primary Sign Systems"]
-    
-    E --> F["Homesign Systems"]
-    E --> G["Emerging Sign Languages (e.g., NSL)"]
-    E --> H["Established Sign Languages (e.g., ASL, BSL)"]
-    
-    G -->|"Generational Transmission & Cohort Evolution"| I["Grammatical Complexification"]
-    I --> J["Manner and Path Segmentation"]
-    I --> K["Standardized Word Order (e.g., SOV Bias)"]
+flowchart LR
+    A[PREPARATION] --> B[STROKE] --> C["HOLD (optional)"] --> D[RETRACTION]
 ```
+Phases of a sign, shown with 'brother' in Dutch Sign Language ([[COGS 101C Lecture 10 Slides.pdf#page=19|S19]]).
 
----
+In the example conversation, there is overlap in movements but not in strokes ([[COGS 101C Lecture 10 Slides.pdf#page=20|S20]]).
 
-## 4. Quantitative & Statistical Formalism
+> [!figure] Timeline: two signers' turns in a conversation
+> Panel A is two photos of men outdoors. Panel B is a timeline: Signer L signs a question about how far along the other is (FAR, HERE 'now') and then retracts; Signer R is in preparation during the end of that question, then signs that the floor has been finished and the old flooring placed (NOW, FLOOR, FINISHED, OLD, FLOORING, Handle:CL 'place tiles'). A highlighted band marks the overlap of L's final moments with R's preparation. ([[COGS 101C Lecture 10 Slides.pdf#page=20|S20]])
 
-*(Note: The source lecture slides for Lecture 10 focus entirely on qualitative linguistic taxonomies, corpus-based conversational timing metrics, and comparative cross-linguistic behavioral paradigms without formal mathematical or statistical equations. Consequently, quantitative LaTeX formalisms are omitted in accordance with source-grounding rules.)*
+**Finding.** Though signers' movements frequently overlap, the most meaningful parts of their signs (e.g. strokes) follow the "minimal gap, minimal overlap" pattern seen universally in spoken languages ([[COGS 101C Lecture 10 Slides.pdf#page=21|S21]]).
 
----
+## Sign languages adopt gestures
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+Sign languages often take gestures from the surrounding community and use them for grammatical purposes, for example facing the palms upwards as a question marker ([[COGS 101C Lecture 10 Slides.pdf#page=22|S22]]). Some non-manual grammatical markers in sign languages are also used spontaneously by speakers, like the "what" gesture; "palm ups" is a question marker in both gesture and sign, shown in Swedish, Indo-Pakistani and Romanian Sign Languages ([[COGS 101C Lecture 10 Slides.pdf#page=23|S23]]) (Cooperrider et al., 2018).
 
-> [!question] Drill 1: Linguistic Status of Sign Languages
-> Which of the following statements accurately characterizes the linguistic status of established sign languages (such as ASL and BSL) relative to spoken languages?
-> A) Sign languages are universal systems that are mutually intelligible to all deaf individuals globally.
-> B) Sign languages are simple pantomimic gestures that lack internal phonological and morphological structure.
-> C) Established sign languages exhibit full grammatical complexity, employing distinct phonological parameters and morphological processes equivalent to spoken languages.
-> D) Sign languages are direct manual translations of the surrounding spoken language and strictly share its word order and prepositional inventory.
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** **C**
-> > **Explanation:** Option C is correct because established sign languages possess complex phonology (handshape, location, movement, orientation) and morphology (reduplication, spatial metaphors), matching the expressive power of spoken languages. Option A is false because sign languages are not universal or mutually intelligible (there are ~140 distinct sign languages). Option B is false because signs are fully conventionalized, not unconstrained pantomime. Option D is false because sign languages possess independent word orders (e.g., SOV in German Sign Language vs. SVO in spoken German) and lack prepositions.
+## Emerging sign languages
 
----
+An emerging sign language is a new, young sign language ([[COGS 101C Lecture 10 Slides.pdf#page=24|S24]]). Language-like systems on a continuum: gesture, homesign, emerging sign language, established sign language ([[COGS 101C Lecture 10 Slides.pdf#page=25|S25]]).
 
-> [!question] Drill 2: Conversational Turn-Taking Mechanics
-> In the empirical study of sign language conversation conducted by De Vos et al. (2015), what key distinction was discovered regarding conversational overlap when comparing overall kinematic movements versus meaningful sign internal structures?
-> A) Signers exhibit significantly more overlap in meaningful sign strokes than speakers do in spoken syllables.
-> B) Although signers' overall movements frequently overlap, their meaningful sign strokes adhere strictly to the universal "minimal gap, minimal overlap" timing pattern.
-> C) Sign language conversations show zero overlap in both movements and strokes due to the visual modality's constraints.
-> D) Movement-based analyses and stroke-based analyses yield identical levels of conversational overlap.
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** **B**
-> > **Explanation:** Option B is correct. De Vos et al. (2015) demonstrated that while broad kinematic movements may overlap during sign conversations, the functional apex or semantic "strokes" of the signs respect the temporal "minimal gap, minimal overlap" constraint observed universally across spoken human languages. Options A, C, and D misstate these empirical findings.
+```mermaid
+flowchart LR
+    G[gesture] --- H[homesign] --- E[emerging sign language] --- S[established sign language]
+```
+The continuum "How do sign languages grow?" ([[COGS 101C Lecture 10 Slides.pdf#page=25|S25]]).
 
----
+### Nicaraguan Sign Language (NSL)
 
-> [!question] Drill 3: Emergence of Grammatical Structure in NSL
-> Longitudinal studies of Nicaraguan Sign Language (NSL) across generational cohorts (Senghas et al., 2004) revealed which of the following developmental trajectories regarding motion events?
-> A) Early cohorts and later cohorts both combine manner and path into holistic, unsegmented gestures.
-> B) Hearing Spanish speakers and Cohort 1 NSL signers segment manner and path, whereas later NSL cohorts combine them.
-> C) Later cohorts of NSL signers systematically segment motion events into discrete manner and path components, whereas early cohort signers and Spanish speakers combine them.
-> D) Grammatical segmentation of motion events is innate and fully present in the first generation of homesigners without generational evolution.
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** **C**
-> > **Explanation:** Option C is correct. Senghas et al. (2004) showed that while Spanish speakers and initial Cohort 1 signers of NSL primarily combine manner and path into holistic expressions, subsequent generational cohorts evolved a systematic bias to *segment* these components into separate, sequential linguistic units. Option A and B misstate the cohort findings, and Option D ignores the generational emergence requirement.
+Nicaraguan Sign Language (NSL) is the example of an emerging sign language ([[COGS 101C Lecture 10 Slides.pdf#page=26|S26]], [[COGS 101C Lecture 10 Slides.pdf#page=24|S24]]). It arose in cohorts starting in the late 1970s: the first group (Cohort 1), then a second, third and fourth group, each starting later and continuing to the present ([[COGS 101C Lecture 10 Slides.pdf#page=27|S27]]). Clips from Ann Senghas show signers ([[COGS 101C Lecture 10 Slides.pdf#page=28|S28]]).
 
----
+> [!figure] Timeline: successive cohorts of NSL signers
+> Four overlapping arrows run from their start dates to "present". The first group (Cohort 1) starts in the late 1970s, at the far left. The second, third and fourth groups each start progressively later. A photo above shows children. No exact dates other than "late 1970s" are given. ([[COGS 101C Lecture 10 Slides.pdf#page=27|S27]])
 
-> [!question] Drill 4: Manual Modality Word Order Biases
-> When hearing adults who speak languages with diverse native word orders (English, Turkish, Spanish, Chinese) are asked to describe simple events using unstructured pantomime (Goldin-Meadow et al., 2008), what word order do they predominantly produce?
-> A) Subject-Verb-Object (SVO)
-> B) Object-Subject-Verb (OSV)
-> C) Verb-Subject-Object (VSO)
-> D) Subject-Object-Verb (SOV)
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** **D**
-> > **Explanation:** Option D is correct. Goldin-Meadow et al. (2008) found that regardless of their native spoken language's word order, participants universally produced Subject-Object-Verb (SOV) gesture strings when communicating via pantomime. This suggests an endogenous cognitive or manual-visual bias toward SOV ordering that does not need to be culturally transmitted.
+### Manner and path of motion events
+
+**Concepts.** A motion event can be divided into manner and path. The English description of the smiley-face picture has *rolled* as manner and *down* as path ([[COGS 101C Lecture 10 Slides.pdf#page=30|S30]], [[COGS 101C Lecture 10 Slides.pdf#page=31|S31]]).
+
+> [!figure] Schematic: a smiley face rolling down a hill
+> A purple smiley face on a green slope with an arrow pointing down the slope, first posed as a prompt to describe it, and then described in English with the verb *rolled* marked MANNER and *down* marked PATH. ([[COGS 101C Lecture 10 Slides.pdf#page=30|S30]], [[COGS 101C Lecture 10 Slides.pdf#page=31|S31]])
+
+Spoken languages segment motion events into manner and path. English encodes manner into the motion verb, Spanish encodes path rather than manner, and both languages do show segmentation of motion events into manner and path ([[COGS 101C Lecture 10 Slides.pdf#page=32|S32]]).
+
+**Research question.** Would NSL signers also segment motion events into manner and path? ([[COGS 101C Lecture 10 Slides.pdf#page=32|S32]]) (Senghas et al., 2004)
+
+**Procedure.** Spanish speakers and signers from three different NSL cohorts watched clips of motion events involving salient manners and paths ([[COGS 101C Lecture 10 Slides.pdf#page=32|S32]]).
+
+**Findings:**
+
+- Speakers of Spanish gestured with path and manner combined ([[COGS 101C Lecture 10 Slides.pdf#page=33|S33]]).
+- Cohort 1, the earliest form of the language, also mostly signed with path and manner combined ([[COGS 101C Lecture 10 Slides.pdf#page=35|S35]]).
+- Later cohorts, who sign with the evolved form of the language, sign with path and manner separated ([[COGS 101C Lecture 10 Slides.pdf#page=35|S35]]).
+- A bias toward segmenting events in language-like ways slowly emerges over generations ([[COGS 101C Lecture 10 Slides.pdf#page=35|S35]]).
+
+> [!figure] Photos: gesture combined vs. sign segmented
+> Two video stills. A hearing Spanish-speaking participant, labelled "manner and path are combined". A third-cohort NSL signer, labelled "manner and path are segmented". ([[COGS 101C Lecture 10 Slides.pdf#page=33|S33]], [[COGS 101C Lecture 10 Slides.pdf#page=34|S34]])
+
+### Word order in emerging sign
+
+**Research question.** Emerging sign languages often put the verb last, whereas spoken languages are more variable. Is this bias "natural" when communicating with the hands? ([[COGS 101C Lecture 10 Slides.pdf#page=36|S36]]) (Goldin-Meadow et al., 2008; [[COGS 101C Lecture 10 Slides.pdf#page=39|S39]])
+
+**Procedure.** Hearing participants watched videos of simple events (e.g. a girl puts on a hat) and then described them using pantomime. Participants were speakers of languages with different word orders: English, Turkish, Spanish and Chinese ([[COGS 101C Lecture 10 Slides.pdf#page=36|S36]]). In the example trial the gesture string is GIRL HAT PUTS-ON, which is subject-object-verb ([[COGS 101C Lecture 10 Slides.pdf#page=37|S37]]).
+
+> [!figure] Photos: gesture strings from speakers of different languages
+> Four sequences of three video stills with labels. One reads BOY, GLASS, TILTS TO MOUTH; another CAPTAIN, PAIL, SWINGS (shown twice, by different participants); another GIRL, BOX, COVERS. ([[COGS 101C Lecture 10 Slides.pdf#page=38|S38]])
+
+**Findings.** Speakers of all languages gestured SOV, even if that is not the word order of their native language ([[COGS 101C Lecture 10 Slides.pdf#page=39|S39]]). This suggests SOV is not a grammatical regularity that has to emerge, since it appears to be a bias; whether it is the "natural order" for representing events in the manual-visual modality is posed as an open question ([[COGS 101C Lecture 10 Slides.pdf#page=39|S39]]).
+
+An in-class discussion question is the last content slide: why might people have a bias to describe events gesturally with an SOV string order? ([[COGS 101C Lecture 10 Slides.pdf#page=42|S42]]) No answer is given.
+
+## Know for the exam
+
+- [ ] State and rebut the four myths: sign languages are universal, just pantomime, just translations of spoken language, unable to convey the same ideas ([[COGS 101C Lecture 10 Slides.pdf#page=4|S4]]).
+- [ ] Distinguish primary sign languages (established, emerging, homesign) from alternate sign languages, and give the situations in which alternates arise: speech taboo, difficult, or not shared ([[COGS 101C Lecture 10 Slides.pdf#page=2|S2]]).
+- [ ] Describe the phonological parameters of signs (handshape, location, movement, orientation) and their spoken counterparts ([[COGS 101C Lecture 10 Slides.pdf#page=11|S11]]).
+- [ ] Explain with an example that sign languages have morphology ([[COGS 101C Lecture 10 Slides.pdf#page=13|S13]], [[COGS 101C Lecture 10 Slides.pdf#page=14|S14]]).
+- [ ] Explain the turn-taking study: the question, the movement-based and stroke-based analyses, and the "minimal gap, minimal overlap" result ([[COGS 101C Lecture 10 Slides.pdf#page=18|S18]], [[COGS 101C Lecture 10 Slides.pdf#page=21|S21]]).
+- [ ] Explain how sign languages take gestures and use them grammatically, with the palm-up question marker ([[COGS 101C Lecture 10 Slides.pdf#page=22|S22]], [[COGS 101C Lecture 10 Slides.pdf#page=23|S23]]).
+- [ ] Place gesture, homesign, emerging and established sign languages on the continuum, and describe NSL cohorts ([[COGS 101C Lecture 10 Slides.pdf#page=25|S25]], [[COGS 101C Lecture 10 Slides.pdf#page=27|S27]]).
+- [ ] Describe the manner and path study and its findings across cohorts ([[COGS 101C Lecture 10 Slides.pdf#page=32|S32]], [[COGS 101C Lecture 10 Slides.pdf#page=35|S35]]).
+- [ ] Describe the word order study and its SOV finding ([[COGS 101C Lecture 10 Slides.pdf#page=36|S36]], [[COGS 101C Lecture 10 Slides.pdf#page=39|S39]]).
+- [ ] Take-away points: established sign languages are just as expressive and complex as spoken languages, and can be analyzed in terms of phonology and morphology ([[COGS 101C Lecture 10 Slides.pdf#page=40|S40]]).

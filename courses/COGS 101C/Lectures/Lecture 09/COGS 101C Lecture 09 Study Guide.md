@@ -1,145 +1,288 @@
-# COGS 101C — Lecture 09: Conversation & Co-Speech Gesture
+# COGS 101C Lecture 09: Conversation & Co-Speech Gesture
 
-> [!abstract] Executive Summary & Scope
-> This lecture explores the structural mechanics of human conversation and co-speech gesture, establishing conversation as the primary evolutionary "home" of language (Slides 1–3). While conversational turns appear superficially messy, they exhibit profound underlying structural order, governed by universal interactional principles such as the "minimal gap, minimal overlap" target, adjacency pairs, visual turn-management cues, and dedicated repair systems (Slides 4–21). The lecture then transitions to deictic reference (Slides 22–26) and co-speech gesture (Slides 27–61), categorizing gesture types (iconic, metaphoric, deictic, emblematic, and beats), analyzing their tight temporal and semantic integration with speech, and evaluating cross-cultural variations rooted in linguistic resources and cognitive models (e.g., Aymara versus English time metaphors). Finally, empirical investigations into why humans gesture demonstrate that gesturing serves both a communicative function for listeners and an internal cognitive function for speakers.
+## What this lecture is about
 
----
+Conversation is the original home of language, and it is both messy and finely tuned. The topics are how turns, speech acts and adjacency pairs organize talk, and the three universal properties that keep it running: minimal gap and overlap, visual resources and repair ([[COGS 101C Lecture 09 Slides.pdf#page=2|S2]], [[COGS 101C Lecture 09 Slides.pdf#page=11|S11]]). It then turns to deixis, the "pointing words" whose meaning depends on context, and to co-speech gesture: its types, its timing with speech, how it varies across cultures and languages, what it reveals about thought, and why people gesture at all ([[COGS 101C Lecture 09 Slides.pdf#page=23|S23]], [[COGS 101C Lecture 09 Slides.pdf#page=29|S29]], [[COGS 101C Lecture 09 Slides.pdf#page=61|S61]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Conversation: messy but orderly
 
-### Conversation: The "Home" of Language and Its Structural Order (Slides 1–10)
-* **Evolutionary Context:** For over 45,000 years, language operated exclusively face-to-face in real-time. Subsequent communication technologies—writing (~3300 BC), printing (~1450 AD), the telegraph (~1840 AD), the telephone (~1870 AD), mobile phones (1973 AD), and SMS (1992 AD)—drastically transformed language use, yet face-to-face conversation remains foundational (Slides 1–2).
-* **Superficial Messiness vs. Deep Order:** Conversations feature short contributions, non-grammatical sentences, heavy reliance on shared background knowledge, integration with physical actions/gestures, and frequent performance errors (misspeaking and misunderstandings) (Slide 3). Despite this apparent chaos, conversation is highly orderly: speaker changes are common, typically one party talks at a time, overlaps are brief, zero-gap/zero-overlap transitions frequently occur, and turn order, size, conversation length, content, and distribution are flexible rather than rigidly predetermined (Slides 4–5).
-* **Turns and Speech Acts:** Conversations consist of alternating turns between speakers (Slides 6–7), which emerge very early in childhood development. Each turn consists of one or more **speech acts**—what the speaker intends to accomplish, which often diverges from the literal grammatical form (e.g., asserting "It's super cold in here" to issue an indirect request, or asking "Do you have to-go boxes?") (Slide 8).
-* **Adjacency Pairs:** Turns frequently organize into sequentially paired units termed adjacency pairs, governed by conditional relevance where the Second Pair Part (SPP) is structurally tied to the First Pair Part (FPP) (Slides 9–10):
-  * *Examples:* Question/Answer ("Is this real?" / "No."), Summons/Response ("Hey!" / "Yes?"), Assertion/Assent ("It's real." / "Wow."), Request/Promise ("Will you call me?" / "Sure"), Promise/Acknowledgment ("I'll call you back." / "Okay."), Thanks/Acknowledgment ("Thanks!" / "No problem."), and Goodbye/Goodbye ("Later." / "Bye.") (adapted from Clark, 1996).
+For more than 45,000 years language was used only face to face, in real time. Writing, printing, the telegraph, the telephone, mobile phones and SMS came much later ([[COGS 101C Lecture 09 Slides.pdf#page=2|S2]]). That is why conversation is called the "home" of language.
 
-### Navigating Conversation: Universal Interactional Principles (Slides 11–21)
-* **The "Minimal Gap, Minimal Overlap" Principle:** Cross-linguistic research across 10 languages (ranging from small-scale indigenous to global urban) examining yes-no question-response transitions reveals that the vast majority of turn transitions exhibit a gap of only **0 to 200 milliseconds** (Stivers et al., 2009) (Slides 12–14). Violations carry social consequences: overlaps prompt one speaker to stop and apologize, while long silences are interpreted as meaningful rather than random noise (Slide 15).
-* **Visual Resources for Managing Turns:** Listeners use back-channeling (e.g., nods) and gaze patterns to manage conversation flow. Listeners gaze at speakers more than vice versa; mutual gaze is brief (rarely exceeding 1 second); speakers look away at the beginning of long utterances and return gaze at the end. A "mutual gaze window" cues listeners to produce back-channeling, and experimental data shows speakers talk longer when they receive no feedback (Homke et al., 2017) (Slide 16).
-* **Repair Systems:** When conversational breakdowns occur, interlocutors rely on dedicated repair systems operating across 12 languages (including sign language), with other-initiated repair occurring every **1.4 minutes** on average (Dingemanse et al., 2015) (Slides 17–18):
-  * *Self-Initiated Repair:* Initiated by the speaker via restarts, fillers ('um', 'uh'), and apologies.
-  * *Other-Initiated Repair:* Initiated by the listener into three distinct structural types:
-    1. *Open Request:* E.g., `'Huh?'` (does not specify the trouble source).
-    2. *Restricted Request:* E.g., `'Who do you mean?'` (specifies the trouble source).
-    3. *Restricted Offer:* E.g., `'It was Jake?'` (offers a candidate hearing).
-  * *Universality of 'Huh':* Used across at least 31 languages as an open request repair device, acoustically calibrated to local intonation contours (rising in languages with rising question intonation, falling in languages with falling question intonation) (Slides 19–20).
+Real conversation looks sloppy. Contributions are short and often not grammatical sentences, they lean on shared background knowledge, they seem "incomplete" when transcribed because they are tied to actions, gestures and the physical setting, and speakers misspeak and listeners misunderstand ([[COGS 101C Lecture 09 Slides.pdf#page=3|S3]]).
 
-### Deixis: Indexical Reference in Context (Slides 22–26)
-* **Definition:** Derived from the Greek for "to show," deixis involves words/phrases whose semantic meaning is fixed, but whose denoted referent shifts depending on spatio-temporal or discourse context (e.g., *tomorrow, there, they, this, that*) (Slides 23–25).
-* **Categories of Deictic Words:**
-  * *Space:* `this`, `that`, `here`, `there`
-  * *Time:* `now`, `today`, `yesterday`, `tomorrow` (note cross-linguistic variations, such as Urdu where `kal` can mean both yesterday and tomorrow depending on context; Tillman et al., 2017)
-  * *Person:* `I`, `you`, `me`, `we`, `they`
-  * *Discourse:* `this`, `that` (Slide 25–26).
+Underneath, it is orderly. Speaker change is common, one party usually talks at a time, overlaps are common but brief, and transitions with no gap and no overlap are common. Turn order and turn size vary, and the length, content and distribution of turns are not predetermined ([[COGS 101C Lecture 09 Slides.pdf#page=4|S4]]).
 
-### Co-Speech Gesture: Taxonomy, Timing, and Cross-Cultural Variation (Slides 27–49)
-* **Definition:** Gestures are body movements produced during communication alongside utterances (or used independently), distinct from instrumental actions like scratching or tying hair (Slide 28).
-* **Taxonomy of Gestures (Slides 29–30):**
-  1. *Iconic Gestures:* Depict concrete visuospatial ideas (e.g., making an opening hand movement while saying "opened the door").
-  2. *Metaphoric Gestures:* Depict abstract ideas in visuospatial form (e.g., making a sweeping hand motion while saying "it took a decade").
-  3. *Emblems:* Possess conventionalized meanings within a specific community (e.g., a thumbs-up for "everything went fine").
-  4. *Deictic Gestures:* Indicate referents in the environment (e.g., pointing while saying "it's over there").
-  5. *Beat (or Emphatic) Gestures:* Keep time with speech for emphasis without altering semantic content.
-* **Co-Speech Timing & Integration:** Gestures and speech integrate tightly in timing and meaning. The **Gesture Stroke** (the most meaningful, intense part of the gesture) aligns with the **Lexical Affiliate** (the spoken word/phrase most closely related to the gesture). Gesture strokes frequently precede or coincide with their lexical affiliates in speech, but almost never follow them (Slides 35–38).
-* **Cross-Cultural Variation in Gesture:**
-  * *Pointing:* Not universally performed with the index finger; some cultures point using head movements, lips, or nose (Kita, 2009) (Slides 40–41).
-  * *Emblems:* Vary drastically across cultures (e.g., middle finger, OK sign, thumbs-up) (Slide 41).
-  * *Linguistic Resources & Gestural Diversity (Kita & Ozyurek, 2003):* Investigated whether linguistic packaging differences influence gesture production. English speakers use manner-of-motion verbs ("to swing" encapsulates arc motion and path), whereas Turkish and Japanese lack single verbs encoding arc trajectories (requiring separate path and manner expressions like "go, in an arc shape"). When describing a cartoon ("Canary Row"), English speakers were significantly more likely to depict swinging arcs in gesture, demonstrating that linguistic resources shape gestural depiction (Slides 42–49).
+### Turns and speech acts
 
-### Gestures as a Window to the Mind & Why We Gesture (Slides 50–61)
-* **Cognitive Models of Time:** Gestures reveal underlying conceptual metaphors. While English speakers conceptualize the future ahead and the past behind, Aymara speakers (Andean) utilize a past-ahead and future-behind spatial metaphor for time, which is directly reflected in their spontaneous gestures (Núñez & Sweetser, 2006; Cooperrider & Núñez, 2016) (Slides 51–56).
-* **Communicative vs. Cognitive Functions (Alibali et al., 2001):** To test whether people gesture for others or themselves, participants described cartoon segments under visible versus hidden listener conditions. Results showed that participants produced significantly *fewer* iconic and metaphoric gestures when listeners could not see them, proving people gesture for others. However, beat gestures did not decrease significantly, and participants did not stop gesturing entirely, proving that people also gesture for themselves for cognitive/lexical support (Slides 57–61).
+Conversations consist of turns between speakers ([[COGS 101C Lecture 09 Slides.pdf#page=6|S6]]). Turn-taking emerges early in children ([[COGS 101C Lecture 09 Slides.pdf#page=7|S7]]). Each turn consists of one or more **speech acts**.
 
----
+> [!definition] Speech act
+> What the speaker is trying to do. A speech act is not always the same as the grammatical function of the utterance ([[COGS 101C Lecture 09 Slides.pdf#page=8|S8]]).
 
-## 2. Key Terminology & Comparative Taxonomy
+| Utterance | Sounds like | Actually is |
+| --- | --- | --- |
+| "It's super cold in here." | an assertion | a request (an indirect request) |
+| "Do you have to-go boxes?" | a question | a request |
+| "Have you ever seen something so stupid?" | a question | an assertion |
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Speech Act** | An utterance's pragmatic action (what the speaker is trying to do), which often diverges from its literal grammatical function (e.g., asserting "It's super cold in here" functioning as an indirect request) (Slide 8). |
-| **Adjacency Pair** | Sequentially organized, conditionally relevant utterance pairs consisting of a First Pair Part (FPP) and Second Pair Part (SPP) produced by two speakers (e.g., Question/Answer, Summons/Response) (Slides 9–10). |
-| **Minimal Gap, Minimal Overlap Principle** | The universal interactional target in conversation where turn transitions between yes-no questions and responses cluster tightly within a **0 to 200 msec** window across diverse human languages (Stivers et al., 2009) (Slides 12–14). |
-| **Other-Initiated Repair** | A listener-driven repair mechanism occurring on average every **1.4 minutes** across languages (Dingemanse et al., 2015), sub-divided into Open Requests ('Huh?'), Restricted Requests ('Who?'), and Restricted Offers ('It was Jake?') (Slides 17–18). |
-| **Deixis** | Words whose semantic meaning is fixed but whose denoted referent shifts depending on spatio-temporal or discourse context (e.g., *today, there, I, this*) acting as linguistic "pointing words" (Slide 23). |
-| **Iconic Gesture** | A co-speech hand movement that depicts a concrete visuospatial idea or event property (e.g., making an opening motion while stating "opened the door") (Slide 29). |
-| **Metaphoric Gesture** | A co-speech hand movement that depicts an abstract idea in visuospatial form (e.g., sweeping the hand across space while stating "it took a decade") (Slide 29). |
-| **Emblem** | A conventionalized gesture possessing a fixed symbolic meaning within a specific cultural community (e.g., thumbs up, OK sign) (Slide 29). |
-| **Beat (Emphatic) Gesture** | A rhythmic hand movement that keeps time with speech for emphasis without altering or conveying semantic content (Slide 29). |
-| **Gesture Stroke** | The most meaningful and intense phase of a gesture, which typically precedes or coincides with its spoken lexical affiliate (Slides 35–37). |
+Source for the table: [[COGS 101C Lecture 09 Slides.pdf#page=8\|S8]].
 
----
+### Adjacency pairs
 
-## 3. Structural Architecture & Systems Dynamics
+Turns often come in pairs. An **adjacency pair** is a pair of utterances that are sequentially organized: two speakers take turns, and the second utterance is conditionally relevant to the first. They are called the First Pair Part (FPP) and Second Pair Part (SPP) ([[COGS 101C Lecture 09 Slides.pdf#page=9|S9]]). An FPP needs an SPP to follow or else it seems weird; answering a question with a greeting would be odd ([[COGS 101C Lecture 09 Slides.pdf#page=9|S9]]).
+
+| First pair part | Second pair part | Example |
+| --- | --- | --- |
+| Summons | Response | "Hey!" / "Yes?" |
+| Question | Answer | "Is this real?" / "No." |
+| Assertion | Assent | "It's real." / "Wow." |
+| Request | Promise | "Will you call me?" / "Sure" |
+| Promise | Acknowledgment | "I'll call you back." / "Okay." |
+| Thanks | Acknowledgment | "Thanks!" / "No problem." |
+| Goodbye | Goodbye | "Later." / "Bye." |
+
+Source for the table (adapted from Clark, 1996): [[COGS 101C Lecture 09 Slides.pdf#page=10\|S10]]. Other pair types listed are greeting-greeting and invitation-accepting/declining ([[COGS 101C Lecture 09 Slides.pdf#page=9|S9]]).
+
+## Three universal properties that tune conversation
+
+Conversation is "finely tuned" thanks to three universal properties: a "minimal gap, minimal overlap" principle, visual resources for managing turns, and dedicated systems for repairing problems ([[COGS 101C Lecture 09 Slides.pdf#page=11|S11]]).
+
+- Minimal gap, minimal overlap
+- Use of visual resources for managing turns
+- Dedicated systems for repairing problems
+
+([[COGS 101C Lecture 09 Slides.pdf#page=11|S11]])
+
+### Minimal gap, minimal overlap
+
+Stivers et al. (2009) examined turn transitions in informal conversation in 10 languages, ranging from small-scale/indigenous to global/urban, focusing on transitions between yes-no questions and responses ([[COGS 101C Lecture 09 Slides.pdf#page=12|S12]]). Most responses showed a 0-200 msec gap between turns, and the distribution of response offsets in all languages reflects a target of minimal overlap and minimal gap ([[COGS 101C Lecture 09 Slides.pdf#page=13|S13]]).
+
+Turn-transition length in msec, per language; the printed values are the numbers on the gap side.
+
+| Language (as labeled) | Printed value (msec) |
+| --- | --- |
+| Da | 468.88 |
+| ‡Ã | 423.16 |
+| La | 419.63 |
+| It | 309.94 |
+| En | 236.07 |
+| Ko | 182.56 |
+| Du | 108.93 |
+| Yé | 71.26 |
+| Tz | 67.13 |
+| Ja | 7.29 |
+
+Source: [[COGS 101C Lecture 09 Slides.pdf#page=13\|S13]]. The slide does not explain the abbreviations.
+
+Too short a gap means the turns overlap; too long a gap is a long silence; "just right" is a small gap between the end of one turn and the start of the next ([[COGS 101C Lecture 09 Slides.pdf#page=14|S14]]).
 
 ```mermaid
-graph TD
-    A["Conversational Interaction"] --> B["Turn-Taking & Sequencing"]
-    A --> C["Repair Systems"]
-    A --> D["Co-Speech Gesture Integration"]
-
-    B --> B1["Adjacency Pairs (FPP & SPP)"]
-    B --> B2["Minimal Gap / Minimal Overlap (0-200 ms)"]
-    B --> B3["Visual Turn Cues (Gaze & Back-channel Nods)"]
-
-    C --> C1["Self-Initiated Repair (Restarts & Fillers)"]
-    C --> C2["Other-Initiated Open Request ('Huh?')"]
-    C --> C3["Other-Initiated Restricted Request ('Who?')"]
-    C --> C4["Other-Initiated Restricted Offer ('It was Jake?')"]
-
-    D --> D1["Iconic / Metaphoric Gestures"]
-    D --> D2["Deictic / Emblematic Gestures"]
-    D --> D3["Beat / Emphatic Gestures"]
-    D1 & D2 --> D4["Temporal & Semantic Alignment (Stroke precedes Affiliate)"]
+flowchart LR
+    A["Turn 1 and Turn 2 overlap: too short"]
+    B["Turn 1 ... long wait ... Turn 2: too long"]
+    C["Turn 1 then Turn 2 with a small gap: just right"]
 ```
 
----
+([[COGS 101C Lecture 09 Slides.pdf#page=14|S14]])
 
-## 4. Quantitative & Statistical Formalism
+Breaking the principle has consequences. When there is overlap, one person usually stops and sometimes apologizes. Long silences are not random noise; they are presumed to be meaningful ([[COGS 101C Lecture 09 Slides.pdf#page=15|S15]]).
 
-*(Note: While Lecture 09 focuses primarily on linguistic, ethnographic, and psycholinguistic frameworks rather than algebraic modeling, empirical metrics from cited studies govern the quantitative temporal parameters of interaction.)*
+### Visual resources for managing turns
 
-$$\text{Turn Transition Duration Target: } 0\text{ ms} \le \Delta t_{\text{transition}} \le 200\text{ ms}$$
+- Nods and other forms of back-channeling ([[COGS 101C Lecture 09 Slides.pdf#page=16|S16]]).
+- Gaze patterns: listeners gaze at speakers more than vice versa, mutual gaze is brief (rarely more than 1 sec), and speakers look away at the beginning of a long utterance and return gaze at the end ([[COGS 101C Lecture 09 Slides.pdf#page=16|S16]]).
+- When speakers look at listeners (the "mutual gaze window"), listeners take it as a cue to produce a backchannel such as a nod ([[COGS 101C Lecture 09 Slides.pdf#page=16|S16]]).
+- Speakers tend to talk longer when they receive no feedback or backchanneling (Homke et al., 2017) ([[COGS 101C Lecture 09 Slides.pdf#page=16|S16]]).
 
-$$\text{Other-Initiated Repair Frequency: } f_{\text{repair}} \approx 1\text{ event per } 1.4\text{ minutes of conversation}$$
+### Repair
 
----
+Two kinds of repair fix problems in talk ([[COGS 101C Lecture 09 Slides.pdf#page=17|S17]]).
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+| | Self-initiated repair | Other-initiated repair |
+| --- | --- | --- |
+| Who starts it | the speaker | the listener |
+| Examples | restarts; "um", "uh"; "sorry..." | "huh?"; "Who do you mean?"; "You mean Amy?" |
 
-> [!question] Drill 1: Conversational Turn Mechanics & Universal Timing
-> A cross-linguistic study examining turn transitions between yes-no questions and responses across 10 diverse languages discovered what characteristic duration for turn offsets?
-> A) Exactly 1,000 milliseconds of deliberate silence
-> B) A distribution clustered primarily between 0 and 200 milliseconds
-> C) An average overlap exceeding 500 milliseconds per turn exchange
-> D) Complete unpredictability with random intervals ranging from 2 to 5 seconds
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **B) A distribution clustered primarily between 0 and 200 milliseconds**
-> > *Explanation:* Stivers et al. (2009) investigated turn transitions across 10 disparate languages (ranging from indigenous small-scale to global urban societies) and established that conversational turn-taking operates under a universal "minimal gap, minimal overlap" target, with the vast majority of responses occurring within a 0–200 msec window. Long silences or extensive overlaps are violations that carry social and communicative consequences.
+Source: [[COGS 101C Lecture 09 Slides.pdf#page=17\|S17]].
 
----
+A study of 12 languages (including one sign language) found that other-initiated repair happens on average every 1.4 minutes of conversation (Dingemanse et al., 2015) ([[COGS 101C Lecture 09 Slides.pdf#page=17|S17]]). There are three types of other-initiated repair ([[COGS 101C Lecture 09 Slides.pdf#page=18|S18]]):
 
-> [!question] Drill 2: Taxonomy of Other-Initiated Repair
-> During a conversation, Listener A responds to Speaker B's ambiguous statement by asking, "It was Jake?" According to Dingemanse et al.'s typology of other-initiated repair, what specific category does this response represent?
-> A) Open Request
-> B) Restricted Request
-> C) Restricted Offer
-> D) Self-Initiated Restart
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **C) Restricted Offer**
-> > *Explanation:* Other-initiated repair by listeners falls into three primary categories: Type 1 Open Requests (e.g., 'Huh?', which do not specify the trouble source), Type 2 Restricted Requests (e.g., 'Who?', which specify the source of trouble), and Type 3 Restricted Offers (e.g., 'It was Jake?', which offer a candidate hearing of the utterance for confirmation).
+| Type | Name | Example | What it does |
+| --- | --- | --- | --- |
+| 1 | Open request | "Huh?" | does not specify the source of the trouble |
+| 2 | Restricted request | "Who?" | specifies the source of the trouble |
+| 3 | Restricted offer | "It was Jake?" | offers a candidate hearing of the utterance |
 
----
+Source: [[COGS 101C Lecture 09 Slides.pdf#page=18\|S18]].
 
-> [!question] Drill 3: Co-Speech Gesture Timing & Affiliates
-> Which of the following best describes the precise temporal and semantic coupling between a gesture's stroke and its spoken lexical affiliate?
-> A) Gesture strokes always occur at least 2 seconds after their spoken lexical affiliates are completed.
-> B) Gesture strokes frequently precede or coincide with their lexical affiliates in speech, but almost never follow them.
-> C) Gesture strokes and lexical affiliates are completely independent and share no temporal coordination.
-> D) Lexical affiliates always precede gesture strokes by exactly 500 milliseconds.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **B) Gesture strokes frequently precede or coincide with their lexical affiliates in speech, but almost never follow them.**
-> > *Explanation:* Empirical analyses of co-speech gesture dynamics demonstrate tight temporal integration. The gesture stroke (the most intense and meaningful part of the movement) is tightly bound to the speech affiliate, frequently leading or occurring simultaneously with the spoken word, while post-affiliate strokes are exceedingly rare.
+**Is "huh" universal?** A word roughly like "Huh?" is used in at least 31 languages as an open-request repair device. Its sound is calibrated to the local language: it rises in languages that mark questions with rising intonation (like English) and falls in languages that mark questions with falling intonation ([[COGS 101C Lecture 09 Slides.pdf#page=19|S19]]).
+
+Takeaway: conversation is a series of turns conveying speech acts, messy but finely tuned by minimal overlap and gap, visual resources and repair ([[COGS 101C Lecture 09 Slides.pdf#page=21|S21]]).
+
+## Deixis
+
+> [!definition] Deixis
+> The use of general words and phrases to refer to a specific time, place or person in context, e.g., *tomorrow*, *there*, *they*. Words are deictic if their semantic meaning is fixed but their denoted meaning varies with time and/or place ([[COGS 101C Lecture 09 Slides.pdf#page=23|S23]]).
+
+The term comes from the Greek for "to show". A pointing gesture is deictic, so deictic words are "pointing words". They convey little information about their referents, shift in meaning with context, and leave it to the listener to figure out the referent ([[COGS 101C Lecture 09 Slides.pdf#page=23|S23]]).
+
+The vacation-house conversation shows how much deixis a real conversation carries: *we*, *that*, *this*, *here's*, *these*, *you* and *I* appear in most lines ([[COGS 101C Lecture 09 Slides.pdf#page=24|S24]]).
+
+> [!figure] Transcript: a family packing up a vacation house
+> A short multi-speaker conversation (J, M, C, P) about a half watermelon, a bag and a cooler. Words such as "we", "that", "this", "here", "these" and "you" are highlighted in red, showing how heavily everyday talk relies on deictic words whose referents only the context fixes. ([[COGS 101C Lecture 09 Slides.pdf#page=24|S24]])
+
+| Category | Examples |
+| --- | --- |
+| Space | this, that, here, there |
+| Time | now, today, yesterday, tomorrow |
+| Person | I, you, me, we, they |
+| Discourse | this, that |
+
+Source: [[COGS 101C Lecture 09 Slides.pdf#page=25\|S25]].
+
+**Time deixis across languages.** In Urdu (Pakistan; Tillman et al., 2017), *kal* means both "yesterday" and "tomorrow" ([[COGS 101C Lecture 09 Slides.pdf#page=26|S26]]). Two day-term lists follow:
+
+| Yucatec Maya term | English gloss |
+| --- | --- |
+| óoxyak | "3 Days ago" |
+| ka'ahvyak | "2 Days ago" |
+| ho'olyak | "Yesterday" |
+| o'nyahak | "Yesterday in the evening" |
+| behla('ak)e' | "Today, nowadays" |
+| sáamal | "Tomorrow" |
+| ka'abeh | "In 2 days" |
+| óoxeh | "In 3 days" |
+
+Source (Le Guen & Balam, 2012; Mexico & Belize): [[COGS 101C Lecture 09 Slides.pdf#page=26\|S26]].
+
+| Day | Yélî Dnye term | English translation |
+| --- | --- | --- |
+| -2 | m:ii tuwó | Day before yesterday |
+| -1 | ma | Yesterday |
+| 0 | awedê | Today |
+| 1 | mââ | Tomorrow |
+| 2 | m:ii | Day after tomorrow |
+| 3 | pyêmê | Day after day after tomorrow, i.e., 3 days from now |
+| 4 | p:aamê | Fourth day |
+| 5 | lyimê | Fifth day |
+| 6 | wêêmê | Sixth day |
+| 7 | pyimê | Seventh day |
+| 8 | waamê | Eighth day |
+
+Source (Levinson & Majid, 2013; Yélî Dnye, Papua New Guinea): [[COGS 101C Lecture 09 Slides.pdf#page=26\|S26]]. These examples are not explained beyond the labels.
+
+## Co-speech gesture
+
+> [!definition] Gesture
+> A movement of the body produced in the course of communication, along with utterances or used as utterances in themselves. Gestures are not instrumental actions such as tying a ponytail or scratching ([[COGS 101C Lecture 09 Slides.pdf#page=28|S28]]).
+
+Gesture is prevalent in conversation ([[COGS 101C Lecture 09 Slides.pdf#page=28|S28]]).
+
+### Five types of gesture
+
+| Type | What it does | Example |
+| --- | --- | --- |
+| Iconic | depicts a concrete visuospatial idea | opening gesture with "opened the door" |
+| Metaphoric | depicts an abstract idea in visuospatial form | sweeping gesture with "it took a decade" |
+| Emblem | has a conventional meaning within a community | thumbs up with "everything went fine" |
+| Deictic | indicates something being referred to | pointing gesture with "it's over there" |
+| Beat (or emphatic) | keeps time with language but does little else; can be used for emphasis | gesture with a point of emphasis |
+
+Source: [[COGS 101C Lecture 09 Slides.pdf#page=29\|S29]]. Not all gestures fall neatly into one category ([[COGS 101C Lecture 09 Slides.pdf#page=30|S30]]).
+
+### How gestures relate to speech
+
+- Sometimes gestures occur with no speech at all ([[COGS 101C Lecture 09 Slides.pdf#page=33|S33]]).
+- When gesture and speech co-occur, they are tightly integrated in timing and meaning ([[COGS 101C Lecture 09 Slides.pdf#page=34|S34]]).
+- Gestures can add new, complementary meaning: saying "I saw a huge dog today!" while holding the hands out conveys the dog's size ([[COGS 101C Lecture 09 Slides.pdf#page=38|S38]]).
+- Speech and gesture can use different metaphors at once (Cienki, 1998, 2008a): "The world isn't just black and white, it's shades of gray" with a gesture to the left and right is a color metaphor in speech and a spatial metaphor in gesture ([[COGS 101C Lecture 09 Slides.pdf#page=38|S38]]).
+
+**Co-timing.** The **gesture stroke** is the most meaningful part of the gesture, produced with the most intensity. The **lexical affiliate** is the spoken word (or short phrase) that most closely relates to the gesture ([[COGS 101C Lecture 09 Slides.pdf#page=35|S35]]).
+
+```mermaid
+flowchart LR
+    G["GESTURE: STROKE"] --- S["SPEECH: AFFLIATE"]
+```
+
+([[COGS 101C Lecture 09 Slides.pdf#page=35|S35]]) The diagram has two parallel arrows, gesture and speech, along a time axis, with the stroke and the affiliate lined up. Gesture strokes often precede their affiliates in speech, but it is very rare for them to come after them ([[COGS 101C Lecture 09 Slides.pdf#page=36|S36]], [[COGS 101C Lecture 09 Slides.pdf#page=37|S37]]).
+
+### Cross-cultural variation
+
+- **Pointing.** Not every culture points with the index finger; some point with head movement, lips or nose (Kita, 2009) ([[COGS 101C Lecture 09 Slides.pdf#page=40|S40]]).
+- **Emblems.** These famously vary across cultures: middle finger, OK sign, thumbs up and so on ([[COGS 101C Lecture 09 Slides.pdf#page=41|S41]]).
+
+### Does language shape gesture? Kita & Ozyurek (2003)
+
+The question is whether people gesture differently because of differences in the linguistic resources of their language ([[COGS 101C Lecture 09 Slides.pdf#page=42|S42]]).
+
+1. English, Japanese and Turkish participants watched a "Canary Row" cartoon ([[COGS 101C Lecture 09 Slides.pdf#page=43|S43]]).
+2. Each then described what happened to another participant. Gesture was not mentioned in the instructions ([[COGS 101C Lecture 09 Slides.pdf#page=43|S43]]).
+
+The key event is the swing across an alleyway. English has one verb, "to swing", that encodes manner (an arc) and path: "He swings across the alleyway" ([[COGS 101C Lecture 09 Slides.pdf#page=45|S45]]). Turkish and Japanese do not; they need extra words, e.g., "He goes across the alleyway, in an arc shape" (manner = in an arc shape, path = goes across), so the languages offer different linguistic resources ([[COGS 101C Lecture 09 Slides.pdf#page=45|S45]], [[COGS 101C Lecture 09 Slides.pdf#page=46|S46]]). The prediction is that this difference affects gestures about the swing event ([[COGS 101C Lecture 09 Slides.pdf#page=47|S47]]).
+
+Results: in all languages most participants depicted the swing in gesture. English participants were much more likely to represent the swinging arc in gesture. Japanese participants mostly used separate Arc + Straight gestures. Turkish participants mostly used Arc Only gestures, but used all 3 options compared to English participants ([[COGS 101C Lecture 09 Slides.pdf#page=48|S48]]).
+
+> [!figure] Stacked bar chart: gesture types for the swing event, by language
+> Bars for English (N=14), Japanese (N=15) and Turkish (N=17) show the percent of participants using Arc Only, Arc & Straight, or Straight Only gestures. English is almost entirely Arc Only, while Japanese and Turkish bars include sizeable Arc & Straight and Straight Only segments. No values are printed. ([[COGS 101C Lecture 09 Slides.pdf#page=48|S48]])
+
+Conclusion: differences in how languages "package" concepts do lead to differences in how speakers depict those concepts in gesture ([[COGS 101C Lecture 09 Slides.pdf#page=49|S49]]).
+
+### Gesture as a window to the mind
+
+Abstract concepts such as the past and future show up in gesture. A speaker says the universe will keep expanding "14 billion years in the past" while gesturing behind himself and "an infinite number of years into the future" while gesturing ahead ([[COGS 101C Lecture 09 Slides.pdf#page=52|S52]]).
+
+In Aymara, the past is in front and the future is behind ([[COGS 101C Lecture 09 Slides.pdf#page=53|S53]]). The words show it (Núñez & Sweetser, 2006):
+
+| Aymara | Literal gloss | Translation |
+| --- | --- | --- |
+| nayra mara | eye/sight/front + year | "last year" |
+| qhipüru | back/behind + day | "a future day" |
+| nayra pacha/timpu | eye/sight/front + time | "past time" |
+| qhipa pacha/timpu | back/behind + time | "future time" |
+
+Source: [[COGS 101C Lecture 09 Slides.pdf#page=53\|S53]].
+
+The gestures match: a man talking about his distant ancestral generations points in front of himself ([[COGS 101C Lecture 09 Slides.pdf#page=54|S54]]). English and Aymara speakers both use spatial metaphors for time, but Aymara speakers use past-ahead / future-behind metaphors, and the way we gesture reveals the way we conceptualize time ([[COGS 101C Lecture 09 Slides.pdf#page=55|S55]], [[COGS 101C Lecture 09 Slides.pdf#page=56|S56]]).
+
+### Why do we gesture? Alibali et al. (2001)
+
+The question is whether people gesture more when their listeners stand to benefit. Participants watched and re-told parts of "Canary Row" in two conditions, face to face or with a screen between speaker and listener ([[COGS 101C Lecture 09 Slides.pdf#page=58|S58]], [[COGS 101C Lecture 09 Slides.pdf#page=59|S59]]). Mean gestures per minute of speaking:
+
+| Condition | Iconics & Metaphorics | Beats |
+| --- | --- | --- |
+| Face-to-Face | 14.8 | 7.4 |
+| Screen | 8.4 | 5.9 |
+
+Source: [[COGS 101C Lecture 09 Slides.pdf#page=59\|S59]].
+
+```mermaid
+xychart-beta
+    title "Mean gestures per min. speaking"
+    x-axis ["Iconics & Metaphorics, Face-to-Face", "Iconics & Metaphorics, Screen", "Beats, Face-to-Face", "Beats, Screen"]
+    y-axis "mean gestures per min. speaking" 0 --> 20
+    bar [14.8, 8.4, 7.4, 5.9]
+```
+
+([[COGS 101C Lecture 09 Slides.pdf#page=59|S59]])
+
+Fewer gestures were produced when listeners could not see them, but only for iconics and metaphorics; beats did not decrease significantly ([[COGS 101C Lecture 09 Slides.pdf#page=59|S59]]). So people gesture for others, and they don't gesture as much when others can't see; but they also gesture for themselves, since they don't stop altogether ([[COGS 101C Lecture 09 Slides.pdf#page=60|S60]]).
+
+> [!warning] Common confusion
+> A gesture is not any body movement. Instrumental actions such as tying a ponytail or scratching are not gestures ([[COGS 101C Lecture 09 Slides.pdf#page=28|S28]]). Also, the same words can be different speech acts: "Do you have to-go boxes?" is grammatically a question but functions as a request ([[COGS 101C Lecture 09 Slides.pdf#page=8|S8]]).
+
+## Know for the exam
+
+- [ ] Describe conversation as messy but orderly, with the nine properties of conversational order ([[COGS 101C Lecture 09 Slides.pdf#page=3|S3]], [[COGS 101C Lecture 09 Slides.pdf#page=4|S4]]).
+- [ ] Define speech act and give indirect examples ([[COGS 101C Lecture 09 Slides.pdf#page=8|S8]]).
+- [ ] Define adjacency pairs, FPP and SPP, and give pair types ([[COGS 101C Lecture 09 Slides.pdf#page=9|S9]], [[COGS 101C Lecture 09 Slides.pdf#page=10|S10]]).
+- [ ] State the three universal properties of conversation ([[COGS 101C Lecture 09 Slides.pdf#page=11|S11]]).
+- [ ] Explain the minimal gap, minimal overlap principle, the Stivers et al. (2009) finding and the consequences of violating it ([[COGS 101C Lecture 09 Slides.pdf#page=12|S12]], [[COGS 101C Lecture 09 Slides.pdf#page=13|S13]], [[COGS 101C Lecture 09 Slides.pdf#page=15|S15]]).
+- [ ] List visual resources for managing turns ([[COGS 101C Lecture 09 Slides.pdf#page=16|S16]]).
+- [ ] Distinguish self- from other-initiated repair and the three repair types; explain whether "huh" is universal ([[COGS 101C Lecture 09 Slides.pdf#page=17|S17]], [[COGS 101C Lecture 09 Slides.pdf#page=18|S18]], [[COGS 101C Lecture 09 Slides.pdf#page=19|S19]]).
+- [ ] Define deixis and its four categories, and explain why deictic words shift in meaning ([[COGS 101C Lecture 09 Slides.pdf#page=23|S23]], [[COGS 101C Lecture 09 Slides.pdf#page=25|S25]]).
+- [ ] Define gesture and name the five types ([[COGS 101C Lecture 09 Slides.pdf#page=28|S28]], [[COGS 101C Lecture 09 Slides.pdf#page=29|S29]]).
+- [ ] Explain stroke and lexical affiliate and the co-timing pattern ([[COGS 101C Lecture 09 Slides.pdf#page=35|S35]], [[COGS 101C Lecture 09 Slides.pdf#page=36|S36]], [[COGS 101C Lecture 09 Slides.pdf#page=37|S37]]).
+- [ ] Describe the Kita & Ozyurek (2003) study and its conclusion ([[COGS 101C Lecture 09 Slides.pdf#page=47|S47]], [[COGS 101C Lecture 09 Slides.pdf#page=48|S48]], [[COGS 101C Lecture 09 Slides.pdf#page=49|S49]]).
+- [ ] Explain the Aymara past-ahead / future-behind evidence ([[COGS 101C Lecture 09 Slides.pdf#page=53|S53]], [[COGS 101C Lecture 09 Slides.pdf#page=55|S55]]).
+- [ ] Explain the Alibali et al. (2001) results and why people gesture for others and for themselves ([[COGS 101C Lecture 09 Slides.pdf#page=59|S59]], [[COGS 101C Lecture 09 Slides.pdf#page=60|S60]]).
+- [ ] Know the takeaway points on gesture ([[COGS 101C Lecture 09 Slides.pdf#page=61|S61]]).
