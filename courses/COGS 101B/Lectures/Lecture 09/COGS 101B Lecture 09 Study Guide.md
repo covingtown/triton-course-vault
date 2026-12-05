@@ -2,185 +2,192 @@
 
 ## What this lecture is about
 
-Long-term memory (LTM) is the system that stores information for anything from a few minutes to as far back as you can remember ([[COGS 101B Lecture 09 Slides.pdf#page=4|S2.4]]). The material below shows how researchers separate LTM from short-term memory (the serial position effect and patient H.M.), how LTM divides into explicit and implicit memory and into episodic and semantic memory, and why remembering the past is tied to imagining the future. It closes with encoding: why merely seeing something thousands of times does not store it, and why how deeply you process material matters more than your intention to learn it.
+Long term memory stores information for periods from a few minutes to as far back as you can remember ([[COGS 101B Lecture 09 Slides.pdf#page=4|S4]]). This lecture asks how we know long term memory is separate from short term memory, how it divides into episodic and semantic memory, and what you have to do at encoding for a memory to last. Patient H.M. supplies the brain evidence, the serial position effect supplies the behavioral evidence, and a run of logo and penny demonstrations makes the case that memory needs active encoding.
 
-## Where LTM sits in the memory system
+## Where long term memory sits
 
-Information flows from sensory memory to working memory to LTM. Perception feeds sensory memory; attention moves information into working memory; **encoding** moves it into LTM; **retrieval** brings it back to working memory ([[COGS 101B Lecture 09 Slides.pdf#page=4|S2.4]], [[COGS 101B Lecture 09 OneNote Notes.pdf#page=1|S1.1]]). Each stage loses information in its own way:
+Information flows from sensory memory to working memory (through attention) and from working memory into long term memory (through encoding). Retrieval moves it back from long term memory into working memory. Each store has its own way of losing information ([[COGS 101B Lecture 09 Slides.pdf#page=4|S4]]):
 
 ```mermaid
 flowchart LR
-    P[Perception] --> SM[Sensory Memory]
-    SM -- Attention --> WM["Working Memory (Short Term Memory)"]
-    WM -- Encoding --> LTM[Long Term Memory]
-    LTM -- Retrieval --> WM
-    SM -. Forgetting .-> L1["Unattended information is lost"]
-    WM -. Forgetting .-> L2["'Unrehearsed' information is lost"]
-    LTM -. Forgetting .-> L3["Info can become inaccessible (lost?)"]
+    SM["Sensory Memory"] -- "Attention" --> WM["Working Memory"]
+    WM -- "Encoding" --> LTM["Long Term Memory"]
+    LTM -- "Retrieval" --> WM
+    SM -. "Forgetting" .-> L1["Unattended information is lost"]
+    WM -. "Forgetting" .-> L2["'Unrehearsed' information is lost"]
+    LTM -. "Forgetting" .-> L3["Info can become inaccessible (lost?)"]
 ```
 
-([[COGS 101B Lecture 09 Slides.pdf#page=4|S2.4]])
+([[COGS 101B Lecture 09 Slides.pdf#page=4|S4]])
 
-Short-term memory is the information you hold actively in mind on a moment-to-moment basis ([[COGS 101B Lecture 09 Slides.pdf#page=4|S2.4]]). Notice the hedge at the LTM stage: information in LTM can become *inaccessible*, which is not the same as being erased ([[COGS 101B Lecture 09 OneNote Notes.pdf#page=1|S1.1]]).
+Short term memory is the information you hold actively in mind on a moment-to-moment basis ([[COGS 101B Lecture 09 Slides.pdf#page=4|S4]]). Note the different fate of lost information: in sensory and working memory it is gone, while in long term memory it may only have become inaccessible.
 
-> [!definition]
-> **Encoding** is acquiring information and transferring it to LTM. **Retrieval** is transferring a memory from LTM to working memory. ([[COGS 101B Lecture 09 Slides.pdf#page=29|S2.29]])
+## Evidence that STM and LTM are different: the serial position effect
 
-## The serial position effect: behavioral evidence for STM versus LTM
+Some of the first behavioral evidence for a distinction between STM and LTM was the serial position effect (Murdoch, 1962). The procedure has two parts: a series of words is presented at a steady rate, then the person does free recall ([[COGS 101B Lecture 09 Slides.pdf#page=5|S5]]). How likely a word is to be recalled depends on its position in the list ([[COGS 101B Lecture 09 Slides.pdf#page=6|S6]]). The curve has two ends that stand out:
 
-One of the first pieces of behavioral evidence for a distinction between STM and LTM is the serial position effect (Murdoch, 1962). Words are presented one after another at a steady rate, and then people recall as many as they can (free recall). How likely you are to recall a word depends on where it sat in the list ([[COGS 101B Lecture 09 Slides.pdf#page=5|S2.5]], [[COGS 101B Lecture 09 Slides.pdf#page=6|S2.6]]).
-
-The result is a U-shaped curve with two ends, each with its own explanation:
-
-| Effect | What you see | Explanation |
+| Effect | What happens | Explanation |
 | --- | --- | --- |
-| Primacy | Better recall for words at the beginning of the list | Early words get rehearsed, which lets them transfer to LTM ([[COGS 101B Lecture 09 Slides.pdf#page=9\|S2.9]]) |
-| Recency | Better recall for words at the end of the list | The most recently presented words are still in STM ([[COGS 101B Lecture 09 Slides.pdf#page=10\|S2.10]]) |
+| Primacy | People are more likely to recall words from the beginning of the sequence ([[COGS 101B Lecture 09 Slides.pdf#page=9\|S9]]) | Rehearsing the early words lets them transfer to LTM ([[COGS 101B Lecture 09 Slides.pdf#page=9\|S9]]) |
+| Recency | There is better memory for stimuli presented at the end of the sequence ([[COGS 101B Lecture 09 Slides.pdf#page=10\|S10]]) | The most recently presented words are still in STM ([[COGS 101B Lecture 09 Slides.pdf#page=10\|S10]]) |
 
-> [!figure] Line graph: percentage recalled by position in a 12-word list
-> Two lines (blue and green) both start at the same high point at position 1, fall to a low in the middle positions, then climb toward the end; the blue line climbs much higher at the end than the green line. A 20-word list (barricade through baseball) sits beside it, with the last four words (airplane, armchair, dresser, baseball) boxed as the recency region. Take-away: the two ends of the curve are high, the middle is low. ([[COGS 101B Lecture 09 Slides.pdf#page=8|S2.8]])
+> [!figure] Line graph: percentage recalled by position in a 12-item list
+> The horizontal axis is position in list (1 to 12) and the vertical axis is percentage recalled (0 to 100). Two lines both start high at position 1 (about 60 on the axis), dip to a minimum around positions 4 and 5, then rise toward the end. One line climbs much higher (near the top of the axis) at position 12, while the other ends lower. No data values are printed, and what the two lines represent is not explained. The U shape is the point: the high left end is primacy and the high right end is recency. ([[COGS 101B Lecture 09 Slides.pdf#page=10|S10]])
 
-Because primacy depends on LTM transfer and recency depends on STM, you can change each end separately ([[COGS 101B Lecture 09 OneNote Notes.pdf#page=1|S1.1]]):
-
-- **A delay filled with distraction** (for example counting backwards for 30 seconds) dumps the contents of STM. Recency disappears; primacy is left intact.
-- **A faster presentation rate** leaves less rehearsal time per word, so fewer early words reach LTM. Primacy is impaired; recency is unaffected.
-
-> [!warning] Common confusion
-> Distraction does not wipe out the whole curve. It removes only recency, because only the end-of-list words were still sitting in STM. Items already stored in LTM (primacy) survive. ([[COGS 101B Lecture 09 OneNote Notes.pdf#page=5|S1.5]])
+The two explanations tie each end of the curve to a different store: primacy reflects the LTM route, recency reflects what is still in STM ([[COGS 101B Lecture 09 Slides.pdf#page=19|S19]]).
 
 ## Patient H.M.: LTM and STM in the brain
 
-H.M. (Henry Molaison) had his hippocampus removed, and studying him showed how different types of memory are represented in the brain, in particular STM versus LTM and explicit versus implicit memory ([[COGS 101B Lecture 09 Slides.pdf#page=11|S2.11]]). The surgery was a bilateral medial temporal lobectomy (hippocampus and adjacent structures) to treat intractable epilepsy ([[COGS 101B Lecture 09 OneNote Notes.pdf#page=2|S1.2]]).
-
-> [!figure] Photo: the brain of H.M.
-> A photograph of H.M.'s brain, dissected at the UCSD medical center and now stored at Davis. ([[COGS 101B Lecture 09 Slides.pdf#page=13|S2.13]])
+H.M. (Henry Molaison) had his hippocampus removed. His case helped us discover how different types of memory are represented in the brain, in particular STM versus LTM and explicit versus implicit memory ([[COGS 101B Lecture 09 Slides.pdf#page=11|S11]]). His brain was dissected at the UCSD medical center and is now stored at Davis ([[COGS 101B Lecture 09 Slides.pdf#page=13|S13]]).
 
 ### Two kinds of amnesia
 
-H.M. and Clive Wearing both had a primary deficit of **anterograde amnesia** ([[COGS 101B Lecture 09 Slides.pdf#page=14|S2.14]]).
+> [!definition] Anterograde and retrograde amnesia
+> **Anterograde amnesia** is poor memory for events occurring after brain injury (trouble acquiring new memories). **Retrograde amnesia** is poor memory for events that occurred before brain injury. ([[COGS 101B Lecture 09 Slides.pdf#page=14|S14]])
 
-| Type | What is lost |
-| --- | --- |
-| Retrograde amnesia | Poor memory for events that occurred *before* the brain injury |
-| Anterograde amnesia | Poor memory for events occurring *after* the injury (trouble acquiring new memories) |
+H.M. and Clive Wearing's primary deficit was anterograde amnesia ([[COGS 101B Lecture 09 Slides.pdf#page=14|S14]]). On the timeline, anterograde amnesia keeps the older memories (check mark) but loses the newer ones (cross); retrograde amnesia is the reverse ([[COGS 101B Lecture 09 Slides.pdf#page=14|S14]]).
 
-([[COGS 101B Lecture 09 Slides.pdf#page=14|S2.14]])
+### What H.M. shows about STM versus LTM
 
-### What H.M. could and could not do
+H.M. could remember a digit for as long as 15 minutes if he rehearsed it. After five minutes he had no idea why he was reciting the number ([[COGS 101B Lecture 09 Slides.pdf#page=16|S16]]). A dividing line separates working memory from LTM, with the loss on the LTM side ([[COGS 101B Lecture 09 Slides.pdf#page=16|S16]]).
 
-Each finding about H.M. maps onto a box in the memory model:
+### What H.M. shows about explicit versus implicit memory
 
-| Domain | What H.M. did | What it shows |
-| --- | --- | --- |
-| Short-term memory | Remembered a digit as long as 15 minutes if he rehearsed it, but after five minutes of not rehearsing had no idea why he was reciting the number ([[COGS 101B Lecture 09 Slides.pdf#page=16\|S2.16]]). Digit span was normal ([[COGS 101B Lecture 09 OneNote Notes.pdf#page=2\|S1.2]]). | The hippocampus is not needed to hold information in STM; new explicit LTMs fail to form ([[COGS 101B Lecture 09 OneNote Notes.pdf#page=2\|S1.2]]) |
-| Implicit memory | Got better at the star tracing task but never remembered having done it ([[COGS 101B Lecture 09 Slides.pdf#page=17\|S2.17]]) | Implicit (procedural) memory is spared while explicit memory is impaired ([[COGS 101B Lecture 09 OneNote Notes.pdf#page=2\|S1.2]]) |
-| Serial position curve | Normal recency, absent primacy ([[COGS 101B Lecture 09 OneNote Notes.pdf#page=2\|S1.2]]) | Primacy needs LTM transfer; recency relies on STM ([[COGS 101B Lecture 09 OneNote Notes.pdf#page=2\|S1.2]]) |
-
-The serial position result is the application of the earlier section: with intact STM, H.M. shows a normal recency effect, but since he cannot form new explicit LTMs, early words never transfer to LTM and primacy is eliminated ([[COGS 101B Lecture 09 OneNote Notes.pdf#page=5|S1.5]]). The question posed in class was exactly this: after studying a list of 20 words and recalling immediately, what would his curve look like? ([[COGS 101B Lecture 09 Slides.pdf#page=18|S2.18]])
-
-> [!example] Worked example
-> Which observation shows that explicit and implicit memory are distinct? The star tracing result: H.M. improved on the task across days, which reflects spared implicit (procedural) memory, yet he had no conscious memory of ever doing it, which reflects impaired explicit memory. ([[COGS 101B Lecture 09 Slides.pdf#page=17|S2.17]], [[COGS 101B Lecture 09 OneNote Notes.pdf#page=5|S1.5]]) The digit finding, by contrast, separates STM from LTM, not explicit from implicit.
-
-## The taxonomy of long-term memory
-
-LTM splits into two branches (Squire, 1992) ([[COGS 101B Lecture 09 Slides.pdf#page=20|S2.20]]):
+H.M. got better at the star tracing task but never remembered having done it ([[COGS 101B Lecture 09 Slides.pdf#page=17|S17]]). Improvement on the task is implicit (nondeclarative) memory; remembering the episode would be explicit (declarative) memory. The dissociation is the evidence that the two are distinct. The tree:
 
 ```mermaid
 flowchart TD
-    LTM[Long-term Memory] --> E["Explicit (Declarative)"]
-    LTM --> I["Implicit (Nondeclarative)"]
-    E --> EP["Episodic: Personal events"]
-    E --> SE["Semantic: Facts"]
-    I --> IC["Conditioning, procedures, Priming"]
+    LTM["Long-term Memory"] --> EX["Explicit (Declarative)"]
+    LTM --> IM["Implicit (Nondeclarative)"]
+    EX --> EP["Episodic: Personal events"]
+    EX --> SE["Semantic: Facts"]
+    IM --> CP["Conditioning, procedures, Priming"]
 ```
 
-([[COGS 101B Lecture 09 Slides.pdf#page=17|S2.17]])
+([[COGS 101B Lecture 09 Slides.pdf#page=17|S17]]; the same overview, credited to Squire, 1992, is on [[COGS 101B Lecture 09 Slides.pdf#page=20|S20]])
 
-Explicit memory is conscious, intentional recollection of facts and past experiences. Implicit memory is non-conscious and shows up as changes in performance or behavior: procedural skills (mirror star tracing, typing, riding a bicycle), priming (a changed response to a stimulus caused by earlier presentation of the same or a similar stimulus) and classical conditioning ([[COGS 101B Lecture 09 OneNote Notes.pdf#page=2|S1.2]], [[COGS 101B Lecture 09 OneNote Notes.pdf#page=3|S1.3]]).
+> [!warning] Common confusion
+> Two different observations about H.M. are easy to blur. The digit result (15 minutes with rehearsal, then nothing after five minutes without it) is about STM versus LTM. The star tracing result (improved performance, no memory of the task) is about implicit versus explicit memory. ([[COGS 101B Lecture 09 Slides.pdf#page=16|S16]], [[COGS 101B Lecture 09 Slides.pdf#page=17|S17]])
+
+### H.M. and the serial position curve
+
+The class was asked what H.M.'s serial position curve would look like after he studies 20 words and immediately recalls what he can ([[COGS 101B Lecture 09 Slides.pdf#page=18|S18]]). Predicting it means working from the pair of explanations: primacy depends on rehearsed words transferring to LTM, and recency depends on the latest words still being in STM ([[COGS 101B Lecture 09 Slides.pdf#page=19|S19]]). Apply them to what you know of H.M.'s memory from the previous two subsections.
 
 ## Episodic versus semantic memory
 
-Tulving divided explicit memory by the subjective experience that goes with each kind ([[COGS 101B Lecture 09 Slides.pdf#page=21|S2.21]]).
+Tulving divided explicit memory based on the subjective experience associated with each ([[COGS 101B Lecture 09 Slides.pdf#page=21|S21]]).
 
-- **Episodic memory** involves *mental time travel*: the capacity to re-experience the past (Tulving, 1985). The class example: "We went hiking with Ed and Jill yesterday at our favorite hiking spot. It usually is very crowded, but it was deserted, likely since it was mother's day." ([[COGS 101B Lecture 09 Slides.pdf#page=21|S2.21]])
-- **Semantic memory** is accessing knowledge about the world that does not have to be tied to remembering a personal experience ([[COGS 101B Lecture 09 Slides.pdf#page=21|S2.21]]).
-- **Autobiographical memory** is people's memory for experiences from their own lives. It has episodic components (re-lived specific events) and semantic components (facts related to those events). Personal semantic memories are facts associated with personal experiences, such as knowing the city where you were born ([[COGS 101B Lecture 09 Slides.pdf#page=21|S2.21]], [[COGS 101B Lecture 09 OneNote Notes.pdf#page=3|S1.3]]).
+> [!definition] Episodic and semantic memory
+> **Episodic memory** is mental time travel: the capacity to re-experience the past (Tulving, 1985). **Semantic memory** involves accessing knowledge about the world that does not have to be tied to remembering a personal experience. ([[COGS 101B Lecture 09 Slides.pdf#page=21|S21]])
 
-### Telling episodic from semantic: Remember/Know
+An example of an episodic memory: "We went hiking with Ed and Jill yesterday at our favorite hiking spot. It usually is very crowded, but it was deserted, likely since it was mother's day" ([[COGS 101B Lecture 09 Slides.pdf#page=21|S21]]).
 
-Remote episodic memories often become "semanticized" ([[COGS 101B Lecture 09 Slides.pdf#page=22|S2.22]]). To tell whether a memory has shifted from episodic to semantic, researchers use recognition memory: a person's ability to correctly decide whether they have encountered a stimulus before in a particular context ([[COGS 101B Lecture 09 Slides.pdf#page=22|S2.22]]). The Remember/Know procedure asks which kind of recognition it is, using the "butcher on the bus" phenomenon ([[COGS 101B Lecture 09 Slides.pdf#page=23|S2.23]]):
+### Autobiographical memory sits between the two
 
-| Response | Experience | Example |
+Autobiographical memory is people's memories for experiences from their own lives. It has episodic components (re-lived specific events) and semantic components (facts related to these events). Personal semantic memories are facts associated with personal experiences ([[COGS 101B Lecture 09 Slides.pdf#page=21|S21]]).
+
+### Semanticization of remote memories
+
+Remote episodic memories often become "semanticized": episodic details are lost ([[COGS 101B Lecture 09 Slides.pdf#page=24|S24]]), and personal semantic memories are facts associated with personal experiences ([[COGS 101B Lecture 09 Slides.pdf#page=21|S21]]). To tell whether a memory has shifted from episodic to semantic, you can test recognition memory: a person's ability to correctly decide whether they have encountered a stimulus previously in a particular context ([[COGS 101B Lecture 09 Slides.pdf#page=22|S22]]).
+
+The Remember/Know procedure separates the two kinds of recognition. The example is the "butcher on the bus" phenomenon ([[COGS 101B Lecture 09 Slides.pdf#page=23|S23]]):
+
+| Response | Meaning | Example |
 | --- | --- | --- |
-| Know | Familiar with the event but cannot recollect any personal experience or details (no "source" memory) | "I know I know that person!" (familiarity without context) |
-| Remember | The stimulus is familiar and the person remembers the circumstances under which it was originally encountered | "Ah! It's the butcher from the supermarket!" |
+| Know ([[COGS 101B Lecture 09 Slides.pdf#page=23\|S23]]) | Familiar with the event but couldn't recollect any personal experience or details (no "source" memory) | "I know I know that person!" (familiarity without context) |
+| Remember ([[COGS 101B Lecture 09 Slides.pdf#page=23\|S23]]) | Stimulus is familiar and the person remembers the circumstances under which it was originally encountered | "Ah! It's the butcher from the supermarket!" |
 
-([[COGS 101B Lecture 09 Slides.pdf#page=23|S2.23]])
+([[COGS 101B Lecture 09 Slides.pdf#page=23|S23]])
 
-> [!warning] Common confusion
-> A strong feeling of familiarity with no recollection of where you know someone from is a **Know** response (semantic familiarity), not a Remember response and not retrograde amnesia. ([[COGS 101B Lecture 09 OneNote Notes.pdf#page=5|S1.5]])
-
-### Semanticization over time
-
-In a study with older adults (mean age 63), events from a 50-year span were presented, and episodic details are lost; the same shift has been shown over shorter durations, such as weeks (Petrican, 2010; Addis et al., 2008) ([[COGS 101B Lecture 09 Slides.pdf#page=24|S2.24]]). In the chart, Remember responses fall for old events while Know responses stay high ([[COGS 101B Lecture 09 OneNote Notes.pdf#page=3|S1.3]]).
-
-> [!figure] Bar chart: Remember, Know and Don't know by event age
-> Proportion of events (y-axis, 0 to 0.6) in two groups, events from 10 years or less ago and events from 40 to 50 years ago, with three bars each: Remember (green), Know (blue), Don't know (red). For recent events Know is the tallest bar and Remember is next; for 40 to 50 years ago Remember is much lower and Don't know is much higher, while Know stays the highest bar. No values are printed on the chart. ([[COGS 101B Lecture 09 Slides.pdf#page=24|S2.24]])
+> [!figure] Bar chart: Remember, Know and Don't know responses for recent versus remote events
+> Older adults (mean age 63) were presented with events that occurred over a 50-year period. The chart plots the proportion of events (axis 0 to 0.6) in three bars (Remember, Know, Don't know) for events from 10 years or less ago and from 40 to 50 years ago. For the older events, the Remember bar is shorter, the Don't know bar is taller, and Know stays the largest category in both groups. No values are printed. The lesson is that episodic details are lost with time. The same pattern is shown over shorter durations, such as weeks (e.g., Addis et al., 2008). (Petrician, 2010; [[COGS 101B Lecture 09 Slides.pdf#page=24|S24]])
 
 ## Future imagining
 
-Patients with episodic memory impairment usually also have trouble imagining the future. *Future imagining* means using imagination to describe a personal event that might happen in the future ([[COGS 101B Lecture 09 Slides.pdf#page=26|S2.26]]). Remembering and imagining use similar neural mechanisms: when healthy participants remembered past events or imagined possible future events, all the brain regions active during remembering were also active during imagining the future (Rose et al., 2007) ([[COGS 101B Lecture 09 Slides.pdf#page=26|S2.26]]). H.M. and Clive Wearing, who have episodic amnesia, also cannot imagine detailed personal future experiences ([[COGS 101B Lecture 09 OneNote Notes.pdf#page=3|S1.3]]).
+Patients with episodic memory impairment also usually have trouble imagining the future ([[COGS 101B Lecture 09 Slides.pdf#page=26|S26]]). Try it yourself: vividly imagine something you plan to do with the rest of your summer break ([[COGS 101B Lecture 09 Slides.pdf#page=25|S25]]).
 
-The **constructive episodic simulation hypothesis** (Addis et al., 2007) explains the overlap: episodic memories are extracted and recombined to construct simulations of future events ([[COGS 101B Lecture 09 Slides.pdf#page=27|S2.27]]). So perhaps the main role of episodic memory is not to remember the past but to let people simulate possible future scenarios, anticipate future needs and guide future behavior ([[COGS 101B Lecture 09 Slides.pdf#page=27|S2.27]]).
+> [!definition] Future imagining
+> Using imagination to describe a personal event that might happen in the future (Tulving, 1985). ([[COGS 101B Lecture 09 Slides.pdf#page=26|S26]])
 
-## Encoding
+The two abilities share neural mechanisms. When healthy people were asked to remember past events or imagine events that might happen in the future, all the brain regions active during remembering were also active during imagining the future ([[COGS 101B Lecture 09 Slides.pdf#page=26|S26]]).
 
-### Rehearsal types
+> [!figure] Brain scans: activation for past events and future events
+> Two side-by-side brain images, labeled "past events" and "future events", show highlighted regions of activity. The two images show a very similar pattern of active regions. (Rose et al., 2007; [[COGS 101B Lecture 09 Slides.pdf#page=26|S26]])
 
-- **Maintenance rehearsal**: repeating information to refresh it in the STM store, without adding information or connections. It gives poor long-term retention ([[COGS 101B Lecture 09 Slides.pdf#page=29|S2.29]], [[COGS 101B Lecture 09 OneNote Notes.pdf#page=4|S1.4]]).
-- **Elaborative rehearsal**: developing connections between what you are rehearsing and what you already know ([[COGS 101B Lecture 09 Slides.pdf#page=29|S2.29]]).
+The **constructive episodic simulation hypothesis** (Addis et al., 2007) explains the overlap: episodic memories are extracted and recombined to construct simulations of future events. On this view, perhaps the main role of episodic memory is not to remember the past, but to let people simulate possible future scenarios in order to anticipate future needs and guide future behavior ([[COGS 101B Lecture 09 Slides.pdf#page=27|S27]]).
 
-### Exposure alone does not encode
+## Encoding and retrieval
 
-Seeing something often does not mean you encoded its details. People are remarkably bad at basic details of a penny; "which way is he facing?" is close to random (Nickerson & Adams, 1979) ([[COGS 101B Lecture 09 Slides.pdf#page=32|S2.32]]). People did poorly on the logo version too (the Apple logo) ([[COGS 101B Lecture 09 Slides.pdf#page=34|S2.34]]). Passive exposure produces gist familiarity, but specific perceptual details (the number of rings in the Target logo, which side the bite is on in the Apple logo) are not encoded without active, goal-directed attention ([[COGS 101B Lecture 09 OneNote Notes.pdf#page=3|S1.3]]). The lesson is the need for active encoding ([[COGS 101B Lecture 09 Slides.pdf#page=32|S2.32]]).
+> [!definition] Encoding and retrieval
+> **Encoding** is the process of acquiring information and transferring it to LTM. **Retrieval** is the process of transferring memory from LTM to working memory. ([[COGS 101B Lecture 09 Slides.pdf#page=29|S29]])
 
-> [!figure] Photo and grid: a real penny and fifteen penny drawings
-> A photo of a 2005 penny sits beside a 3-by-5 grid of penny drawings labeled A to O that differ in details such as the direction Lincoln faces and the placement of "LIBERTY". People are close to random on details such as which way he is facing. ([[COGS 101B Lecture 09 Slides.pdf#page=32|S2.32]])
+Two kinds of rehearsal differ in how much they add to a memory ([[COGS 101B Lecture 09 Slides.pdf#page=29|S29]]):
 
-### Intention to learn
+| Type | Definition |
+| --- | --- |
+| Maintenance rehearsal ([[COGS 101B Lecture 09 Slides.pdf#page=29\|S29]]) | Repeating information to refresh it in the STM store without adding additional info or connections |
+| Elaborative rehearsal ([[COGS 101B Lecture 09 Slides.pdf#page=29\|S29]]) | Developing connections between what you're rehearsing and what you already know |
 
-**Incidental learning** happens in the absence of any intention to learn (you do not know you will be tested). **Intentional learning** is deliberate, with an expectation that memory will be tested later ([[COGS 101B Lecture 09 Slides.pdf#page=41|S2.41]]). Intention to learn does not add much; what matters is how the material is processed (Hyde & Jenkins, 1969) ([[COGS 101B Lecture 09 Slides.pdf#page=41|S2.41]], [[COGS 101B Lecture 09 OneNote Notes.pdf#page=4|S1.4]]). Incidental learners who rated pleasantness performed as well as intentional memorizers ([[COGS 101B Lecture 09 OneNote Notes.pdf#page=4|S1.4]]).
+### The need for active encoding
 
-Intention is important only in so far as it increases active encoding; if you are already encoding actively, intention does not seem to matter ([[COGS 101B Lecture 09 Slides.pdf#page=42|S2.42]]).
+People are remarkably bad at basic details ([[COGS 101B Lecture 09 Slides.pdf#page=32|S32]]). Demonstrations make the point:
+
+- **The penny.** Which drawing most accurately portrays a real US penny ([[COGS 101B Lecture 09 Slides.pdf#page=31|S31]]). People are remarkably bad at basic details: answering "which way is he facing?" is close to random (Nickerson & Adams, 1979; [[COGS 101B Lecture 09 Slides.pdf#page=32|S32]]).
+- **The Apple logo.** The class is asked which of several Apple logos is correct ([[COGS 101B Lecture 09 Slides.pdf#page=33|S33]]). People were also really bad at this version ([[COGS 101B Lecture 09 Slides.pdf#page=34|S34]]).
+- **Starbucks, Burger King and Target logos.** The class is asked what each current logo looks like and whether they could draw it ([[COGS 101B Lecture 09 Slides.pdf#page=35|S35]], [[COGS 101B Lecture 09 Slides.pdf#page=37|S37]], [[COGS 101B Lecture 09 Slides.pdf#page=39|S39]]). Drawings of each logo from memory follow ([[COGS 101B Lecture 09 Slides.pdf#page=36|S36]], [[COGS 101B Lecture 09 Slides.pdf#page=38|S38]], [[COGS 101B Lecture 09 Slides.pdf#page=40|S40]]).
+
+Percentages from the Apple logo results ([[COGS 101B Lecture 09 Slides.pdf#page=34|S34]]):
+
+| Error in the drawing | Percentage |
+| --- | --- |
+| Forgot the apple bite | 16% |
+| Drew apple bite on wrong side | 22% |
+| Forgot the leaf | 25% |
+| Drew a stalk | 31% |
+
+> [!figure] Grid of penny drawings (Nickerson & Adams, 1979)
+> A photo of a real penny (2005) sits beside fifteen labeled penny drawings, A to O, that differ in small details such as the direction the head faces and the placement of the text. The question is which one is the real penny. ([[COGS 101B Lecture 09 Slides.pdf#page=32|S32]])
+
+> [!figure] Grid of drawn Apple logos
+> A large array of hand-drawn Apple logos is arranged along two axes, less accurate to more accurate, next to the real logo. Many drawings are far from the real one. ([[COGS 101B Lecture 09 Slides.pdf#page=34|S34]])
+
+> [!figure] Grid of drawn Starbucks logos
+> The same display of hand-drawn logos, arranged from less accurate to more accurate, next to the real Starbucks logo. ([[COGS 101B Lecture 09 Slides.pdf#page=36|S36]])
+
+### Incidental versus intentional learning
+
+> [!definition] Incidental and intention learning
+> **Incidental learning** is learning in the absence of any intention to learn (for example, you don't know you are going to be tested). **Intention learning** is learning that is deliberate, with an expectation that memory will be tested later. ([[COGS 101B Lecture 09 Slides.pdf#page=30|S30]])
+
+The class discussion asks how important the intention to remember is to memory performance ([[COGS 101B Lecture 09 Slides.pdf#page=30|S30]]). The answer is that intention to learn doesn't add much; what seems to matter is how the material is processed ([[COGS 101B Lecture 09 Slides.pdf#page=41|S41]]). Intention is important only in so far as it increases active encoding. If you are already doing active encoding, intention doesn't seem to matter ([[COGS 101B Lecture 09 Slides.pdf#page=42|S42]]).
 
 > [!warning] Common confusion
-> The belief that intention to remember is the best predictor of consolidation is wrong. Retention is driven by the depth and type of processing during encoding. ([[COGS 101B Lecture 09 OneNote Notes.pdf#page=6|S1.6]])
+> Intention by itself is not what makes memories last. Active encoding is needed to remember, but intention alone doesn't add much. ([[COGS 101B Lecture 09 Slides.pdf#page=42|S42]])
 
 ### Levels of processing
 
-Levels of processing theory (Craik & Lockhart, 1972): memory depends on the depth of processing an item receives. Shallow processing involves little attention to meaning; deep processing involves attention to meaning and relating the item to something else ([[COGS 101B Lecture 09 Slides.pdf#page=43|S2.43]]).
+Levels of processing theory (Craik & Lockhard, 1972) says memory depends on the depth of processing an item receives ([[COGS 101B Lecture 09 Slides.pdf#page=43|S43]]).
 
-| Depth | Focus | Example task | Retention |
-| --- | --- | --- | --- |
-| Shallow | Physical / orthographic / structural features | "Is the word printed in CAPITAL letters?" | Lowest (~15%) |
-| Intermediate | Phonological / acoustic features | "Does the word rhyme with TRAIN?" | Moderate (~45%) |
-| Deep | Semantic / meaningful associations | "Does the word fit in: 'The ___ sat on the chair'?" / pleasantness | Highest (~80%+) |
+| Depth | What it involves |
+| --- | --- |
+| Shallow processing | Little attention to meaning |
+| Deep processing ([[COGS 101B Lecture 09 Slides.pdf#page=43\|S43]]) | Attention to meaning, and relating the item to something else |
 
-([[COGS 101B Lecture 09 OneNote Notes.pdf#page=4|S1.4]])
+([[COGS 101B Lecture 09 Slides.pdf#page=43|S43]])
 
-Levels of processing was later refined with the idea of "encoding specificity", which is deferred to a later lecture. Not explained here. ([[COGS 101B Lecture 09 Slides.pdf#page=43|S2.43]])
+The theory was later refined and improved with the idea of "encoding specificity", which comes in a later lecture ([[COGS 101B Lecture 09 Slides.pdf#page=43|S43]]).
 
 ## Know for the exam
 
-- [ ] Draw the memory model (sensory memory, working memory, LTM; encoding and retrieval) and say where each type of forgetting happens ([[COGS 101B Lecture 09 Slides.pdf#page=4|S2.4]])
-- [ ] Describe the serial position effect and explain primacy (rehearsal and transfer to LTM) and recency (still in STM) ([[COGS 101B Lecture 09 Slides.pdf#page=9|S2.9]], [[COGS 101B Lecture 09 Slides.pdf#page=10|S2.10]])
-- [ ] Predict how a distraction delay (recency lost) or a faster presentation rate (primacy impaired) changes the curve ([[COGS 101B Lecture 09 OneNote Notes.pdf#page=1|S1.1]])
-- [ ] Predict H.M.'s serial position curve and explain why ([[COGS 101B Lecture 09 OneNote Notes.pdf#page=5|S1.5]])
-- [ ] Say which H.M. observations show STM versus LTM and explicit versus implicit memory ([[COGS 101B Lecture 09 Slides.pdf#page=15|S2.15]], [[COGS 101B Lecture 09 Slides.pdf#page=16|S2.16]], [[COGS 101B Lecture 09 Slides.pdf#page=17|S2.17]])
-- [ ] Distinguish retrograde from anterograde amnesia ([[COGS 101B Lecture 09 Slides.pdf#page=14|S2.14]])
-- [ ] Place episodic, semantic, procedural, priming and conditioning in the Squire (1992) taxonomy ([[COGS 101B Lecture 09 Slides.pdf#page=20|S2.20]])
-- [ ] Define episodic, semantic and autobiographical memory, and use Remember versus Know ("butcher on the bus") ([[COGS 101B Lecture 09 Slides.pdf#page=21|S2.21]], [[COGS 101B Lecture 09 Slides.pdf#page=23|S2.23]])
-- [ ] Explain semanticization of remote memories ([[COGS 101B Lecture 09 Slides.pdf#page=24|S2.24]])
-- [ ] State the constructive episodic simulation hypothesis and the evidence linking remembering and future imagining ([[COGS 101B Lecture 09 Slides.pdf#page=26|S2.26]], [[COGS 101B Lecture 09 Slides.pdf#page=27|S2.27]])
-- [ ] Contrast maintenance and elaborative rehearsal, and incidental and intentional learning ([[COGS 101B Lecture 09 Slides.pdf#page=29|S2.29]], [[COGS 101B Lecture 09 Slides.pdf#page=41|S2.41]])
-- [ ] Rank encoding tasks by levels of processing and explain why intention matters little ([[COGS 101B Lecture 09 Slides.pdf#page=43|S2.43]], [[COGS 101B Lecture 09 OneNote Notes.pdf#page=4|S1.4]])
+- [ ] Define long term memory and place encoding, retrieval and forgetting on the memory-stores diagram ([[COGS 101B Lecture 09 Slides.pdf#page=4|S4]]).
+- [ ] Describe the serial position effect procedure and explain primacy and recency with the STM/LTM explanation for each ([[COGS 101B Lecture 09 Slides.pdf#page=9|S9]], [[COGS 101B Lecture 09 Slides.pdf#page=10|S10]], [[COGS 101B Lecture 09 Slides.pdf#page=19|S19]]).
+- [ ] Distinguish anterograde from retrograde amnesia, and say which was H.M.'s primary deficit ([[COGS 101B Lecture 09 Slides.pdf#page=14|S14]]).
+- [ ] Say which H.M. observations separate STM from LTM (digit rehearsal) and explicit from implicit memory (star tracing) ([[COGS 101B Lecture 09 Slides.pdf#page=16|S16]], [[COGS 101B Lecture 09 Slides.pdf#page=17|S17]]).
+- [ ] Draw the LTM taxonomy: explicit (episodic, semantic) and implicit (conditioning, procedures, priming) ([[COGS 101B Lecture 09 Slides.pdf#page=20|S20]]).
+- [ ] Define episodic memory (mental time travel), semantic memory and autobiographical memory ([[COGS 101B Lecture 09 Slides.pdf#page=21|S21]]).
+- [ ] Explain "semanticization" and how the Remember/Know procedure shows it ([[COGS 101B Lecture 09 Slides.pdf#page=23|S23]], [[COGS 101B Lecture 09 Slides.pdf#page=24|S24]]).
+- [ ] Explain future imagining and the constructive episodic simulation hypothesis ([[COGS 101B Lecture 09 Slides.pdf#page=26|S26]], [[COGS 101B Lecture 09 Slides.pdf#page=27|S27]]).
+- [ ] Define encoding, retrieval, maintenance rehearsal and elaborative rehearsal ([[COGS 101B Lecture 09 Slides.pdf#page=29|S29]]).
+- [ ] Use the penny and logo demonstrations to explain the need for active encoding ([[COGS 101B Lecture 09 Slides.pdf#page=32|S32]], [[COGS 101B Lecture 09 Slides.pdf#page=34|S34]]).
+- [ ] Contrast incidental and intention learning and state what matters for memory ([[COGS 101B Lecture 09 Slides.pdf#page=41|S41]]).
+- [ ] State levels of processing theory with shallow versus deep processing ([[COGS 101B Lecture 09 Slides.pdf#page=43|S43]]).

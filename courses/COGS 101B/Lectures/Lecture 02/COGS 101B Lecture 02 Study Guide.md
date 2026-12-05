@@ -2,200 +2,199 @@
 
 ## What this lecture is about
 
-Cognitive psychology has to study something nobody can observe directly: the mind. Marr's three levels come first, as a way to analyze any system, and the field's history then swings between optimism and skepticism about studying it ([[COGS 101B Lecture 02 Slides.pdf#page=4|S2.4]]). Learning and implicit versus explicit memory close it out.
+Can the mind be studied scientifically when you can't observe it directly? The history of psychology answers this in three moves: early studies said yes, behaviorism said no, and the cognitive revolution said yes again, with better tools ([[COGS 101B Lecture 02 Slides.pdf#page=4|S4]]). You learn why behaviorism lost its grip, what the new methods and models looked like, and the logic of inferring hidden mental causes from visible effects ([[COGS 101B Lecture 02 Slides.pdf#page=21|S21]]). The final topic is the distinction between implicit and explicit memory ([[COGS 101B Lecture 02 Slides.pdf#page=31|S31]]).
 
 ## Marr's levels of analysis
 
-Complex computational systems, including the human mind and brain ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=1|S1.1]]), can be analyzed at three levels, and each asks a different question ([[COGS 101B Lecture 02 Slides.pdf#page=3|S2.3]]):
+Marr's three levels of analysis are ([[COGS 101B Lecture 02 Slides.pdf#page=3|S3]]):
 
-| Level | Question | Rubik's Cube | Sandwich example |
-| --- | --- | --- | --- |
-| Level 1: Computational theory | What is the problem being solved? | Solve the scrambled cube | Pepper recognizes she is hungry and needs to make a PB&J ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=1\|S1.1]]) |
-| Level 2: Representation and algorithm | What are the steps and representations used to solve it? | Choice of method, e.g. Fredericks vs. ZZ ([[COGS 101B Lecture 02 Slides.pdf#page=3\|S2.3]]) | Checking the pantry for ingredients and deciding the assembly steps ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=1\|S1.1]]) |
-| Level 3: Hardware implementation | How are these steps implemented in physical or biological hardware? | The physical cube and the hands or robot arms | Motor execution, brain signals, muscle movement ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=1\|S1.1]]) |
+| Level | Question it asks |
+| --- | --- |
+| Level 1: Computational theory | What is the problem being solved? ([[COGS 101B Lecture 02 Slides.pdf#page=3\|S3]]) |
+| Level 2: Representation and algorithm | What are the steps and representations used to solve it? ([[COGS 101B Lecture 02 Slides.pdf#page=3\|S3]]) |
+| Level 3: Hardware implementation | How are these steps implemented in physical or biological hardware? ([[COGS 101B Lecture 02 Slides.pdf#page=3\|S3]]) |
 
-Understanding one level does not remove the need for the others ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=1|S1.1]]).
+The running example is solving a Rubik's cube. The problem (solve the cube) is Level 1. Two different step-by-step solution methods, the Fredericks method and the Zz method, are Level 2: they solve the same problem with different steps. A physical or electronic cube is Level 3 ([[COGS 101B Lecture 02 Slides.pdf#page=3|S3]]).
 
-> [!warning] Common confusion
-> Checking the pantry is Level 2: it is part of working out the step-by-step assembly process. Level 1 is the goal (satisfy hunger); Level 3 is the muscle movement and brain signals doing it ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=1|S1.1]]). Option D on the poll reads "Marr's levels of analysis are for science, not for sandwiches" ([[COGS 101B Lecture 02 Slides.pdf#page=2|S2.2]]).
+> [!example] Worked example
+> Pepper hears her stomach growl, identifies that she is hungry, checks the kitchen to see what she has, and uses the pantry ingredients to make a PB&J sandwich. The question asks which of Marr's levels of analysis the step of going to see what she had available is most similar to ([[COGS 101B Lecture 02 Slides.pdf#page=2|S2]]). No answer is given.
 
-## A brief history: early studies, behaviorism, cognitive revolution
+## A brief history: can we study the mind?
 
-The history runs in three phases: early studies say we can study the mind, behaviorism says we can't, and the cognitive revolution says we can again ([[COGS 101B Lecture 02 Slides.pdf#page=5|S2.5]], [[COGS 101B Lecture 02 Slides.pdf#page=7|S2.7]], [[COGS 101B Lecture 02 Slides.pdf#page=11|S2.11]]). Before them, in the early 1800s, the dominant view was that mental events are hidden in an inaccessible mind and cannot be studied scientifically ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=1|S1.1]]).
+Each era carries a yes or a no ([[COGS 101B Lecture 02 Slides.pdf#page=4|S4]]).
 
-### Early studies (late 1800s): "Yes, we can"
+### Yes, we can: early studies
 
-**Ebbinghaus (1885)** ran the first quantitative measure of memory, asking what the time course of forgetting is. He memorized nonsense syllables such as DXJ ([[COGS 101B Lecture 02 Slides.pdf#page=5|S2.5]]). Nonsense syllables avoid prior meaning, so earlier associations don't contaminate the result ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=2|S1.2]]). His lasting point is that memory can be quantified and that behavior can describe the operations of the mind ([[COGS 101B Lecture 02 Slides.pdf#page=5|S2.5]]).
+**Ebbinghaus (1885)** ran the first quantitative measure of memory. He asked what the time course of forgetting is, and memorized nonsense syllables (for example DXJ). The lasting lesson is that memory can be quantified, and behavior can be used to describe the operations of the mind ([[COGS 101B Lecture 02 Slides.pdf#page=5|S5]]).
 
-His measure is savings: how much less time relearning takes than the original learning ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=2|S1.2]]).
+**Introspection (late 1800s, Wilhelm Wundt)** means observing your own thoughts, focusing on conscious mental events. *Analytical introspection* required meticulous training in how to describe and record mental experiences ([[COGS 101B Lecture 02 Slides.pdf#page=6|S6]]).
 
-$$\text{Savings} = \text{Initial Time to Learn} - \text{Time to Relearn}$$ ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=2|S1.2]])
+- Contribution: an attempt to study behavior in a controlled environment, which generated the first psychology labs and students ([[COGS 101B Lecture 02 Slides.pdf#page=6|S6]]).
+- Problem 1: some thoughts are unconscious ([[COGS 101B Lecture 02 Slides.pdf#page=6|S6]]).
+- Problem 2: there is no way to objectively test claims based on introspection. Is my subjective experience of a headache stronger than yours? ([[COGS 101B Lecture 02 Slides.pdf#page=6|S6]])
 
-$$\text{Percent Savings} = \frac{\text{Initial Time} - \text{Relearning Time}}{\text{Initial Time}} \times 100\%$$ ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=2|S1.2]])
+### No, we can't: behaviorism
 
-Initial Time to Learn is the time the first learning took, and Time to Relearn is the time to learn the same material again later ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=2|S1.2]]). No separate symbols are defined for these terms.
+**Behaviorism (early to mid 1900s, John B. Watson)** responded to the problems with introspection by advocating abandoning the study of the mind ([[COGS 101B Lecture 02 Slides.pdf#page=7|S7]]). Observable behavior, not mental processes, should be the main focus. Stimuli and behaviors can be objectively observed, but the mind is a black box. So behaviorists limited their vocabulary to observable terms (stimulus, response) and banned vague intermediate mental constructs such as thoughts and concepts ([[COGS 101B Lecture 02 Slides.pdf#page=7|S7]]).
 
-With an initial learning time of 1,000 sec, the numbers are:
+Two kinds of learning were studied this way:
 
-| Delay | Relearning time (sec) | Savings (sec) |
-| --- | --- | --- |
-| 19 minutes | 400 | 600 |
-| 1 day | 650 | 350 |
-| 6 days | 730 | 270 |
+> [!definition] Classical conditioning
+> A neutral stimulus paired with a stimulus that elicits a response causes the neutral stimulus to elicit a response. It is learning by developing implicit associations between events ([[COGS 101B Lecture 02 Slides.pdf#page=8|S8]]).
 
-([[COGS 101B Lecture 02 Slides.pdf#page=5|S2.5]]) At 19 minutes, savings are 600 of 1,000 sec, about 60% ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=2|S1.2]]). Forgetting is not linear: savings fall steeply in the first hours, then flatten into a slow decline over days ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=2|S1.2]]).
+A four-panel diagram shows the standard dog example ([[COGS 101B Lecture 02 Slides.pdf#page=8|S8]]):
 
-> [!figure] Line chart: percent savings against time
-> Percent savings starts near 60 at 19 minutes and drops sharply through 1 hour, 8.75 hours, 1 day and 2 days, then declines slowly through 6 days to about 20 at 31 days. The point is the steep early drop followed by a long, shallow tail. ([[COGS 101B Lecture 02 Slides.pdf#page=5|S2.5]])
+```mermaid
+flowchart LR
+    A["1. Before conditioning: Food (unconditioned stimulus) → Salivation (unconditioned response)"]
+    B["2. Before conditioning: Bell (neutral stimulus) → No salivation (no conditioned response)"]
+    C["3. During conditioning: Bell + Food → Salivation (unconditioned response)"]
+    D["4. After conditioning: Bell (conditioned stimulus) → Salivation (conditioned response)"]
+    A --> B --> C --> D
+```
 
-**Wundt (late 1800s)** used introspection: observing your own thoughts, with a focus on conscious mental events. Analytical introspection added meticulous training in how to describe and record mental experience ([[COGS 101B Lecture 02 Slides.pdf#page=6|S2.6]]). Its contribution was an attempt to study behavior in a controlled environment, which produced the first psychology labs and students ([[COGS 101B Lecture 02 Slides.pdf#page=6|S2.6]]). Wundt's lab, at Leipzig, dates to 1879 ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=1|S1.1]]).
+([[COGS 101B Lecture 02 Slides.pdf#page=8|S8]])
 
-Introspection has two problems ([[COGS 101B Lecture 02 Slides.pdf#page=6|S2.6]]):
-- Some thoughts are unconscious, so they can't be introspected.
-- Claims can't be tested objectively. Is my subjective experience of a headache stronger than yours? No one can check ([[COGS 101B Lecture 02 Slides.pdf#page=6|S2.6]]).
+> [!definition] Operant conditioning
+> Focuses on how behavior is strengthened by the presentation of positive reinforcers (for example food), or by the withdrawal of punishment (for example shock). In short, how behavior is shaped by reward and punishment ([[COGS 101B Lecture 02 Slides.pdf#page=9|S9]]).
 
-Results also varied widely across individuals and laboratories ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=2|S1.2]]).
+> [!figure] Photos: Skinner's pigeon work and Walden Two
+> A pigeon in a testing box, the "pigeon project" apparatus with a pigeon inside a nose-cone-like chamber, and the cover of B.F. Skinner's *Walden Two*. These illustrate the behaviorist side of the story under the heading "No, we can't study mental processes!" ([[COGS 101B Lecture 02 Slides.pdf#page=10|S10]])
 
-### Behaviorism (early to mid 1900s): "No, we can't"
+### Yes again: the cognitive revolution
 
-Watson noticed the problems with introspection and advocated abandoning the study of the mind. Only observable behavior, not mental processes, should be studied ([[COGS 101B Lecture 02 Slides.pdf#page=7|S2.7]]). Stimuli and behaviors are objectively observable; the mind is a black box. So behaviorism limits its vocabulary to observable terms (stimulus, response) and allows no vague intermediate mental constructs such as thoughts or concepts ([[COGS 101B Lecture 02 Slides.pdf#page=7|S2.7]]).
+Three things spurred the cognitive revolution ([[COGS 101B Lecture 02 Slides.pdf#page=11|S11]]):
 
-Two forms of learning dominated:
-
-> [!definition]
-> **Classical conditioning**: a neutral stimulus paired with a stimulus that elicits a response comes to elicit a response itself, for example learning by developing implicit associations between events ([[COGS 101B Lecture 02 Slides.pdf#page=8|S2.8]]). Pavlov is the associated name ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=1|S1.1]]).
-
-> [!definition]
-> **Operant conditioning**: behavior is strengthened by the presentation of positive reinforcers (e.g. food) or withdrawal of punishment (e.g. shock). In short, behavior is shaped by reward and punishment ([[COGS 101B Lecture 02 Slides.pdf#page=9|S2.9]]). Skinner is the associated name ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=1|S1.1]]).
-
-Skinner also argued that language is learned through operant conditioning, that is, reinforcement ([[COGS 101B Lecture 02 Slides.pdf#page=15|S2.15]]).
-
-### The cognitive revolution (mid 1950s onward): "Yes, we can study mental processes"
-
-Three things spurred it ([[COGS 101B Lecture 02 Slides.pdf#page=11|S2.11]]):
-1. Behavior is often best explained by positing rich internal states (Tolman 1948, Chomsky 1959).
+1. Behavior is often best explained by positing rich internal states (Tolman, 1948; Chomsky, 1959). ([[COGS 101B Lecture 02 Slides.pdf#page=11|S11]])
 2. The digital computer.
-3. New methods and approaches: the Shepard and Metzler case study (1971) and cognitive models.
+3. New methods and approaches: the case study of Shepard and Meltzer (1971), and cognitive models. ([[COGS 101B Lecture 02 Slides.pdf#page=11|S11]])
 
-| Paradigm | Core view | Key examples |
-| --- | --- | --- |
-| Behaviorism | The mind is a black box; limit vocabulary to stimuli and responses | Classical conditioning, operant conditioning, Thorndike's puzzle box ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=3\|S1.3]]) |
-| Cognitive revolution | Behavior is best explained by positing rich internal mental states, inferred from observable behavior | Tolman's maze, Chomsky's review, Shepard and Metzler ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=3\|S1.3]]) |
+#### 1. Rich internal states
 
-## Trigger 1: rich internal states
+**Tolman's maze (1948).** Rats explored a plus-shaped maze with four ends labeled A, B, C and D ([[COGS 101B Lecture 02 Slides.pdf#page=12|S12]]).
 
-### Tolman's maze (1948)
+> [!figure] Diagram: Tolman's plus-shaped maze with ends A, B, C, D
+> A top-down plus-shaped maze. A rat starts at the bottom end (A) and explores, with a dashed arrow tracing its path through the center and out toward the ends labeled B, C and D ([[COGS 101B Lecture 02 Slides.pdf#page=12|S12]]). A second view has three panels: (a) explore maze, (b) turn right for food, where the rat starts at A and food is at B, and (c) turn left for food, where the rat starts at C and food is still at B ([[COGS 101B Lecture 02 Slides.pdf#page=14|S14]]).
 
-A rat explores a plus-shaped maze with arms A, B, C and D. It is then placed at A and rewarded with food at B when it turns right ([[COGS 101B Lecture 02 Slides.pdf#page=12|S2.12]], [[COGS 101B Lecture 02 Slides.pdf#page=14|S2.14]]). The key test is placing the rat at C.
+The three-panel figure shows the rat going to the food at B from C, which is a left turn ([[COGS 101B Lecture 02 Slides.pdf#page=14|S14]]). Tolman proposed that the rat had formed a **cognitive map**, a concept of the maze's layout inside the rat's mind ([[COGS 101B Lecture 02 Slides.pdf#page=14|S14]]).
 
-- A simple operant account predicts the rat learned the motor response "turn right". From C, turning right leads to D ([[COGS 101B Lecture 02 Slides.pdf#page=13|S2.13]], [[COGS 101B Lecture 02 OneNote Notes.pdf#page=3|S1.3]]).
-- What the rat actually did: it went to B, turning left from C ([[COGS 101B Lecture 02 Slides.pdf#page=14|S2.14]], [[COGS 101B Lecture 02 OneNote Notes.pdf#page=3|S1.3]]).
+> [!definition] Cognitive map
+> A concept of the maze's layout inside the rat's mind ([[COGS 101B Lecture 02 Slides.pdf#page=14|S14]]).
 
-Tolman concluded that the rat had formed a **cognitive map**, a concept of the maze's layout inside its mind ([[COGS 101B Lecture 02 Slides.pdf#page=14|S2.14]]).
+**Chomsky (1959).** B.F. Skinner held that language is learned through operant conditioning (reinforcement). Noam Chomsky published a scathing review of Skinner's *Verbal Behavior* ([[COGS 101B Lecture 02 Slides.pdf#page=15|S15]]). His point: kids produce all sorts of speech they never hear and are never rewarded for ("I braked it", "I'm putting you in jail, mommy"). That led psychologists to reconsider whether language, and other complex behavior, can be explained by operant conditioning ([[COGS 101B Lecture 02 Slides.pdf#page=15|S15]]).
 
-> [!figure] Diagram: Tolman's maze in three panels
-> A plus-shaped maze with arms labeled A (bottom), B (right), C (top) and D (left). Panel (a): the rat explores the maze. Panel (b): the rat starts at A and turns right to reach food at B. Panel (c): the rat starts at C and turns left to reach the food at B. ([[COGS 101B Lecture 02 Slides.pdf#page=14|S2.14]])
+#### 2. The digital computer
+
+The computer suggested new ways of thinking about the mind. The **information processing approach** traces sequences of mental operations involved in cognition ([[COGS 101B Lecture 02 Slides.pdf#page=17|S17]]). Donald Broadbent (1958) proposed the first flow diagram for the mind, to represent how attention might work. It is shown beside a flow diagram for computers ([[COGS 101B Lecture 02 Slides.pdf#page=17|S17]]):
+
+```mermaid
+flowchart LR
+    subgraph Computer["flow diagrams for computers"]
+        direction LR
+        I1[Input] --> IP[Input processor] --> MU[Memory unit] --> AU[Arithmetic unit] --> O1[Output]
+    end
+    subgraph Mind["Broadbent (1958)"]
+        direction LR
+        I2[Input] --> F[Filter] --> D[Detector] --> TM[To memory]
+    end
+```
+
+([[COGS 101B Lecture 02 Slides.pdf#page=17|S17]])
+
+#### 3. New methods: Shepard and Meltzer (1971)
+
+Participants see two block figures and decide: same or different? ([[COGS 101B Lecture 02 Slides.pdf#page=19|S19]])
+
+> [!figure] Drawings: two block figures to compare
+> Two three-dimensional figures built from connected cubes, one shown in a flat orientation and one rotated, with the caption "SAME OR DIFFERENT?" ([[COGS 101B Lecture 02 Slides.pdf#page=19|S19]])
+
+The result: people are slower to respond the further the two figures are rotated from each other, and the relationship is perfectly linear ([[COGS 101B Lecture 02 Slides.pdf#page=20|S20]]).
+
+> [!figure] Line graph: reaction time against angle of rotation
+> The x-axis is angle of rotation (degrees), from 0 to 180. The y-axis is mean reaction time. Points rise steadily with angle along a straight line, labeled "Depth pairs" ([[COGS 101B Lecture 02 Slides.pdf#page=20|S20]]). Both axes are numbered; the data points are unlabeled.
+
+The takeaways ([[COGS 101B Lecture 02 Slides.pdf#page=20|S20]]):
+
+- Manipulating mental images takes time ([[COGS 101B Lecture 02 Slides.pdf#page=20|S20]]). Whether this reflects a change in the physical representation is left as a question.
+- It gives a **quantitative measure of mental imagery**, a case study of how mental events can be studied scientifically. ([[COGS 101B Lecture 02 Slides.pdf#page=20|S20]])
+- Compare this with introspection, which offers descriptions such as "clear" or "fuzzy". ([[COGS 101B Lecture 02 Slides.pdf#page=20|S20]])
+
+#### The transcendental method
+
+Cognitive science rests on two key ideas ([[COGS 101B Lecture 02 Slides.pdf#page=21|S21]]):
+
+- We MUST study the mental world to understand behavior.
+- We cannot study the mental world directly.
+
+The way out is the transcendental method.
+
+> [!definition] Transcendental method
+> A type of theorizing in which the investigator first observes the effects of a process and then asks: what must the process have been to bring about these effects? It is "inference to the best explanation": reasoning backwards from observations to infer the cause ([[COGS 101B Lecture 02 Slides.pdf#page=21|S21]]).
+
+You observe effects from unobservable causes, so you infer from the visible to the invisible. Two analogies are a detective solving a crime and a physicist studying electrons ([[COGS 101B Lecture 02 Slides.pdf#page=21|S21]]). Shepard and Meltzer fit this pattern: the observable effect is reaction time, and from it you infer the unobservable mental process (manipulating mental images takes time) ([[COGS 101B Lecture 02 Slides.pdf#page=20|S20]], [[COGS 101B Lecture 02 Slides.pdf#page=21|S21]]).
+
+#### Cognitive models
+
+> [!definition] Cognitive models
+> Representations of structures or processes that help us visualize or explain the structure or process. Models are not identical to what they represent ([[COGS 101B Lecture 02 Slides.pdf#page=23|S23]]).
+
+"Essentially, all models are wrong, but some are useful" (George Box) ([[COGS 101B Lecture 02 Slides.pdf#page=23|S23]]). Models come in two kinds.
+
+**Structure models** show the parts of a system. Three examples are a plastic model of the brain illustrating the locations of different brain structures, a model of the visual system representing the connections between structures, and a model of the pain matrix. Most are designed to represent the structures involved in a specific function ([[COGS 101B Lecture 02 Slides.pdf#page=24|S24]]).
+
+> [!figure] Images: three structure models
+> A plastic brain model with colored regions, a dense wiring-style diagram of connections between structures in the visual system, and a cutaway brain labeled with the pain matrix structures (S1, ACC, PFC, Thalamus, Insula, Amygdala, Hippocampus) ([[COGS 101B Lecture 02 Slides.pdf#page=24|S24]]).
+
+**Process models** represent the processes involved in cognitive mechanisms, with boxes usually representing specific processes and arrows indicating connections between them. They attempt to make complicated systems easier to understand and provide a starting point for research ([[COGS 101B Lecture 02 Slides.pdf#page=25|S25]]). The example is the operation of memory (Atkinson & Shiffrin, 1968):
+
+```mermaid
+flowchart LR
+    In[Input] --> SM[Sensory memory] --> STM["Short-term memory"]
+    STM --> Out[Output]
+    STM --> LTM["Long-term memory"]
+    LTM --> STM
+    STM -- "Rehearsal: A control process" --> STM
+```
+
+([[COGS 101B Lecture 02 Slides.pdf#page=25|S25]])
 
 > [!warning] Common confusion
-> Starting at C, the operant prediction is D, and the rat actually went to B ([[COGS 101B Lecture 02 Slides.pdf#page=13|S2.13]], [[COGS 101B Lecture 02 Slides.pdf#page=14|S2.14]], [[COGS 101B Lecture 02 OneNote Notes.pdf#page=3|S1.3]]).
+> Introspection and the transcendental method both deal with mental life, but they are different. Introspection relies on a person reporting their own experience, which cannot be objectively tested ([[COGS 101B Lecture 02 Slides.pdf#page=6|S6]]). The transcendental method infers the hidden cause from observed effects ([[COGS 101B Lecture 02 Slides.pdf#page=21|S21]]), such as reaction times ([[COGS 101B Lecture 02 Slides.pdf#page=20|S20]]).
 
-### Chomsky's review of Skinner (1959)
-
-Skinner claimed language is learned through operant conditioning. Chomsky wrote a scathing review of *Verbal Behavior* ([[COGS 101B Lecture 02 Slides.pdf#page=15|S2.15]]). Children produce speech they never hear and are never rewarded for ("I braked it", "I'm putting you in jail, mommy") ([[COGS 101B Lecture 02 Slides.pdf#page=15|S2.15]]). This led psychologists to reconsider whether language, and other complex behavior, can be explained by operant conditioning ([[COGS 101B Lecture 02 Slides.pdf#page=15|S2.15]]).
-
-## Trigger 2: the digital computer
-
-The computer suggested new ways of thinking about the mind. The **information processing approach** traces the sequences of mental operations involved in cognition ([[COGS 101B Lecture 02 Slides.pdf#page=17|S2.17]]). Broadbent (1958) proposed the first flow diagram for the mind, representing how attention might work ([[COGS 101B Lecture 02 Slides.pdf#page=17|S2.17]]).
-
-```mermaid
-flowchart LR
-    I1[Input] --> IP[Input processor] --> M[Memory unit] --> A[Arithmetic unit] --> O1[Output]
-```
-Flow diagram for computers ([[COGS 101B Lecture 02 Slides.pdf#page=17|S2.17]])
-
-```mermaid
-flowchart LR
-    I2[Input] --> F[Filter] --> D[Detector] --> TM[To memory]
-```
-Broadbent's flow diagram of attention ([[COGS 101B Lecture 02 Slides.pdf#page=17|S2.17]])
-
-The parallel is the point: a computer passes information through stages, and so can a model of attention.
-
-## Trigger 3: new methods
-
-### Shepard and Metzler (1971): mental rotation
-
-Participants see two block figures and decide "same or different?" ([[COGS 101B Lecture 02 Slides.pdf#page=19|S2.19]]). People respond more slowly the further the two figures are rotated from each other, and the relationship is perfectly linear ([[COGS 101B Lecture 02 Slides.pdf#page=20|S2.20]]). So manipulating mental images takes time ([[COGS 101B Lecture 02 Slides.pdf#page=20|S2.20]]).
-
-This gives a quantitative measure of mental imagery and shows how mental events can be studied scientifically. Compare it with introspection, which could only report that an image feels "clear" or "fuzzy" ([[COGS 101B Lecture 02 Slides.pdf#page=20|S2.20]]).
-
-> [!figure] Scatterplot with fitted line: reaction time against angle of rotation (depth pairs)
-> Mean reaction time rises along a straight line as the angle of rotation increases from 0 to 180 degrees, from roughly 1 to roughly 4 on the vertical axis. ([[COGS 101B Lecture 02 Slides.pdf#page=20|S2.20]])
-
-### The transcendental method
-
-Two key ideas in cognitive science: we MUST study the mental world to understand behavior, and we cannot study the mental world directly ([[COGS 101B Lecture 02 Slides.pdf#page=21|S2.21]]). The way out is the transcendental method.
-
-> [!definition]
-> **Transcendental method**: a type of theorizing in which the investigator first observes the effects of a process and then asks what the process must have been to bring about those effects. Also called "inference to the best explanation" ([[COGS 101B Lecture 02 Slides.pdf#page=21|S2.21]]).
-
-It means reasoning backwards from observable effects to unobservable causes, from the visible to the invisible. Examples: a detective solving a crime and a physicist studying electrons ([[COGS 101B Lecture 02 Slides.pdf#page=21|S2.21]]).
-
-### Cognitive models
-
-**Cognitive models** are representations of structures or processes that help us visualize or explain them. They are not identical to the real thing: "Essentially, all models are wrong, but some are useful" (George Box) ([[COGS 101B Lecture 02 Slides.pdf#page=23|S2.23]]).
-
-| Kind | What it represents | Examples |
-| --- | --- | --- |
-| Structure models | Structures and the connections between them | A plastic brain model showing locations of brain structures; a model of the visual system showing connections; a pain-matrix model of structures involved in a specific function ([[COGS 101B Lecture 02 Slides.pdf#page=24\|S2.24]]) |
-| Process models | Processes, with boxes for specific processes and arrows for connections between them | Atkinson and Shiffrin's model of memory ([[COGS 101B Lecture 02 Slides.pdf#page=25\|S2.25]]) |
-
-> [!figure] Diagram: three structure models
-> A plastic brain model with regions in different colors; a dense wiring diagram of the visual system; and a brain cross-section labeling the pain matrix (S1, ACC, thalamus, insula, PFC, amygdala, hippocampus). ([[COGS 101B Lecture 02 Slides.pdf#page=24|S2.24]])
-
-Process models aim to make complicated systems easier to understand and give research a starting point ([[COGS 101B Lecture 02 Slides.pdf#page=25|S2.25]]).
-
-```mermaid
-flowchart LR
-    In[Input] --> SM[Sensory memory] --> STM[Short-term memory] --> OUT[Output]
-    STM -- rehearsal --> STM
-    STM --> LTM[Long-term memory]
-    LTM --> STM
-```
-Atkinson and Shiffrin's operation of memory, 1968; rehearsal is a control process ([[COGS 101B Lecture 02 Slides.pdf#page=25|S2.25]])
-
-## Retrieval practice: Josh and the names
-
-Josh can never remember new acquaintances' names, so he analyzes his own mental behaviors and feelings about meeting people ([[COGS 101B Lecture 02 Slides.pdf#page=26|S2.26]]). That is **introspection**, not the transcendental method, cognitive psychology or behaviorism ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=6|S1.6]]). The person who would disagree with its validity is a **behaviorist**, because subjective experience can't be objectively verified ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=6|S1.6]]).
+> [!example] Worked example
+> Josh wonders why he can never remember the names of new acquaintances, and analyzes his own mental behaviors and feelings about meeting new people. The question asks how to classify his attempt: the transcendental method, introspection, cognitive psychology or behaviorism ([[COGS 101B Lecture 02 Slides.pdf#page=26|S26]]). No answer is given. The next retrieval-practice question asks who would disagree with the validity of this approach: a behaviorist, a cognitive psychologist, both, or neither ([[COGS 101B Lecture 02 Slides.pdf#page=27|S27]]). No answer is given.
 
 ## Implicit learning and memory
 
-Three ways to define learning ([[COGS 101B Lecture 02 Slides.pdf#page=29|S2.29]]):
-- "Profiting from experience", though it is not always adaptive (e.g. phobias).
-- "Any behavioral change based on experience", though some changes are not obvious in performance.
+**What is learning?** Learning has several definitions, each with a caveat ([[COGS 101B Lecture 02 Slides.pdf#page=29|S29]]):
+
+- "Profiting from experience", but it is not always adaptive (for example phobias) ([[COGS 101B Lecture 02 Slides.pdf#page=29|S29]]).
+- "Any behavioral change based on experience", but sometimes performance changes are not obvious ([[COGS 101B Lecture 02 Slides.pdf#page=29|S29]]).
 - Storage of information in memory as a consequence of experience.
 
-Long-term memory splits into two kinds ([[COGS 101B Lecture 02 Slides.pdf#page=31|S2.31]]):
+> [!definition] Long-term memory
+> A system assumed to underpin the capacity to store information over long periods of time ([[COGS 101B Lecture 02 Slides.pdf#page=30|S30]]).
 
-| | Explicit (declarative) | Implicit (nondeclarative) |
+Long-term memory splits into two branches ([[COGS 101B Lecture 02 Slides.pdf#page=31|S31]]):
+
+| | Explicit (declarative) memory | Implicit (nondeclarative) memory |
 | --- | --- | --- |
-| Definition | Memory open to intentional retrieval | Retrieval of information from long-term memory through performance rather than explicit conscious recall or recognition |
-| Examples | Personal events, facts ([[COGS 101B Lecture 02 Slides.pdf#page=31\|S2.31]]); first day of college, Paris is the capital of France ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=5\|S1.5]]) | Riding a bike, typing, classical conditioning, priming ([[COGS 101B Lecture 02 OneNote Notes.pdf#page=5\|S1.5]]) |
+| Definition | Memory that is open to intentional retrieval ([[COGS 101B Lecture 02 Slides.pdf#page=31\|S31]]) | Retrieval of information from long-term memory through performance rather than explicit conscious recall or recognition ([[COGS 101B Lecture 02 Slides.pdf#page=31\|S31]]) |
+| Example given | Personal events, facts ([[COGS 101B Lecture 02 Slides.pdf#page=31\|S31]]) | No example is given beyond the definition. The discussion question asks you to supply examples ([[COGS 101B Lecture 02 Slides.pdf#page=32\|S32]]) |
 
-Long-term memory is the system assumed to underpin the capacity to store information over long periods ([[COGS 101B Lecture 02 Slides.pdf#page=30|S2.30]]).
+Classical conditioning is described as learning by developing *implicit* associations between events ([[COGS 101B Lecture 02 Slides.pdf#page=8|S8]]).
 
 ## Know for the exam
 
-- [ ] Name Marr's three levels and say what question each asks; place a described step (e.g. checking the pantry) at the right level ([[COGS 101B Lecture 02 Slides.pdf#page=3|S2.3]], [[COGS 101B Lecture 02 Slides.pdf#page=2|S2.2]])
-- [ ] Tell the three phases of the history apart and name who is tied to each (Ebbinghaus, Wundt; Watson, Skinner; Tolman, Chomsky, Broadbent, Shepard and Metzler) ([[COGS 101B Lecture 02 Slides.pdf#page=5|S2.5]], [[COGS 101B Lecture 02 OneNote Notes.pdf#page=1|S1.1]], [[COGS 101B Lecture 02 Slides.pdf#page=17|S2.17]], [[COGS 101B Lecture 02 Slides.pdf#page=6|S2.6]], [[COGS 101B Lecture 02 Slides.pdf#page=7|S2.7]], [[COGS 101B Lecture 02 Slides.pdf#page=11|S2.11]])
-- [ ] Explain Ebbinghaus's method and what his result showed, and compute savings ([[COGS 101B Lecture 02 Slides.pdf#page=5|S2.5]], [[COGS 101B Lecture 02 OneNote Notes.pdf#page=2|S1.2]])
-- [ ] State the two problems with introspection ([[COGS 101B Lecture 02 Slides.pdf#page=6|S2.6]])
-- [ ] Define classical and operant conditioning ([[COGS 101B Lecture 02 Slides.pdf#page=8|S2.8]], [[COGS 101B Lecture 02 Slides.pdf#page=9|S2.9]])
-- [ ] Describe Tolman's maze, the operant prediction from start point C, the actual result, and what a cognitive map is ([[COGS 101B Lecture 02 Slides.pdf#page=13|S2.13]], [[COGS 101B Lecture 02 Slides.pdf#page=14|S2.14]])
-- [ ] Explain Chomsky's argument against Skinner's account of language ([[COGS 101B Lecture 02 Slides.pdf#page=15|S2.15]])
-- [ ] Define the information processing approach and describe Broadbent's flow diagram ([[COGS 101B Lecture 02 Slides.pdf#page=17|S2.17]])
-- [ ] Explain Shepard and Metzler's result and why it beats introspection ([[COGS 101B Lecture 02 Slides.pdf#page=20|S2.20]])
-- [ ] Define the transcendental method with an example ([[COGS 101B Lecture 02 Slides.pdf#page=21|S2.21]])
-- [ ] Distinguish structure models from process models with an example of each ([[COGS 101B Lecture 02 Slides.pdf#page=24|S2.24]], [[COGS 101B Lecture 02 Slides.pdf#page=25|S2.25]])
-- [ ] Classify an attempt as introspection and say who would reject it ([[COGS 101B Lecture 02 Slides.pdf#page=26|S2.26]], [[COGS 101B Lecture 02 OneNote Notes.pdf#page=6|S1.6]])
-- [ ] Define explicit and implicit memory and give an example of each ([[COGS 101B Lecture 02 Slides.pdf#page=31|S2.31]], [[COGS 101B Lecture 02 OneNote Notes.pdf#page=5|S1.5]])
+- [ ] Name Marr's three levels, state the question each asks, and classify a step in an everyday problem as one of them ([[COGS 101B Lecture 02 Slides.pdf#page=3|S3]], [[COGS 101B Lecture 02 Slides.pdf#page=2|S2]])
+- [ ] Describe Ebbinghaus's contribution (1885) and why it mattered ([[COGS 101B Lecture 02 Slides.pdf#page=5|S5]])
+- [ ] Explain introspection, its contribution and its two problems ([[COGS 101B Lecture 02 Slides.pdf#page=6|S6]])
+- [ ] Explain why behaviorism rejected the study of the mind, and define classical and operant conditioning ([[COGS 101B Lecture 02 Slides.pdf#page=7|S7]], [[COGS 101B Lecture 02 Slides.pdf#page=8|S8]], [[COGS 101B Lecture 02 Slides.pdf#page=9|S9]])
+- [ ] List the three things that spurred the cognitive revolution ([[COGS 101B Lecture 02 Slides.pdf#page=11|S11]])
+- [ ] Explain Tolman's maze and the cognitive map, and say what a simple operant-conditioning theory would predict ([[COGS 101B Lecture 02 Slides.pdf#page=13|S13]], [[COGS 101B Lecture 02 Slides.pdf#page=14|S14]])
+- [ ] Explain Chomsky's critique of Skinner's account of language ([[COGS 101B Lecture 02 Slides.pdf#page=15|S15]])
+- [ ] Define the information processing approach and describe Broadbent's flow diagram ([[COGS 101B Lecture 02 Slides.pdf#page=17|S17]])
+- [ ] Describe the Shepard and Meltzer result and what it shows about studying mental events ([[COGS 101B Lecture 02 Slides.pdf#page=20|S20]])
+- [ ] Define the transcendental method (inference to the best explanation) and give the two analogies ([[COGS 101B Lecture 02 Slides.pdf#page=21|S21]])
+- [ ] Define cognitive models and distinguish structure models from process models ([[COGS 101B Lecture 02 Slides.pdf#page=23|S23]], [[COGS 101B Lecture 02 Slides.pdf#page=24|S24]], [[COGS 101B Lecture 02 Slides.pdf#page=25|S25]])
+- [ ] Define learning, long-term memory, explicit memory and implicit memory, and give examples of each memory type ([[COGS 101B Lecture 02 Slides.pdf#page=29|S29]], [[COGS 101B Lecture 02 Slides.pdf#page=31|S31]], [[COGS 101B Lecture 02 Slides.pdf#page=32|S32]])

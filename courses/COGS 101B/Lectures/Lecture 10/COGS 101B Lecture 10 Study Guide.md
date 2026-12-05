@@ -2,43 +2,22 @@
 
 ## What this lecture is about
 
-Memory has four stages: encoding, storage, retrieval and forgetting. The question here is what makes information go in well (encoding) and come out well (retrieval). It covers encoding procedures that boost later recall, the principle that retrieval works best when conditions match those at encoding, and consolidation, the process that stabilizes fragile new memories. It ends with two competing models of how the hippocampus is involved in long-term memory. ([[COGS 101B Lecture 10 Slides.pdf#page=32|S2.32]], [[COGS 101B Lecture 10 Slides.pdf#page=29|S2.29]], [[COGS 101B Lecture 10 Slides.pdf#page=4|S2.4]], [[COGS 101B Lecture 10 Slides.pdf#page=20|S2.20]], [[COGS 101B Lecture 10 Slides.pdf#page=30|S2.30]])
+How well you remember something depends on what you do when you take it in (encoding) and on how well the moment of recall matches that moment of learning (retrieval). Study-relevant encoding procedures come first, then the principle that retrieval works best when conditions match encoding, and finally consolidation, the process that turns a fragile new memory into a lasting one. ([[COGS 101B Lecture 10 Slides.pdf#page=1|S1]], [[COGS 101B Lecture 10 Slides.pdf#page=20|S20]], [[COGS 101B Lecture 10 Slides.pdf#page=29|S29]], [[COGS 101B Lecture 10 Slides.pdf#page=30|S30]])
 
-## Memory and its four stages
-
-> [!definition]
-> Memory is "the means by which we retain and draw on our past experiences to use information in the present" (Tulving, 2000). ([[COGS 101B Lecture 10 Slides.pdf#page=29|S2.29]])
-
-| Stage | Meaning |
-| --- | --- |
-| Encoding | Representing information in memory (getting it into the system) [[COGS 101B Lecture 10 Slides.pdf#page=29\|S2.29]] |
-| Storage | Keeping or maintaining information in memory [[COGS 101B Lecture 10 Slides.pdf#page=29\|S2.29]] |
-| Retrieval | Extracting information from memory [[COGS 101B Lecture 10 Slides.pdf#page=29\|S2.29]] |
-| Forgetting | Information is no longer accessible (or no longer stored?) [[COGS 101B Lecture 10 Slides.pdf#page=29\|S2.29]] |
-
-The "(or no longer stored?)" matters: forgetting can be a retrieval failure or a loss of the stored trace, and the question is left open. ([[COGS 101B Lecture 10 Slides.pdf#page=29|S2.29]], [[COGS 101B Lecture 10 OneNote Notes.pdf#page=1|S1.1]])
-
-## Serial position check
-
-Given the list Bat, Ball, Bounce, Cat, Call, Mouse, Moose, Mighty, Now, the serial position effect says memory is best for the first items and the last items. Early items (primacy) get more rehearsal time and so can transfer to long-term memory. Final items (recency) are still active in short-term memory. Of the choices Cat, Mouse, Moose and Now, **Now** is the best remembered because it is last. ([[COGS 101B Lecture 10 Slides.pdf#page=2|S2.2]], [[COGS 101B Lecture 10 OneNote Notes.pdf#page=1|S1.1]])
+Memory itself is "the means by which we retain and draw on our past experiences to use information in the present" (Tulving, 2000). It has four parts: encoding (getting information into the system), storage (keeping it), retrieval (extracting it) and forgetting (information no longer accessible, or perhaps no longer stored). ([[COGS 101B Lecture 10 Slides.pdf#page=29|S29]])
 
 ## Levels of processing
 
-Memory depends on the depth of processing an item receives at encoding (Craik & Lockhart, 1972). Shallow processing involves little attention to meaning. Deep processing involves attention to meaning and relating the item to something else. ([[COGS 101B Lecture 10 Slides.pdf#page=3|S2.3]])
+Memory depends on the depth of processing an item receives (Craik & Lockhart, 1972). ([[COGS 101B Lecture 10 Slides.pdf#page=3|S3]])
 
-The OneNote summary gives the classic demonstration with the word TRAIN: ([[COGS 101B Lecture 10 OneNote Notes.pdf#page=1|S1.1]])
+> [!definition]
+> **Shallow processing** involves little attention to meaning. **Deep processing** involves attention to meaning and relating the item to something else. ([[COGS 101B Lecture 10 Slides.pdf#page=3|S3]])
 
-| Level | Question asked at encoding | Typical recall |
-| --- | --- | --- |
-| Shallow (physical) | "Is the word printed in CAPITAL letters?" | ~15% correct [[COGS 101B Lecture 10 OneNote Notes.pdf#page=1\|S1.1]] |
-| Intermediate (phonemic) | "Does the word rhyme with PAIN?" | ~48% correct [[COGS 101B Lecture 10 OneNote Notes.pdf#page=1\|S1.1]] |
-| Deep (semantic) | "Does the word fit in: 'The ___ had a silver engine'?" | ~80%+ correct [[COGS 101B Lecture 10 OneNote Notes.pdf#page=1\|S1.1]] |
-
-Levels of processing was later refined by the idea of encoding specificity, covered below. ([[COGS 101B Lecture 10 Slides.pdf#page=3|S2.3]]) It was also criticized for circular reasoning, because "depth" was defined by recall performance. ([[COGS 101B Lecture 10 OneNote Notes.pdf#page=2|S1.2]])
+Levels of processing was later refined with the idea of encoding specificity, covered below. ([[COGS 101B Lecture 10 Slides.pdf#page=3|S3]])
 
 ## Encoding procedures that enhance retrieval
 
-Several procedures have been shown to enhance later retrieval. They fall into three families ([[COGS 101B Lecture 10 Slides.pdf#page=4|S2.4]]), and the notes add a fourth, survival value. ([[COGS 101B Lecture 10 OneNote Notes.pdf#page=2|S1.2]])
+Several procedures have been shown to improve later retrieval. They fall into three families: create connections, active creation, and organization. ([[COGS 101B Lecture 10 Slides.pdf#page=4|S4]])
 
 ```mermaid
 flowchart TD
@@ -53,208 +32,185 @@ flowchart TD
     D --> D2["Present in an organized way ('tree' experiment)"]
     D --> D3["Meaningful framework (balloon experiment)"]
 ```
+([[COGS 101B Lecture 10 Slides.pdf#page=4|S4]])
 
-([[COGS 101B Lecture 10 Slides.pdf#page=4|S2.4]])
+### Create connections
 
-### Creating connections
-
-**Forming visual images.** In paired-associate learning, a list of word pairs is presented and you must remember which word was paired with a test word. Telling people to form an interactive mental image of a pair (a boat perched in a tree) beats silent repetition of the pair: about 13% against about 5% correct recall (Bower & Winzenz, 1970). ([[COGS 101B Lecture 10 Slides.pdf#page=5|S2.5]], [[COGS 101B Lecture 10 Slides.pdf#page=6|S2.6]], [[COGS 101B Lecture 10 OneNote Notes.pdf#page=2|S1.2]])
+**Forming visual images.** In paired associate learning, a list of word pairs is presented and the subject must remember which word was paired with a test word. ([[COGS 101B Lecture 10 Slides.pdf#page=5|S5]]) When subjects formed an image linking the two words (the tree-boat example), they recalled more than a group that simply repeated the pair "Boat-tree" (Bower & Winzenz, 1970). ([[COGS 101B Lecture 10 Slides.pdf#page=6|S6]])
 
 > [!figure] Bar chart: percent correct recall, repetition group vs. imagery group
-> Two bars of percent correct recall. The repetition group, shown with boat-tree repeated three times, scores lower than the imagery group, shown with a boat in a tree. No values are printed on the bars; the OneNote summary gives about 13% for imagery and about 5% for repetition. ([[COGS 101B Lecture 10 Slides.pdf#page=6|S2.6]], [[COGS 101B Lecture 10 OneNote Notes.pdf#page=2|S1.2]])
+> Two bars, with percent correct recall on the axis: the imagery group's bar is far higher than the repetition group's bar (which repeated "Boat-tree" three times). No values are printed on the bars. The point is that an image connecting the pair beats rote repetition. ([[COGS 101B Lecture 10 Slides.pdf#page=6|S6]])
 
-**Self-reference effect.** Memory is better when you relate information to yourself (Rogers et al., 1977). Participants answered one of four questions about each word (printed in small case?, rhymes with?, means the same as?, describes you?), and the self-reference question produced the best recall. ([[COGS 101B Lecture 10 Slides.pdf#page=7|S2.7]])
+**Self-reference effect.** Memory is better if you relate the information to yourself (Rogers et al., 1977). People answered one of four questions about a word: whether it was printed in small case (physical characteristics), whether it rhymes with a given word, whether it means the same as a given word, or whether it describes you (self-reference). ([[COGS 101B Lecture 10 Slides.pdf#page=7|S7]]) The proportion of "yes" responses later recalled rose across the four questions, and self-reference was highest. ([[COGS 101B Lecture 10 Slides.pdf#page=7|S7]])
 
-| Encoding question | Proportion "yes" responses recalled |
-| --- | --- |
-| Size (printed in small case?) | 0.05 [[COGS 101B Lecture 10 Slides.pdf#page=7\|S2.7]] |
-| Rhyme (rhymes with *happy*?) | 0.08 [[COGS 101B Lecture 10 Slides.pdf#page=7\|S2.7]] |
-| Meaning (means the same as *happy*?) | 0.14 [[COGS 101B Lecture 10 Slides.pdf#page=7\|S2.7]] |
-| Self-reference (describes you?) | 0.30 [[COGS 101B Lecture 10 Slides.pdf#page=7\|S2.7]] |
+```mermaid
+xychart-beta
+    title "Proportion yes responses recalled"
+    x-axis ["Size", "Rhyme", "Meaning", "Describes you?"]
+    y-axis "Proportion yes responses recalled" 0 --> 0.5
+    bar [0.05, 0.08, 0.14, 0.30]
+```
+([[COGS 101B Lecture 10 Slides.pdf#page=7|S7]])
 
-The OneNote summary explains why: the self-concept is a rich, deeply organized, preexisting memory schema. ([[COGS 101B Lecture 10 OneNote Notes.pdf#page=2|S1.2]])
+This is levels of processing in action: size is shallow, meaning is deeper, and tying the word to yourself does best. ([[COGS 101B Lecture 10 Slides.pdf#page=3|S3]], [[COGS 101B Lecture 10 Slides.pdf#page=7|S7]])
 
-### Survival processing
+**Survival processing.** James Nairne (2010) proposes that memory is best understood by its survival function: through evolution, memory was shaped to increase the ability to survive in the wild, so we should remember words related to survival better. ([[COGS 101B Lecture 10 Slides.pdf#page=8|S8]]) Subjects saw a list of words under different conditions. Condition 1 was counting the number of vowels. Condition 2 was judging how useful the word would be if you were stranded in the grasslands of a foreign land without any basic survival materials. ([[COGS 101B Lecture 10 Slides.pdf#page=8|S8]])
 
-Nairne (2010) proposes that memory should be understood through its survival function: through evolution, memory was shaped to increase the ability to survive in the wild, so words related to survival should be remembered better. In the experiment, participants saw a list of words under different conditions: count the vowels; rate how useful each word would be if stranded in the grasslands of a foreign land without basic survival materials; or rate how useful it would be stranded in a foreign city to defend against an attacker. ([[COGS 101B Lecture 10 Slides.pdf#page=8|S2.8]], [[COGS 101B Lecture 10 Slides.pdf#page=10|S2.10]])
+The class was asked to find flaws in this design and name an effect already learned that could explain the result, and to say how to improve the study. ([[COGS 101B Lecture 10 Slides.pdf#page=9|S9]]) A third condition adds a modern-world version: stranded in a foreign city, how useful the word would be to defend against an attacker. ([[COGS 101B Lecture 10 Slides.pdf#page=10|S10]])
 
-> [!figure] Bar chart: Nairne (2010) proportion correct recall, ancestral vs. modern scenario
-> Two bars with error bars of proportion correct recall: the Ancestral (grasslands) bar is higher than the Modern (city) bar. No values are printed on the bars. ([[COGS 101B Lecture 10 Slides.pdf#page=10|S2.10]])
-
-The class was asked to find flaws in the first version of the design (vowel counting against the grasslands scenario) and to name an effect already learned that could explain the result. ([[COGS 101B Lecture 10 Slides.pdf#page=9|S2.9]]) Researchers still debate whether survival processing is a specialized evolved adaptation or just an extremely rich, elaborative, self-relevant semantic encoding. ([[COGS 101B Lecture 10 OneNote Notes.pdf#page=3|S1.3]])
+> [!figure] Bar chart: proportion correct recall, ancestral vs. modern
+> Two bars with error bars, "Ancestral" (the grassland scenario) and "Modern" (the foreign-city scenario). Ancestral is higher than Modern. No values are printed on the bars. ([[COGS 101B Lecture 10 Slides.pdf#page=10|S10]])
 
 ### Active creation
 
-> [!definition]
-> Generation effect: generating information leads to better memory performance than reading it (a 28% improvement). ([[COGS 101B Lecture 10 Slides.pdf#page=12|S2.12]])
+**Generation effect.** Generating information leads to better memory than reading it, a 28% improvement. Reading "King-crown", "horse-saddle", "Lamp-shade" is worse than completing "King-cr____", "horse-sa____", "Lamp-sh____". ([[COGS 101B Lecture 10 Slides.pdf#page=12|S12]])
 
-Generating a word from a fragment (King-cr____, horse-sa____, Lamp-sh____) beats reading the complete pair (King-crown, horse-saddle, Lamp-shade). ([[COGS 101B Lecture 10 Slides.pdf#page=12|S2.12]])
+**Retrieval practice and the testing effect.** Retrieval practice is practice getting information out of memory. The testing effect is the enhanced performance that results from it (Carrier & Pashler, 1992; Roediger & Karpicke, 2006). ([[COGS 101B Lecture 10 Slides.pdf#page=13|S13]])
 
-> [!definition]
-> Retrieval practice is practicing getting information out of memory. The testing effect is the enhanced performance due to retrieval practice (Carrier & Pashler, 1992; Roediger & Karpicke, 2006). ([[COGS 101B Lecture 10 Slides.pdf#page=13|S2.13]])
-
-In Roediger and Karpicke (2006), everyone read a passage for 7 minutes and solved math problems for 2 minutes. Then the testing group took a recall test and the rereading group reread the passage. Both groups took a final recall test after 5 minutes, 2 days or 1 week. ([[COGS 101B Lecture 10 Slides.pdf#page=14|S2.14]])
+The experiment: everyone reads a passage for 7 minutes and then solves math problems for 2 minutes. The testing group then takes a recall test; the rereading group rereads the passage. After a delay of 5 minutes, 2 days or 1 week, both groups take a recall test. ([[COGS 101B Lecture 10 Slides.pdf#page=14|S14]])
 
 ```mermaid
 flowchart LR
     A["Read passage (7 minutes)"] --> B["Solve math problems (2 minutes)"]
     B --> C["Testing group: Take recall test"]
     B --> D["Rereading group: Reread passage"]
-    C --> E["Delay: 5 minutes, 2 days, or 1 week"]
-    D --> E
-    E --> F["Take recall test"]
+    C --> E["Delay (5 minutes, 2 days, or 1 week)"]
+    D --> F["Delay (5 minutes, 2 days, or 1 week)"]
+    E --> G["Testing group: Take recall test"]
+    F --> H["Rereading group: Take recall test"]
 ```
+([[COGS 101B Lecture 10 Slides.pdf#page=14|S14]])
 
-([[COGS 101B Lecture 10 Slides.pdf#page=14|S2.14]])
+> [!figure] Bar chart: proportion of idea units recalled by delay, rereading vs. testing
+> Grouped bars at 5 minutes, 2 days and 1 week. At 5 minutes rereading is higher than testing, but at 2 days and at 1 week testing is clearly higher. Rereading falls steeply with delay; testing falls less. No values are printed. ([[COGS 101B Lecture 10 Slides.pdf#page=14|S14]])
 
-> [!figure] Bar chart: proportion of idea units recalled, rereading vs. testing, by delay
-> Paired bars at 5 minutes, 2 days and 1 week of the proportion of idea units recalled. Rereading is ahead at 5 minutes and testing is ahead at 2 days and 1 week. No values are printed; the OneNote summary gives 81% vs. 74% at 5 minutes (rereading ahead) and about 56% (testing) vs. 41% (rereading) at 1 week. ([[COGS 101B Lecture 10 Slides.pdf#page=14|S2.14]], [[COGS 101B Lecture 10 OneNote Notes.pdf#page=2|S1.2]])
+Rereading looks fine right away, but the benefit of testing shows up after a delay. ([[COGS 101B Lecture 10 Slides.pdf#page=14|S14]])
 
-The lesson: rereading feels better right away, but testing slows forgetting and wins at long delays. ([[COGS 101B Lecture 10 OneNote Notes.pdf#page=2|S1.2]])
+**Spacing effect.** Memory is better when encoding attempts are broken into shorter sessions. Eight half-hour sessions are best, four one-hour sessions are in the middle, and one 4-hour block is worst. ([[COGS 101B Lecture 10 Slides.pdf#page=15|S15]])
 
-> [!definition]
-> Spacing effect: memory is better when encoding attempts are broken into shorter sessions. ([[COGS 101B Lecture 10 Slides.pdf#page=15|S2.15]])
-
-Schedules rank for the same total study time: eight half-hour sessions (best), four 1-hour sessions, and one 4-hour block (worst). ([[COGS 101B Lecture 10 Slides.pdf#page=15|S2.15]])
-
-```mermaid
-flowchart LR
-    A["Best: eight 1/2 hour sessions"] --> B["Four 1 hour sessions"] --> C["Worst: one 4 hour session"]
-```
-
-([[COGS 101B Lecture 10 Slides.pdf#page=15|S2.15]])
+> [!figure] Schematic: three ways to spread the same study time
+> Three rows of blocks: eight blocks of 1/2 hour labeled "(Best)", four blocks of 1 hour in the middle, and one 4-hour block labeled "(Worst)". ([[COGS 101B Lecture 10 Slides.pdf#page=15|S15]])
 
 ### Organization
 
-Organizing information helps in three ways: recalling by groups, presenting material in an organized way, and giving a meaningful framework. ([[COGS 101B Lecture 10 Slides.pdf#page=16|S2.16]])
-
-**Organized presentation.** Studying trees of words that were organized rather than random produced 73 against 21 words recalled (Bower et al., 1969). ([[COGS 101B Lecture 10 Slides.pdf#page=17|S2.17]])
+**Organized vs. random.** People who studied trees (hierarchies) of minerals organized into categories recalled 73 words, versus 21 words when the same words were studied in random order (Bower et al., 1969). ([[COGS 101B Lecture 10 Slides.pdf#page=17|S17]])
 
 ```mermaid
 flowchart TD
-    A[Minerals] --> B[Metals]
-    A --> C[Stones]
-    B --> D[Rare]
-    B --> E[Common]
-    B --> F[Alloys]
-    C --> G[Precious]
-    C --> H[Masonry]
-    D --> D1["Platinum, Silver, Gold"]
-    E --> E1["Aluminum, Copper, Lead, Iron"]
-    F --> F1["Bronze, Steel, Brass"]
-    G --> G1["Sapphire, Emerald, Diamond, Ruby"]
-    H --> H1["Limestone, Granite, Marble, Slate"]
+    M[Minerals] --> Me[Metals]
+    M --> St[Stones]
+    Me --> R[Rare]
+    Me --> Co[Common]
+    Me --> Al[Alloys]
+    St --> P[Precious]
+    St --> Ma[Masonry]
+    R --> R1["Platinum, Sliver, Gold"]
+    Co --> C1["Aluminum, Copper, Lead, Iron"]
+    Al --> A1["Bronze, Steel, Brass"]
+    P --> P1["Sapphire, Emerald, Diamond, Ruby"]
+    Ma --> M1["Limestone, Granite, Marble, Slate"]
 ```
+([[COGS 101B Lecture 10 Slides.pdf#page=17|S17]])
 
-([[COGS 101B Lecture 10 Slides.pdf#page=17|S2.17]])
+**Preventing organization.** In the balloon passage (Bransford & Johnson, 1972), the text ("If the balloons popped, the sound wouldn't be able to carry since everything would be too far away from the correct floor...") makes little sense without a framework. ([[COGS 101B Lecture 10 Slides.pdf#page=18|S18]]) Seeing the picture before the passage let people remember twice as much as never seeing it or seeing it after. ([[COGS 101B Lecture 10 Slides.pdf#page=19|S19]])
 
-**Meaningful framework.** Bransford and Johnson (1972) asked what happens when you prevent organization. A passage about balloons, a wire and a person on the ground is hard to follow without context. Seeing the picture before the passage produced about 2x the recall of never seeing it or seeing it after. An up-front structure gives the details something to attach to. ([[COGS 101B Lecture 10 Slides.pdf#page=18|S2.18]], [[COGS 101B Lecture 10 Slides.pdf#page=19|S2.19]], [[COGS 101B Lecture 10 OneNote Notes.pdf#page=2|S1.2]])
-
-> [!figure] Illustration: the balloon picture from Bransford & Johnson (1972)
-> A line drawing of a cluster of balloons at the top, tied by a long line down past building windows to a figure at street level. It is the picture that, shown before the passage, doubles recall. ([[COGS 101B Lecture 10 Slides.pdf#page=19|S2.19]])
+> [!figure] Drawing: the balloon scene
+> A line drawing of a figure with a guitar below a building, with a bundle of balloons carrying a wire up toward a window. It supplies the framework that makes the passage understandable. ([[COGS 101B Lecture 10 Slides.pdf#page=19|S19]])
 
 ## Matching encoding and retrieval
 
-Memory performance is best when conditions at retrieval match conditions at encoding. Three versions of this principle appear: transfer-appropriate processing, encoding specificity, and state-dependent memory. ([[COGS 101B Lecture 10 Slides.pdf#page=20|S2.20]])
+Memory performance is best when conditions at retrieval match conditions at encoding. Three versions: transfer-appropriate processing, encoding specificity and state-dependent memory. ([[COGS 101B Lecture 10 Slides.pdf#page=20|S20]])
 
 ### Transfer-appropriate processing
 
-> [!definition]
-> Transfer-appropriate processing (Morris et al., 1977): better performance when the type of processing (cognitive task) at encoding matches the processing (cognitive task) at retrieval. ([[COGS 101B Lecture 10 Slides.pdf#page=23|S2.23]])
+Better performance occurs when the type of processing (cognitive task) at encoding matches the processing at retrieval (Morris et al., 1977). ([[COGS 101B Lecture 10 Slides.pdf#page=23|S23]]) At encoding, subjects either filled a sentence blank ("The ________ fell from the sky", meaning) or a rhyme blank ("________ rhymes with pain") for the word "Rain". ([[COGS 101B Lecture 10 Slides.pdf#page=21|S21]], [[COGS 101B Lecture 10 Slides.pdf#page=23|S23]])
 
-Levels of processing predicts the meaning condition should win, because meaning is deeper than rhyme. ([[COGS 101B Lecture 10 Slides.pdf#page=22|S2.22]]) Transfer-appropriate processing predicts that matching matters more. The experiment crossed two encoding tasks with two retrieval tasks, using the word "Rain": ([[COGS 101B Lecture 10 Slides.pdf#page=23|S2.23]])
-
-| Encoding task | Retrieval task | Score |
+| Encoding task | Retrieval task | Result |
 | --- | --- | --- |
-| Rhyming ("_______ rhymes with pain") | Rhyming ("Did the word rhyme with the word shown?") | 49% [[COGS 101B Lecture 10 Slides.pdf#page=23\|S2.23]] |
-| Rhyming ("_______ rhymes with pain") | Meaning ("Did the word fit in the sentence?") | 33% [[COGS 101B Lecture 10 Slides.pdf#page=23\|S2.23]] |
+| meaning | meaning ("Did the word fit in the sentence?") | 33% |
+| rhyming | rhyming ("Did the word rhyme with the word shown?") | 49% |
 
-So rhyme encoding followed by a rhyme test (49%) beat rhyme encoding followed by a meaning test (33%).
+([[COGS 101B Lecture 10 Slides.pdf#page=23\|S23]])
+
+Two arrows run from the rhyming encoding task: one to the meaning retrieval task (33%) and one to the rhyming retrieval task (49%). ([[COGS 101B Lecture 10 Slides.pdf#page=23|S23]])
 
 > [!warning] Common confusion
-> Deep semantic processing is not universally superior. With a rhyme test, rhyme encoding (49%) beats rhyme encoding followed by a meaning test (33%), because the processing at encoding matches the processing at retrieval. ([[COGS 101B Lecture 10 OneNote Notes.pdf#page=4|S1.4]])
+> Because deep (meaning) processing helps memory, you might expect the meaning condition to do better, and the discussion question on [[COGS 101B Lecture 10 Slides.pdf#page=22|S22]] asks exactly this. Transfer-appropriate processing adds that performance depends on whether the type of processing at retrieval matches the type at encoding. ([[COGS 101B Lecture 10 Slides.pdf#page=3|S3]], [[COGS 101B Lecture 10 Slides.pdf#page=22|S22]], [[COGS 101B Lecture 10 Slides.pdf#page=23|S23]])
 
 ### Encoding specificity
 
-We encode information along with its context. Context acts as a **retrieval cue**: anything associated with encoding that later helps us "find" information in memory. **Encoding specificity** says memory is best when the context at encoding matches the context at retrieval (e.g., Godden & Baddeley). ([[COGS 101B Lecture 10 Slides.pdf#page=25|S2.25]])
+We encode information along with its context. Context acts as a **retrieval cue**: anything associated with encoding that later helps us "find" information out of memory. **Encoding specificity**: memory is best when the context at encoding matches the context at retrieval (e.g., Godden & Baddeley, 1974). ([[COGS 101B Lecture 10 Slides.pdf#page=25|S25]])
 
-In Grant et al. (1998), people studied in noise or in quiet and were tested in noise or in quiet: ([[COGS 101B Lecture 10 Slides.pdf#page=25|S2.25]])
+Grant et al. (1998) tested this with noise and quiet. ([[COGS 101B Lecture 10 Slides.pdf#page=25|S25]])
 
-| Study | Test | Score |
+| Encoded in | Tested in | Score |
 | --- | --- | --- |
-| Noise | Noise | 6.5 [[COGS 101B Lecture 10 Slides.pdf#page=25\|S2.25]] |
-| Noise | Quiet | 5.5 [[COGS 101B Lecture 10 Slides.pdf#page=25\|S2.25]] |
-| Quiet | Noise | 4.8 [[COGS 101B Lecture 10 Slides.pdf#page=25\|S2.25]] |
-| Quiet | Quiet | 6.8 [[COGS 101B Lecture 10 Slides.pdf#page=25\|S2.25]] |
+| Noise | Noise | 6.5 |
+| Noise | Quiet | 5.5 |
+| Quiet | Noise | 4.8 |
+| Quiet | Quiet | 6.8 |
 
-The matching cells (6.5 and 6.8) are the highest in the table.
+([[COGS 101B Lecture 10 Slides.pdf#page=25\|S25]])
+
+Matching conditions (noise-noise, quiet-quiet) give the highest scores.
 
 ### State-dependent memory
 
-> [!definition]
-> State-dependent memory: memory performance is better when the internal state at encoding matches the internal state at retrieval. ([[COGS 101B Lecture 10 Slides.pdf#page=26|S2.26]])
+Memory performance is better when the internal state at encoding matches the internal state at retrieval (Eich & Metcalfe, 1989; Weingartner et al., 1976). ([[COGS 101B Lecture 10 Slides.pdf#page=26|S26]])
 
-Eich and Metcalfe (1989) manipulated mood (sad or happy at study and at test). The same figure also shows drunk versus sober (Weingartner et al., 1976), with the match-up structure but no printed values. ([[COGS 101B Lecture 10 Slides.pdf#page=26|S2.26]])
-
-| Study mood | Test mood | Score |
+| Encoded in | Tested in | Score |
 | --- | --- | --- |
-| Sad | Sad | 32 [[COGS 101B Lecture 10 Slides.pdf#page=26\|S2.26]] |
-| Sad | Happy | 16 [[COGS 101B Lecture 10 Slides.pdf#page=26\|S2.26]] |
-| Happy | Sad | 16 [[COGS 101B Lecture 10 Slides.pdf#page=26\|S2.26]] |
-| Happy | Happy | 25 [[COGS 101B Lecture 10 Slides.pdf#page=26\|S2.26]] |
+| Sad | Sad | 32 |
+| Sad | Happy | 16 |
+| Happy | Sad | 16 |
+| Happy | Happy | 25 |
 
-## Putting it together: how to study
+([[COGS 101B Lecture 10 Slides.pdf#page=26\|S26]])
 
-The class was asked to give a struggling friend at least three study suggestions based on all the research above. ([[COGS 101B Lecture 10 Slides.pdf#page=27|S2.27]], [[COGS 101B Lecture 10 Slides.pdf#page=28|S2.28]]) The OneNote summary's version of the answer: ([[COGS 101B Lecture 10 OneNote Notes.pdf#page=4|S1.4]])
+The same pattern holds for being drunk or sober: the bolded (best) cells are drunk-drunk and sober-sober. ([[COGS 101B Lecture 10 Slides.pdf#page=26|S26]])
 
-1. Retrieval practice (testing effect): self-test with flashcards and blank-sheet recall rather than rereading. ([[COGS 101B Lecture 10 OneNote Notes.pdf#page=4|S1.4]])
-2. Generation effect: write out your own definitions and diagram experiments from memory rather than highlighting. ([[COGS 101B Lecture 10 OneNote Notes.pdf#page=4|S1.4]])
-3. Spacing: eight 30-minute sessions over two weeks rather than a 4-hour cram. ([[COGS 101B Lecture 10 OneNote Notes.pdf#page=4|S1.4]])
-4. Context and state matching: study in a quiet, distraction-free setting that mirrors the exam room, in a calm state. ([[COGS 101B Lecture 10 OneNote Notes.pdf#page=4|S1.4]])
+## Putting it together: advice for a struggling student
+
+The class was asked to give at least three study suggestions based on today's research, using the factors-that-aid-encoding tree as a prompt. ([[COGS 101B Lecture 10 Slides.pdf#page=27|S27]], [[COGS 101B Lecture 10 Slides.pdf#page=28|S28]]) Drawing on the tree, one possible set of suggestions (a synthesis, not given on the slides): form images and link material to yourself, generate and test yourself rather than reread, space your study sessions, organize the material, and (from the matching principle) study under conditions like the test. ([[COGS 101B Lecture 10 Slides.pdf#page=4|S4]], [[COGS 101B Lecture 10 Slides.pdf#page=15|S15]], [[COGS 101B Lecture 10 Slides.pdf#page=20|S20]])
 
 ## Memory consolidation
 
-> [!definition]
-> Memory consolidation: the process that transforms new memories from a fragile state, in which they can be disrupted, to a more permanent state, in which they are resistant to disruption. ([[COGS 101B Lecture 10 Slides.pdf#page=30|S2.30]])
+New memories are fragile and easily disrupted. **Memory consolidation** is the process that transforms new memories from a fragile state, in which they can be disrupted, to a more permanent state, in which they are resistant to disruption. ([[COGS 101B Lecture 10 Slides.pdf#page=30|S30]])
 
 | Type | What changes | Timescale |
 | --- | --- | --- |
-| Synaptic consolidation | Structural changes at the synaptic level | Minutes or hours [[COGS 101B Lecture 10 Slides.pdf#page=30\|S2.30]] |
-| Systems consolidation | Gradual reorganization of neural circuits | Months or years [[COGS 101B Lecture 10 Slides.pdf#page=30\|S2.30]] |
+| Synaptic consolidation | structural changes at the synaptic level | minutes or hours |
+| System consolidation | gradual reorganization of neural circuits | months or years |
+
+([[COGS 101B Lecture 10 Slides.pdf#page=30\|S30]])
 
 ### Synaptic consolidation
 
-Donald Hebb (1948) proposed that learning and memory are represented by physiological changes at the synapse. Repeated activity can strengthen the synapse, causing structural changes and increasing transmitter release. This results in **long-term potentiation (LTP)**: increased firing of neurons after repeated stimulus presentations (Bliss & Lomo, 1973). ([[COGS 101B Lecture 10 Slides.pdf#page=31|S2.31]])
+Donald Hebb (1948) proposed that learning and memory are represented by physiological changes at the synapse. Repeated activity can strengthen the synapse, causing structural changes and increased transmitter release. This results in **long-term potentiation**: increased firing of neurons after repeated stimulus presentation (Bliss & Lomo, 1973). ([[COGS 101B Lecture 10 Slides.pdf#page=31|S31]])
 
-### Systems consolidation: what does the hippocampus do?
+### System consolidation and the hippocampus
 
-Two models answer how the hippocampus is involved in systems consolidation: the standard model and the multiple trace model. ([[COGS 101B Lecture 10 Slides.pdf#page=32|S2.32]])
+The question is what part the hippocampus plays. Two models answer it: the standard model and the multiple trace model. ([[COGS 101B Lecture 10 Slides.pdf#page=32|S32]])
 
-**Standard model of consolidation.** When a memory forms, several cortical areas become active and are linked through the hippocampus. The hippocampus replays the activity associated with the memory (reactivation, which the OneNote summary places during rest and sleep). The hippocampus is strongly activated when memories first form and becomes less involved as they are consolidated, until connections among cortical areas are sufficient on their own. ([[COGS 101B Lecture 10 Slides.pdf#page=34|S2.34]], [[COGS 101B Lecture 10 Slides.pdf#page=36|S2.36]], [[COGS 101B Lecture 10 OneNote Notes.pdf#page=3|S1.3]])
+**Standard model.** The hippocampus is strongly activated when memories first form and less involved as memories are consolidated; eventually connections between cortical areas themselves are sufficient. ([[COGS 101B Lecture 10 Slides.pdf#page=36|S36]]) The model is built up in steps. ([[COGS 101B Lecture 10 Slides.pdf#page=33|S33]])
 
-> [!figure] Diagram: standard model of consolidation
-> Three slides build the picture. First, three cortical areas (each with active dots) sit above a hippocampus box ([[COGS 101B Lecture 10 Slides.pdf#page=33|S2.33]]). Next, black lines run from the hippocampus dots to the cortical dots, with red links added between cortical dots ([[COGS 101B Lecture 10 Slides.pdf#page=35|S2.35]]). Later, the hippocampus is less involved and connections between cortical areas themselves are sufficient ([[COGS 101B Lecture 10 Slides.pdf#page=36|S2.36]], [[COGS 101B Lecture 10 OneNote Notes.pdf#page=3|S1.3]]).
+> [!figure] Diagram: standard model of consolidation in three steps
+> Step one: three cortex areas (gray boxes with dots) sit above a hippocampus box. Step two: **reactivation**, in which the hippocampus replays the activity associated with a memory, shown as red lines from hippocampal units to the cortical dots. Step three: red lines connect the cortical dots directly, while the hippocampal connections are drawn thin, meaning cortical areas now connect to each other. ([[COGS 101B Lecture 10 Slides.pdf#page=33|S33]], [[COGS 101B Lecture 10 Slides.pdf#page=34|S34]], [[COGS 101B Lecture 10 Slides.pdf#page=35|S35]])
 
-The OneNote summary adds the clinical evidence: this model explains graded retrograde amnesia after hippocampal damage (patient H.M.), where recent memories just before the injury are lost but remote childhood memories survive. ([[COGS 101B Lecture 10 OneNote Notes.pdf#page=3|S1.3]])
-
-**Multiple trace model.** The hippocampus is involved in retrieving episodic memories even if they originated long ago (Nadel & Moscovitch). Photos of people from age 5 activate the hippocampus (Gilboa et al., 2004). The hippocampal response does change over time (Viskontas et al., 2009), but only for stimuli that have lost their episodic character. ([[COGS 101B Lecture 10 Slides.pdf#page=38|S2.38]], [[COGS 101B Lecture 10 OneNote Notes.pdf#page=4|S1.4]])
-
-| | Standard model | Multiple trace model |
-| --- | --- | --- |
-| Hippocampus after consolidation | Less involved; cortical connections are sufficient, and it is no longer required for retrieval [[COGS 101B Lecture 10 Slides.pdf#page=36\|S2.36]] [[COGS 101B Lecture 10 OneNote Notes.pdf#page=3\|S1.3]] | Still involved in retrieving episodic memories, even old ones [[COGS 101B Lecture 10 Slides.pdf#page=38\|S2.38]] |
-| When hippocampal involvement drops | As the memory is consolidated [[COGS 101B Lecture 10 Slides.pdf#page=36\|S2.36]] | Only when a memory loses its episodic character [[COGS 101B Lecture 10 Slides.pdf#page=38\|S2.38]] |
+**Multiple trace model.** The hippocampus is involved in retrieval of episodic memories even if they originated long ago (Nadel & Moskovitch, 1977). Photos of people from age 5 activate the hippocampus (Gigoa et al., 2004). The hippocampal response does change over time (Viskontas et al., 2009), but only for stimuli that have lost their episodic character. ([[COGS 101B Lecture 10 Slides.pdf#page=38|S38]])
 
 > [!warning] Common confusion
-> In the multiple trace model the hippocampal response changes over time only for stimuli that have lost their episodic character. ([[COGS 101B Lecture 10 Slides.pdf#page=38|S2.38]], [[COGS 101B Lecture 10 OneNote Notes.pdf#page=4|S1.4]])
+> Both models answer the system consolidation question about the hippocampus ([[COGS 101B Lecture 10 Slides.pdf#page=32|S32]]). In the standard model the hippocampus is less involved as memories consolidate; in the multiple trace model it stays involved in retrieving episodic memories, even old ones. ([[COGS 101B Lecture 10 Slides.pdf#page=36|S36]], [[COGS 101B Lecture 10 Slides.pdf#page=38|S38]])
 
 ## Know for the exam
 
-- [ ] Define memory and the four stages: encoding, storage, retrieval, forgetting. ([[COGS 101B Lecture 10 Slides.pdf#page=29|S2.29]])
-- [ ] Apply the serial position effect (primacy and recency) to pick the best-remembered item in a list. ([[COGS 101B Lecture 10 Slides.pdf#page=2|S2.2]])
-- [ ] Explain levels of processing (shallow vs. deep) and name its refinement, encoding specificity. ([[COGS 101B Lecture 10 Slides.pdf#page=3|S2.3]])
-- [ ] Name and describe each encoding procedure with its study: imagery (Bower & Winzenz; [[COGS 101B Lecture 10 Slides.pdf#page=6|S2.6]]), self-reference (Rogers et al.; [[COGS 101B Lecture 10 Slides.pdf#page=7|S2.7]]), survival processing (Nairne; [[COGS 101B Lecture 10 Slides.pdf#page=8|S2.8]], [[COGS 101B Lecture 10 Slides.pdf#page=10|S2.10]]), generation effect ([[COGS 101B Lecture 10 Slides.pdf#page=12|S2.12]]), testing effect (Roediger & Karpicke; [[COGS 101B Lecture 10 Slides.pdf#page=13|S2.13]], [[COGS 101B Lecture 10 Slides.pdf#page=14|S2.14]]), spacing effect ([[COGS 101B Lecture 10 Slides.pdf#page=15|S2.15]]), organization (Bower et al.; [[COGS 101B Lecture 10 Slides.pdf#page=17|S2.17]]), meaningful framework (Bransford & Johnson; [[COGS 101B Lecture 10 Slides.pdf#page=18|S2.18]], [[COGS 101B Lecture 10 Slides.pdf#page=19|S2.19]]).
-- [ ] Explain why transfer-appropriate processing (Morris et al.) conflicts with a simple levels-of-processing prediction, using the 49% vs. 33% result. ([[COGS 101B Lecture 10 Slides.pdf#page=23|S2.23]])
-- [ ] Distinguish transfer-appropriate processing, encoding specificity and state-dependent memory, and define a retrieval cue. ([[COGS 101B Lecture 10 Slides.pdf#page=20|S2.20]], [[COGS 101B Lecture 10 Slides.pdf#page=25|S2.25]], [[COGS 101B Lecture 10 Slides.pdf#page=26|S2.26]])
-- [ ] Recommend at least three evidence-based study strategies and name the research behind each. ([[COGS 101B Lecture 10 OneNote Notes.pdf#page=4|S1.4]])
-- [ ] Define memory consolidation and contrast synaptic with systems consolidation (mechanism and timescale); explain LTP. ([[COGS 101B Lecture 10 Slides.pdf#page=30|S2.30]], [[COGS 101B Lecture 10 Slides.pdf#page=31|S2.31]])
-- [ ] Contrast the standard model and the multiple trace model of consolidation, including the evidence for each. ([[COGS 101B Lecture 10 Slides.pdf#page=36|S2.36]], [[COGS 101B Lecture 10 Slides.pdf#page=38|S2.38]], [[COGS 101B Lecture 10 OneNote Notes.pdf#page=3|S1.3]])
+- [ ] Define levels of processing, shallow vs. deep processing. ([[COGS 101B Lecture 10 Slides.pdf#page=3|S3]])
+- [ ] Name the three families of encoding aids (create connections, active creation, organization) and their members (imagery, self-reference, generation, testing, and the organization variants). ([[COGS 101B Lecture 10 Slides.pdf#page=4|S4]])
+- [ ] Define paired associate learning and explain the imagery result. ([[COGS 101B Lecture 10 Slides.pdf#page=5|S5]], [[COGS 101B Lecture 10 Slides.pdf#page=6|S6]])
+- [ ] Explain the self-reference effect and its ordering (size 0.05, rhyme 0.08, meaning 0.14, describes you 0.30). ([[COGS 101B Lecture 10 Slides.pdf#page=7|S7]])
+- [ ] Describe Nairne's survival-processing idea and critique its design. ([[COGS 101B Lecture 10 Slides.pdf#page=8|S8]], [[COGS 101B Lecture 10 Slides.pdf#page=9|S9]], [[COGS 101B Lecture 10 Slides.pdf#page=10|S10]])
+- [ ] Define the generation effect, testing effect and spacing effect, with examples. ([[COGS 101B Lecture 10 Slides.pdf#page=12|S12]], [[COGS 101B Lecture 10 Slides.pdf#page=13|S13]], [[COGS 101B Lecture 10 Slides.pdf#page=14|S14]], [[COGS 101B Lecture 10 Slides.pdf#page=15|S15]])
+- [ ] Explain organization using the tree experiment (73 vs. 21) and the balloon passage. ([[COGS 101B Lecture 10 Slides.pdf#page=17|S17]], [[COGS 101B Lecture 10 Slides.pdf#page=19|S19]])
+- [ ] Define transfer-appropriate processing, encoding specificity, retrieval cue and state-dependent memory, with their data. ([[COGS 101B Lecture 10 Slides.pdf#page=23|S23]], [[COGS 101B Lecture 10 Slides.pdf#page=25|S25]], [[COGS 101B Lecture 10 Slides.pdf#page=26|S26]])
+- [ ] Define memory consolidation, synaptic vs. system consolidation, long-term potentiation. ([[COGS 101B Lecture 10 Slides.pdf#page=30|S30]], [[COGS 101B Lecture 10 Slides.pdf#page=31|S31]])
+- [ ] Compare the standard model and the multiple trace model, including reactivation. ([[COGS 101B Lecture 10 Slides.pdf#page=34|S34]], [[COGS 101B Lecture 10 Slides.pdf#page=36|S36]], [[COGS 101B Lecture 10 Slides.pdf#page=38|S38]])

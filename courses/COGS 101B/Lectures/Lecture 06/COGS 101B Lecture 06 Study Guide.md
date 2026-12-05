@@ -2,260 +2,248 @@
 
 ## What this lecture is about
 
-Attention does four jobs: it selects relevant perceptual information, enhances it, lets you perceive a coherent world, and sustains behavior by selecting actions ([[COGS 101B Lecture 06 Slides.pdf#page=17|S2.17]]). Here the first three are finished (what attention does to perception, how it binds features, what happens when parietal cortex is damaged) and then turns to the fourth: what limits your ability to do two things at once, and why "multitasking" is really task switching. Attention is not a single mechanism but a set of coordinated processes across distinct neural networks ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=1|S1.1]]).
+Attention is for selecting relevant perceptual information, perceiving a coherent world, and sustaining behavior by choosing appropriate actions ([[COGS 101B Lecture 06 Slides.pdf#page=17|S17]]). First, this unit covers how attention guides search and enhances what it selects. Then come feature binding and the brain damage that breaks attention. It ends with divided attention: when you can do two things at once, when you can't, and what "multitasking" really is ([[COGS 101B Lecture 06 Slides.pdf#page=28|S28]], [[COGS 101B Lecture 06 Slides.pdf#page=53|S53]]).
 
-## Attention guides search and enhances what it selects
+## Using context to guide search
 
-### Context guides where you look
+The opening retrieval prompt asks: looking for a lemon in a street photograph, you check the carts and people's hands first, not the rooftops. The blanks (two words, then one word) are not filled in ([[COGS 101B Lecture 06 Slides.pdf#page=2|S2]]).
 
-Search is not blind. Asked to find a lemon in a market photograph, you check the carts and people's hands, not the rooftops: you use contextual cueing based on your schema of lemons ([[COGS 101B Lecture 06 Slides.pdf#page=2|S2.2]]; [[COGS 101B Lecture 06 OneNote Notes.pdf#page=1|S1.1]]).
+Contextual cueing is the use of scene properties as context to guide search. Two experiments show it:
 
-Contextual cueing is learned without awareness. In a task where observers find a target T, some scenes repeat across many trials. Observers use the repeated context to guide search even though they are not aware they had ever seen the scene, so the implicitly learned spatial layout guides attention ([[COGS 101B Lecture 06 Slides.pdf#page=3|S2.3]]). A second version asks observers to find a vertically symmetric shape; in the "old" scenes the shapes co-varied (the same objects were presented together), and that implicitly learned co-variation also guides attention ([[COGS 101B Lecture 06 Slides.pdf#page=4|S2.4]]). The behavioral signature: reaction times drop faster across epochs for repeated ("old") contexts than for new ones ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=1|S1.1]]).
+- **Spatial layout.** The task is to find the T. Many trials are run and some scenes repeat. Observers use context to guide search even though they are not aware they ever saw the scene before, so the spatial layout is learned implicitly ([[COGS 101B Lecture 06 Slides.pdf#page=3|S3]]).
+- **Co-variation of objects.** The task is to find the vertically symmetric shape. In "old" conditions, the same objects are presented together, so shape co-varied. This implicitly learned co-variation also helps guide attention ([[COGS 101B Lecture 06 Slides.pdf#page=4|S4]]).
 
-> [!warning] Common confusion
-> Contextual cueing is not conscious memorization of where the target was. Observers do not know the scenes repeat; the learning is implicit ([[COGS 101B Lecture 06 Slides.pdf#page=3|S2.3]]; [[COGS 101B Lecture 06 OneNote Notes.pdf#page=6|S1.6]]).
+> [!figure] Line graphs: reaction time across epochs for repeated and new scenes
+> Each graph plots reaction time (ms) against epoch (1 to 6) for two curves, one red with circles and one blue with triangles. Both curves fall across epochs and the red curve ends lower. The axes carry values (S3: 700 to 1200 ms; S4: 1400 to 1900 ms) but no point values are printed, and which curve is the repeated condition is not stated. ([[COGS 101B Lecture 06 Slides.pdf#page=3|S3]], [[COGS 101B Lecture 06 Slides.pdf#page=4|S4]])
 
-### Attention improves processing where it is directed
+## Attention enhances relevant information
 
-Information processing is more effective at the place where attention is directed. This was first shown by pre-cuing a relevant location (Posner et al., 1978) ([[COGS 101B Lecture 06 Slides.pdf#page=5|S2.5]]). Four classic demonstrations, with their numbers:
+Information processing is more effective at the place where attention is directed. Pre-cuing a relevant location first showed this (Posner et al., 1978) ([[COGS 101B Lecture 06 Slides.pdf#page=5|S5]]).
 
-| Phenomenon | Researchers | Setup and finding | What it shows |
-| --- | --- | --- | --- |
-| Location-based pre-cueing | Posner et al. (1978) | Spatial arrow cues direct focus before the target appears. Valid cues give faster RT (~240 ms); invalid cues give slower RT (~305 ms). | Processing is more efficient where attention is pre-allocated. [[COGS 101B Lecture 06 OneNote Notes.pdf#page=2\|S1.2]] |
-| Same-object advantage | Egly et al. (1994) | A cue appears at one end of a rectangle. Target at the cued location: 324 ms; same object, non-cued end: 358 ms; different object, equal distance: 374 ms. | The attentional "spotlight" spreads across the whole object. [[COGS 101B Lecture 06 Slides.pdf#page=6\|S2.6]] |
-| Fine spatial resolution | Carrasco et al. (2002) | Covert attention via transient cues; detect tiny gaps in circles. Valid cues gave higher accuracy (% correct) at all gap sizes (3-8 arc min). | Attention enhances the quality of the stimulus representation through finer spatial resolution. [[COGS 101B Lecture 06 Slides.pdf#page=8\|S2.8]] |
-| Perceived contrast | Carrasco et al. (2004) | To make people pick the cued and uncued items equally (50%), the uncued item needed significantly more contrast. | Attention makes the attended item look higher in contrast, so it stands out from its background. [[COGS 101B Lecture 06 Slides.pdf#page=11\|S2.11]] |
+> [!figure] Bar chart: valid vs. invalid cue trials
+> In a valid trial the cue arrow points to where the target square appears. In an invalid trial it points the other way. The reaction-time bar for invalid trials is clearly taller than for valid trials. The y-axis prints 0 and 200 to 325 ms, but the bars carry no value labels. ([[COGS 101B Lecture 06 Slides.pdf#page=5|S5]])
 
-([[COGS 101B Lecture 06 OneNote Notes.pdf#page=2|S1.2]]; [[COGS 101B Lecture 06 Slides.pdf#page=6|S2.6]]; [[COGS 101B Lecture 06 Slides.pdf#page=8|S2.8]]; [[COGS 101B Lecture 06 Slides.pdf#page=11|S2.11]])
+### The spotlight reaches the whole object
 
-The Egly result has a layout worth picturing. Two parallel rectangles stand side by side; the cue marks one end (A) of the right-hand rectangle, so the other end of that rectangle is B, and the left-hand rectangle's ends are C and D. After the cue goes off, the target appears and RT is measured ([[COGS 101B Lecture 06 Slides.pdf#page=6|S2.6]]).
+The same object advantage means the "spotlight" of attention extends to the entire object (Egly et al., 1994) ([[COGS 101B Lecture 06 Slides.pdf#page=6|S6]]). A cue is flashed at one end of one of two rectangles, then removed, then a target is presented. The reaction times printed on the figure:
 
-```mermaid
-flowchart LR
-    A["A: cued end of Rectangle 1: 324 ms"] --- B["B: other end, same rectangle: 358 ms"]
-    C["C: different rectangle, same distance as B: 374 ms"]
-```
+| Target location | Reaction time |
+| --- | --- |
+| A (the cued end) | 324 ms |
+| B (other end of the cued rectangle) | 358 ms |
+| C (end of the other rectangle) | 374 ms |
 
-Cited: ([[COGS 101B Lecture 06 Slides.pdf#page=6|S2.6]])
+Source: [[COGS 101B Lecture 06 Slides.pdf#page=6|S6]]. D is also in the other rectangle and has no value printed.
 
-The key comparison is B against C. Both are equally far from the cue in space, yet B is faster because it belongs to the cued object ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=6|S1.6]]). So attention is not only a spotlight that sits at a spot; it extends to the entire object ([[COGS 101B Lecture 06 Slides.pdf#page=6|S2.6]]).
+### Attention does more than move the spotlight
 
-> [!figure] Line graph: accuracy by gap size for valid and invalid cues
-> Percent correct rises with gap size (3, 4, 8 arc min) for both cue types, and the valid-cue line sits above the invalid-cue line at every gap size, so the benefit of a valid cue is present even for the smallest gaps. ([[COGS 101B Lecture 06 Slides.pdf#page=8|S2.8]])
+Attention does not just move the spotlight, it also enhances visual processing of the information inside it ([[COGS 101B Lecture 06 Slides.pdf#page=7|S7]]). The demonstration uses covert attention: keep your eyes in the center but attend to the spot with the spinning cue. The task is to say whether the hole in the circle that appears is on the left or right ([[COGS 101B Lecture 06 Slides.pdf#page=7|S7]]).
 
-Seeing this for yourself: keep your eyes on the center, attend to the spot with the spinning cue, and judge whether the hole in the circle is on the left or right. Attending without moving the eyes is covert attention, and it does more than move the spotlight: it also enhances visual processing of what is in the spotlight ([[COGS 101B Lecture 06 Slides.pdf#page=7|S2.7]]).
+**Details.** Transient attention enhanced the quality of the stimulus representation and produced signal enhancement through finer spatial resolution (Carrasco, Williams, & Yeshurun, 2002) ([[COGS 101B Lecture 06 Slides.pdf#page=8|S8]]).
 
-> [!figure] Image pair: two Gabor patches, cued and uncued
-> A faint striped patch labeled "Cued" sits next to a stripier, higher-contrast patch labeled "Uncued". Observers choose the two equally often even though the uncued patch has clearly more contrast, which is the evidence that attention raises perceived contrast. ([[COGS 101B Lecture 06 Slides.pdf#page=11|S2.11]])
+> [!figure] Line graph: % correct by gap size, valid vs. invalid cue
+> Gap size (arc min) runs along the bottom from 3 to 8, and the data points sit at 3, 4 and 8. The valid-cue line (red) sits above the invalid-cue line (blue) at every gap size, and both rise as the gap gets larger. No exact values are printed. ([[COGS 101B Lecture 06 Slides.pdf#page=8|S8]])
 
-### From contrast to attractiveness
+**Contrast.** Attention also raises perceived contrast, meaning the item stands out more from its background ([[COGS 101B Lecture 06 Slides.pdf#page=9|S9]]). Given two patches, observers are asked which has more contrast ([[COGS 101B Lecture 06 Slides.pdf#page=10|S10]]). To get people to pick the cued and uncued items equally often (50%), the uncued item must have significantly more contrast than the cued one (Carrasco et al., 2004) ([[COGS 101B Lecture 06 Slides.pdf#page=11|S11]]).
 
-Higher-contrast faces are judged more attractive. So the open question is whether an attentional cue could make a face seem higher in contrast and hence more attractive ([[COGS 101B Lecture 06 Slides.pdf#page=12|S2.12]]; [[COGS 101B Lecture 06 Slides.pdf#page=13|S2.13]]). In the test trials the exact same face appears on both sides, and a brief cue (a dot) precedes one side. The cued face was judged more attractive more than 70% of the time ([[COGS 101B Lecture 06 Slides.pdf#page=15|S2.15]]). Since the two faces are physically identical, the difference comes only from attention.
+> [!figure] Grating patches: two blurry striped patches, cued and uncued
+> The uncued patch is drawn with visibly stronger contrast than the cued patch, yet the two are judged equal in 50% of choices. That gap is the boost attention gives the cued item. ([[COGS 101B Lecture 06 Slides.pdf#page=11|S11]])
 
-> [!figure] Trial sequence: cued identical faces
-> A trial runs through a fixation screen (1,000-1,500 ms), a dot cue on one side (70 ms), a blank (58 ms), the two identical faces (58 ms), and then a blank. The cued face, not the uncued one, is picked as more attractive. ([[COGS 101B Lecture 06 Slides.pdf#page=15|S2.15]])
+### A consequence: attractiveness
 
-Finally, the spotlight metaphor: spatial attention has been compared to a spotlight beam that can shine anywhere in the visual field, and the metaphor can be extended: maybe it is more like a zoom lens ([[COGS 101B Lecture 06 Slides.pdf#page=16|S2.16]]). The zoom lens can expand or contract in spatial scale while adjusting resolution ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=2|S1.2]]).
-
-## Feature binding
-
-Features such as color, form, motion and location are initially processed separately. Feature binding is the process by which they are combined to create the perception of a coherent object, and it requires attention (Treisman, 1999) ([[COGS 101B Lecture 06 Slides.pdf#page=18|S2.18]]; [[COGS 101B Lecture 06 OneNote Notes.pdf#page=2|S1.2]]).
-
-Feature integration theory (FIT) is a two-stage model that makes attention central to binding ([[COGS 101B Lecture 06 Slides.pdf#page=20|S2.20]]):
+Higher-contrast faces are judged more attractive ([[COGS 101B Lecture 06 Slides.pdf#page=12|S12]]). So does an attentional cue make a face seem higher contrast and hence more attractive ([[COGS 101B Lecture 06 Slides.pdf#page=13|S13]])? The trial sequence, in time order, is a fixation display, a dot cue (70 ms), a blank (58 ms), the two faces (58 ms), then fixation again. The exact same face appears on both sides ([[COGS 101B Lecture 06 Slides.pdf#page=14|S14]]).
 
 ```mermaid
 flowchart LR
-    O["OBJECT"] --> P["Preattentive stage: analyze into features"]
-    P --> F["Focused attention stage: combine features via attention"]
-    F --> R["PERCEPTION"]
+    A["Fixation display<br/>1,000-1,500 ms"] --> B["Dot cue<br/>70 ms"] --> C["Blank<br/>58 ms"] --> D["Two faces<br/>58 ms"] --> E["Fixation display"]
 ```
 
-Cited: ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=2|S1.2]])
+[[COGS 101B Lecture 06 Slides.pdf#page=14|S14]]
 
-In the preattentive stage an object's features are analyzed separately and are "free floating". In the focused attention stage they are combined to create the percept of whole objects ([[COGS 101B Lecture 06 Slides.pdf#page=20|S2.20]]).
+The cued face was judged more attractive more than 70% of the time ([[COGS 101B Lecture 06 Slides.pdf#page=15|S15]]).
 
-The evidence is illusory conjunctions. When attention is devoted to remembering black numbers, subjects report the correct colors and the correct letters but are at chance at putting them together, producing combinations of features from two different stimuli. The features are "in there"; they just have not been attached ([[COGS 101B Lecture 06 Slides.pdf#page=19|S2.19]]). For example, with the display 43 AGT BSL 51, people can report that green and an S were present yet claim to have seen a green S ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=3|S1.3]]).
+### Spotlight metaphor
 
-> [!figure] Letter display: black numbers flanking colored letters
-> Left, a colored letter array sits between the black numbers 43 and 51 (the attention-demanding task). Right, a later response display circles letters such as Z, J and L: the reported colors and letters were correct, but combined wrongly across stimuli. ([[COGS 101B Lecture 06 Slides.pdf#page=19|S2.19]])
+Spatial attention has been compared to a spotlight beam that can "shine" anywhere in the visual field. The metaphor can be extended: attention may be more like a zoom lens ([[COGS 101B Lecture 06 Slides.pdf#page=16|S16]]).
 
-> [!warning] Common confusion
-> Illusory conjunctions are not errors of feature extraction. Extraction in the preattentive stage is fine; what fails is binding, because focal attention is busy elsewhere ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=6|S1.6]]).
+## Perceiving a coherent world: feature binding
 
-## Attention in the brain and its disorders
+Feature binding is the process by which visual features, such as color, form, motion and location, are combined to create the perception of a coherent object. It requires attention (Treisman, 1999) ([[COGS 101B Lecture 06 Slides.pdf#page=18|S18]]).
 
-Attention depends on coordinated activity of multiple brain regions, but the parietal and frontal lobes are key players ([[COGS 101B Lecture 06 Slides.pdf#page=21|S2.21]]). The brain figure marks three networks:
+The evidence is illusory conjunctions. Subjects report the correct colors and the correct letters but are at chance at putting them together. They report combinations of features from two different stimuli. The features are "in there" but were never attached, because attention was devoted to remembering the black numbers ([[COGS 101B Lecture 06 Slides.pdf#page=19|S19]]).
 
-| Network | Regions | Job |
-| --- | --- | --- |
-| Alerting | Posterior area, thalamus, frontal area | Maintains readiness and alertness |
-| Orienting | Superior parietal lobe, temporoparietal junction, frontal eye field, pulvinar, superior colliculus | Selects spatial locations and sensory inputs [[COGS 101B Lecture 06 OneNote Notes.pdf#page=3\|S1.3]] |
-| Executive | Anterior cingulate gyrus, prefrontal area | Resolves conflict, switches rules, sets priorities [[COGS 101B Lecture 06 OneNote Notes.pdf#page=3\|S1.3]] |
+> [!figure] Letter display: colored letters flanked by black numbers
+> Colored letters sit between the black numbers 43 and 51. In the reported display, some circled letters carry a color that belonged to a different letter. ([[COGS 101B Lecture 06 Slides.pdf#page=19|S19]])
 
-Membership follows the color-coded markers in the figure ([[COGS 101B Lecture 06 Slides.pdf#page=21|S2.21]]). The notes list the regions slightly differently: they put the thalamus, pulvinar and superior colliculus under alerting and the frontal area under executive ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=3|S1.3]]).
+Feature integration theory is a two-stage model of how attention matters for binding ([[COGS 101B Lecture 06 Slides.pdf#page=20|S20]]):
 
-> [!definition] Contralateral representation
-> The hemispheres of the brain represent mainly the opposite side of the body and of visual and auditory space ([[COGS 101B Lecture 06 Slides.pdf#page=22|S2.22]]).
+```mermaid
+flowchart LR
+    O["Object"] --> A["Analyze into features"] --> B["Combine features"] --> P["Perception"]
+```
+
+[[COGS 101B Lecture 06 Slides.pdf#page=20|S20]]
+
+In the pre-attentive stage an object's features are analyzed separately and are "free floating". In the focused attention stage the features are combined to create the percept of whole objects ([[COGS 101B Lecture 06 Slides.pdf#page=20|S20]]).
+
+## Attention in the brain
+
+Many brain regions work together, but the parietal and frontal lobes are key players ([[COGS 101B Lecture 06 Slides.pdf#page=21|S21]]).
+
+> [!figure] Labeled brain diagram: attention regions
+> A lateral brain view labels the superior parietal lobe, posterior area, temporoparietal junction, frontal eye field, anterior cingulate gyrus, frontal area, prefrontal area, thalamus, pulvinar and superior colliculus. Symbols mark each region as alerting, orienting or executive. Arrows point to the parietal and frontal cortex as involved in attention. ([[COGS 101B Lecture 06 Slides.pdf#page=21|S21]])
+
+> [!definition]
+> **Contralateral representation**: the hemispheres of the brain represent mainly the opposite side of the body, visual space and auditory space. ([[COGS 101B Lecture 06 Slides.pdf#page=22|S22]])
 
 ### Unilateral neglect
 
-Unilateral neglect is an attentional disorder in which patients fail to report, respond or orient toward one side of space, often because of damage to the contralateral parietal lobe ([[COGS 101B Lecture 06 Slides.pdf#page=23|S2.23]]). Most commonly it is right parietal damage causing left-sided neglect. Typical behaviors: eating from only one half of a plate, drawing clock numbers all on one side, shaving half the face ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=3|S1.3]]).
+> [!definition]
+> **Unilateral neglect**: an attentional disorder in which patients fail to report, respond or orient toward one side of space. It is often due to damage to the contralateral parietal lobe. ([[COGS 101B Lecture 06 Slides.pdf#page=23|S23]])
 
-Neglect is not purely about space. In the rotating-barbell experiment the patient initially sees a barbell with a red circle on one end and attends to the red target. As the patient watches, the barbell rotates, and the patient continues to see the targets in red ([[COGS 101B Lecture 06 Slides.pdf#page=24|S2.24]]). Even after the red circle has moved into the neglected side of space, attention stays locked onto the object. So attention can be object-based, not only space-based ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=3|S1.3]]; [[COGS 101B Lecture 06 OneNote Notes.pdf#page=7|S1.7]]).
+Contralateral representation explains the "contralateral" part: damage to one hemisphere's parietal lobe affects the opposite side of space ([[COGS 101B Lecture 06 Slides.pdf#page=22|S22]], [[COGS 101B Lecture 06 Slides.pdf#page=23|S23]]).
 
-> [!figure] Diagram: barbell rotating, target stays red
-> Three stages: the barbell as first seen (purple circle on the left, red circle on the right), the barbell mid-rotation with curved arrows, and the final state with the red circle now on the left. The patient's targets stay the red circle throughout. ([[COGS 101B Lecture 06 Slides.pdf#page=24|S2.24]])
+The rotating-object demonstration shows the neglect is tied to the patient's side of space and not to the object. A dumbbell has a purple circle on the left and a red circle on the right. The patient sees the red target. As the patient watches, the item rotates and the circles swap sides. The patient continues seeing the red target, which is now on the left ([[COGS 101B Lecture 06 Slides.pdf#page=24|S24]]).
 
 ### Balint's syndrome
 
-Balint's syndrome follows damage to both parietal lobes. Patients are impaired at perceiving multiple objects simultaneously and at evaluating the relationship between multiple objects in a scene; they cannot move the eyes toward a target object or reach for one ([[COGS 101B Lecture 06 Slides.pdf#page=25|S2.25]]). The technical terms are simultanagnosia (perceiving multiple objects at once), optic apraxia (directing eye movements) and optic ataxia (reaching accurately). The Cookie Theft picture is the example of the relationship deficit ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=3|S1.3]]).
+> [!definition]
+> **Balint's syndrome**: impaired perception of multiple objects at once and of the relationships between objects in a scene. Patients can't move their eyes toward a target object or reach for it. It follows damage to both parietal lobes. ([[COGS 101B Lecture 06 Slides.pdf#page=25|S25]])
 
-| | Unilateral neglect | Balint's syndrome |
-| --- | --- | --- |
-| Damage | One side: the contralateral parietal lobe (usually right) [[COGS 101B Lecture 06 Slides.pdf#page=23\|S2.23]] | Both parietal lobes [[COGS 101B Lecture 06 Slides.pdf#page=25\|S2.25]] |
-| Core symptom | Fails to report, respond or orient to one side of space | Cannot perceive multiple objects at once, evaluate their relationships, direct the eyes or reach [[COGS 101B Lecture 06 Slides.pdf#page=25\|S2.25]] |
+A video clip follows; the slide gives no description ([[COGS 101B Lecture 06 Slides.pdf#page=26|S26]]).
 
-([[COGS 101B Lecture 06 Slides.pdf#page=23|S2.23]]; [[COGS 101B Lecture 06 Slides.pdf#page=25|S2.25]]; [[COGS 101B Lecture 06 OneNote Notes.pdf#page=8|S1.8]])
+## Divided attention
 
-## Divided attention: when can you do two things at once?
+So far the focus has been on attending to one thing. The discussion asks whether you can purposefully distribute attention across tasks: always, never, or sometimes depending on the task ([[COGS 101B Lecture 06 Slides.pdf#page=28|S28]]). The prompts ask for times you succeeded or failed at doing two things at once, and hypotheses for when it works ([[COGS 101B Lecture 06 Slides.pdf#page=29|S29]]).
 
-Divided attention is the effort to split your focus between multiple tasks or inputs. You can perform concurrent tasks only if you have the mental resources needed for both. If the two tasks combined require more than you have, divided attention fails. Whether you have the resources depends on the nature of the task and on its novelty ([[COGS 101B Lecture 06 Slides.pdf#page=30|S2.30]]). So dividing attention is sometimes possible, depending on the task.
+> [!definition]
+> **Divided attention**: the effort to split your focus between multiple tasks or multiple inputs. ([[COGS 101B Lecture 06 Slides.pdf#page=30|S30]])
 
-### Specific resources: similar tasks compete
+You can perform concurrent tasks only if you have the mental resources needed for both. If the two tasks combined need more than you have, divided attention fails. Whether you have the resources depends on the nature of the task and the novelty of the task ([[COGS 101B Lecture 06 Slides.pdf#page=30|S30]]).
 
-Similar tasks compete for similar resources, which hurts performance more ([[COGS 101B Lecture 06 Slides.pdf#page=31|S2.31]]). In Allport, Antonis and Reynolds (1972), people shadowed a voice while remembering either spoken words, written words or pictures. Recognition errors were highest for spoken words, moderate for written words and lowest for pictures ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=4|S1.4]]). Shadowing and remembering spoken words use the same audio-verbal pool.
+### Nature of the task: specific vs. general resources
 
-> [!figure] Bar chart: recognition errors by type of remembered item
-> Three bars while shadowing a voice: words heard (tallest, a little under 50 errors), words seen (about 30) and pictures (shortest, under 10). The overlap in modality between the tasks predicts the interference. ([[COGS 101B Lecture 06 Slides.pdf#page=31|S2.31]])
+**Specificity of resources.** Similar tasks compete for similar resources, so performance drops more ([[COGS 101B Lecture 06 Slides.pdf#page=31|S31]]). Allport, Altoni, and Reynolds (1972) paired shadowing a voice (Task 1) with remembering spoken words, written words or pictures (Task 2). Reading the chart by the printed axis, errors in recognition were highest for words heard, lower for words seen, and lowest for pictures ([[COGS 101B Lecture 06 Slides.pdf#page=31|S31]]).
 
-### General resources: dissimilar tasks also compete
+**General resources.** Dissimilar tasks can also compete and diminish performance. Some general resources seem to be required across all tasks (Strayer & Johnson, 2001) ([[COGS 101B Lecture 06 Slides.pdf#page=32|S32]]).
 
-Dissimilar tasks can also compete. Some general resources seem to be required across all tasks ([[COGS 101B Lecture 06 Slides.pdf#page=32|S2.32]]). The proof is cell-phone driving (Strayer & Johnson, 2001): while conversing on a phone in a driving simulator, missed red lights rose from about 2.8% to about 7%, reaction times rose by about 50 ms, and success at simple highway navigation fell from about 88% to about 50% ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=4|S1.4]]).
+> [!figure] Three bar charts: cell phone and driving
+> Panel A (fraction of lights missed) and panel B (reaction time, ms) each compare no cell phone with cell phone, and the cell-phone bar is taller in both. Panel C (success in simple highway navigation, percentage) compares driving while talking with a passenger against driving while conversing via cell phone, and the passenger bar is much taller. No values are printed on the bars. ([[COGS 101B Lecture 06 Slides.pdf#page=32|S32]])
 
-> [!figure] Three bar charts: driving with and without a cell phone
-> Panel A, fraction of lights missed, is higher with a cell phone than without. Panel B, reaction time, is higher with a cell phone. Panel C, success in simple highway navigation, is much higher when talking with a passenger than when conversing via cell phone. ([[COGS 101B Lecture 06 Slides.pdf#page=32|S2.32]])
+A discussion asks why people navigate highways better when talking to a passenger than on the phone ([[COGS 101B Lecture 06 Slides.pdf#page=33|S33]]). A driving study covered over 2 million miles of driving, with 82 accidents and 771 near accidents. In 80% of crashes the drivers were inattentive, and 22% involved a cell phone. There was no difference between hands held and hands free ([[COGS 101B Lecture 06 Slides.pdf#page=34|S34]]).
 
-Real-world data agree: over 2 million miles of driving there were 82 accidents and 771 near accidents; in 80% of crashes the drivers were inattentive and 22% involved a cell phone. There was no difference between hands-held and hands-free phones ([[COGS 101B Lecture 06 Slides.pdf#page=34|S2.34]]). A passenger differs from a phone caller because a passenger shares the driving environment and can adjust the conversation as traffic gets hazardous, while a caller cannot see road conditions ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=4|S1.4]]).
+### Task-general resources: executive control
 
-### Task-general resources: executive control and the response selector
+> [!definition]
+> **Executive control**: mechanisms that set goals and priorities, choose strategies, and control the sequences of cognitive processes. ([[COGS 101B Lecture 06 Slides.pdf#page=35|S35]])
+>
+> **Response selector**: a mechanism that seems to be required for selecting and initiating a response, physical or mental (such as beginning a memory search to make a decision). ([[COGS 101B Lecture 06 Slides.pdf#page=35|S35]])
 
-> [!definition] Executive control and response selector
-> Executive control is the set of mechanisms that set goals and priorities, choose strategies and control the sequence of cognitive processes. The response selector is the mechanism that seems to be required for selecting and initiating a response, physical or mental (for example, beginning a memory search to make a decision). Both are task-general resources ([[COGS 101B Lecture 06 Slides.pdf#page=35|S2.35]]).
+**Stroop task (interference inhibition).** Reading words is an automatic process we can't turn off. Naming ink needs linguistic resources, but so does reading. When ink color and word conflict, you are slower to name the ink color because you first have to inhibit saying the color word ([[COGS 101B Lecture 06 Slides.pdf#page=36|S36]]). In the two-column display, column A shows nonwords in colored ink and column B shows color words in conflicting ink, which makes column B much harder ([[COGS 101B Lecture 06 Slides.pdf#page=49|S49]]).
 
-Three tests of executive control:
+> [!figure] Stroop display: Column A and Column B
+> Column A lists letter strings (ZYP, QLEKF, SUWRG, XCIDB, WOPR, and repeats) in colored ink. Column B lists color words (RED, BLACK, YELLOW, BLUE, GREEN and so on) printed in ink colors that differ from the word. ([[COGS 101B Lecture 06 Slides.pdf#page=49|S49]])
 
-- **Stroop task (interference inhibition).** Reading words is automatic; we cannot turn it off. When ink color and word conflict we are slower to name the ink color because we first have to inhibit saying the color word ([[COGS 101B Lecture 06 Slides.pdf#page=36|S2.36]]). Column A is nonsense letters in colored ink; column B is color words printed in conflicting inks, which is why B is much harder ([[COGS 101B Lecture 06 Slides.pdf#page=49|S2.49]]).
-- **Flanker task.** Arrow rows are incongruent, congruent or neutral ([[COGS 101B Lecture 06 Slides.pdf#page=37|S2.37]]; [[COGS 101B Lecture 06 OneNote Notes.pdf#page=4|S1.4]]).
-- **Wisconsin Card Sorting Task.** Measures how well you switch between rules (sort by color, shape or number) ([[COGS 101B Lecture 06 Slides.pdf#page=38|S2.38]]; [[COGS 101B Lecture 06 OneNote Notes.pdf#page=4|S1.4]]).
+Other tests of executive control are an arrow display (incongruent, congruent and neutral rows) and pictures with a conflicting label (a cow labeled "Cow", a cat labeled "Spider") ([[COGS 101B Lecture 06 Slides.pdf#page=37|S37]]). No further explanation is given.
 
-| Flanker condition | Display |
-| --- | --- |
-| Incongruent | → → ← → → |
-| Congruent | ← ← ← ← ← |
-| Neutral | □ □ ← □ □ |
+**Prefrontal damage.** Patients with prefrontal cortex (PFC) damage have executive control deficits. They make more perseveration errors (spelled "preservation" in the materials). Their response selector malfunctions, so it is hard to switch rules. The Wisconsin card sorting task tests how well you switch between rules when sorting cards ([[COGS 101B Lecture 06 Slides.pdf#page=38|S38]]).
 
-([[COGS 101B Lecture 06 Slides.pdf#page=37|S2.37]])
+**Goal neglect** is trouble with planning seen in those with PFC damage ([[COGS 101B Lecture 06 Slides.pdf#page=40|S40]]). An earlier prompt invites you to copy a drawing ([[COGS 101B Lecture 06 Slides.pdf#page=39|S39]]).
 
-Damage to prefrontal cortex (PFC) causes executive control deficits. Patients make more perseveration errors, because their response selector malfunctions and it is hard to switch rules ([[COGS 101B Lecture 06 Slides.pdf#page=38|S2.38]]). They also show goal neglect, trouble with planning ([[COGS 101B Lecture 06 Slides.pdf#page=40|S2.40]]); the notes use disorganized copying of the Rey-Osterrieth figure as the example ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=4|S1.4]]).
+> [!figure] Drawings: copies of a complex figure
+> Two hand-drawn copies of a house-like geometric figure are shown. The right-hand copy is visibly more distorted and disorganized than the left. ([[COGS 101B Lecture 06 Slides.pdf#page=40|S40]])
 
-> [!figure] Drawings: copies of a complex geometric figure
-> Two hand-drawn house-like figures of triangles and lines, labeled goal neglect: the left copy is relatively organized, and the right copy is distorted and disorganized, illustrating goal neglect in planning. ([[COGS 101B Lecture 06 Slides.pdf#page=40|S2.40]])
+### Task-specific resources: what you talk about matters
 
-### Domain-specific resources inside a phone call
+Talking on the phone might tap domain-specific resources in addition to the two domain-general ones ([[COGS 101B Lecture 06 Slides.pdf#page=41|S41]]). When people use language with motor or visual content, they engage their motor and perceptual systems in ways that reflect what the language is about (Glenberg & Kaschak, 2002). Reading "to open a jar you turn the lid counter clockwise" activates your motor map, and reading "the letters on a stop-sign are white" activates visual areas ([[COGS 101B Lecture 06 Slides.pdf#page=42|S42]]).
 
-Talking on a phone taps domain-general resources, but could it also tap domain-specific ones ([[COGS 101B Lecture 06 Slides.pdf#page=41|S2.41]])? When people use language with motor or visual content they engage their motor and perceptual systems in ways that reflect what the language is about (Glenberg & Kaschak, 2002). Reading "to open a jar you turn the lid counter clockwise" activates your motor map; reading "the letters on a stop-sign are white" activates visual areas ([[COGS 101B Lecture 06 Slides.pdf#page=42|S2.42]]).
+The driving-simulator experiment tests whether the topic of conversation affects driving. Participants follow a pace car, and braking reaction time and following accuracy are measured. The counterbalanced conditions are ([[COGS 101B Lecture 06 Slides.pdf#page=43|S43]]):
 
-The driving study asks whether what you talk about changes how you drive. Participants follow a pace car, and braking RT and following accuracy are measured in four counterbalanced conditions ([[COGS 101B Lecture 06 Slides.pdf#page=43|S2.43]]):
-
-| Condition | Content |
+| Condition | Sentence |
 | --- | --- |
 | Motor | "to open a jar you turn the lid counter clockwise" |
 | Vision | "the letters on a stop-sign are white" |
 | Abstract | "the capital of North Dakota is Bismark" |
 | Control | just driving |
 
-Evidence for domain-specific resources would be driving that is worse only with the motor and visual sentences (answer E on the in-class question) ([[COGS 101B Lecture 06 Slides.pdf#page=44|S2.44]]). That is what the following-distance data show. Braking RT is elevated in all three sentence conditions relative to control, which points to domain-general demand. Following distance to the pace car gets worse only in the Motor and Visual conditions and stays normal for Abstract, which points to domain-specific motor and visual resources ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=4|S1.4]]; [[COGS 101B Lecture 06 Slides.pdf#page=45|S2.45]]).
+The poll asks which result would be evidence that domain-specific resources contribute to poorer driving while talking on the phone ([[COGS 101B Lecture 06 Slides.pdf#page=44|S44]]). No answer is marked on the slide.
 
-> [!figure] Two bar charts: braking RT and following distance by condition
-> Left, braking RT: the Motor, Visual and Abstract bars are all taller than Control. Right, following distance to the pace car: Motor and Visual are higher, while Abstract and Control (outlined in yellow) are about equal. ([[COGS 101B Lecture 06 Slides.pdf#page=45|S2.45]])
+> [!figure] Two bar charts: braking RT and following distance to pace car, by condition
+> Both charts have four bars: Motor, Visual, Abstract and Control. In the braking RT chart the control bar is the lowest, and the three sentence conditions are higher. In the following-distance chart a yellow box highlights the Abstract and Control bars, which are lower than the Motor and Visual bars. No values are printed on the bars. ([[COGS 101B Lecture 06 Slides.pdf#page=45|S45]])
 
-> [!warning] Common confusion
-> The two measures answer different questions. Braking RT slows for every sentence type, abstract included, so it reflects general resource competition. Only following distance separates motor and visual content from abstract content, so it is the evidence for domain-specific resources ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=7|S1.7]]).
+### Novelty of the task: practice and automaticity
 
-### Practice and automaticity
+The second factor is novelty, restated from the earlier summary ([[COGS 101B Lecture 06 Slides.pdf#page=46|S46]]). Schneider and Shiffrin (1977) required two tasks: holding a target item in memory and attending to a series of distractors to decide whether the target is present ([[COGS 101B Lecture 06 Slides.pdf#page=47|S47]]).
 
-Novelty matters because practice diminishes resource demands; executive function is not required for habits ([[COGS 101B Lecture 06 Slides.pdf#page=48|S2.48]]).
+> [!figure] Line graph: performance across trials
+> A memory-set display (target 3) is followed by test frames of letters, one of which contains the target. Performance climbs over more than 1,200 trials, with a marker arrow near trial 600, but no exact values are printed. ([[COGS 101B Lecture 06 Slides.pdf#page=47|S47]])
 
-> [!definition] Automaticity
-> Processing that occurs (1) without intention and (2) at a cost of little or no cognitive resources ([[COGS 101B Lecture 06 Slides.pdf#page=48|S2.48]]).
+Practice diminishes resource demands. Executive function isn't required for habits ([[COGS 101B Lecture 06 Slides.pdf#page=48|S48]]).
 
-Schneider and Shiffrin (1977) used two tasks together: hold a target item in memory, and attend to a series of distractor frames to decide whether the target is present ([[COGS 101B Lecture 06 Slides.pdf#page=47|S2.47]]). Automaticity develops through extensive practice on consistent tasks (for example, numbers versus letters); novel or complex tasks with varied mappings (changing targets) need controlled processing ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=5|S1.5]]).
+> [!definition]
+> **Automaticity**: processing that occurs (1) without intention and (2) at a cost of little or no cognitive resources. ([[COGS 101B Lecture 06 Slides.pdf#page=48|S48]])
 
-> [!figure] Learning curve and display: Schneider and Shiffrin
-> A memory set shows a single item (3) and test frames show letter grids, one of which contains the 3. A line graph of performance over trials climbs from roughly 55-60 at the start to roughly 90 after about 1,500 trials. ([[COGS 101B Lecture 06 Slides.pdf#page=47|S2.47]])
+Reading words is automatic, which is why the Stroop column B is harder ([[COGS 101B Lecture 06 Slides.pdf#page=49|S49]]).
 
-| | Automatic ("mental reflexes") | Controlled |
-| --- | --- | --- |
-| Attention needed | Little or none | Substantial |
-| Intention | Occurs without conscious intent | Deliberate |
-| Flexibility | Little; rigid | Flexible |
-| Run in | Parallel | Serial |
-| Interference | Resistant | Interferable |
-| Examples | Driving on an open road, locking your door, reading words | Driving in traffic, taking quizzes [[COGS 101B Lecture 06 Slides.pdf#page=50\|S2.50]] |
+| Automatic tasks ("mental reflexes") | Controlled tasks |
+| --- | --- |
+| Little attention required | Attention required |
+| Require little flexibility | Require flexibility |
+| Run in parallel | Run in serial |
+| Resistant to interference | Interferable |
+| Examples: driving on an open road, locking your door, reading words | Examples: driving in traffic, taking quizzes |
 
-([[COGS 101B Lecture 06 Slides.pdf#page=50|S2.50]]; [[COGS 101B Lecture 06 OneNote Notes.pdf#page=5|S1.5]])
+Source: [[COGS 101B Lecture 06 Slides.pdf#page=50|S50]]
 
-> [!figure] Photo: an adult guiding a toddler walking
-> An adult walks while holding a toddler's hands; the adult is labeled "Automatic Processing" and the toddler "Controlled Processing". Walking costs the adult almost no attention but demands the toddler's. ([[COGS 101B Lecture 06 Slides.pdf#page=51|S2.51]])
+> [!figure] Photo: an adult walking with a toddler
+> Arrows label the toddler's walking as controlled processing and the adult's as automatic processing. ([[COGS 101B Lecture 06 Slides.pdf#page=51|S51]])
 
-California law: drivers may not use mobile phones for calling or for reading or writing text messages while driving on a public road, but may call or text with a hands-free system installed, and under-18 drivers may not use phones even hands-free ([[COGS 101B Lecture 06 Slides.pdf#page=52|S2.52]]). Because hands-free and hand-held phones showed no difference in impairment ([[COGS 101B Lecture 06 Slides.pdf#page=34|S2.34]]), the hands-free exception does not remove the general-resource cost.
+A discussion asks whether to change California's driving laws, using the terms task-general resources, task-specific resources, practice, automaticity, automatic processing and controlled processing. The law as stated bans handheld phone calls and reading or writing texts while driving, allows hands-free systems, and prohibits all phone use under age 18 ([[COGS 101B Lecture 06 Slides.pdf#page=52|S52]]).
 
 ## "Multitasking" is task switching
 
-Many tasks are controlled processes that never become automatic, so we are not really multitasking but rapidly switching between tasks. Switching costs are slower and less accurate performance on a new task after switching from a different one ([[COGS 101B Lecture 06 Slides.pdf#page=53|S2.53]]). Rubinstein, Meyer and Evans (2001) describe two distinct, complementary stages:
+Many tasks are controlled processes that never become automatic, so we aren't really multitasking but rapidly switching tasks. Switching costs are slower and less accurate performance on a new task after switching from a different one. Rubinstein, Meyers and Evans (2001) describe two distinct, complementary stages ([[COGS 101B Lecture 06 Slides.pdf#page=53|S53]]):
 
-1. **Goal shifting:** "I want to do this instead of that." ([[COGS 101B Lecture 06 Slides.pdf#page=53|S2.53]])
-2. **Rule activation:** "I am turning off the rules for that and turning on the rules for this." ([[COGS 101B Lecture 06 Slides.pdf#page=53|S2.53]])
+```mermaid
+flowchart LR
+    A["Goal shifting:<br/>I want to do this instead of that"] --> B["Rule activation:<br/>turn off the rules for that,<br/>turn on the rules for this"]
+```
 
-([[COGS 101B Lecture 06 Slides.pdf#page=53|S2.53]])
+[[COGS 101B Lecture 06 Slides.pdf#page=53|S53]]
 
-Their successive-task procedure is a modification of the Wisconsin Card Sorting Task. Switching makes each task take longer, and the cost is greater when the tasks are complex (two perceptual dimensions rather than one) ([[COGS 101B Lecture 06 Slides.pdf#page=54|S2.54]]). The cost is also higher when switching from a familiar task to an unfamiliar one ([[COGS 101B Lecture 06 Slides.pdf#page=55|S2.55]]). Even brief mental blocks from shifting can cost as much as 40 percent of someone's productive time ([[COGS 101B Lecture 06 Slides.pdf#page=56|S2.56]]).
+The successive-task procedure is a modification of the Wisconsin Card Sorting Task. The low-complexity task uses one perceptual dimension and the high-complexity task uses two. Switching makes each task take longer, and the switching cost is greater when tasks are complex ([[COGS 101B Lecture 06 Slides.pdf#page=54|S54]]).
 
-| | Low rule complexity | High rule complexity |
-| --- | --- | --- |
-| **Low familiarity** | Subtraction | Division |
-| **High familiarity** | Addition | Multiplication |
+> [!figure] Bar chart: reaction time by rule complexity, alternating vs. repetitive blocks
+> Mean reaction time (ms) is plotted for low and high rule complexity. Alternating-task blocks are taller than repetitive-task blocks in both groups, and the gap is larger for high complexity. No values are printed. ([[COGS 101B Lecture 06 Slides.pdf#page=54|S54]])
 
-([[COGS 101B Lecture 06 Slides.pdf#page=55|S2.55]])
+The second study design crosses familiarity with rule complexity, using arithmetic: low familiarity and low complexity is subtraction, low familiarity and high complexity is division, high familiarity and low complexity is addition, and high familiarity and high complexity is multiplication ([[COGS 101B Lecture 06 Slides.pdf#page=55|S55]]). Switching costs are higher when you switch from a familiar to an unfamiliar task ([[COGS 101B Lecture 06 Slides.pdf#page=55|S55]]).
 
-> [!figure] Bar chart: reaction time in alternating vs. repetitive blocks
-> Mean reaction time is plotted for low and high rule complexity. Alternating-task blocks are slower than repetitive-task blocks at both levels, and the gap is larger at high complexity. ([[COGS 101B Lecture 06 Slides.pdf#page=54|S2.54]])
+> [!figure] Bar chart: switching-time cost by rule complexity and familiarity
+> Switching-time cost (ms) is shown for low and high rule complexity, for "unfamiliar (from familiar)" and "familiar (from unfamiliar)" switches. The unfamiliar (from familiar) bar is taller in both groups, and costs are far larger at high complexity. No values are printed. ([[COGS 101B Lecture 06 Slides.pdf#page=55|S55]])
 
-> [!figure] Bar chart: switching-time cost by complexity and familiarity
-> Switching-time cost is near zero to small for low-complexity rules and much larger for high-complexity rules. At each level, the unfamiliar-from-familiar bar is higher than the familiar-from-unfamiliar bar. ([[COGS 101B Lecture 06 Slides.pdf#page=55|S2.55]])
+Switching between tasks reduces efficiency. Even brief mental blocks from shifting between tasks can cost as much as 40 percent of someone's productive time (Rubinstein, Meyers, & Evans, 2001). Switching between complex tasks has greater costs, and going from familiar to unfamiliar has greater costs ([[COGS 101B Lecture 06 Slides.pdf#page=56|S56]]).
 
-### Attentional residue
+**Attentional residue** (Leroy, 2009): it is difficult to transition attention away from an unfinished task, and subsequent performance suffers. The experiment has three steps ([[COGS 101B Lecture 06 Slides.pdf#page=57|S57]]):
 
-Attentional residue (Leroy, 2009): it is difficult to transition attention away from an unfinished task, and later task performance suffers ([[COGS 101B Lecture 06 Slides.pdf#page=57|S2.57]]). The experiment has three steps:
+```mermaid
+flowchart LR
+    A["Task A:<br/>word puzzle game"] --> B["Lexical decision task:<br/>target words related to Task A"] --> C["Task B:<br/>review resumes (memory test)"]
+```
 
-1. Task A: a word puzzle game.
-2. Lexical decision task, with target words related to Task A.
-3. Task B: review resumes (memory test).
-
-People who did not finish Task A before switching to Task B were faster at the lexical decision task and performed worse on Task B ([[COGS 101B Lecture 06 Slides.pdf#page=57|S2.57]]). Lingering activation of Task A words is the residue ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=5|S1.5]]).
+People who did not finish Task A before switching to Task B were faster at the lexical decision task and performed worse on Task B ([[COGS 101B Lecture 06 Slides.pdf#page=57|S57]]).
 
 > [!warning] Common confusion
-> Faster responses on the Task A words do not mean better performance overall: the same people did worse on Task B ([[COGS 101B Lecture 06 Slides.pdf#page=57|S2.57]]).
+> Transitioning attention away from an unfinished task is difficult, and later performance suffers. People who did not finish Task A were faster at the lexical decision task and did worse on Task B. ([[COGS 101B Lecture 06 Slides.pdf#page=57|S57]])
 
 ## Know for the exam
 
-- [ ] Name the four functions of attention and say which are covered here ([[COGS 101B Lecture 06 Slides.pdf#page=17|S2.17]]).
-- [ ] Explain contextual cueing and why it is implicit ([[COGS 101B Lecture 06 Slides.pdf#page=3|S2.3]]; [[COGS 101B Lecture 06 Slides.pdf#page=4|S2.4]]).
-- [ ] Describe the designs and results of Posner (valid vs. invalid cues), Egly (same-object advantage), Carrasco 2002 (finer resolution) and Carrasco 2004 (perceived contrast), and the cued-face attractiveness result ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=2|S1.2]]; [[COGS 101B Lecture 06 Slides.pdf#page=15|S2.15]]).
-- [ ] State feature integration theory's two stages and explain how illusory conjunctions support it ([[COGS 101B Lecture 06 Slides.pdf#page=20|S2.20]]; [[COGS 101B Lecture 06 Slides.pdf#page=19|S2.19]]).
-- [ ] Contrast unilateral neglect and Balint's syndrome by damage and symptoms, and explain what the rotating-barbell experiment shows ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=8|S1.8]]; [[COGS 101B Lecture 06 Slides.pdf#page=24|S2.24]]).
-- [ ] Distinguish specific from general resources with Allport et al. and Strayer & Johnson, and read the driving-study pattern (braking RT vs. following distance) ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=4|S1.4]]).
-- [ ] Define executive control, the response selector, perseveration errors and goal neglect, and name the Stroop, Flanker and Wisconsin Card Sorting tests ([[COGS 101B Lecture 06 Slides.pdf#page=36|S2.36]]; [[COGS 101B Lecture 06 Slides.pdf#page=37|S2.37]]; [[COGS 101B Lecture 06 Slides.pdf#page=38|S2.38]]).
-- [ ] Compare automatic and controlled processing and say how practice produces automaticity ([[COGS 101B Lecture 06 Slides.pdf#page=50|S2.50]]; [[COGS 101B Lecture 06 Slides.pdf#page=48|S2.48]]).
-- [ ] Explain switching costs, the two stages of switching, what raises the cost, and attentional residue ([[COGS 101B Lecture 06 Slides.pdf#page=53|S2.53]]; [[COGS 101B Lecture 06 Slides.pdf#page=54|S2.54]]; [[COGS 101B Lecture 06 Slides.pdf#page=55|S2.55]]; [[COGS 101B Lecture 06 Slides.pdf#page=56|S2.56]]; [[COGS 101B Lecture 06 Slides.pdf#page=57|S2.57]]).
-- [ ] Link experimental designs to the constructs they test: Posner, Egly, Carrasco, Strayer, Schneider & Shiffrin, Rubinstein with FIT, domain-specific vs. general resources and executive control ([[COGS 101B Lecture 06 OneNote Notes.pdf#page=8|S1.8]]).
+- [ ] Say what attention is for: selecting relevant perceptual information, perceiving a coherent world, and sustaining behavior ([[COGS 101B Lecture 06 Slides.pdf#page=58|S58]]).
+- [ ] Describe contextual cueing and the two experiments (find the T; find the symmetric shape) ([[COGS 101B Lecture 06 Slides.pdf#page=3|S3]], [[COGS 101B Lecture 06 Slides.pdf#page=4|S4]]).
+- [ ] Explain the ways attention enhances processing: valid-cue advantage, same object advantage, finer detail, higher perceived contrast, and the attractiveness effect ([[COGS 101B Lecture 06 Slides.pdf#page=5|S5]], [[COGS 101B Lecture 06 Slides.pdf#page=6|S6]], [[COGS 101B Lecture 06 Slides.pdf#page=8|S8]], [[COGS 101B Lecture 06 Slides.pdf#page=11|S11]], [[COGS 101B Lecture 06 Slides.pdf#page=15|S15]]).
+- [ ] Define feature binding, illusory conjunctions and feature integration theory's two stages ([[COGS 101B Lecture 06 Slides.pdf#page=18|S18]], [[COGS 101B Lecture 06 Slides.pdf#page=19|S19]], [[COGS 101B Lecture 06 Slides.pdf#page=20|S20]]).
+- [ ] Define contralateral representation, unilateral neglect and Balint's syndrome, with the lesion location for each ([[COGS 101B Lecture 06 Slides.pdf#page=22|S22]], [[COGS 101B Lecture 06 Slides.pdf#page=23|S23]], [[COGS 101B Lecture 06 Slides.pdf#page=25|S25]]).
+- [ ] State when divided attention succeeds or fails, and separate specific from general resources with evidence ([[COGS 101B Lecture 06 Slides.pdf#page=30|S30]], [[COGS 101B Lecture 06 Slides.pdf#page=31|S31]], [[COGS 101B Lecture 06 Slides.pdf#page=32|S32]]).
+- [ ] Define executive control and response selector, and explain the Stroop task, perseveration errors and goal neglect ([[COGS 101B Lecture 06 Slides.pdf#page=35|S35]], [[COGS 101B Lecture 06 Slides.pdf#page=36|S36]], [[COGS 101B Lecture 06 Slides.pdf#page=38|S38]], [[COGS 101B Lecture 06 Slides.pdf#page=40|S40]]).
+- [ ] Explain the motor, vision, abstract and control driving conditions ([[COGS 101B Lecture 06 Slides.pdf#page=43|S43]], [[COGS 101B Lecture 06 Slides.pdf#page=44|S44]]).
+- [ ] Define automaticity and contrast automatic with controlled tasks ([[COGS 101B Lecture 06 Slides.pdf#page=48|S48]], [[COGS 101B Lecture 06 Slides.pdf#page=50|S50]]).
+- [ ] Explain switching costs, the two stages (goal shifting, rule activation), the effects of complexity and familiarity, and attentional residue ([[COGS 101B Lecture 06 Slides.pdf#page=53|S53]], [[COGS 101B Lecture 06 Slides.pdf#page=54|S54]], [[COGS 101B Lecture 06 Slides.pdf#page=55|S55]], [[COGS 101B Lecture 06 Slides.pdf#page=57|S57]]).
