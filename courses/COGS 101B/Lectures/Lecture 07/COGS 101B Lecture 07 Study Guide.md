@@ -1,173 +1,157 @@
-# COGS 101B — Lecture 07: What is Memory? & Sensory Memory
+# COGS 101B Lecture 07: What is Memory? & Sensory Memory
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture establishes the foundational architecture of human memory systems, challenging the intuitive notion of memory as a unitary global faculty. Memory is structurally and functionally fractionated into multiple subsystems operating across distinct temporal durations and processing domains. We trace information flow from environmental stimulation through the Atkinson-Shiffrin Modal Model (1968), dissecting sensory memory capacity and decay dynamics via George Sperling’s classic 1960 partial-report experiments. Furthermore, we examine Squire’s (1992) long-term memory taxonomy, contrasting conscious explicit (declarative) systems against non-conscious implicit (nondeclarative) systems, and review neuro-psychological dissociations in amnesic patients (e.g., Patient H.M.).
+## What this lecture is about
 
----
+Memory is not one thing. It is a set of subsystems that handle different kinds of information and hold them for different lengths of time ([[COGS 101B Lecture 07 Slides.pdf#page=8|S2.8]]). This unit maps those subsystems, introduces the Modal Model of how information flows between them, and then zooms in on the first stage, sensory memory, using Sperling's (1960) letter-grid experiments. The punchline: sensory memory has a very large capacity but decays very quickly ([[COGS 101B Lecture 07 Slides.pdf#page=25|S2.25]]), within a second ([[COGS 101B Lecture 07 Slides.pdf#page=17|S2.17]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## What memory is, and four useful terms
 
-### 1.1 Core Definitions and Information-Processing Stages
-*   **Tulving's Definition:** Endel Tulving (2000) defines memory as *"The means by which we retain and draw on our past experiences to use information in the present."* 
-*   **Thought Experiment on Present-Moment Existence:** Removing memory reduces subjective identity to an isolated instantaneous present, eliminating autobiographical continuity and learning.
-*   **The Four Fundamental Processing Stages:**
-    *   *Encoding:* Representing external environmental information within the cognitive architecture (getting information into the system).
-    *   *Storage:* Maintaining and preserving encoded information over time.
-    *   *Retrieval:* Extracting or accessing stored information from memory back into active processing when needed.
-    *   *Forgetting:* The failure state or transition wherein information becomes inaccessible or is permanently lost from storage.
-*   **Systemic Multiplicity:** Memory is fundamentally *not* a single global system; it operates via multiple subsystems characterized by distinct information types (e.g., verbal, motor, perceptual) and temporal durations (milliseconds to decades).
+Memory is "the means by which we retain and draw on our past experiences to use information in the present" (Tulving, 2000) ([[COGS 101B Lecture 07 Slides.pdf#page=4|S2.4]]). The quote is not meant literally. The point is that without memory you would be stuck in the present moment, and it raises the question of whether you would still be "you" if your identity were not defined by your memories ([[COGS 101B Lecture 07 Slides.pdf#page=5|S2.5]]).
 
-### 1.2 Squire's Taxonomy of Long-Term Memory (1992)
-Long-term memory (LTM) underpins the capacity to store vast amounts of information over extended periods and bifurcates into two major functional branches:
-*   **Explicit (Declarative) Memory:** Characterized by conscious awareness and intentional recall. Subdivided into:
-    *   *Episodic Memory:* Memory for personal events, experiences, and autobiographical episodes situated within specific spatio-temporal contexts (e.g., what you ate for breakfast this morning).
-    *   *Semantic Memory:* General world knowledge, factual information, concepts, and vocabulary stripped of personal autobiographical context (e.g., knowing that Paris is the capital of France).
-*   **Implicit (Nondeclarative) Memory:** Expressed directly through behavioral performance without requiring conscious recollection or awareness. Subdivided into:
-    *   *Procedural Learning:* Acquisition of motor skills and cognitive habits (e.g., mirror drawing, riding a bicycle).
-    *   *Priming:* The process whereby prior exposure to a stimulus influences the speed or accuracy of processing subsequent related items (making processing either easier or harder).
-    *   *Conditioning:* Classical (associative pairing of unconditioned and conditioned stimuli) and operant (reinforcement and punishment contingencies) learned behaviors.
-    *   *Statistical & Contextual Learning:* Unconscious extraction of statistical regularities and contextual cueing layouts from the environment.
-*   **Empirical Dissociation in Amnesia (Patient H.M. & Clive Wearing):**
-    *   Patients with bilateral medial temporal lobe resections resulting in dense anterograde amnesia exhibit total deficits in acquiring new explicit (declarative) memories.
-    *   Despite this explicit failure, their implicit memory systems remain completely intact: they can be successfully primed, classically conditioned, and acquire new motor procedural skills across successive training sessions without any conscious recollection of ever having performed the task before.
+Four terms describe what happens to information ([[COGS 101B Lecture 07 Slides.pdf#page=8|S2.8]]):
 
-### 1.3 The Modal Model of Memory (Atkinson & Shiffrin, 1968)
-*   **Conceptual Framework:** A structural flow model that conceptualizes memory as a series of discrete stages through which information transits, organizing empirical results and motivating cognitive research.
-*   **Stage-by-Stage Architecture:**
-    1.  *Perceptual Input & Sensory Memory:* Environmental stimulation enters large-capacity sensory registers. Unattended information decays rapidly and is lost.
-    2.  *Attention & Short-Term / Working Memory:* Attention acts as a gatekeeper, selecting information from sensory memory into Short-Term / Working Memory (actively holding information moment-to-moment). Unrehearsed information is lost due to decay or displacement.
-    3.  *Encoding & Long-Term Memory:* Information is transferred via encoding into permanent or semi-permanent Long-Term Memory storage. Retrieval brings LTM back into working memory. Information in LTM may become inaccessible over time.
+| Term | Meaning |
+| --- | --- |
+| Encoding | Representing information in memory (getting it into the system) |
+| Storage | Keeping/maintaining information in memory |
+| Retrieval | Extracting information from memory |
+| Forgetting | When information is no longer accessible (or no longer stored?) |
 
-### 1.4 Sensory Memory Dynamics & Sperling's Classic Experiments (1960)
-*   **Sensory Memory Definition:** The immediate, ultra-brief retention of sensory stimulation, typically lasting under 1 second.
-*   **Historical Demonstration (Persistence of Vision):** Segner (1740) demonstrated that rotating a glowing ember or light in a dark room at a frequency of $\ge 10\text{ Hz}$ creates the perceptual illusion of a continuous closed circle of light.
-*   **Sensory Modalities:**
-    *   *Iconic Memory:* Brief sensory store for visual information.
-    *   *Echoic Memory:* Brief sensory store for auditory information.
-    *   *Haptic Memory:* Brief sensory store for tactile/touch information.
-*   **The Core Experimental Dilemma (Capacity vs. Decay):**
-    *   When subjects are shown a 3x4 grid of letters flashed for 50 ms (Whole Report Procedure), they can reliably report only 4 to 5 items total, regardless of whether exposure duration is 50 ms or 500 ms.
-    *   *Subjective Phenomenon:* Participants report "seeing" the entire letter array immediately after offset, but the sensory trace fades rapidly while they verbalize the initial few letters.
-*   **Sperling's Partial Report Procedure (1960):**
-    *   *Methodology:* Flash a 3x4 letter grid for 50 ms. Immediately following offset, play an acoustic tone (High = top row, Medium = middle row, Low = bottom row) directing the participant to report *only* that specific row.
-    *   *Findings:* Participants accurately reported $\ge 3$ items out of the 4 items presented in the cued row. Multiplying this across all 3 rows ($3 \times 3 = 9$ items) mathematically proved that at least 9 to 10 letters were actively available in iconic memory at the exact moment of cueing.
-    *   *Theoretical Conclusion:* Iconic memory possesses a **very large (virtually unlimited) capacity**, but an **extremely short duration** characterized by rapid trace decay within less than 1 second.
+Forgetting is defined as information that is no longer accessible, with a question mark over whether it is no longer stored ([[COGS 101B Lecture 07 Slides.pdf#page=8|S2.8]]).
 
----
+## Memory is not a single global system
 
-## 2. Key Terminology & Comparative Taxonomy
-
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Encoding** | The initial cognitive process of translating environmental perceptual input into a representational format suitable for storage within memory systems (getting information into the system). |
-| **Storage** | The cognitive and neural maintenance mechanism responsible for keeping and preserving encoded information over variable temporal durations. |
-| **Retrieval** | The cognitive process of extracting or accessing stored information from long-term or short-term memory stores into active working consciousness. |
-| **Forgetting** | The functional failure state or degradation process where previously stored information becomes inaccessible or is permanently erased from cognitive storage. |
-| **Explicit (Declarative) Memory** | A long-term memory system dedicated to conscious, intentional recollection of facts, events, and autobiographical episodes, dependent on medial temporal lobe structures. |
-| **Implicit (Nondeclarative) Memory** | A long-term memory system expressed directly through task performance and behavioral modification without conscious awareness or intentional recollection. |
-| **Episodic Memory** | A subsystem of explicit memory storing personal autobiographical events and experiences tied to specific spatio-temporal contexts. |
-| **Semantic Memory** | A subsystem of explicit memory storing general world knowledge, facts, concepts, and vocabulary independent of personal autobiographical context. |
-| **Procedural Learning** | An implicit memory system governing the acquisition and gradual refinement of motor skills and cognitive habits (e.g., mirror drawing, riding a bicycle). |
-| **Priming** | An implicit memory phenomenon where prior exposure to a stimulus influences the speed, fluency, or accuracy of processing subsequent related items. |
-| **Modal Model of Memory** | The Atkinson & Shiffrin (1968) information-processing framework modeling memory as a linear flow from sensory registers through short-term working memory to long-term storage. |
-| **Sensory Memory** | An ultra-short-term memory store retaining raw sensory stimulation for $< 1$ second across iconic, echoic, and haptic modalities. |
-| **Iconic Memory** | The high-capacity, rapidly decaying visual sensory memory store demonstrated via Sperling's (1960) partial report paradigm. |
-| **Whole Report Procedure** | An experimental method where participants view a briefly flashed letter grid and attempt to verbally recall as many items as possible from the entire array, yielding a constant limit of 4–5 items. |
-| **Partial Report Procedure** | Sperling's (1960) experimental protocol utilizing an acoustic cue immediately following array offset to direct row-specific recall, proving a sensory capacity of $\ge 9$ items. |
-
----
-
-## 3. Structural Architecture & Systems Dynamics
+Different types of information and different durations are handled by different systems ([[COGS 101B Lecture 07 Slides.pdf#page=8|S2.8]]). The long-term memory branch of this picture comes from Squire (1992), and the systems are assumed to underpin the capacity to store information over long periods of time ([[COGS 101B Lecture 07 Slides.pdf#page=9|S2.9]]).
 
 ```mermaid
-graph TD
-    %% Environmental Input & Sensory Memory
-    Env["Environmental Perceptual Input"] --> Sensory["Sensory Memory Stores #lt; 1 sec"]
-    Sensory -->|"Unattended Info"| Loss1["Rapid Decay / Lost"]
-    
-    %% Attention Gate & Short-Term / Working Memory
-    Sensory -->|"Attention Gate"| WM["Working Memory / Short-Term Memory"]
-    WM -->|"Unrehearsed Info"| Loss2["Displacement / Decay / Lost"]
-    
-    %% Encoding & Long-Term Memory
-    WM -->|"Encoding Process"| LTM["Long-Term Memory Systems"]
-    LTM -->|"Retrieval Process"| WM
-    LTM -->|"Inaccessibility Over Time"| Loss3["Long-Term Forgetting"]
-
-    %% LTM Taxonomy Sub-branching
-    subgraph Squire_LTM_Taxonomy["Squire's 1992 Long-Term Memory Taxonomy"]
-        LTM --> Explicit["Explicit / Declarative Conscious Recall"]
-        LTM --> Implicit["Implicit / Nondeclarative Unconscious Performance"]
-        
-        Explicit --> Episodic["Episodic Memory: Autobiographical Events"]
-        Explicit --> Semantic["Semantic Memory: Factual World Knowledge"]
-        
-        Implicit --> Procedural["Procedural Learning: Motor Skills & Habits"]
-        Implicit --> Priming["Priming: Stimulus-Processing Facilitation"]
-        Implicit --> Conditioning["Classical & Operant Conditioning"]
-        Implicit --> Statistical["Statistical & Contextual Learning"]
-    end
-
-    style Env fill:#f9f,stroke:#333,stroke-width:2px
-    style Sensory fill:#bbf,stroke:#333,stroke-width:2px
-    style WM fill:#bfb,stroke:#333,stroke-width:2px
-    style LTM fill:#ff9,stroke:#333,stroke-width:2px
+flowchart TD
+    LTM["Long-term Memory"] --> EX["Explicit (Declarative)"]
+    LTM --> IM["Implicit (Nondeclarative)"]
+    EX --> EP["Episodic"]
+    EX --> SE["Semantic"]
+    IM --> CPP["Conditioning, procedures, Priming"]
 ```
+([[COGS 101B Lecture 07 Slides.pdf#page=9|S2.9]])
 
----
+Explicit (declarative) memory is expressed through conscious awareness and recall. It has two parts ([[COGS 101B Lecture 07 OneNote Notes.pdf#page=2|S1.2]]):
 
-## 4. Quantitative & Statistical Formalism
-*(Note: While cognitive psychology models often utilize signal detection theory or mathematical formalisms for memory decay curves, Lecture 07 focuses on structural information-processing frameworks and Sperling's quantitative capacity estimations rather than complex algebraic equations. Below is the quantitative algebraic logic underlying Sperling's partial report estimation.)*
+- **Episodic**: personal events and experiences tied to a specific time and place.
+- **Semantic**: general world knowledge, facts, concepts and vocabulary, independent of personal context. ([[COGS 101B Lecture 07 OneNote Notes.pdf#page=2|S1.2]])
 
-Let $N_{\text{total}}$ represent the estimated total capacity of iconic memory, calculated by multiplying the average number of items correctly reported per cued row ($R_{\text{row}}$) by the total number of rows in the stimulus matrix ($N_{\text{rows}}$):
+Implicit (nondeclarative) memory is expressed through performance, without conscious recollection ([[COGS 101B Lecture 07 OneNote Notes.pdf#page=2|S1.2]]).
 
-$$N_{\text{total}} = R_{\text{row}} \times N_{\text{rows}}$$
+### Implicit learning
 
-In Sperling's (1960) standard experimental design:
-*   $R_{\text{row}} \approx 3$ items correctly recalled from a cued row of 4 letters.
-*   $N_{\text{rows}} = 3$ rows total.
+Five kinds of implicit learning hang off the implicit branch ([[COGS 101B Lecture 07 Slides.pdf#page=10|S2.10]]):
 
-$$\text{Estimated Iconic Capacity} = 3 \text{ items/row} \times 3 \text{ rows} = 9 \text{ items}$$
+| Kind | What it is (as described) |
+| --- | --- |
+| Classical conditioning | Learned associations (pictured with a dog) |
+| Operant conditioning | Learning through reinforcement and punishment |
+| Procedural learning | Motor skills and habits, such as riding a bicycle or mirror drawing ([[COGS 101B Lecture 07 OneNote Notes.pdf#page=2\|S1.2]]) |
+| Statistical learning | Unconscious extraction of statistical patterns |
+| Contextual cueing | Unconscious extraction of layout or context patterns (pictured with a kitchen) ([[COGS 101B Lecture 07 OneNote Notes.pdf#page=2\|S1.2]]) |
 
-This mathematical extrapolation proved that sensory memory holds upwards of 9–12 items instantaneously, far exceeding the 4–5 item limit observed in whole-report paradigms due to rapid temporal trace decay.
+The descriptions combine the labels and pictures ([[COGS 101B Lecture 07 Slides.pdf#page=10|S2.10]]) with the course notes ([[COGS 101B Lecture 07 OneNote Notes.pdf#page=2|S1.2]]).
 
----
+> [!definition] Priming
+> The process whereby the presentation of an item influences the processing of subsequent items, either making it easier to process or harder to process. ([[COGS 101B Lecture 07 Slides.pdf#page=10|S2.10]])
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+### Implicit learning survives amnesia
 
-> [!question] Drill 1: The Stroop Effect & Cognitive Interference
-> Which of the following best explains why the Stroop Test ("name the color of ink the color word is printed in") produces significant cognitive interference and high error rates?
-> A. Reading the color of ink is an evolutionarily novel task that requires immense visual wavelength calculation.
-> B. Reading printed words is a highly practiced, automatic cognitive process that occurs involuntarily.
-> C. Secondary chromatic distractors completely eliminate the brain's capacity to process light wavelengths.
-> D. Both A and B are correct.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** B
-> > **Explanation:** Option B is correct because word reading is a heavily practiced, highly automatized cognitive routine that interferes with the less-practiced, controlled task of naming ink colors. Option A is incorrect because ink color naming is the novel/less-practiced task, not word reading. Option C is factually inaccurate. Therefore, D is incorrect.
+Amnesic patients who have no explicit memory (for example H.M.) can still be primed, can still be classically conditioned, and can still learn motor skills ([[COGS 101B Lecture 07 Slides.pdf#page=11|S2.11]]). This is a dissociation: explicit memory can be wiped out while implicit systems keep working. Patients do this despite having no conscious recollection of the training sessions ([[COGS 101B Lecture 07 OneNote Notes.pdf#page=2|S1.2]]).
 
----
+Two images follow: a video still of a man on a couch with a woman, and a handwritten diary page whose entries repeatedly cross out earlier claims of being "awake" ([[COGS 101B Lecture 07 Slides.pdf#page=6|S2.6]], [[COGS 101B Lecture 07 Slides.pdf#page=7|S2.7]]). Neither carries a caption or explanation.
 
-> [!question] Drill 2: Amnesia and Memory Dissociation
-> Patient H.M. suffered severe anterograde amnesia following a bilateral medial temporal lobe resection. Which of the following tasks would he still be fully capable of performing successfully?
-> A. Learning a list of historical facts presented to him 20 minutes prior by his physician.
-> B. Consciously recalling the sequence of events that occurred on his walk to the clinic this morning.
-> C. Gradually improving his performance on a mirror-tracing motor skill task across consecutive daily training sessions.
-> D. Explicitly recognizing a researcher whom he met and interacted with yesterday.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** C
-> > **Explanation:** Option C is correct because motor skill acquisition (procedural learning) is an implicit (nondeclarative) memory function that remains fully intact in amnesic patients like H.M., despite their profound inability to form new explicit memories. Options A, B, and D all rely on explicit (declarative) episodic and semantic memory systems, which are permanently impaired in anterograde amnesia.
+> [!figure] Photo and diary page: two images shown without explanation
+> A still of a man in a suit sitting beside a woman, then a handwritten diary page where several entries are struck out and rewritten. No text accompanies either, so their point is not stated in the materials. ([[COGS 101B Lecture 07 Slides.pdf#page=6|S2.6]], [[COGS 101B Lecture 07 Slides.pdf#page=7|S2.7]])
 
----
+> [!warning] Common confusion
+> Amnesia does not mean losing every kind of memory. Patients like H.M. lack explicit memory but keep priming, conditioning and motor-skill learning. A patient like H.M. can improve at a motor task over days while having no conscious memory of practicing it. ([[COGS 101B Lecture 07 Slides.pdf#page=11|S2.11]], [[COGS 101B Lecture 07 OneNote Notes.pdf#page=4|S1.4]])
 
-> [!question] Drill 3: Sperling's Partial Report Paradigm
-> What was the primary theoretical breakthrough of George Sperling’s (1960) partial report experiment regarding iconic memory?
-> A. It proved that visual sensory memory has a strictly limited storage capacity of exactly 4 items maximum.
-> B. It demonstrated that visual sensory memory holds a large, high-capacity trace (9+ items) that decays within less than one second.
-> C. It showed that auditory tones interfere with visual encoding channels in short-term working memory.
-> D. It verified that increasing visual stimulus exposure duration from 50 ms to 500 ms doubles the permanent storage capacity of long-term memory.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** B
-> > **Explanation:** Option B is correct. By using an acoustic cue to direct row-specific recall immediately after stimulus offset, Sperling proved that participants had access to $\ge 9$ items, demonstrating that iconic memory has a massive capacity coupled with extremely rapid temporal decay (< 1 second). Option A describes the flawed conclusion drawn from whole-report procedures. Options C and D mischaracterize the experimental design and conclusions.
+## The Modal Model
+
+The "Modal Model" (Atkinson & Shiffrin, 1968) is a popular model for conceptualizing how the stages of memory might work. It is a framework that organizes empirical results and motivates new studies, and it was most recently updated in a substantial way in 2000 ([[COGS 101B Lecture 07 Slides.pdf#page=12|S2.12]]).
+
+```mermaid
+flowchart LR
+    P["Perception"] --> SM["Sensory Memory"]
+    SM -->|Attention| WM["Working Memory"]
+    WM -->|Encoding| LTM["Long Term Memory"]
+    LTM -->|Retrieval| WM
+    SM -->|Forgetting| L1["Unattended information is lost"]
+    WM -->|Forgetting| L2["Unrehearsed information is lost"]
+    LTM -->|Forgetting| L3["Info can become inaccessible (lost?)"]
+```
+([[COGS 101B Lecture 07 Slides.pdf#page=13|S2.13]])
+
+Reading the diagram from left to right ([[COGS 101B Lecture 07 Slides.pdf#page=13|S2.13]]):
+
+1. Perceptual input enters **sensory memory**. Information that is not attended is lost. ([[COGS 101B Lecture 07 Slides.pdf#page=13|S2.13]])
+2. **Attention** moves selected information into **working memory** (also labelled short-term memory), which is information you hold actively in mind on a moment-to-moment basis. A loop is drawn on working memory. Information that is not rehearsed is lost. ([[COGS 101B Lecture 07 Slides.pdf#page=13|S2.13]])
+3. **Encoding** sends information from working memory into **long-term memory** (long-term storage). **Retrieval** brings it back. Information in long-term memory can become inaccessible, and whether it is actually lost is left open. ([[COGS 101B Lecture 07 Slides.pdf#page=13|S2.13]])
+
+([[COGS 101B Lecture 07 OneNote Notes.pdf#page=2|S1.2]])
+
+The next question is where this picture comes from: what makes us think memory works this way ([[COGS 101B Lecture 07 Slides.pdf#page=14|S2.14]])? The rest of the unit starts at the first box.
+
+## Sensory memory
+
+Sensory memory is the retention of sensory stimulation for a brief period, less than 1 second ([[COGS 101B Lecture 07 Slides.pdf#page=17|S2.17]]). A glow-stick waved in a dark room poses the puzzle of what you see and how to explain it ([[COGS 101B Lecture 07 Slides.pdf#page=16|S2.16]]). The phenomenon is called persistence of vision (Segner, 1740): a light rotated in a dark room at 10 Hz appears as a closed circle ([[COGS 101B Lecture 07 Slides.pdf#page=17|S2.17]]).
+
+There is one brief store per sense ([[COGS 101B Lecture 07 Slides.pdf#page=18|S2.18]]):
+
+| Store | Information held |
+| --- | --- |
+| Iconic memory | Visual |
+| Echoic memory | Auditory |
+| Haptic memory | Touch |
+
+## Sperling (1960): how big is sensory memory, and how long does it last?
+
+### Whole report
+
+A grid of letters appears very briefly and you report as many as you can (the recall method) ([[COGS 101B Lecture 07 Slides.pdf#page=19|S2.19]]). People report only 4 to 5 letters, even though they feel they "saw" them all. Sperling himself could not report more than 4 to 5 letters but noticed he could "see" all the letters after they disappeared ([[COGS 101B Lecture 07 Slides.pdf#page=22|S2.22]], [[COGS 101B Lecture 07 OneNote Notes.pdf#page=3|S1.3]]).
+
+That creates a dilemma with two possible explanations ([[COGS 101B Lecture 07 Slides.pdf#page=22|S2.22]], [[COGS 101B Lecture 07 Slides.pdf#page=23|S2.23]]):
+
+- Did all the letters exist in memory but decay so fast that they could not be reported? (a high-capacity store that fades) ([[COGS 101B Lecture 07 Slides.pdf#page=22|S2.22]])
+- Or do only about 4 items ever make it into sensory memory in the first place? (a store with a capacity limit) ([[COGS 101B Lecture 07 Slides.pdf#page=23|S2.23]])
+
+### Partial report
+
+Sperling's trick was to ask for only part of the grid. The grid flashes, and then a sound tells the participant which row to report (the partial report procedure) ([[COGS 101B Lecture 07 Slides.pdf#page=23|S2.23]]). The cue follows immediately after the flash and points to a single random row ([[COGS 101B Lecture 07 OneNote Notes.pdf#page=3|S1.3]]), so performance on the cued row samples what was available for every row.
+
+| Cue sound | Row to report |
+| --- | --- |
+| Click | Top row: T W F K |
+| Laser | Middle row: K E Q M |
+| Hammer | Bottom row: O D X Z |
+
+([[COGS 101B Lecture 07 Slides.pdf#page=23|S2.23]]) The slide labels the cues Click, Laser and Hammer; the course notes describe them as high, medium and low tones ([[COGS 101B Lecture 07 OneNote Notes.pdf#page=3|S1.3]]).
+
+With this procedure subjects can report at least 3 items correctly from the cued row. If about 3 letters are available in any row you might be asked about, then about 3 x 3 = 9 letters were actually being stored, very temporarily, and the store just fades very rapidly ([[COGS 101B Lecture 07 Slides.pdf#page=24|S2.24]]). The course notes put it at least 9 to 10 letters ([[COGS 101B Lecture 07 OneNote Notes.pdf#page=3|S1.3]]).
+
+> [!example] Worked example
+> The grid has 3 rows of 4 letters, so 12 letters in all. Whole report: about 4 to 5 letters. Partial report: at least 3 correct in whichever row is cued, so 3 letters per row x 3 rows = 9 letters available at the moment of the cue. Nine is well above 4 to 5, so the 4-to-5 limit in whole report comes from fading while reporting, not from a small store. ([[COGS 101B Lecture 07 Slides.pdf#page=24|S2.24]], [[COGS 101B Lecture 07 OneNote Notes.pdf#page=3|S1.3]])
+
+> [!figure] Line graph: letters available against letters in the stimulus
+> Two curves for the average of 5 subjects, with the number of letters in the stimulus (0 to 12) on the horizontal axis and letters available (0 to 12) on the vertical axis. the letters-in-memory-report curve (whole report) levels off at the dashed 4.5 letters line, while the total-available-letters curve (partial report) keeps climbing, reaching about 9 for the largest stimulus. Only the 4.5 line and the axis ticks are printed, so the other values are not stated. ([[COGS 101B Lecture 07 Slides.pdf#page=24|S2.24]])
+
+### Sperling's conclusion
+
+Sensory memory is a high-capacity store that decays very quickly ([[COGS 101B Lecture 07 Slides.pdf#page=25|S2.25]]). In the Modal Model this is the first box, where unattended information is lost.
+
+> [!warning] Common confusion
+> Being able to report only 4 to 5 letters does not mean sensory memory holds only 4 to 5 letters. Whole report measures what survives long enough to be said aloud. Partial report shows that roughly 9 were available at the moment of the cue. ([[COGS 101B Lecture 07 Slides.pdf#page=24|S2.24]], [[COGS 101B Lecture 07 OneNote Notes.pdf#page=4|S1.4]])
+
+## Know for the exam
+
+- [ ] Define memory (Tulving, 2000) and the four terms encoding, storage, retrieval and forgetting ([[COGS 101B Lecture 07 Slides.pdf#page=8|S2.8]])
+- [ ] Draw Squire's (1992) long-term memory taxonomy: explicit (episodic, semantic) and implicit (conditioning, procedures, priming) ([[COGS 101B Lecture 07 Slides.pdf#page=9|S2.9]])
+- [ ] Name the kinds of implicit learning and define priming ([[COGS 101B Lecture 07 Slides.pdf#page=10|S2.10]])
+- [ ] Explain why amnesic patients such as H.M. can still be primed, classically conditioned and learn motor skills ([[COGS 101B Lecture 07 Slides.pdf#page=11|S2.11]])
+- [ ] Sketch the Modal Model and say what is lost at each stage ([[COGS 101B Lecture 07 Slides.pdf#page=13|S2.13]])
+- [ ] Name iconic, echoic and haptic memory, and give the duration of sensory memory (under 1 second) ([[COGS 101B Lecture 07 Slides.pdf#page=18|S2.18]])
+- [ ] Contrast Sperling's whole report and partial report procedures and show how 3 x 3 = 9 follows ([[COGS 101B Lecture 07 Slides.pdf#page=24|S2.24]])
+- [ ] State Sperling's conclusion: high capacity, very fast decay ([[COGS 101B Lecture 07 Slides.pdf#page=25|S2.25]])

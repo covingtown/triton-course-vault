@@ -1,163 +1,218 @@
-# COGS 101B — Lecture 08: Short-Term & Working Memory
+# COGS 101B Lecture 08: Short Term Memory & Working Memory
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This study guide provides a comprehensive, 100% source-grounded analysis of short-term memory (STM) and working memory (WM) systems, synthesizing empirical paradigms, structural architectures, and neurobiological bases. It contrasts passive STM storage with active WM processing, examines capacity limitations through verbal (Miller's $7 \pm 2$, chunking) and visual (Luck & Vogel's change detection, Alvarez & Cavanagh's complexity constraint) frameworks, and details Baddeley's four-component model (Central Executive, Phonological Loop, Visuospatial Sketchpad, and Episodic Buffer). Furthermore, it evaluates diagnostic behavioral phenomena (phonological similarity, word length effect, articulatory suppression, Brooks spatial interference), neurophysiological correlates (dlPFC persistent firing, Vogel et al. ERP filtering mechanisms, Harrison & Tong V1 orientation decoding), and psychopharmacological modulations (Smith & Farah's catecholaminergic meta-analyses).
+## What this lecture is about
 
----
+Short-term memory is the stage after sensory memory where you hold a small amount of information actively in mind ([[COGS 101B Lecture 08 Slides.pdf#page=4|S2.4]]). Today it is treated as the storage side of a larger system, working memory, which also manipulates what it holds ([[COGS 101B Lecture 08 Slides.pdf#page=5|S2.5]]). You learn how big that store is (and why "how big" has no single answer), then Baddeley's model of working memory, with the experiments that justify each of its parts, and finally where working memory lives in the brain and whether stimulant drugs boost it ([[COGS 101B Lecture 08 Slides.pdf#page=51|S2.51]], [[COGS 101B Lecture 08 Slides.pdf#page=53|S2.53]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Where short-term memory sits
 
-### A. Architectural Foundations & Memory Stage Taxonomy
-*   **Temporal and Structural Organization:** Human memory processing is traditionally structured across temporal and capacity dimensions into distinct stages: Sensory Memory, Short-Term Memory (STM), Working Memory (WM), and Long-Term Memory (LTM).
-*   **Sensory Memory:** Holds high-capacity, unselected sensory representations for extremely brief durations (<1 second for iconic/visual; ~2–4 seconds for echoic/auditory). Unattended information decays rapidly unless selected by attention.
-*   **Short-Term Memory (STM):** Defined as the passive storage system that holds information actively in mind on a moment-to-moment basis over brief delays without active manipulation. Assessed via simple retention tasks (e.g., standard forward digit span). Subject to decay and interference.
-*   **Working Memory (WM):** Defined as an active "mental workspace" that temporarily stores and manipulates information to enable complex cognition and goal-directed behavior (e.g., mental arithmetic like $43 \times 6$). Assessed via complex span tasks (operation span, reading span).
-*   **Long-Term Memory (LTM):** Essentially unlimited storage duration spanning minutes to decades, susceptible to retrieval failure, cue-overload, interference, and consolidation failures.
-
-### B. Capacity Limits and Representational Constraints in STM
-*   **Miller's Magical Number Seven ($7 \pm 2$):** George Miller (1956) characterized human verbal memory span as strictly bounded to $7 \pm 2$ sequentially presented items or digits in correct order.
-*   **The Chunking Concept:** Subsequent updates revealed that capacity limits are constrained by the number of meaningful *units (chunks)* rather than raw individual elements. Small, unorganized items are combined into meaningful configurations by drawing upon semantic LTM structures (e.g., converting 16 unorganized letters *PBSADHDUFONBAMTV* into 5 familiar acronym chunks: *PBS - ADHD - UFO - NBA - MTV*).
-*   **Visual STM Capacity & Change Detection (Luck & Vogel, 1997):**
-    *   *Paradigm:* Arrays of colored squares flashed briefly (100 ms) $\rightarrow$ brief blank delay (900 ms) $\rightarrow$ test array (2,000 ms). Participants judge whether the test array is identical or different.
-    *   *Findings:* Performance is nearly perfect for set sizes of 1–3 items, but drops precipitously as set size increases from 4 to 12 items, establishing an upper bound of visual STM at **~4 items**.
-*   **Information Load & Complexity (Alvarez & Cavanagh, 2004):**
-    *   Visual STM capacity is constrained not only by an upper bound on object tokens (~4 items) but also by the total amount of feature information or visual complexity per item (analogous to file sizes filling a storage drive).
-    *   *Empirical Scaling:* Simple colored squares yield highest item capacity (~4.4 objects), whereas complex stimuli yield fewer items: Chinese characters (~2.8), random polygons (~2.0), and shaded 3D cubes (~1.6 objects).
-*   **Pattern Span & Chunking Reconciliation (Della Sala et al., 1999):** Participants successfully recall visual matrix patterns averaging up to 9 shaded squares. This higher capacity is reconciled with Luck & Vogel's 4-item limit because participants chunk adjacent filled cells into recognizable spatial sub-configurations or familiar geometric shapes.
-
-### C. Baddeley's Multicomponent Model of Working Memory
-*   **Model Evolution:** Originally proposed by Baddeley and Hitch (1974) and expanded by Baddeley (2000), this quadripartite model replaced the concept of a single unitary short-term buffer with a modular system consisting of an attentional central controller and domain-specific slave subsystems.
-*   **Central Executive:** Attentional control system that sets goals, sequences thoughts and actions, coordinates cognitive processes, allocates resources, suppresses irrelevant distractors, and actively manipulates information in subsidiary buffers. Functionally equivalent to executive control (task-general attention).
-*   **Phonological Loop:** Maintains verbal and acoustic information. Composed of:
-    1.  *Phonological Store:* A passive store subject to rapid temporal decay.
-    2.  *Articulatory Rehearsal Mechanism:* An active "inner voice" that refreshes decaying traces via subvocal articulation.
-*   **Visuospatial Sketchpad:** Stores and manipulates visual appearance (color, shape) and spatial relationships/movement trajectories (visual imagery and mental rotation).
-*   **Episodic Buffer:** A limited-capacity, multidimensional storage interface added by Baddeley (2000) capable of binding information across sensory modalities (phonological, visual, spatial) and integrating long-term semantic representations into coherent, unitary episodic representations.
-
-### D. Diagnostic Behavioral Phenomena & Experimental Paradigms
-*   **Phonological Similarity Effect (Conrad & Hull, 1964):** Immediate recall of visually presented letter/word lists is significantly impaired when items sound alike (e.g., *F, S, X* or *V, P, B*) compared to acoustically distinct lists. Errors are acoustic rather than visual (e.g., misremembering 'F' as 'S' or 'X', rather than visually similar 'E'), proving that visual verbal inputs are automatically translated into an acoustic/phonological code.
-*   **Word Length Effect (Baddeley, 1984):** Memory span is proportional to spoken rehearsal speed; people reliably recall as many words as they can articulate in approximately **1.5 to 2.0 seconds**. Longer words take longer to articulate, allowing earlier items to decay before being rehearsed.
-*   **Articulatory Suppression (Murray, 1958; Baddeley, 2000):** Uttering irrelevant sounds (e.g., chanting "the, the, the") ties up the articulatory loop. This severely reduces memory span, eliminates acoustic encoding of printed text, and abolishes the word length effect. Instrumental music also interferes with STM (Salame & Baddeley, 1989).
-*   **Evolutionary Purpose (Papagno, Valentine, & Baddeley, 1991):** Patient PV (left hemisphere perisylvian damage) demonstrated preserved meaningful paired-associate learning, but a total inability to acquire novel foreign vocabulary words. Articulatory suppression in healthy controls produces the exact same deficit, indicating that the primary evolutionary function of the phonological loop is initial native- and second-language phonological acquisition.
-*   **Visuospatial Sketchpad Dissociations & Brooks Spatial 'F' Task:** When mentally navigating the perimeter corners of a block letter 'F' (categorizing corners as "inside" vs. "outside"), responding via manual *pointing* to a spatial column produces substantial interference and slower performance compared to responding *vocally*. Because mental navigation and manual pointing both demand visuospatial sketchpad resources, structural interference occurs.
-*   **Neural Mind Reading (Harrison & Tong, 2009 / Kamitani & Tong, 2005):** Using fMRI voxel pattern analysis in primary visual cortex (V1/V2), decoders accurately predicted (up to 83% accuracy) which grating orientation participants were silently maintaining in working memory across an un-stimulated delay period.
-
-### E. Neural Bases, Executive Control & Neuropharmacology
-*   **Prefrontal Cortex (PFC) & Developmental Milestones:** Human infants under ~8 months fail Piagetian Object Permanence tests because the dorsolateral prefrontal cortex (dlPFC) and its associated circuits are structurally immature.
-*   **Delayed-Response Electrophysiology (Funahashi et al., 1989):** Single-unit recordings in non-human primates during spatial delayed-response tasks reveal cue-selective dlPFC neurons that fire persistently throughout the delay interval until the motor response occurs, providing direct neural evidence for active working memory maintenance.
-*   **Attentional Filtering & Individual Differences (Vogel et al., 2005):**
-    *   *Contralateral Delay Activity (CDA) / ERP:* Event-related potentials scale directly with the number of items held in visual working memory.
-    *   *Mechanism of Low Capacity:* When presented with target items plus salient distractors (e.g., remember red bars, ignore blue bars), high-capacity individuals produce an ERP amplitude equivalent to the target count alone, whereas low-capacity individuals show elevated ERPs reflecting unnecessary storage of distractors.
-    *   *Core Takeaway:* Working memory capacity is fundamentally limited by attentional filtering efficiency regulated by the Central Executive, rather than raw storage limits alone.
-*   **Psychostimulants & Working Memory (Smith & Farah, 2011):**
-    *   *Mechanism:* Psychostimulants like methylphenidate (Ritalin) and mixed amphetamine salts (Adderall) elevate extracellular dopamine (DA) and norepinephrine (NE) in the prefrontal cortex by blocking reuptake transporters, counteracting catecholamine dysregulations observed in conditions like ADHD.
-    *   *Efficacy in Healthy Adults:* Meta-analyses across 43 executive function studies (27 WM studies, 16 cognitive control studies) reveal mixed results (modest gains, several null effects, and rare impairments from over-arousal). Effects follow the **Yerkes-Dodson inverted-U curve**: individuals with lower baseline performance or lower initial dopamine tone demonstrate greater cognitive gains, while high-baseline individuals show little to no enhancement.
-
----
-
-## 2. Key Terminology & Comparative Taxonomy
-
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Sensory Memory** | High-capacity, extremely brief (<1 sec for iconic, ~2–4 sec for echoic) pre-categorical storage buffer. Decays rapidly unless selected by attention (demonstrated empirically via Sperling's partial report paradigm). |
-| **Short-Term Memory (STM)** | Passive storage system holding information actively in mind on a moment-to-moment basis over brief delays without manipulation. Assessed via simple forward span tasks; capacity bounded by $7 \pm 2$ items or chunks. |
-| **Working Memory (WM)** | Active mental workspace that temporarily stores and manipulates information to enable complex cognition and executive control. Assessed via complex span tasks (operation span, reading span) requiring concurrent processing and storage. |
-| **Chunking** | The cognitive grouping of individual stimulus elements into larger, meaningful semantic units by drawing upon long-term memory structures (e.g., transforming 16 letters into 5 acronyms), thereby expanding effective STM span. |
-| **Change Detection Paradigm** | Visual memory assessment (Luck & Vogel, 1997) where participants view a brief study array (100 ms), experience a blank delay (900 ms), and compare it against a test array to evaluate visual capacity limits (~4 items). |
-| **Central Executive** | The task-general attentional control component of Baddeley's model responsible for setting goals, sequencing thoughts/actions, allocating cognitive resources, and filtering out irrelevant distractors. |
-| **Phonological Loop** | Baddeley's slave subsystem maintaining verbal and acoustic information via a passive phonological store subject to decay and an active articulatory rehearsal mechanism ("inner voice"). |
-| **Phonological Similarity Effect** | Empirical phenomenon (Conrad & Hull, 1964) where immediate serial recall of visually presented similar-sounding items (F, S, X) is significantly worse than distinct items due to obligatory translation into an acoustic code. |
-| **Word Length Effect** | Empirical finding (Baddeley, 1984) demonstrating that memory span is inversely proportional to spoken word length, reflecting the temporal limit of articulatory rehearsal (~1.5 to 2.0 seconds of speech output). |
-| **Articulatory Suppression** | Experimental procedure (Murray, 1958) requiring participants to continuously utter an irrelevant sound ("the, the, the"), which blocks subvocal rehearsal, eliminates acoustic coding of text, and abolishes the word length effect. |
-| **Visuospatial Sketchpad** | Subsidiary working memory buffer dedicated to storing and manipulating visual appearance (color, shape) and spatial/movement trajectories (visual imagery, mental rotation). |
-| **Episodic Buffer** | Multidimensional storage interface added by Baddeley (2000) capable of binding information across sensory modalities (phonological, visual, spatial) and integrating semantic LTM into unified episodic representations. |
-| **Contralateral Delay Activity (CDA)** | Event-related potential (ERP) metric scaling with the number of items held in visual working memory; elevated in low-capacity individuals due to a failure of attentional filtering of distractors (Vogel et al., 2005). |
-| **Delayed-Response Electrophysiology** | Single-unit recording paradigm in non-human primates demonstrating persistent firing of cue-selective dorsolateral prefrontal cortex (dlPFC) neurons across an unfilled delay interval (Funahashi et al., 1989). |
-
----
-
-## 3. Structural Architecture & Systems Dynamics
+Memory is drawn as a pipeline: sensory memory, then working memory, then long-term memory. Perception feeds sensory memory, attention moves information on to working memory, encoding moves it into long-term storage, and retrieval brings it back ([[COGS 101B Lecture 08 Slides.pdf#page=4|S2.4]]).
 
 ```mermaid
-graph TD
-    A["Sensory Input"] --> B["Sensory Memory"]
-    B -->|"Attention Selection"| C["Working Memory System"]
-    
-    subgraph Baddeley's["Working Memory Model (2000)"]
-        C --> D["Central Executive"]
-        D <--> E["Phonological Loop"]
-        D <--> F["Visuospatial Sketchpad"]
-        D <--> G["Episodic Buffer"]
-        E <--> H["Phonological Store & Rehearsal"]
-        F <--> I["Visual & Spatial Buffers"]
-        G <--> J["Multimodal Binding & LTM Integration"]
-    end
-
-    C -->|"Encoding / Rehearsal"| K["Long-Term Memory"]
-    K -->|"Retrieval"| C
-    
-    style D fill:#f9f,stroke:#333,stroke-width:2px
-    style E fill:#bbf,stroke:#333,stroke-width:1px
-    style F fill:#bfb,stroke:#333,stroke-width:1px
-    style G fill:#ff9,stroke:#333,stroke-width:1px
+flowchart LR
+    P[Perception] --> SM[Sensory Memory]
+    SM -->|Attention| WM[Working Memory / Short Term Memory]
+    WM -->|Encoding| LTM[Long Term Memory]
+    LTM -->|Retrieval| WM
+    SM -.->|Forgetting| F1[Unattended information is lost]
+    WM -.->|Forgetting| F2["Unrehearsed" information is lost]
+    LTM -.->|Forgetting| F3[Info can become inaccessible]
 ```
 
----
+([[COGS 101B Lecture 08 Slides.pdf#page=4|S2.4]])
 
-## 4. Quantitative & Statistical Formalism
+Each stage loses information in its own way: unattended information drops out of sensory memory, unrehearsed information drops out of working memory, and information in long-term storage can become inaccessible ([[COGS 101B Lecture 08 Slides.pdf#page=4|S2.4]]).
 
-*No complex mathematical equations or statistical formulas are introduced in the source slide decks or lecture notes for Lecture 08.*
+> [!definition]
+> **Short-term memory:** information you hold actively in mind on a moment-to-moment basis. The term is used for tasks that involve simple retention of a small amount of information after a short delay. **Working memory:** a "mental work space" that temporarily stores and manipulates information so you can perform complex activities. ([[COGS 101B Lecture 08 Slides.pdf#page=5|S2.5]])
 
----
+The difference is storing versus storing plus manipulating. A forward digit span only asks you to retain; a complex span task (operation span, reading span, mental arithmetic) forces you to process and store at once ([[COGS 101B Lecture 08 OneNote Notes.pdf#page=1|S1.1]]).
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+### Working memory in action: 43 × 6 in your head
 
-> [!question] Drill 1: Visual STM Capacity and Complexity Constraints
-> In a change detection experiment modeled after Alvarez and Cavanagh (2004), participants are tested on their ability to retain visual stimuli of varying complexity across a brief delay. If participants are tested on simple colored squares versus complex 3D shaded cubes, what pattern of results is expected regarding object item capacity?
-> A. Shaded cubes will yield significantly higher item capacity limits (~7 items) than colored squares due to rich depth cues.
-> B. Both stimulus types will yield identical capacity limits of exactly 7 items due to Miller's invariant span law.
-> C. Simple colored squares will yield a higher item capacity (~4.4 objects) compared to complex shaded cubes (~1.6 objects), demonstrating that visual STM capacity is constrained by total information load per item while maintaining a structural ceiling of ~4 object tokens.
-> D. Stimulus complexity eliminates memory decay entirely by engaging long-term semantic memory buffers.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **C**
-> > **Explanation:** Alvarez and Cavanagh (2004) demonstrated that visual STM capacity is constrained by both an upper bound of object tokens (~4 items) and the total information load/complexity of each item. As visual complexity increases (colored squares $\rightarrow$ polygons $\rightarrow$ shaded cubes), the number of items that can be maintained decreases because detailed visual features consume more storage capacity (analogous to file sizes filling a drive). Option A is incorrect because depth cues increase complexity and lower item capacity. Option B is incorrect because Miller's $7 \pm 2$ law applies to verbal/chunked span, not complex visual arrays.
+Doing 43 × 6 mentally shows storage and manipulation together ([[COGS 101B Lecture 08 Slides.pdf#page=17|S2.17]]):
 
----
+1. Visualize 43 × 6.
+2. Multiply 3 × 6.
+3. Hold 8 in memory, while carrying over the 1 to the 4.
+4. Multiply 6 × 4 = 24.
+5. Add the carried 1 to 24.
+6. Place the result 25 next to the 8.
+7. Obtain the answer 258.
 
-> [!question] Drill 2: Phonological Similarity & Error Mechanics
-> A forensic witness observes a getaway car license plate ending in the letter "V" and must report it to police five minutes later. Based on Conrad and Hull's (1964) phonological similarity research, what type of memory confusion error is the witness most likely to make during immediate recall?
-> A. Confusing "V" with visually orthographic shapes such as "W" or "U" due to structural overlap.
-> B. Confusing "V" with acoustically confusable letters sharing similar phonological loops (such as "B", "P", or "E"), because visually presented verbal items are automatically converted into an acoustic-phonological code.
-> C. Forgetting the letter entirely due to complete absence of long-term episodic schemas.
-> D. Substituting the letter with a random numerical digit due to Central Executive overload.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **B**
-> > **Explanation:** Conrad and Hull (1964) established the Phonological Similarity Effect: visually presented verbal items (letters, words) are rapidly translated into an acoustic/phonological code in the phonological store. Consequently, memory confusion errors are driven by acoustic similarity (rhyming sounds like V, B, P, E, T) rather than visual shape overlap (W, U). Therefore, the witness is most likely to make an acoustic confusion error.
+Step 3 holds the 8 in memory while the carry is processed ([[COGS 101B Lecture 08 Slides.pdf#page=17|S2.17]]).
 
----
+## How much can short-term memory hold?
 
-> [!question] Drill 3: Dual-Task Inter-System Dissociations
-> In a modified Brooks spatial navigation task, a participant mentally visualizes the block letter "F" and traverses its perimeter corners clockwise. According to Baddeley's working memory model, why does pointing manually to "IN" or "OUT" on a spatial response grid cause severe performance interference compared to responding verbally?
-> A. Vocal responses bypass working memory entirely and are processed automatically via semantic memory without attentional cost.
-> B. Pointing and mental spatial imagery both compete for shared domain-specific structural resources within the visuospatial sketchpad, creating structural interference.
-> C. Pointing induces continuous articulatory suppression, which blocks the phonological loop from processing spatial boundaries.
-> D. The phonological loop has lower processing priority than the visuospatial sketchpad, causing automatic task failure.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **B**
-> > **Explanation:** Baddeley's model posits domain-specific structural resources. Mentally tracing the spatial layout of an 'F' and physically pointing to spatial response locations both tap into the **visuospatial sketchpad**. This shared resource demand produces structural task interference. In contrast, speaking responses utilize the independent phonological loop, resulting in minimal cross-modal interference.
+### Digit span, 7 plus or minus 2, and chunking
 
----
+Digit span is the maximum number of sequentially presented digits you can reliably recall in the correct order. Memory span generalizes this to the maximum number of items you can remember after a single presentation ([[COGS 101B Lecture 08 Slides.pdf#page=7|S2.7]]). The classic result is "the magic number seven, plus or minus two" ([[COGS 101B Lecture 08 Slides.pdf#page=7|S2.7]]), credited to Miller (1956) ([[COGS 101B Lecture 08 OneNote Notes.pdf#page=2|S1.2]]). (Spelled "Milner" in the deck.)
 
-> [!question] Drill 4: Individual Differences in Attentional Filtering (Vogel et al., 2005)
-> In the ERP study by Vogel, McCollough, and Machizawa (2005), low-capacity individuals and high-capacity individuals were tested on visual working memory arrays containing target red rectangles and distracting blue rectangles. What did the contralateral delay activity (CDA) ERP waveforms reveal regarding low-capacity individuals?
-> A. Their ERP response was completely flat, proving they failed to encode any items from the visual display.
-> B. Their ERP response matched the high-capacity group because distractors are automatically filtered at the sensory retina.
-> C. Their ERP response was significantly elevated, matching the high-load target-only condition, demonstrating that low capacity stems from a central executive failure to inhibit and filter out irrelevant distractors from entering working memory.
-> D. Their phonological loop was activated to verbally label all blue items, confirming cross-modal binding.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **C**
-> > **Explanation:** Vogel et al. (2005) measured Contralateral Delay Activity (CDA) to evaluate how working memory capacity relates to attentional filtering. Low-capacity individuals exhibited large ERP waveforms even when distractors were present, indicating that they needlessly stored irrelevant blue items in working memory. This proves that individual differences in working memory capacity are fundamentally driven by **central executive filtering efficiency** (the ability to gate out distractors) rather than sheer storage volume alone.
+The later update is that the limit is a number of chunks, not a number of items. Chunking combines small units into meaningful units, drawing on long-term memory ([[COGS 101B Lecture 08 Slides.pdf#page=8|S2.8]]).
+
+> [!example] Worked example
+> PBSADHDUFONBAMTV is 16 letters, far past a span of about 7. Grouped as PBS ADHD UFO NBA MTV, it is 5 chunks, which fits. The groups are meaningful because you already know them from long-term memory. ([[COGS 101B Lecture 08 Slides.pdf#page=9|S2.9]])
+
+### Visual short-term memory: change detection (Luck & Vogel, 1997)
+
+Visual paradigms such as change detection give higher capacity estimates ([[COGS 101B Lecture 08 Slides.pdf#page=10|S2.10]]). On each trial a display of coloured squares flashes, a blank delay follows, and a second display appears. You say "same or different" ([[COGS 101B Lecture 08 Slides.pdf#page=12|S2.12]]).
+
+```mermaid
+flowchart LR
+    A["First display (100 ms)"] --> B["Blank delay (900 ms)"] --> C["Second display (2,000 ms): same or different?"]
+```
+
+([[COGS 101B Lecture 08 Slides.pdf#page=12|S2.12]])
+
+> [!figure] Line graph: percent correct against number of squares
+> Percent correct (axis from 50 to 100) falls as the number of squares rises from 1 to 12. Performance is nearly perfect for arrays of 1-3 items, then declines systematically as set size increases from 4-12 items. No values are printed, so none are given here. ([[COGS 101B Lecture 08 Slides.pdf#page=12|S2.12]])
+
+Luck and Vogel concluded that about 4 items is the capacity limit of visual short-term memory ([[COGS 101B Lecture 08 Slides.pdf#page=12|S2.12]]).
+
+### Capacity depends on information, not only item count (Alvarez & Cavanagh, 2004)
+
+Capacity is limited by the amount of information, not just the number of items. The analogy is the size of pictures a flash drive can store: a few big files or many small ones. Using change detection, the number of items remembered depends on complexity ([[COGS 101B Lecture 08 Slides.pdf#page=13|S2.13]]). Four stimulus types were tested: coloured squares, Chinese characters, random polygons and shaded cubes ([[COGS 101B Lecture 08 Slides.pdf#page=13|S2.13]]). Printed capacities:
+
+| Stimulus | Capacity (objects) |
+| --- | --- |
+| Colored squares | 4.4 |
+| Chinese characters | 2.8 |
+| Random polygons | 2.0 |
+| Shaded cubes | 1.6 |
+
+([[COGS 101B Lecture 08 OneNote Notes.pdf#page=2|S1.2]]; the values 4.4, 2.8, 2.0 and 1.6 also label the plot on [[COGS 101B Lecture 08 Slides.pdf#page=14|S2.14]])
+
+> [!figure] Scatterplot: search rate against inverse threshold
+> Each stimulus type is a point on a line (y = 568.6x - 71.8). Points are labelled with capacities (1.6 for the cube, 2.0, 2.8, 2.6, 3.7 and 4.4); more complex objects sit higher on the search-rate axis and have lower capacity. ([[COGS 101B Lecture 08 Slides.pdf#page=14|S2.14]])
+
+There is still an upper bound on items: capacity cannot get beyond about 4 ([[COGS 101B Lecture 08 Slides.pdf#page=14|S2.14]]). So visual capacity has two limits at once, a ceiling on the number of items and a limit on total information.
+
+### Reconciling 9 squares with 4 items (pattern span)
+
+Participants in a pattern-completion task could complete patterns averaging 9 shaded squares, well above Luck and Vogel's ~4 for non-verbal stimuli ([[COGS 101B Lecture 08 Slides.pdf#page=38|S2.38]]). The reconciliation: participants chunk adjacent filled cells into recognizable sub-shapes, so 9 squares are fewer chunks ([[COGS 101B Lecture 08 OneNote Notes.pdf#page=2|S1.2]]). This is the same logic as PBS ADHD UFO NBA MTV.
+
+> [!warning] Common confusion
+> A span of about 7 and a visual limit of about 4 don't conflict. Capacity is counted in chunks, and capacity also depends on how much information each item carries ([[COGS 101B Lecture 08 Slides.pdf#page=8|S2.8]], [[COGS 101B Lecture 08 Slides.pdf#page=13|S2.13]]).
+
+## Baddeley's model of working memory
+
+Baddeley's model integrates a large number of research findings and has evolved since it was first proposed in 1974. A guiding line: all models are wrong, some are useful ([[COGS 101B Lecture 08 Slides.pdf#page=19|S2.19]]). It replaced a single short-term buffer with a central controller plus specialized subsystems ([[COGS 101B Lecture 08 OneNote Notes.pdf#page=2|S1.2]]).
+
+```mermaid
+flowchart TB
+    CE((Central Executive))
+    VS[Visuospatial Sketchpad]
+    EB[Episodic Buffer]
+    PL[Phonological Loop]
+    CE <--> VS
+    CE <--> EB
+    CE <--> PL
+    VS <--> EB
+    EB <--> PL
+    VS <--> VSem[Visual Semantics]
+    EB <--> Ev[Events]
+    PL <--> La[Language]
+```
+
+The central executive does active processing and manipulation. The three boxes below it provide short-term storage. Visual semantics, events and language belong to long-term storage ([[COGS 101B Lecture 08 Slides.pdf#page=25|S2.25]]).
+
+| Component | Job |
+| --- | --- |
+| Central executive | Sets goals, sequences thoughts and actions, actively manipulates information in the subsidiary systems. Functionally the same as executive control (task-general attention). ([[COGS 101B Lecture 08 Slides.pdf#page=24\|S2.24]]) |
+| Visuospatial sketchpad | Holds visual and spatial information ([[COGS 101B Lecture 08 Slides.pdf#page=23\|S2.23]]) |
+| Phonological loop | Stores verbal and auditory information; articulatory rehearsal keeps it from decaying ([[COGS 101B Lecture 08 Slides.pdf#page=23\|S2.23]]) |
+| Episodic buffer | Stores information in a multi-dimensional code; temporary interface between the other subsidiary systems ([[COGS 101B Lecture 08 Slides.pdf#page=23\|S2.23]]) |
+
+The episodic buffer is a limited capacity system that provides temporary storage in a multimodal code and binds information from the subsidiary systems and from long-term memory into a unitary episodic representation ([[COGS 101B Lecture 08 Slides.pdf#page=20|S2.20]]). The subsidiary systems are also called "slave" systems ([[COGS 101B Lecture 08 Slides.pdf#page=21|S2.21]]). The buffer was motivated by explaining cross-modal binding and integration of long-term knowledge, such as sentence span exceeding word span ([[COGS 101B Lecture 08 OneNote Notes.pdf#page=7|S1.7]]).
+
+## Evidence for the phonological loop
+
+### Phonological similarity effect (Conrad & Hull, 1964)
+
+People confuse letters or words that sound similar. Letters flashed on screen were misreported as sound-alikes (for example F, S, X; V, P, B) rather than look-alikes. Even though the input is visual, the letters appear to be stored phonologically ([[COGS 101B Lecture 08 Slides.pdf#page=27|S2.27]]).
+
+> [!example] Worked example
+> You see licence plate A7UCF8. Five minutes later you misreport the F. The likely substitute is S, which sounds like F, rather than E. ([[COGS 101B Lecture 08 Slides.pdf#page=26|S2.26]], [[COGS 101B Lecture 08 Slides.pdf#page=27|S2.27]])
+
+### Word length effect (Baddeley, 1984)
+
+Memory for lists is better for short words than long words, because long words take longer to rehearse and to produce at recall. People tend to recall the number of items they can pronounce in their heads in about 1.5-2 seconds. The number of words you can say in that time should be close to your digit span ([[COGS 101B Lecture 08 Slides.pdf#page=29|S2.29]]). Rehearsal rate is therefore related to span ([[COGS 101B Lecture 08 Slides.pdf#page=30|S2.30]]).
+
+### Articulatory suppression (Murray, 1958; Baddeley, 2000)
+
+Repeating an irrelevant sound reduces memory because speaking interferes with rehearsal. It also eliminates the word-length effect. Instrumental music interferes with short-term memory as well ([[COGS 101B Lecture 08 Slides.pdf#page=32|S2.32]]).
+
+### What is the loop for? Patient PV
+
+Patient PV, an Italian shop owner, could learn meaningful word associations but not foreign vocabulary. Control participants given articulatory suppression show a similar effect (Papago, Valentine, & Baddeley, 1991). The suggested purpose of the phonological loop is initial language acquisition ([[COGS 101B Lecture 08 Slides.pdf#page=33|S2.33]]).
+
+> [!figure] Learning curves: Patient PV and controls
+> Two panels plot items correct over trials. For meaningful words, PV tracks close to the controls. For foreign vocabulary, controls climb over 10 trials while PV stays flat at the bottom. ([[COGS 101B Lecture 08 Slides.pdf#page=33|S2.33]])
+
+## Evidence for the visuospatial sketchpad
+
+The sketchpad is supported by visual imagery (creating images in the mind without the stimulus), mental rotation, and holding a visual stimulus in mind ([[COGS 101B Lecture 08 Slides.pdf#page=35|S2.35]]).
+
+### Tracing an F: pointing versus speaking
+
+Imagine an F and trace its outline clockwise from the upper left corner. For each corner, either point at "out" (outside corner) or "in" (inside corner), or say "out" or "in" ([[COGS 101B Lecture 08 Slides.pdf#page=39|S2.39]]). Pointing interferes more because both it and the mental tracing use the visuospatial sketchpad ([[COGS 101B Lecture 08 Slides.pdf#page=41|S2.41]]). This is task-specific resources: separate systems for visual-spatial and verbal information, so a verbal response competes less ([[COGS 101B Lecture 08 Slides.pdf#page=40|S2.40]]).
+
+### "Neural mind reading" (Kamitani & Tong, 2005; Harrison & Tong, 2009)
+
+The relationship between grating orientation and voxel pattern is determined by measuring the brain's response to a number of orientations, usually with fMRI. That data builds a "decoder" that predicts what a person is looking at from the activation pattern ([[COGS 101B Lecture 08 Slides.pdf#page=43|S2.43]]).
+
+```mermaid
+flowchart LR
+    A[Person views grating] --> B[Activation pattern] --> C[Decoder] --> D[Predicted orientation]
+```
+
+([[COGS 101B Lecture 08 Slides.pdf#page=43|S2.43]])
+
+Decoders predict what the person is looking at 75-100% of the time (Kamitani & Tong, 2005) ([[COGS 101B Lecture 08 Slides.pdf#page=43|S2.43]]). Harrison and Tong (2009) measured activity during a delay and predicted the orientation held in mind with 83% accuracy, showing that visual information held in mind is represented in visual cortex ([[COGS 101B Lecture 08 Slides.pdf#page=44|S2.44]]).
+
+## Evidence for the central executive
+
+Individual differences in working memory can be measured with a "last word" reading task: read sentences, then recall each sentence's last word in order (Daneman & Carpenter, 1980) ([[COGS 101B Lecture 08 Slides.pdf#page=47|S2.47]], [[COGS 101B Lecture 08 Slides.pdf#page=48|S2.48]]). The number of items held in working memory determines ERP amplitude: more items, larger ERP; fewer, smaller ([[COGS 101B Lecture 08 Slides.pdf#page=48|S2.48]]).
+
+In Vogel, McCollough and Machizawa (2005), participants remember items on the cued side of the screen and say whether they match a test display in orientation ([[COGS 101B Lecture 08 Slides.pdf#page=49|S2.49]]); blue items are added ([[COGS 101B Lecture 08 Slides.pdf#page=50|S2.50]]). Low-capacity individuals had a much higher ERP, which suggests they stored more items. So lower working memory capacity is a central executive issue: failing to inhibit storage of irrelevant information ([[COGS 101B Lecture 08 Slides.pdf#page=50|S2.50]]).
+
+> [!figure] Bar chart: ERP response with blue distractors added, high vs. low capacity
+> Two bars on an ERP axis (0 to -2 µV): the low-capacity bar is clearly larger than the high-capacity bar. No numbers are printed. ([[COGS 101B Lecture 08 Slides.pdf#page=50|S2.50]])
+
+## Working memory and the prefrontal cortex
+
+The prefrontal cortex is important for holding information in mind. Infants lack object permanence until about 8 months because their PFC is not developed enough ([[COGS 101B Lecture 08 Slides.pdf#page=51|S2.51]]).
+
+In the delayed-response task (a few seconds), monkeys are trained to move their eyes to where a square had been. Certain prefrontal neurons fire only to squares in a particular location, and those neurons keep firing during the delay (Funahashi et al., 1989) ([[COGS 101B Lecture 08 Slides.pdf#page=52|S2.52]]).
+
+> [!figure] Spike recordings: cue, delay and eye movement phases
+> Three panels show the cue, the delay after the square goes off, and the monkey's eye movement, with electrical activity beneath each. Activity is high at the cue, stays elevated during the delay, then shows a small burst at the eye movement. ([[COGS 101B Lecture 08 Slides.pdf#page=52|S2.52]])
+
+## Do Ritalin and Adderall improve working memory?
+
+Ritalin and Adderall improve symptoms in people with ADHD, who show abnormalities in the catecholamine system (dopamine/norepinephrine); the drugs increase these neurotransmitters in prefrontal cortex and areas projecting to it ([[COGS 101B Lecture 08 Slides.pdf#page=53|S2.53]]). The question is whether they help healthy adults. Smith and Farah's (2011) meta-analysis covered 43 executive function studies: 27 on working memory (memory, scanning, digit span) and 16 on cognitive control (Stroop, flanker) ([[COGS 101B Lecture 08 Slides.pdf#page=53|S2.53]]).
+
+| Result | Detail |
+| --- | --- |
+| Overall | Mixed: some positive, many null effects, one showing impairment |
+| Reliability | Some effects in some individuals, not robust or reliable enough to find consistently |
+| Who benefits | More improvement in "less able" participants |
+
+([[COGS 101B Lecture 08 Slides.pdf#page=53|S2.53]])
+
+The "less able" result fits the Yerkes-Dodson inverted-U curve ([[COGS 101B Lecture 08 OneNote Notes.pdf#page=5|S1.5]]).
+
+## Know for the exam
+
+- [ ] Distinguish short-term memory (retention) from working memory (storage plus manipulation) and give a task example of each ([[COGS 101B Lecture 08 Slides.pdf#page=5|S2.5]], [[COGS 101B Lecture 08 Slides.pdf#page=17|S2.17]])
+- [ ] Explain digit span, 7 plus or minus 2, and why capacity is in chunks (PBS ADHD UFO NBA MTV) ([[COGS 101B Lecture 08 Slides.pdf#page=9|S2.9]])
+- [ ] Describe change detection and the ~4-item limit for visual STM ([[COGS 101B Lecture 08 Slides.pdf#page=12|S2.12]])
+- [ ] Explain how complexity changes capacity (Alvarez & Cavanagh) while the ~4 ceiling remains ([[COGS 101B Lecture 08 Slides.pdf#page=14|S2.14]])
+- [ ] Reconcile pattern span (9 squares) with ~4 items via chunking ([[COGS 101B Lecture 08 Slides.pdf#page=38|S2.38]], [[COGS 101B Lecture 08 OneNote Notes.pdf#page=2|S1.2]])
+- [ ] Name and describe the four parts of Baddeley's model ([[COGS 101B Lecture 08 Slides.pdf#page=25|S2.25]])
+- [ ] Match each phonological loop finding to what it shows: similarity effect, word length effect, articulatory suppression, Patient PV ([[COGS 101B Lecture 08 Slides.pdf#page=32|S2.32]], [[COGS 101B Lecture 08 Slides.pdf#page=33|S2.33]])
+- [ ] Explain why pointing disrupts mental tracing of an F more than speaking ([[COGS 101B Lecture 08 Slides.pdf#page=41|S2.41]])
+- [ ] Describe the neural mind reading decoder and the 83% result ([[COGS 101B Lecture 08 Slides.pdf#page=44|S2.44]])
+- [ ] Explain the Vogel et al. (2005) ERP result as a central executive issue ([[COGS 101B Lecture 08 Slides.pdf#page=50|S2.50]])
+- [ ] Describe the delayed-response result in monkey PFC and the infant object-permanence link ([[COGS 101B Lecture 08 Slides.pdf#page=51|S2.51]], [[COGS 101B Lecture 08 Slides.pdf#page=52|S2.52]])
+- [ ] Summarize Smith & Farah (2011): mixed results, more benefit for less able participants ([[COGS 101B Lecture 08 Slides.pdf#page=53|S2.53]])
