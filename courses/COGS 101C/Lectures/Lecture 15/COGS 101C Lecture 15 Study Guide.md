@@ -1,175 +1,149 @@
-# COGS 101C — Lecture 15: Origins of Language
+# COGS 101C Lecture 15: Origins of Language
 
-> [!abstract] Executive Summary & Scope
-> This study guide synthesizes the anthropological, anatomical, archaeological, and evolutionary foundations of human language as presented in Lecture 15. Because speech leaves no direct fossil record (speech $\neq$ writing, with the earliest writing systems dating back ~5,000–6,000 years), the emergence of language—estimated to have occurred between 200,000 and 50,000 years ago—must be reconstructed through indirect evidence: archaeology (tool and symbol use), language diversity, emerging sign languages, language acquisition, and cross-species comparisons `(Slides 1–25)`. The lecture establishes two primary categories of preconditions for language: **Anatomical Preconditions** (enlarged brains and a descended larynx/vocal tract enabling non-nasal formant discriminability) and **Social Preconditions** (joint attention, following eye gaze, and pointing) `(Slides 15–24)`. Finally, it introduces several major evolutionary hypotheses regarding language origins, ranging from gesture-first and song-first models to social grooming and self-domestication `(Slide 25)`.
+## What this lecture is about
 
----
+Nobody knows exactly when language began. Estimates run "somewhere" between 200,000 and 50,000 years ago, and speech leaves no fossils ([[COGS 101C Lecture 15 Slides.pdf#page=2|S2]]). So the evidence is indirect (see the five kinds below). This topic is marked **not on exam** ([[COGS 101C Lecture 15 Slides.pdf#page=1|S1]]),.
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Why the question is hard
 
-### Dating and Methods of Investigating Language Origins `(Slides 1–2)`
-* **Chronological Estimates:** Language emerged roughly between 200,000 and 50,000 years ago `(Slide 2)`.
-* **Methodological Challenges:** 
-  * Speech leaves no direct fossil records; speech and writing are fundamentally distinct modalities `(Slide 2)`.
-  * The earliest known writing systems are only ~5,000 to 6,000 years old `(Slide 2)`.
-  * Conversation represents the true evolutionary home of language, making it exceptionally difficult to study directly `(Slide 2)`.
-* **Multidisciplinary Evidence Sources:**
-  * Archaeology (lithic technology and artifact analysis) `(Slide 2)`
-  * Language diversity and historical linguistics `(Slide 2)`
-  * Emerging sign languages (e.g., de novo sign languages providing windows into grammaticalization) `(Slide 2)`
-  * Language acquisition (ontogenetic development) `(Slide 2)`
-  * Cross-species comparisons (primate vocalizations and gestures) `(Slide 2)`
+Speech is not writing. The earliest writing systems are only about 5,000 to 6,000 years old ([[COGS 101C Lecture 15 Slides.pdf#page=2|S2]]). Conversation is the home of language. Difficult to study, the evidence comes from five kinds of sources ([[COGS 101C Lecture 15 Slides.pdf#page=2|S2]]):
 
-### Archaeological Evidence: Tool Use Evolution `(Slides 5–10)`
-* **Oldowan Stone Tools:**
-  * Characterized by simple rocks with sharp edges `(Slide 5)`.
-  * Associated with *Homo habilis* `(Slide 5)`.
-  * Dated to approximately 2.4 million years ago `(Slide 5)`.
-* **Acheulean Stone Tools:**
-  * Characterized by symmetrically crafted handaxes and bifaces `(Slide 6)`.
-  * Associated with *Homo erectus* `(Slide 6)`.
-  * Dated to approximately 1.6 million years ago `(Slide 6)`.
-* **Mousterian Stone Tools:**
-  * Utilized the advanced **Levallois technique** for flake production, which requires significant advance planning and hierarchical cognitive control `(Slide 8)`.
-  * Associated with Neanderthals and early *Homo sapiens* `(Slide 8)`.
-  * Dated to approximately 200,000 years ago `(Slide 8)`.
-* **Paleolithic Tools:**
-  * Expanded material usage to include bone, antler, and ivory `(Slide 9)`.
-  * Highly specialized for diverse functional niches `(Slide 9)`.
-  * Began exhibiting explicit decorative and aesthetic elements `(Slide 9)`.
+- archaeology
+- language diversity
+- emerging sign language
+- language acquisition
+- cross-species comparisons
 
-### Archaeological Evidence: Symbol Use and Cultural Modernity `(Slides 11–14)`
-* **Venus of Berekhat Ram:**
-  * A small scoria pebble showing signs of intentional modification/carving `(Slide 11)`.
-  * Associated with *Homo erectus* and dated between 700,000 and 230,000 BC (specifically dated 280,000 to 250,000 BP, where "present" is defined conventionally as 01/01/1950) `(Slide 11)`.
-* **Shell Carvings:**
-  * Dated between 430,000 and 540,000 years ago, pushing symbolic intentionality deep into mid-Pleistocene hominins `(Slide 12)`.
-* **Cave Painting:**
-  * Upper Paleolithic parietal art dated between 30,000 and 40,000 years ago `(Slide 13)`.
-* **Neanderthal Behavioral Modernity:**
-  * Controlled and utilized fire, deliberately buried their dead, and possessed cultural artifacts such as jewelry and proto-musical instruments `(Slide 14)`.
+## Our relatives
 
-### Anatomical Preconditions for Language `(Slides 15–21)`
-* **Definition of Precondition:** A biological or environmental condition that must be fulfilled before subsequent complex adaptations (like syntax and symbolic speech) can emerge `(Slide 15)`.
-* **Enlarged Brain:**
-  * Hominin phylogeny demonstrates continuous encephalization and brain expansion over evolutionary time, providing the neural substrate necessary for complex cognitive operations `(Slides 16–17)`.
-* **Descended Larynx and Vocal Tract Modifications:**
-  * **The Larynx (Voice Box):** Located at the top of the neck; involved in breathing, vocal sound production, and protecting the trachea against food aspiration via the epiglottis `(Slide 19)`. Contains the vocal folds/cords, which are necessary for manipulating pitch and volume `(Slide 19)`.
-  * **Evolutionary Trade-off (Anatomical Illogic):** In non-human mammals and human infants up to approximately 3 months of age, the larynx is positioned high at the back of the mouth close to the skull base and moves upward in a periscope fashion to form a tight seal with the nasal cavity. This allows infants and animals to **breathe and drink simultaneously** without choking `(Slide 20)`.
-  * **Ontogenetic Descent:** The human larynx descends progressively between 3 months and 3–4 years of age, accompanied by the palate moving backward relative to the skull base `(Slide 20)`. A secondary, smaller descent occurs exclusively in human males at puberty `(Slide 20)`.
-  * **Acoustic and Articulatory Consequences:**
-    * Human vocal tract configuration allows non-nasal sounds and crucial formant normalization (e.g., quantal vowels like $[i]$, $[u]$, $[a]$, and consonants like $[k]$, $[g])$ `(Slide 21)`.
-    * Primate vocal tracts are anatomically limited to sounds like $[p]$, $[b]$, $[m]$ (though constrained neurally as well) `(Slide 21)`.
-    * Mammalian vocal tracts generally permit sounds like $[t]$, $[d]$, $[s]$ `(Slide 21)`.
-    * Overall human phonetic capacity provides better neuromuscular control, a wider range of formant frequencies, and an expanded phonetic repertoire `(Slide 21)`.
-    * These changes correlate with facial retraction and basicranial angle alterations `(Slide 21)`. Note that species like deer also exhibit vocal tract elongation, potentially serving evolutionary functions such as body size exaggeration `(Slide 21)`.
+The family tree of hominins shows who is related to whom and when each lineage lived. Chimpanzees and bonobos branch off earlier; the line to modern humans runs through genera such as Australopithecus and Homo ([[COGS 101C Lecture 15 Slides.pdf#page=3|S3]]).
 
-### Social Preconditions for Language `(Slides 22–24)`
-* **Core Social Capacities:** Following eye gaze, joint attention, and declarative pointing `(Slide 22)`.
-* **Joint Attention Mechanics:**
-  * Requires establishing a shared referent via eye-gaze following or pointing—serving as the foundational developmental and evolutionary scaffold for language `(Slide 23)`.
-  * While other primates display shared gaze, human-like gaze-following is cognitively complex. It requires an implicit theory of mind: knowing that eyes are organs responsible for seeing, that others possess internal visual experiences, that looking is an intentional behavior, and that looking leads directly to the mental experience of perceiving an object `(Slide 23)`.
-* **Gesturing in Great Apes:**
-  * Great apes (chimpanzees, bonobos, gorillas) utilize intentional gestures for communication (e.g., begging for food, securing sexual access) `(Slide 24)`.
-  * *Empirical Example:* Bonobos engage in complex behavioral sequences, such as sexual initiation postures followed by beckoning gestures (arm stretching toward recipient, sideways arm sweeps toward self, wrist twirls, body pivoting before walking away, and regularly looking back to check if the recipient is following; Genty, 2014) `(Slide 24)`.
-  * *Pointing Anomaly:* Apes can be trained to learn pointing gestures, but ecologically, they will only deploy pointing with human keepers rather than conspecifics `(Slide 24)`.
+> [!figure] Phylogenetic tree: hominin species over the last 8 million years
+> A branching tree on a time axis from 8 million years ago to the present. Chimpanzees and bonobos split off first; then Sahelanthropus and Orrorin, Ardipithecus, several Australopithecus species, Paranthropus, and finally Homo habilis, Homo erectus, Homo neanderthalensis, Homo heidelbergensis and Homo sapiens. Pink marks along the branches note new traits: adaptations for walking bipedally and smaller canine teeth; enlarged cheek teeth and jaws; massive cheek teeth in Paranthropus; and in Homo a larger brain (about 600 cc in H. habilis, 650 to 1200 cc in H. erectus, 1400 cc in H. sapiens), simple then sophisticated stone tools, and finally capacity for art, symbolic thought and full-blown language in Homo sapiens. ([[COGS 101C Lecture 15 Slides.pdf#page=3|S3]])
 
-### Evolutionary Hypotheses for Language Origins `(Slide 25)`
-* **Gesture-first Hypothesis:** Posits that manual gestural communication preceded spoken vocal language.
-* **Song-first Hypothesis:** Suggests proto-musical emotional signaling evolved before propositional semantic syntax.
-* **"Put the Baby Down" Hypothesis:** Relates to changes in infant care, carrying, and vocal soothing when physical clinging became less viable.
-* **Fire / Cooking Hypothesis:** Metabolic and social shifts resulting from controlled fire and food processing.
-* **Gossip as Grooming:** Language replacing physical social grooming as group sizes expanded beyond Dunbar's number.
-* **Self-Domestication:** Selection against reactive aggression, favoring prosociality and cooperative communication.
-* **"Stoned Ape" Hypothesis:** Speculative evolutionary role of psychedelic ingestion in triggering mystical or symbolic cognition `(Slide 25)`.
-* **Comparative Considerations:** Determining which linguistic features are shared with animal communication systems and defining the necessary social structure for language emergence `(Slide 25)`.
+> [!figure] Timeline chart: when each hominid species lived
+> Bars on an axis from 6 million years ago to the present show how long each species existed, with skulls (not drawn to scale) beside them. Ardipithecus is the earliest bar, the Australopithecus species fall in the middle, and the Homo species are the most recent; H. erectus has the longest bar. ([[COGS 101C Lecture 15 Slides.pdf#page=4|S4]])
 
----
+## Evidence from tool use
 
-## 2. Key Terminology & Comparative Taxonomy
+Stone tools are tied to species and dates, and each tradition is described differently ([[COGS 101C Lecture 15 Slides.pdf#page=9|S9]]).
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Oldowan Stone Tools** | Simple stones with sharp edges used by *Homo habilis* approximately 2.4 million years ago `(Slide 5)`. |
-| **Acheulean Stone Tools** | Symmetrically crafted stone tools used by *Homo erectus* approximately 1.6 million years ago `(Slide 6)`. |
-| **Mousterian Tools (Levallois)** | Advanced stone-flaking technique requiring sophisticated advance planning; used by Neanderthals and early *Homo sapiens* ~200,000 years ago `(Slide 8)`. |
-| **Venus of Berekhat Ram** | Incised artifact indicating early symbolic thought, associated with *Homo erectus* and dated between 700,000 and 230,000 BC (280,000–250,000 BP) `(Slide 11)`. |
-| **Larynx (Voice Box)** | Organ in the upper neck involved in breathing, sound production, pitch/volume manipulation, and protecting the trachea against food aspiration `(Slide 19)`. |
-| **Quantal Vowels / Formants** | Vowel sounds like $[i]$, $[u]$, and $[a]$ enabled by the descended human vocal tract, allowing for robust formant normalization and high acoustic discriminability `(Slide 21)`. |
-| **Joint Attention** | Triadic cognitive capacity involving an infant/adult and an external referent, established via eye gaze or pointing, serving as a vital precursor to language `(Slides 22–23)`. |
-| **Gesture-First Hypothesis** | Evolutionary theory proposing that manual gestural communication phylogenetically preceded spoken vocal language `(Slide 25)`. |
+| Tool tradition | What it is like | Made by | Age |
+| --- | --- | --- | --- |
+| Oldowan | Rocks with sharp edges | Homo habilis | 2.4 million years ago ([[COGS 101C Lecture 15 Slides.pdf#page=5\|S5]]) |
+| Acheulean | Symmetrically crafted | Homo erectus | 1.6 million years ago ([[COGS 101C Lecture 15 Slides.pdf#page=6\|S6]]) |
+| Mousterian | "Levallois" technique; requires advance planning | Neanderthals (and early Homo sapiens) | 200,000 years ago ([[COGS 101C Lecture 15 Slides.pdf#page=8\|S8]]) |
+| Paleolithic | Different materials (bone, etc.), specialized for different functions, begin showing decorative elements | not stated | not stated ([[COGS 101C Lecture 15 Slides.pdf#page=9\|S9]]) |
 
----
+ The Mousterian levallois technique requires advance planning ([[COGS 101C Lecture 15 Slides.pdf#page=8|S8]]).
 
-## 3. Structural Architecture & Systems Dynamics
+Other animals use tools too ([[COGS 101C Lecture 15 Slides.pdf#page=10|S10]]).
+
+> [!figure] Photos: tool use in other animals
+> Four photos: a monkey using a stone, a sea otter holding a shell on its chest, two chimpanzees with a stick at a mound, and a crow using a stick. No explanation accompanies the photos. ([[COGS 101C Lecture 15 Slides.pdf#page=10|S10]])
+
+## Evidence from symbol use
+
+Symbol use is another source of archaeological evidence. The dates are rough ranges ([[COGS 101C Lecture 15 Slides.pdf#page=14|S14]]):
+
+- **Venus of Berekhat Ram.** Possibly carved by Homo erectus, 230,000 to 700,000 years ago ([[COGS 101C Lecture 15 Slides.pdf#page=12|S12]]). A more specific dating is 280,000 to 250,000 BP, where BP means "years before present" and present is defined as 01/01/1950 ([[COGS 101C Lecture 15 Slides.pdf#page=11|S11]]).
+- **Shell carvings.** 430,000 to 540,000 years ago ([[COGS 101C Lecture 15 Slides.pdf#page=12|S12]]).
+- **Cave painting.** 30,000 to 40,000 years ago ([[COGS 101C Lecture 15 Slides.pdf#page=13|S13]]).
+- **Neanderthals.** Possibly used fire, buried their dead, and had jewelry and music ([[COGS 101C Lecture 15 Slides.pdf#page=14|S14]]).
+
+> [!figure] Images: engraved shell and cave paintings
+> A line drawing and a close-up photo of zigzag scratch marks on a shell (S12), and photos of cave art: red handprints, an animal drawing, and a painted scene with figures and an animal (S13). ([[COGS 101C Lecture 15 Slides.pdf#page=12|S12]], [[COGS 101C Lecture 15 Slides.pdf#page=13|S13]])
+
+## Preconditions for language
+
+A **precondition** is a condition that must be fulfilled before other things can happen ([[COGS 101C Lecture 15 Slides.pdf#page=15|S15]]). They are sorted into anatomical ones ([[COGS 101C Lecture 15 Slides.pdf#page=15|S15]]) and social ones ([[COGS 101C Lecture 15 Slides.pdf#page=22|S22]]).
+
+### Anatomical precondition 1: an enlarged brain
+
+Brain size is an anatomical precondition ([[COGS 101C Lecture 15 Slides.pdf#page=15|S15]]). Selected values from the fossil-record figure (S16 gives no units and does not explain the numbers in parentheses) ([[COGS 101C Lecture 15 Slides.pdf#page=16|S16]]):
+
+| Species | Brain size |
+| --- | --- |
+| Sahelanthropus tchadensis | 365 (1) |
+| Au. afarensis | 367 (10) |
+| Pan troglodytes (chimpanzee) | 387 (34) |
+| Pan paniscus (bonobo) | 400 (8) |
+| Homo habilis | 609 (6) |
+| Homo erectus | 991 (36) |
+| H. heidelbergensis | 1242 (21) |
+| H. neanderthalensis | 1404 (27) |
+| Homo sapiens | 1463 (79) |
+
+The tree gives the same pattern in rounded numbers: about 600 cc for H. habilis and 1400 cc for Homo sapiens ([[COGS 101C Lecture 15 Slides.pdf#page=3|S3]]).
+
+> [!figure] Bubble chart: brain expansion over time
+> Bubbles for Australopithecines, Homo habilis, Homo erectus, H. heidelbergensis, Neanderthals/Denisovans and modern humans climb as mean cranial volume (cm³, axis 200 to 1,600) increases and time of first appearance gets more recent. Side panels line up technology and culture (first stone tools, Oldowan flake tools, Acheulean handaxes, control of fire, bone tools and cave engravings) with molecular events (for example FOXP2 and SRGAP2 mutations) and their predicted effects (for example cortical expansion, communication/language, delayed synaptogenesis). Some timings are marked uncertain, and the molecular items are not explained further. ([[COGS 101C Lecture 15 Slides.pdf#page=17|S17]])
+
+### Anatomical precondition 2: a descended larynx and changed vocal tract
+
+> [!definition]
+> The **larynx** ("voice box") is an organ in the top of the neck involved in breathing, producing sound, and protecting the trachea against food aspiration. Your vocal folds (cords) are here, and they are necessary for manipulating pitch and volume. ([[COGS 101C Lecture 15 Slides.pdf#page=19|S19]])
+
+The larynx's protective job also makes human design "illogical": all food and drink must pass over the larynx (and epiglottis) ([[COGS 101C Lecture 15 Slides.pdf#page=20|S20]]). Compare infants and animals with adult humans ([[COGS 101C Lecture 15 Slides.pdf#page=20|S20]]):
+
+- In animals and human infants up to 3 months, the larynx sits at the back of the mouth, close to the base of the skull. It moves upward in periscope fashion to form a seal, so animals and babies can breathe and drink at the same time. ([[COGS 101C Lecture 15 Slides.pdf#page=20|S20]])
+- In humans, the larynx descends between 3 months and 3 to 4 years, and the palate moves backward in relation to the skull base. ([[COGS 101C Lecture 15 Slides.pdf#page=20|S20]])
+- A secondary, smaller descent occurs in males at puberty.
+
+The payoff is a bigger range of speech sounds ([[COGS 101C Lecture 15 Slides.pdf#page=21|S21]]):
+
+| Vocal tract | Sounds it allows |
+| --- | --- |
+| Human | non-nasal sounds (discriminability), useful for vocal tract/formant normalization: [i] [u] [a] [k] [g] |
+| Primate | [p] [b] [m] (anatomically, not neurally) |
+| Mammalian | [t] [d] [s] (anatomically, not neurally) |
+
+So the human vocal tract allows better neuromuscular control, a wider range of formant frequencies and a wider repertoire of sounds ([[COGS 101C Lecture 15 Slides.pdf#page=21|S21]]). Whether this is related to facial retraction and basicranial angle changes is posed as a question. Deer also have a descended larynx, which could be for size exaggeration since it elongates the vocal tract ([[COGS 101C Lecture 15 Slides.pdf#page=21|S21]]).
+
+> [!figure] Diagram: two side-view heads with the larynx labeled
+> Two side-view head diagrams label the soft palate, hard palate, tongue, pharynx, epiglottis, vocal cords, esophagus and trachea, with the larynx boxed. The larynx sits higher in one head and lower in the other. ([[COGS 101C Lecture 15 Slides.pdf#page=19|S19]])
+
+### Social preconditions: gaze, joint attention, pointing
+
+Following eye gaze, joint attention and pointing are social preconditions ([[COGS 101C Lecture 15 Slides.pdf#page=22|S22]]).
+
+> [!definition]
+> **Joint attention** needs a referent to be established, by following eye gaze or pointing. It is a building block that sets the stage for language. ([[COGS 101C Lecture 15 Slides.pdf#page=23|S23]])
+
+Other primates show shared gaze. Following gaze is not trivial, because you must "know" that ([[COGS 101C Lecture 15 Slides.pdf#page=23|S23]]):
+
+- eyes are responsible for seeing
+- others can also see things
+- looking at something is an intentional behaviour
+- looking leads to the mental experience of seeing an object
+
+### Gesture in great apes
+
+Apes (bonobos, chimps, gorillas) use gesture to communicate, for example to beg for food or for sexual access ([[COGS 101C Lecture 15 Slides.pdf#page=24|S24]]). The example is a bonobo's "beckoning sequence" to persuade a distant partner to approach and move together to a new location (Genty, 2014), in this order ([[COGS 101C Lecture 15 Slides.pdf#page=24|S24]]):
 
 ```mermaid
-graph TD
-    A["Hominin Evolutionary Pressures"] --> B["Anatomical Preconditions"]
-    A --> C["Social Preconditions"]
-    
-    B --> B1["Enlarged Brain & Encephalization"]
-    B --> B2["Descended Larynx & Vocal Tract"]
-    B2 --> B2A["Loss of infant simultaneous breath/swallow"]
-    B2 --> B2B["Expanded acoustic repertoire: non-nasal sounds & formant normalization"]
-    
-    C --> C1["Gaze Following & Intentionality Ascription"]
-    C --> C2["Triadic Joint Attention"]
-    C --> C3["Declarative & Imperative Pointing"]
-    
-    B1 --> D["Emergence of Symbolic & Linguistic Capacity"]
-    B2 --> D
-    C --> D
-    
-    D --> E["Archaeological Correlates"]
-    E --> E1["Oldowan Tools (2.4 Mya)"]
-    E --> E2["Acheulean Tools (1.6 Mya)"]
-    E --> E3["Mousterian / Levallois (200kya)"]
-    E --> E4["Symbolic Artifacts & Burial (Venus of Berekhat Ram)"]
+flowchart TD
+    A["Sexual initiation posture (A)"] --> B["Beckoning gesture: arm stretch toward recipient (B)"]
+    B --> C["Sideways arm sweep toward self (C-E)"]
+    C --> D["Wrist twirl (F)"]
+    D --> E["Body pivot (G and H) before walking away"]
+    E --> F["Regularly gazing back to check whether recipient is following (I)"]
 ```
 
----
+([[COGS 101C Lecture 15 Slides.pdf#page=24|S24]])
 
-## 4. Quantitative & Statistical Formalism
-*(Note: No formal mathematical or statistical equations are presented in Lecture 15; archaeological dating relies on calibrated radiometric and stratigraphic dating conventions such as "Years Before Present" [BP], where Present is defined as 01/01/1950 `(Slide 11)`).*
+Apes can learn to "point", but will only use it with keepers, not other apes ([[COGS 101C Lecture 15 Slides.pdf#page=24|S24]]).
 
----
+## Proposed hypotheses
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+Competing ideas about how language arose are listed with no explanation of each: the "gesture-first" hypothesis, the "song-first" hypothesis, the "put the baby down" hypothesis, fire/cooking, gossip as grooming, self-domestication, and the "Stoned Ape" hypothesis (psychedelics) ([[COGS 101C Lecture 15 Slides.pdf#page=25|S25]]). Two "other considerations" accompany them: which features of language animal communication systems also share, and what a society needs to look like for behaviours like language to emerge ([[COGS 101C Lecture 15 Slides.pdf#page=25|S25]]).
 
-> [!question] Drill 1: Laryngeal Descent and Developmental Anatomy
-> Compare the anatomical configuration of the larynx in human infants under 3 months of age versus adult humans, and explain the functional trade-offs associated with laryngeal descent.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** In human infants (up to 3 months) and non-human animals, the larynx is positioned high at the back of the mouth near the base of the skull and moves upward in a periscope-like fashion to form a seal with the nasal cavity. This anatomical setup allows infants and animals to **breathe and drink simultaneously** without choking `(Slide 20)`. 
-> > 
-> > Between 3 months and 3–4 years of age, the larynx descends, and the palate moves backward relative to the skull base. While this descent creates an "illogical" design in adult humans where all food and drink must cross over the larynx and epiglottis (increasing the risk of aspiration), it crucially elongates the pharyngeal cavity. This configuration enables superior neuromuscular control over the vocal tract, a wider range of formant frequencies, non-nasal sound production, and a vastly expanded phonetic repertoire necessary for complex human speech `(Slides 19–21)`.
+## Know for the exam
 
----
+This topic is not on the exam ([[COGS 101C Lecture 15 Slides.pdf#page=1|S1]]). If you want to review it anyway, you should be able to:
 
-> [!question] Drill 2: Cognitive Prerequisites for Joint Attention
-> Why is following another individual's eye gaze considered a non-trivial cognitive achievement rather than a simple reflexive orienting response?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** Following eye gaze requires complex mentalizing abilities (theory of mind). Specifically, an organism must "know" that:
-> > 1. Eyes are biological organs specifically responsible for seeing `(Slide 23)`.
-> > 2. Other individuals possess subjective internal visual experiences (i.e., others can also see things) `(Slide 23)`.
-> > 3. Looking at an object is an intentional, goal-directed behavior `(Slide 23)`.
-> > 4. Looking directly leads to the mental experience of perceiving an object `(Slide 23)`.
-> > 
-> > Without these cognitive inferences, gaze-following would merely be an unconditioned orienting reflex rather than the triadic **joint attention** required to establish shared referents for language acquisition `(Slide 23)`.
-
----
-
-> [!question] Drill 3: Archaeological Markers of Advanced Cognition
-> Match the following lithic technologies and dates to their correct hominin species and cognitive implications: (A) Oldowan Tools, (B) Acheulean Tools, (C) Mousterian Tools.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:**
-> > * **Oldowan Tools (~2.4 million years ago):** Simple sharp-edged rocks used by *Homo habilis* `(Slide 5)`. Represents basic extractive tool use.
-> > * **Acheulean Tools (~1.6 million years ago):** Symmetrically crafted handaxes used by *Homo erectus* `(Slide 6)`. Indicates standardized mental templates and bilateral symmetry in motor planning.
-> > * **Mousterian Tools (~200,000 years ago):** Utilized the **Levallois technique** and used by Neanderthals (and early *Homo sapiens*) `(Slide 8)`. Requires sophisticated advance planning, hierarchical task decomposition, and working memory to shape core stones before flake removal.
-
----
-
-*COGS 101C Lecture 15 Study Guide — Fully Grounded in Source Slide Deck (Slides 1–26).*
+- [ ] Say why the origin of language is hard to date and list the five kinds of evidence ([[COGS 101C Lecture 15 Slides.pdf#page=2|S2]])
+- [ ] Match Oldowan, Acheulean and Mousterian tools to their makers and dates ([[COGS 101C Lecture 15 Slides.pdf#page=9|S9]])
+- [ ] Define a precondition and give the anatomical and social examples ([[COGS 101C Lecture 15 Slides.pdf#page=22|S22]])
+- [ ] Explain how the larynx differs in infants and adults and what the descent allows ([[COGS 101C Lecture 15 Slides.pdf#page=20|S20]], [[COGS 101C Lecture 15 Slides.pdf#page=21|S21]])
+- [ ] Define joint attention and what it requires you to know ([[COGS 101C Lecture 15 Slides.pdf#page=23|S23]])

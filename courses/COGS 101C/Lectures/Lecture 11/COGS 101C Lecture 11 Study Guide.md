@@ -1,151 +1,115 @@
-# COGS 101C — Lecture 11: Acquisition, Accent and Adaptation
+# COGS 101C Lecture 11: Acquisition, Accent and Adaptation
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture explores Second Language Acquisition (SLA) through the intersection of applied linguistics, cognitive science, and educational psychology. It breaks down foundational cognitive learning frameworks—specifically **Desirable Difficulty** and **Transfer Appropriate Processing**—and examines how an individual's native phoneme inventory is shaped by environmental neuroplasticity and mouth muscle development (using the DIVA model). The lecture details the cognitive mechanics of foreign accents, contrasting "standard pronunciation" goals with **comprehensibility** and **multimodality** (gestures and multisensory integration). Finally, it investigates listener-side perceptual adaptation to accented speech, comparing **Acoustic Cue-Based Processing** (incremental accumulation of VOT and suprasegmental cues) with **Holistic Perceptual Distance Processing** (template matching based on abstract distance metrics).
+## What this lecture is about
 
----
+Second language acquisition (SLA) is the field that studies how people learn languages after their first, and it moves between theory and classroom application ([[COGS 101C Lecture 11 Slides.pdf#page=3|S3]], [[COGS 101C Lecture 11 Slides.pdf#page=4|S4]]). Desirable difficulty and transfer appropriate processing are the two theory-application examples ([[COGS 101C Lecture 11 Slides.pdf#page=6|S6]], [[COGS 101C Lecture 11 Slides.pdf#page=8|S8]]). The second half is about accents: how a phoneme inventory shaped by our environment ([[COGS 101C Lecture 11 Slides.pdf#page=12|S12]]) leads to an accent ([[COGS 101C Lecture 11 Slides.pdf#page=14|S14]]), how speakers can be more comprehensible, and how listeners adapt to unfamiliar accents ([[COGS 101C Lecture 11 Slides.pdf#page=15|S15]], [[COGS 101C Lecture 11 Slides.pdf#page=16|S16]], [[COGS 101C Lecture 11 Slides.pdf#page=22|S22]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Second language acquisition as a field
 
-### Introduction to Second Language Acquisition (SLA)
-- **Definition & Interdisciplinary Nature:** SLA is the field studying how individuals learn a second language. It operates as a blend of Applied Linguistics, Cognitive Science, Educational Psychology, and Education Policies `(Slides 2–3)`.
-- **First vs. Second Language:** Humans almost always acquire their first language (FLA) natively. A primary goal in SLA research is creating learning environments modeled after natural first-language acquisition `(Slides 2–3)`.
-- **Action Research Paradigm:** SLA balances rigorous theory with practical application through **Classroom Action Research**, following a cyclical workflow: `Observation -> Theory -> Application -> Testing` `(Slides 3–4)`.
+We almost always acquire our first language and become a native speaker ([[COGS 101C Lecture 11 Slides.pdf#page=3|S3]]). Second language learners want learning environments much like the way a first language is acquired ([[COGS 101C Lecture 11 Slides.pdf#page=3|S3]]). SLA is a blend of applied linguistics, cognitive science, education psychology and education policy, among others ([[COGS 101C Lecture 11 Slides.pdf#page=3|S3]]).
 
-### Core Cognitive Learning Frameworks in SLA
-- **Desirable Difficulty (DD):**
-  - **Core Principle:** Some carefully facilitated effort or challenge is critically beneficial for long-term learning and memory retention `(Slides 5–6)`.
-  - **Application:** Translating hard, unfacilitated struggle into structured, scaffolded challenges in second language learning environments `(Slides 5–7)`.
-- **Transfer Appropriate Processing (TAP):**
-  - **Theoretical Definition:** Retention and retrieval are enhanced when the cognitive processes active during learning closely match the cognitive processes active during retrieval and subsequent real-world use `(Slides 8–9)`:
-    $$\text{Cognitive Processes}_{\text{Learning}} \approx \text{Cognitive Processes}_{\text{Retrieval/Use}}$$
-  - **Empirical Citation:** Lightbown & Han (2008) `(Slide 8)`.
-  - **Practical Implication:** Language classrooms must replicate the natural contexts and communicative goals where the target language is deployed (e.g., matching classroom exercises to social interactions) `(Slides 8–9)`.
+SLA cares about both theory and application, and action research is common ([[COGS 101C Lecture 11 Slides.pdf#page=4|S4]]). Classroom action research runs through four stages ([[COGS 101C Lecture 11 Slides.pdf#page=4|S4]]):
 
-### Phoneme Inventories, Neuroplasticity, and the DIVA Model
-- **Phonemic Shaping & Neuroplasticity:** 
-  - An individual's phoneme inventory is shaped directly by their linguistic environment `(Slide 12)`.
-  - Through neuroplasticity, the brain becomes highly specialized and sensitive to the specific acoustic sounds constantly experienced `(Slide 12)`.
-  - Concurrently, mouth and articulatory muscles develop motor programs to efficiently produce these frequent sounds `(Slide 12)`.
-- **Fossilization:**
-  - Learners master the common sound structures of their mother tongue. 
-  - Over time, these patterns become deeply entrenched, making the acquisition of novel phonemes exceptionally difficult—a state known as **fossilization** `(Slides 12, 14)`.
-- **The DIVA Model:**
-  - Introduced as a neurological and computational framework explaining how speech sound production and perception interact during language acquisition and accent formation `(Slide 13)`.
-- **Mechanics of Accents:**
-  - When learners attempt novel sounds in a second language, they rely on their built-in native phoneme inventory and native phonotactic rules, directly resulting in a foreign accent `(Slide 14)`.
+1. Observation
+2. Theory
+3. Application
+4. Testing
 
-### Comprehensibility vs. Standard Pronunciation & Multimodality
-- **Redefining Accent Correction:** 
-  - Linguistic perspectives dictate that foreign accents are not "errors" to be eradicated (as *everyone* speaks with an accent), but rather natural variations in speech `(Slide 15)`.
-  - The pedagogical target shifts from matching a rigid "standard" pronunciation to maximizing **comprehensibility** `(Slide 15)`.
-- **Comprehensibility Defined:**
-  - Focusing successfully on getting the core message through to the interlocutor, independent of whether the speaker adheres to standard pronunciation metrics `(Slide 15)`.
-- **Bidirectional Communication Responsibility:**
-  - *Speakers:* Focus on meaning expression, maintaining clear phonemic contrasts (e.g., distinguishing `/r/`, `/l/`, and `/w/` in "Medium Rare" vs. "Medium Well"), and employing multimodality `(Slides 16–17)`.
-  - *Listeners:* Accept that meaning can be successfully conveyed despite speech sound deviations, exercising patience and cognitive adaptation `(Slide 16)`.
-- **Multimodal Communication & Multisensory Integration:**
-  - Adding manual gestures and visual cues to speech engages multisensory integration and captures listener attention `(Slides 17–18)`.
-  - Attention modulates neural encoding, resulting in deeper memory creation and enhanced message comprehension `(Slide 18)`.
+## Desirable difficulty
 
-### Listener Adaptation Accounts to Accented Speech
-- **Rapid Plasticity:** Listeners can perceptually adapt to novel accents with exposure as brief as **4 minutes** (Clark and Garrett, 2004; Witteman et al., 2014) `(Slide 22)`.
-- **Account 1: Acoustic Cue-Based Processing**
-  - **Mechanism:** Listeners adapt by paying explicit attention to segmental and suprasegmental acoustic cues (e.g., Voice Onset Time [VOT], stress patterns) `(Slides 22–23, 25)`.
-  - **Temporal Dynamics:** Adaptation occurs incrementally through cumulative exposure to iterations of these acoustic variations, allowing listeners to progressively "get used to" the accent `(Slides 23, 25)`.
-- **Account 2: Holistic Perceptual Distance Processing**
-  - **Mechanism:** Listeners process accents holistically by evaluating abstract representations of all acoustic cues combined `(Slides 24–25)`.
-  - **Template Activation:** Cues serve as holistic markers that trigger a pre-existing "processing template" tailored to that specific accent `(Slides 24–25)`.
-  - **Distance Metric:** The template calculates the abstract perceptual distance between the target accent and the listener's native accent space `(Slides 24–25)`.
-  - **Temporal Dynamics:** Unlike incremental cue accumulation, processing benefits may emerge all at once once the holistic model is fully initialized (`"ready"`) `(Slide 24)`.
-  - **Open Theoretical Questions:** This account remains underexplored regarding whose representation space is utilized and what constitutes an "abstraction" or "holistic template" `(Slide 24)`.
+> [!definition] Desirable difficulty
+> Some carefully facilitated effort or challenge is beneficial for learning. ([[COGS 101C Lecture 11 Slides.pdf#page=6|S6]])
 
----
+The framing question is which studies you remember most, and whether they were easy or took good effort, versus which you struggle with most, and whether they were too hard or unfacilitated ([[COGS 101C Lecture 11 Slides.pdf#page=5|S5]]). The point is that carefully facilitated effort helps ([[COGS 101C Lecture 11 Slides.pdf#page=6|S6]]).
 
-## 2. Key Terminology & Comparative Taxonomy
-
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Second Language Acquisition (SLA)** | The interdisciplinary field (blending applied linguistics, cognitive science, and educational psychology) that investigates how individuals learn a second language, prioritizing both theoretical modeling and classroom action research `(Slides 2–4)`. |
-| **Desirable Difficulty (DD)** | A cognitive learning principle asserting that introducing carefully facilitated effort, friction, or challenge during learning significantly enhances long-term retention and mastery `(Slides 5–6)`. |
-| **Transfer Appropriate Processing (TAP)** | A cognitive retention principle stating that memory retrieval is maximized when the mental processes engaged during learning match the cognitive operations required during subsequent real-world retrieval and use `(Slides 8–9)`. |
-| **Neuroplasticity & Phoneme Shaping** | The brain's physiological capacity to reorganize neural pathways based on environmental sensory input, rendering neural circuits highly sensitive to the specific phonemes constantly heard in one's linguistic environment `(Slide 12)`. |
-| **Fossilization** | A cognitive and motor state in language acquisition where native language phoneme inventories and phonotactic rules become permanently entrenched, creating severe resistance to mastering novel phonetic sounds `(Slides 12, 14)`. |
-| **DIVA Model** | A neurocomputational framework modeling how sensory feedback and motor commands interact to shape speech production, phoneme inventories, and accent development `(Slide 13)`. |
-| **Comprehensibility** | A communicative metric focused entirely on whether a speaker's message successfully reaches the listener, independent of adherence to rigid "standard" pronunciation norms `(Slide 15)`. |
-| **Multimodality** | The integration of supplementary sensory channels (such as manual gestures and visual cues alongside vocal speech) to capture attention, trigger multisensory integration, and deepen memory creation `(Slides 17–18)`. |
-| **Acoustic Cue-Based Processing** | A listener adaptation account where processing of accented speech improves incrementally via cumulative exposure to fine-grained segmental and suprasegmental acoustic cues (e.g., Voice Onset Time, lexical stress) `(Slides 22–23, 25)`. |
-| **Holistic Perceptual Distance Processing** | A listener adaptation account where accented speech is processed by evaluating the global abstraction of acoustic cues against the listener's native accent, triggering a holistic template once perceptual distance is calculated `(Slides 24–25)`. |
-
----
-
-## 3. Structural Architecture & Systems Dynamics
+Three kinds of difficulty feed into desirable difficulty, which in turn leads to tailored, systematic and deliberate practice ([[COGS 101C Lecture 11 Slides.pdf#page=6|S6]]):
 
 ```mermaid
-graph TD
-    A["Incoming Foreign Accented Speech"] --> B{"Listener Adaptation Strategy"}
-    
-    B -->|"Acoustic Cue-Based Processing"| C["Focus on Segmental & Suprasegmental Cues"]
-    C --> C1["Track Voice Onset Time VOT & Stress"]
-    C1 --> C2["Incremental Cumulative Processing Benefits"]
-    C2 --> C3["Familiarization via Repeated Iterations"]
-
-    B -->|"Holistic Perceptual Distance Processing"| D["Process Global Abstraction of Cues"]
-    D --> D1["Measure Perceptual Distance from Native Accent"]
-    D1 --> D2["Trigger Holistic Processing Template"]
-    D2 --> D3["Batch Processing Benefits Upon Model Readiness"]
-
-    style A fill:#f9f,stroke:#333,stroke-width:2px
-    style B fill:#bbf,stroke:#333,stroke-width:2px
-    style C fill:#dfd,stroke:#333,stroke-width:2px
-    style D fill:#fdd,stroke:#333,stroke-width:2px
+flowchart TD
+    P["Practice Condition (context-related)"] --> DD((Desirable Difficulty))
+    L["Linguistic Difficulty (feature-related): Formal complexity, Functional complexity, Saliency, Semantic / formal relatedness"] --> DD
+    R["Learner-related Difficulty (individual difference): Prior knowledge, Cognitive aptitude, Motivation, Personality, Anxiety"] --> DD
+    DD --> T["Tailored Systematic and Deliberate Practice"]
 ```
+([[COGS 101C Lecture 11 Slides.pdf#page=6|S6]], Rogers and Leow, 2020)
 
----
+In practice, start from what has been hard in learning a new language, then ask how the desirable difficulty framework can be applied to it ([[COGS 101C Lecture 11 Slides.pdf#page=7|S7]]).
 
-## 4. Quantitative & Statistical Formalism
-*(No formal mathematical equations or statistical models are presented in the source lecture slides; conceptual frameworks are modeled via qualitative principles, cognitive loops, and theoretical accounts).*
+## Transfer appropriate processing
 
----
+> [!definition] Transfer appropriate processing
+> "We can better remember what we have learned if the cognitive processes that are active during learning are similar to those that are active during retrieval [for use]" (Lightbown & Han, 2008). ([[COGS 101C Lecture 11 Slides.pdf#page=8|S8]])
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+The example is learning to speak to your romantic partner: practice should resemble that actual use ([[COGS 101C Lecture 11 Slides.pdf#page=8|S8]]). Applying it to a classroom means asking how and where a second language is typically used, and what second-language classrooms and practices can do to match that usage ([[COGS 101C Lecture 11 Slides.pdf#page=9|S9]]).
 
-> [!question] Drill 1: Desirable Difficulty and TAP in SLA
-> A language instructor designs a vocabulary quiz where students must recognize words presented in an identical visual format to how they were practiced in class. However, students struggle during initial study because the instructor intentionally inserts scrambled-word generation tasks. According to lecture concepts, how do **Desirable Difficulty (DD)** and **Transfer Appropriate Processing (TAP)** interact here?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > - **Desirable Difficulty (DD)** applies to the initial study phase: the scrambled-word generation introduces a carefully facilitated cognitive challenge and effort that is beneficial for long-term learning and memory encoding `(Slides 5–6)`.
-> > - **Transfer Appropriate Processing (TAP)** governs the retrieval phase: memory is enhanced when cognitive processes active during learning match those active during retrieval `(Slide 8)`. If the test requires visual word recognition matching the scrambled generation or usage context, TAP is successfully satisfied, optimizing retrieval performance.
+## Accents
 
----
+### Your phoneme inventory
 
-> [!question] Drill 2: Phonemic Fossilization and the DIVA Model
-> An adult native speaker of Spanish learning English consistently pronounces the English /i/ (as in *ship*) using the Spanish phoneme inventory, resulting in a persistent accent. Using slide terminology, explain why this occurs and what mechanism prevents easy correction.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > - **Phoneme Shaping & Neuroplasticity:** The speaker's brain and mouth muscles were shaped by environmental neuroplasticity to master the sound inventory of their mother tongue (Spanish) `(Slide 12)`.
-> > - **Built-in Phonotactics:** When attempting novel sounds in a new language, learners try to produce them using their built-in phoneme inventory rather than acquiring new motor programs `(Slide 14)`.
-> > - **Fossilization:** Over time, these native production patterns become permanently entrenched, making the neurological production of new phonemes exceptionally difficult without specialized adaptation `(Slides 12, 14)`.
+The question to ask when learning a new language is which of its sounds are hard to pronounce, that is, which are not in your phoneme inventory ([[COGS 101C Lecture 11 Slides.pdf#page=11|S11]]). The inventory is shaped by the environment ([[COGS 101C Lecture 11 Slides.pdf#page=12|S12]]):
 
----
+- The brain becomes sensitive to the sounds we constantly hear, which is neuroplasticity ([[COGS 101C Lecture 11 Slides.pdf#page=12|S12]]).
+- Mouth muscles also develop to produce the common sounds we hear ([[COGS 101C Lecture 11 Slides.pdf#page=12|S12]]).
+- The result is fossilization ([[COGS 101C Lecture 11 Slides.pdf#page=12|S12]]).
 
-> [!question] Drill 3: Comprehensibility vs. Standard Pronunciation
-> A language student is excessively worried that their foreign accent makes their English sound "incorrect," prompting them to halt speaking entirely. Drawing on the lecture's definition of communication dynamics, how should this student and their listener reframe their approach?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > - **Shift to Comprehensibility:** The goal in accent modification is not to achieve rigid "standard" pronunciation, but to maximize **comprehensibility**—successfully getting the message across despite phonetic deviations `(Slide 15)`.
-> > - **Speaker Responsibility:** The speaker should focus on meaning expression and make clear phonemic distinctions for meaningfully different sounds (e.g., distinguishing `/r/`, `/l/`, and `/w/`) while employing **multimodality** (gestures and visual cues) to enhance memory creation via multisensory integration `(Slides 16–18)`.
-> > - **Listener Responsibility:** Listeners must actively participate by accepting that meaning can be expressed despite speech sound deviations and by exercising patience and rapid perceptual adaptation `(Slides 16, 21–22)`.
+> [!figure] Diagram: the DIVA model
+> A box-and-arrow diagram with a feedforward control system and a feedback control system, including maps such as the speech sound map, articulator map, auditory error map and somatosensory error map. It illustrates that somatosensory feedback and tongue muscle growth (the articulator matures) shape the phoneme inventory (Guenther, 2016). The individual boxes are not explained. ([[COGS 101C Lecture 11 Slides.pdf#page=13|S13]])
 
----
+### How accents arise
 
-> [!question] Drill 4: Listener Adaptation Accounts
-> A native English speaker listens to a heavily accented speaker for 5 minutes. Initially, comprehension is poor, but performance rapidly improves. Contrast how **Acoustic Cue-Based Processing** versus **Holistic Perceptual Distance Processing** would explain this listener adaptation.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > - **Acoustic Cue-Based Processing:** This account argues that adaptation happens incrementally. The listener pays close attention to segmental and suprasegmental acoustic cues (e.g., Voice Onset Time [VOT] and lexical stress). Through cumulative exposure to repeated iterations of these cues, the listener gets used to the accent step-by-step `(Slides 22–23, 25)`.
-> > - **Holistic Perceptual Distance Processing:** This account argues that the listener processes the accent globally by evaluating the abstraction of all cues. The cues act as markers triggering a holistic processing template based on the calculated perceptual distance between the target accent and the listener's native accent, with processing benefits unlocking collectively once the holistic model is primed `(Slides 24–25)`.
+With fossilized pronunciation, you master the sounds common in your mother tongue, but producing new sounds becomes hard ([[COGS 101C Lecture 11 Slides.pdf#page=14|S14]]). When you try to produce sounds in a new language, you use your built-in phoneme inventory and phonotactics, and the result is an accent ([[COGS 101C Lecture 11 Slides.pdf#page=14|S14]]).
+
+### Accents and comprehensibility
+
+> [!definition] Comprehensibility
+> Comprehensibility focuses on getting the message through, without focusing on whether the speaker is speaking in a "standard" way. ([[COGS 101C Lecture 11 Slides.pdf#page=15|S15]])
+
+Everyone has an accent, so having one is not a problem. The goal is not to "correct" an accent but to be more comprehensible ([[COGS 101C Lecture 11 Slides.pdf#page=15|S15]]). This differs from pronouncing things the "standard" way, because the target is the message, not conformity to a standard ([[COGS 101C Lecture 11 Slides.pdf#page=15|S15]]).
+
+> [!warning] Common confusion
+> Comprehensibility is not the same as sounding "standard". An accent is not an error to remove; the aim is to get the message through ([[COGS 101C Lecture 11 Slides.pdf#page=15|S15]]).
+
+Communication goes both ways, so there are two aspects ([[COGS 101C Lecture 11 Slides.pdf#page=16|S16]]):
+
+- Speakers and learners focus on expressing meaning and being more comprehensible ([[COGS 101C Lecture 11 Slides.pdf#page=16|S16]]).
+- Listeners accept that meaning can be expressed despite deviations in speech sounds, and are patient and understanding ([[COGS 101C Lecture 11 Slides.pdf#page=16|S16]]).
+
+### Speakers: being more comprehensible
+
+Speakers can do two things ([[COGS 101C Lecture 11 Slides.pdf#page=17|S17]]):
+
+1. Make clear distinctions between phonemes that are meaningfully different in that language. The example is Medium Rare versus Medium Well, which comes down to /r/ versus /l/ versus /w/ ([[COGS 101C Lecture 11 Slides.pdf#page=17|S17]]).
+2. Add extra context with more speech or visual cues, which is multimodality ([[COGS 101C Lecture 11 Slides.pdf#page=17|S17]]).
+
+Multimodality helps because memories are created through multisensory integration, and attention modulates this process. Adding gestures to speech gets people's attention and allows deeper memory creation ([[COGS 101C Lecture 11 Slides.pdf#page=18|S18]]).
+
+### Listeners: adapting to accents
+
+> [!figure] Screenshots: student comments about an instructor's accent
+> A set of Rate My Professor and r/UCSD comments in which students mention an instructor's accent as making lectures hard to understand, while one says attending lectures makes you get used to it. It raises the question of how listeners respond to accents. ([[COGS 101C Lecture 11 Slides.pdf#page=20|S20]])
+
+Listeners can adapt to different accents. One student comment puts it as attending lectures makes you get used to the accent ([[COGS 101C Lecture 11 Slides.pdf#page=21|S21]]). Adaptation can happen with exposure as short as 4 minutes (Clark and Garrett, 2004; Witteman et al., 2014) ([[COGS 101C Lecture 11 Slides.pdf#page=22|S22]]).
+
+Two accounts of how listeners adapt ([[COGS 101C Lecture 11 Slides.pdf#page=22|S22]]):
+
+| Account | What listeners do | Benefit pattern |
+| --- | --- | --- |
+| 1. Acoustic cue-based processing | Tune in on the detailed differences of phonemes (e.g. how long the voicing is for /b/ or /p/); attend to segmental and suprasegmental cues of an accent (e.g. VOT, stress) [[COGS 101C Lecture 11 Slides.pdf#page=22\|S22]] [[COGS 101C Lecture 11 Slides.pdf#page=23\|S23]] | Cumulative: exposure to iterations of these cues lets listeners "get used to" the accent and process it better incrementally [[COGS 101C Lecture 11 Slides.pdf#page=23\|S23]] |
+| 2. Holistic perceptual distance processing | Process accents holistically by processing the abstraction of all cues; cues trigger a holistic template for each accent, often a measure of how different the accent is from yours [[COGS 101C Lecture 11 Slides.pdf#page=24\|S24]] | Possibly all at once, once the model is ready, instead of incremental [[COGS 101C Lecture 11 Slides.pdf#page=24\|S24]] |
+
+The holistic account is still underexplored. Open questions: whose representation space is it, and what is meant by "abstraction" and "holistic template" ([[COGS 101C Lecture 11 Slides.pdf#page=24|S24]])?
+
+> [!example] Worked example
+> Hearing an accent that is new to you. On the cue-based account, you gradually get used to the particular cue differences (such as voicing length of /b/ or /p/) with each iteration. On the holistic account, you compare the abstraction of the accent with your own and build a template, and the benefit might arrive all at once when the template is ready ([[COGS 101C Lecture 11 Slides.pdf#page=23|S23]], [[COGS 101C Lecture 11 Slides.pdf#page=24|S24]]).
+
+Summary: cue-based means cumulative effects of acoustic cues, with adaptation by familiarizing with differences in those cues. Holistic means the difference between the holistic abstractions of the target accent and your own is measured to create processing templates suited to each accent ([[COGS 101C Lecture 11 Slides.pdf#page=25|S25]]).
+
+## Know for the exam
+
+- [ ] Define SLA and describe the classroom action research stages (observation, theory, application, testing) ([[COGS 101C Lecture 11 Slides.pdf#page=3|S3]], [[COGS 101C Lecture 11 Slides.pdf#page=4|S4]])
+- [ ] Define desirable difficulty and name the three kinds of difficulty that feed it ([[COGS 101C Lecture 11 Slides.pdf#page=6|S6]])
+- [ ] State transfer appropriate processing and apply it to second language classrooms ([[COGS 101C Lecture 11 Slides.pdf#page=8|S8]], [[COGS 101C Lecture 11 Slides.pdf#page=9|S9]])
+- [ ] Explain how the phoneme inventory is shaped (neuroplasticity, mouth muscles, fossilization) and how that produces an accent ([[COGS 101C Lecture 11 Slides.pdf#page=12|S12]], [[COGS 101C Lecture 11 Slides.pdf#page=14|S14]])
+- [ ] Distinguish comprehensibility from "standard" pronunciation ([[COGS 101C Lecture 11 Slides.pdf#page=15|S15]])
+- [ ] Describe what speakers (clear phoneme distinctions, multimodality) and listeners (acceptance, patience) each contribute ([[COGS 101C Lecture 11 Slides.pdf#page=16|S16]], [[COGS 101C Lecture 11 Slides.pdf#page=17|S17]], [[COGS 101C Lecture 11 Slides.pdf#page=18|S18]])
+- [ ] Compare the cue-based and holistic accounts of accent adaptation ([[COGS 101C Lecture 11 Slides.pdf#page=25|S25]])

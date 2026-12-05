@@ -1,129 +1,162 @@
-# COGS 101C — Lecture 14: Language & Thought
+# COGS 101C Lecture 14: Language & Thought
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture explores the intersection of linguistics and cognitive science, centering on the enduring debate of whether language shapes thought and perception (language-driven cognitive diversity). We trace the historical foundations from Edward Sapir and Benjamin Whorf, distinguishing between *linguistic determinism* (strong Whorfian hypothesis) and *linguistic relativism* (weak Whorfian hypothesis). We examine empirical paradigms investigating color categorization and perception—focusing on Berlin & Kay's universal color constraints, Kay & Kempton's (1984) Tarahumara-English study, and Winawer et al.'s (2007) "Russian Blues" study. Finally, we analyze the causal role of verbal working memory in mediating linguistic category effects via cognitive interference paradigms and discuss cross-cultural olfactory/gustatory lexicons (e.g., Jahai basic smell words).
+## What this lecture is about
 
----
+Languages cut up the world in different ways, for example by how many color words they have. The question is whether those differences change how speakers perceive and think, or whether they are only different labels on the same experience ([[COGS 101C Lecture 14 Slides.pdf#page=3|S3]]). It starts with the case for universal color categories, then states the Sapir-Whorf hypothesis in two versions, and tests it with color studies. The Russian Blues study (Winawer et al., 2007) is the one to know in detail ([[COGS 101C Lecture 14 Slides.pdf#page=29|S29]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Languages carve up color differently
 
-### Introduction to Language-Driven Cognitive Diversity (Slides 1–3)
-- **Core Premise:** Different languages partition the world in distinct ways (e.g., lexicalizing different boundaries for colors, spatial relations, or smells).
-- **The Central Question:** Does the specific way a language breaks up the world change the way its speakers think and perceive?
-- **Cognitive Diversity Hypothesis:** If language shapes thought, speakers of different languages will exhibit cognitive diversity, thinking and perceiving reality differently based on their linguistic structures (Slides 1–3).
+English has a huge color vocabulary, such as many named shades of red, shown beside a wheel of hues ([[COGS 101C Lecture 14 Slides.pdf#page=4|S4]]).
 
-### Universal Perceptual Constraints vs. Arbitrary Lexicalization (Slides 4–9)
-- **Berlin & Kay (1969) Cross-Cultural Study:** Investigated whether color terms are grounded in universal perceptual constraints or arbitrarily assigned.
-    - Sampled participants across 20 indigenous languages.
-    - **Methodology:** Step 1: List color names; Step 2: Indicate all color chips representing examples and identify the *best* example (Slides 4–5, 9).
-- **Hierarchy of Basic Color Terms:** Berlin & Kay proposed that basic color terms (e.g., black, brown, red) are predictable by the total number of color terms in a culture's lexicon:
-    - Universal baseline: All cultures possess terms for *black/dark* and *white/bright*.
-    - If a culture possesses three color terms, the third is invariably *red*, followed by predictable hierarchical additions (Slides 5, 9).
-- **Cross-Cultural Distribution:** Large-scale typological datasets (e.g., World Atlas of Language Structures - WALS) demonstrate universal constraints overlaid with cross-linguistic variations in color partitioning (Slides 7–8).
+> [!figure] Photo and chart set: shades of red, a color wheel and a wall of paint chips
+> A grid of named shades of red (Amaranth, Auburn, Burgundy, Candy Apple, Cardinal, Crimson, Ruby, Scarlet, Wine and others), a color wheel, and a photo of paint-chip samples. The point is that one language can slice a single region of color into many names. ([[COGS 101C Lecture 14 Slides.pdf#page=4|S4]])
 
-### The Sapir-Whorf Hypothesis: Determinism vs. Relativism (Slides 10–13)
-- **Historical Figures:**
-    - **Edward Sapir (1884–1939):** Anthropologist-linguist who laid foundational ideas regarding culture and linguistic structure (Slides 11, 13).
-    - **Benjamin Whorf (1897–1941):** Linguist who advanced the formal hypothesis that language structures constrain habitual thought (Slides 12–13).
-- **The Sapir-Whorf Hypothesis:** The theoretical proposition that the structure of a native language determines or affects a speaker's perception and categorization of experience (Slide 13).
-- **Dichotomous Interpretations:**
-    - **Linguistic Determinism (Strong Whorf):** Language defines and strictly limits the ways you can possibly think (language completely determines thought) (Slides 13, 15).
-    - **Linguistic Relativism (Weak Whorf):** Language affects habitual, frequent patterns of thought and attention, but does not strictly limit cognitive capacity (people can perceive distinctions outside their native categories if required) (Slides 13, 15).
+A first question is whether naming is arbitrary or grounded in universal perceptual constraints. Put another way: if naming is grounded, there should be a systematic relationship between the colors that different languages name. If not, the relationship should be arbitrary ([[COGS 101C Lecture 14 Slides.pdf#page=5|S5]]).
 
-### Empirical Paradigms: Tarahumara and the Blue-Green Boundary (Slides 14–17)
-- **Investigating Vocabulary Influence:** Does a lifetime of using specific lexical distinctions alter color perception? Do these perceptual differences persist even when language is *not* actively engaged (Slides 14–15)?
-- **Kay & Kempton (1984) Tarahumara Study:**
-    - **Cross-Linguistic Difference:** Tarahumara has a single lexeme (*siyo’name*) encompassing both blues and greens, whereas English maintains distinct terms (*blue* and *green*) (Slide 16).
-    - **Task:** Participants viewed 3 color chips and identified the "odd one out" under varying hue differences and boundary conditions (straddling vs. within category) (Slide 16).
-    - **Results:** English speakers exaggerated perceived color differences when chips crossed the blue-green lexical boundary; Tarahumara speakers did not show this categorical exaggeration (Slide 17).
-    - **Methodological Critique:** The task was difficult; English speakers may have abandoned purely perceptual strategies, adopting a verbal recoding strategy ("these two are greenish, this one is blue") (Slide 17).
+### Berlin & Kay (1969)
 
-### The "Russian Blues" Study & Verbal Interference (Slides 18–23)
-- **Winawer et al. (2007) Lexical Discrimination:**
-    - **Cross-Linguistic Difference:** Russian lacks a single umbrella term for blue; instead, it lexically segregates dark blue (*siniy*) from light blue (*goluboy*) as completely distinct basic categories (analogous to English *blue* vs. *pink* or *red* vs. *orange*) (Slide 18).
-    - **Methodology:** English and Russian speakers completed a speeded color discrimination task (Slide 19).
-    - **Results:** Russian speakers exhibited faster response times when two colors fell across distinct Russian categories (*siniy* vs. *goluboy*) compared to when they fell within the same category. English speakers tested on identical physical stimuli showed no category advantage (though English speakers were faster overall) (Slide 20).
-- **Working Memory Interference Manipulation (Slides 21–22):**
-    - To test whether online linguistic processing mediates this perceptual category advantage, participants performed the color discrimination task under dual-task interference:
-        - **Verbal Interference:** Memorizing a string of digits (e.g., `93842132`) (Slides 21–22).
-        - **Spatial Interference:** Remembering the spatial positions of squares in a grid (Slides 21–22).
-    - **Findings:**
-        - Verbal WM interference **completely eliminated** the performance difference between Russian and English speakers (Slide 22).
-        - Spatial WM interference had **no effect**, preserving the cross-linguistic performance gap (Slide 22).
-    - **Conclusion:** Category-based perceptual facilitation in speeded discrimination is directly tied to online verbal working memory activation (Slides 22–23).
+Berlin and Kay sampled participants from 20 indigenous languages. In step 1 participants listed their color names. In step 2 they indicated all the color chips that were examples of each name, and the best example ([[COGS 101C Lecture 14 Slides.pdf#page=5|S5]]). The chips come from the World Color Survey array of Munsell color chips, and the results are plotted on that grid ([[COGS 101C Lecture 14 Slides.pdf#page=6|S6]]).
 
-### Cross-Cultural Sensory Domains & Lexical Evolution (Slides 24–28)
-- **Beyond Color: Olfactory Lexicons in Jahai (Slide 24):**
-    - Spoken by the Jahai people (Southern Thailand and Northern Malaysia), this culture possesses rich, dedicated *basic smell words* (analogous to basic color terms in English), demonstrating that non-Western languages carve up sensory modalities (olfaction) with high lexical granularity (Majid & Burenhult, 2014; Slide 24).
-- **Concept Expressibility & Lexical Innovation (Slide 26):**
-    - Concepts lacking dedicated single-word labels remain entirely expressible through descriptive phrases or newly borrowed/invented terms (e.g., *Schadenfreude*, *Google*). Linguistic codes evolve and accumulate over generational time scales (Slide 26).
-- **Summary Takeaways:** Weak linguistic relativism is empirically supported in sensory domains (e.g., color perception and speeded discrimination across linguistic boundaries are mediated by verbal working memory) (Slide 27).
+> [!figure] Chart: English color names mapped onto the Munsell chip array
+> The top of the figure is the World Color Survey array of Munsell color chips. Below it, regions of that grid are labeled with English terms: Pink, Yellow, Orange, Red, Brown, Green, Blue, Purple. ([[COGS 101C Lecture 14 Slides.pdf#page=6|S6]])
 
----
-
-## 2. Key Terminology & Comparative Taxonomy
-
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Linguistic Determinism** | The strong Whorfian hypothesis asserting that the structural architecture of a native language strictly defines and limits the possible cognitive operations and perceptions available to a speaker. |
-| **Linguistic Relativism** | The weak Whorfian hypothesis stating that language affects habitual, frequent patterns of attention and thought without placing absolute limits on human cognitive or perceptual capacity. |
-| **Basic Color Terms** | Fundamentally distinct lexical items (e.g., black, white, red) identified in Berlin & Kay's cross-cultural research, exhibiting universal hierarchical emergence constraints based on lexicon size. |
-| **Berlin & Kay (1969) Paradigm** | A cross-cultural experimental method sampling indigenous languages to list color names, identify all matching color chips, and designate the best exemplar to test for universal perceptual constraints. |
-| **Kay & Kempton (1984) Paradigm** | A triad color-discrimination odd-one-out task comparing English speakers and Tarahumara speakers (who group blues and greens under *siyo’name*) to evaluate categorical perception effects. |
-| **Winawer et al. (2007) "Russian Blues"** | An empirical study demonstrating that Russian speakers—who lexically separate light blue (*goluboy*) from dark blue (*siniy*)—exhibit faster color discrimination across this boundary than within it. |
-| **Verbal Working Memory Interference** | A dual-task experimental manipulation (e.g., digit memorization) used to disrupt online linguistic recoding, proven to eliminate cross-linguistic color discrimination category advantages. |
-| **Spatial Working Memory Interference** | A control dual-task manipulation (e.g., grid position memorization) that fails to disrupt linguistic category advantages in color discrimination, establishing modality specificity. |
-| **Jahai Basic Smell Words** | Specialized olfactory lexicons identified among the Jahai people of Malaysia/Thailand, demonstrating dedicated basic vocabulary for smells comparable to basic color terms (Majid & Burenhult, 2014). |
-
----
-
-## 3. Structural Architecture & Systems Dynamics
+Berlin and Kay proposed that the basic color terms in a culture are predictable from how many color terms the culture has. All cultures have terms for black/dark and white/bright. If a culture has three color terms, the third is red, and further terms follow a fixed order ([[COGS 101C Lecture 14 Slides.pdf#page=9|S9]]).
 
 ```mermaid
-graph TD
-    A["Experimental Stimulus Presentation \n (Color Discrimination Triad)"] --> B{"Lexical Boundary Status"}
-    B -->|"Crosses Linguistic Boundary \n (e.g., Goluboy vs. Siniy)"| C["Category Advantage Activated \n (Faster Discrimination RT)"]
-    B -->|"Within Linguistic Boundary \n (e.g., Siniy vs. Siniy)"| D["Baseline Discrimination Speed"]
-    
-    C --> E{"Dual-Task Interference Control"}
-    E -->|"Verbal WM Interference \n (Digit Span Memorization)"| F["Category Advantage Eliminated \n (Performance Difference Abolished)"]
-    E -->|"Spatial WM Interference \n (Grid Position Memorization)"| G["Category Advantage Preserved \n (Cross-Linguistic Gap Remains)"]
+flowchart LR
+  I["I: White, Black"] --> II["II: Red"]
+  II --> III1["III: Grue (green/blue)"]
+  II --> III2["III: Yellow"]
+  II --> III3["III: Yellow-Green"]
+  III1 --> IV1["IV: Yellow"]
+  III2 --> IV2["IV: Grue (green/blue)"]
+  III3 --> IV3["IV: Blue"]
+  IV1 --> V["V: Green, Blue, Yellow"]
+  IV2 --> V
+  IV3 --> V
+  V --> VI["VI: Brown"]
+  VI --> VII["VII: Purple, Pink, Orange, Grey"]
 ```
 
----
+([[COGS 101C Lecture 14 Slides.pdf#page=9|S9]])
 
-## 4. Quantitative & Statistical Formalism
-*(Note: Lecture 14 focuses on qualitative frameworks, cross-cultural psycholinguistic taxonomies, and experimental reaction-time paradigms rather than formal mathematical proofs or statistical equations).*
+### Regier et al. (2007) and the world map
 
----
+Six languages' color naming is plotted on the chip array ([[COGS 101C Lecture 14 Slides.pdf#page=7|S7]]).
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+> [!figure] Charts: color naming in six languages on the Munsell array
+> Six panels (Wobé, Ivory Coast; Culina, Peru/Brazil; Iduna, Papua New Guinea; Buglere, Panama; Abidji, Ivory Coast; Gunu, Cameroon) each color the chip grid. Wobé uses mostly red and black regions. Iduna and Buglere add yellow and green, and Buglere also blue. Abidji and Gunu show more color regions still, including light blue and brown in Abidji. ([[COGS 101C Lecture 14 Slides.pdf#page=7|S7]])
 
-> [!question] Drill 1: Whorfian Hypothesis Classifications
-> Contrast *linguistic determinism* with *linguistic relativism*. What specific behavioral predictions does each framework make regarding human perception?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > - **Linguistic Determinism (Strong Whorf):** Proposes that language dictates and limits the absolute scope of human thought. *Prediction:* Speakers can only perceive sensory or conceptual differences if their native language provides distinct lexical categories for them (e.g., failing to perceive a color difference if the language uses a single umbrella term).
-> > - **Linguistic Relativism (Weak Whorf):** Proposes that language influences habitual attention and frequent patterns of thought without imposing strict cognitive boundaries. *Prediction:* Speakers attend more readily to distinctions encoded in their lexicon, but retain the underlying perceptual capacity to distinguish categories even when a single term is used.
+A world map plots how many basic color words each surveyed language has ([[COGS 101C Lecture 14 Slides.pdf#page=8|S8]]).
 
----
+| No. of basic color words | No. of languages |
+| --- | --- |
+| 3-4 | 20 |
+| 4.5-5.5 | 26 |
+| 6-6.5 | 34 |
+| 7-7.5 | 14 |
+| 8-8.5 | 6 |
+| 9-10 | 8 |
+| 11 | 11 |
 
-> [!question] Drill 2: Winawer et al. (2007) Experimental Logic
-> In the "Russian Blues" study by Winawer et al. (2007), Russian speakers exhibited faster color discrimination across the *goluboy*-*siniy* boundary than within it, whereas English speakers showed no category advantage. Why was the addition of a verbal working memory interference task critical for interpreting these results?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > The verbal interference task (memorizing a digit string) was critical because it tested whether online language activation mediates the observed perceptual category advantage. By flooding verbal working memory, the researchers demonstrated that the speed advantage for cross-boundary discrimination in Russian speakers disappeared. This proves that the effect is driven by active online linguistic coding rather than immutable, hardwired alterations in early sensory perception.
+([[COGS 101C Lecture 14 Slides.pdf#page=8|S8]])
 
----
+## The Sapir-Whorf hypothesis
 
-> [!question] Drill 3: Methodological Dissociation (Verbal vs. Spatial WM)
-> During the Winawer et al. (2007) dual-task experiments, why did researchers include *both* verbal working memory interference and spatial working memory interference conditions? What did the contrasting results prove?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > Researchers included both interference conditions as a methodological control for general cognitive load and task difficulty. 
-> > - **Verbal WM interference** knocked out the cross-linguistic performance difference between Russian and English speakers.
-> > - **Spatial WM interference** had no effect on the performance gap.
-> > This dissociation proved that the interference effect was specific to *linguistic/verbal* processes rather than being an artifact of general cognitive exhaustion, dual-task distraction, or spatial attentional overload.
+The next question flips direction: does the way a language carves up the world change the way its speakers think? ([[COGS 101C Lecture 14 Slides.pdf#page=10|S10]]) The idea comes from the anthropologist-linguist Edward Sapir (1884-1939) and the linguist Benjamin Whorf (1897-1941) ([[COGS 101C Lecture 14 Slides.pdf#page=11|S11]], [[COGS 101C Lecture 14 Slides.pdf#page=12|S12]]).
+
+> [!definition] Sapir-Whorf hypothesis
+> First advanced by Sapir in 1929 and developed by Whorf: the structure of a language determines a native speaker's perception and categorization of experience. ([[COGS 101C Lecture 14 Slides.pdf#page=13|S13]])
+
+It comes in a strong and a weak form.
+
+| Version | Claim | Prediction for color |
+| --- | --- | --- |
+| Linguistic determinism | Language defines the way you can possibly think (language determines thought). | People can only perceive differences between colors that their language categorizes differently. |
+| Linguistic relativism | Language affects habitual or frequent patterns of thought, but does not limit them. | People are more likely to attend to differences encoded in their language, but can still perceive differences between colors in the same linguistic category if needed. |
+
+([[COGS 101C Lecture 14 Slides.pdf#page=13|S13]], [[COGS 101C Lecture 14 Slides.pdf#page=15|S15]])
+
+> [!warning] Common confusion
+> Determinism says language limits what you can think. Relativism says language only shifts what you habitually attend to. Some version of relativism appears to hold for color ([[COGS 101C Lecture 14 Slides.pdf#page=27|S27]]). The definitions are at ([[COGS 101C Lecture 14 Slides.pdf#page=13|S13]], [[COGS 101C Lecture 14 Slides.pdf#page=15|S15]]).
+
+To test it, ask whether speakers of languages with different color terms perceive colors differently. If your language doesn't distinguish two colors, does that change how you perceive them, and does the difference persist even when language isn't being used? ([[COGS 101C Lecture 14 Slides.pdf#page=14|S14]])
+
+## Study 1: Kay & Kempton (1984), Tarahumara vs. English
+
+Tarahumara has one word (siyo'name) for blues and greens. English has separate words, blue and green ([[COGS 101C Lecture 14 Slides.pdf#page=16|S16]]).
+
+- **Task:** see 3 color chips and identify the "odd one out."
+- **Manipulation:** how different the hues were, and whether or not they straddled the green-blue categories ([[COGS 101C Lecture 14 Slides.pdf#page=16|S16]]).
+
+> [!figure] Chips and curves: the odd-one-out task and the blue-green boundary
+> Three similar blue-green chips are shown, as in the task. A plot of "Blue" and "Green" membership against wavelength marks a blue-green lexical-category boundary between unique blue (485 nm) and unique green (510 nm). ([[COGS 101C Lecture 14 Slides.pdf#page=16|S16]])
+
+**Result:** English speakers exaggerated the perceived differences between colors when they crossed the blue-green boundary. Tarahumara speakers did not ([[COGS 101C Lecture 14 Slides.pdf#page=17|S17]]).
+
+**Critique:** the task may simply have been difficult, so English speakers stopped using perceptual differences and thought, "these two are greenish and this one is blue" ([[COGS 101C Lecture 14 Slides.pdf#page=17|S17]]).
+
+## Study 2: Winawer et al. (2007), the "Russian Blues" study
+
+**Cross-linguistic difference.** Russian has a word for dark blue (siniy) and a separate word for light blue (goluboy). English has the words blue and green ([[COGS 101C Lecture 14 Slides.pdf#page=16|S16]]).
+
+**Design.** Participants were English and Russian speakers doing a color discrimination task with speeded response times. On each trial they saw a target and chose which of two stimuli matched it ([[COGS 101C Lecture 14 Slides.pdf#page=19|S19]]). The stimuli were blue chips numbered 5 to 12 along a lightness series, with the goluboy/siniy boundary falling between chips 8 and 9 ([[COGS 101C Lecture 14 Slides.pdf#page=19|S19]]).
+
+> [!figure] Schematic of stimuli and trial: a blue series with the goluboy/siniy boundary
+> A strip of blue chips from light to dark, numbered 5 to 12, with a dashed line marking the boundary between goluboy (lighter) and siniy (darker). A trial shows a target square on top and two squares below, asking which of the two matches the target. ([[COGS 101C Lecture 14 Slides.pdf#page=19|S19]])
+
+**Results.** Russian speakers were faster to discriminate two colors when they fell into different linguistic categories (one siniy, the other goluboy) than when they were from the same category (both siniy or both goluboy). English speakers tested on identical stimuli showed no category advantage in any condition, though they were faster overall ([[COGS 101C Lecture 14 Slides.pdf#page=20|S20]]).
+
+> [!figure] Bar charts: reaction time by category, Russian vs. English speakers
+> Two bar charts of mean reaction time for cross-category and within-category pairs. For Russian speakers the cross-category bar is clearly lower (faster) than the within-category bar. For English speakers the two bars are nearly equal, and both sit lower overall than the Russian bars. ([[COGS 101C Lecture 14 Slides.pdf#page=20|S20]])
+
+> [!warning] Common confusion
+> English speakers were faster overall, but that is not the result. The finding is the category advantage (cross-category faster than within-category), which only Russian speakers show ([[COGS 101C Lecture 14 Slides.pdf#page=20|S20]]).
+
+### Is the effect really about language? Interference tasks
+
+To test whether the effect depends on verbal processing, the same design was run with an added memory load. Participants had to remember a list of numbers (verbal), for example "93842132", or the positions of squares in a grid (spatial), while doing the task ([[COGS 101C Lecture 14 Slides.pdf#page=21|S21]]).
+
+- **Verbal working memory interference:** the difference between Russian and English speakers went away ([[COGS 101C Lecture 14 Slides.pdf#page=22|S22]]).
+- **Spatial working memory interference:** no effect; the difference between Russian and English speakers remained ([[COGS 101C Lecture 14 Slides.pdf#page=22|S22]]).
+
+So the perceptual differences seem to be tied to verbal working memory ([[COGS 101C Lecture 14 Slides.pdf#page=22|S22]]).
+
+> [!figure] Bar charts: reaction time by interference condition (none, spatial, verbal)
+> For each language group, bars for cross-category and within-category pairs under no interference, spatial interference and verbal interference. For Russian speakers the cross-category advantage is present with none and spatial interference and disappears under verbal interference. English speakers show no category advantage in any condition. ([[COGS 101C Lecture 14 Slides.pdf#page=22|S22]])
+
+**Conclusions:** categories in language affect performance on simple perceptual color tasks, and the effect is active in non-linguistic tasks (and can be disrupted by verbal interference) ([[COGS 101C Lecture 14 Slides.pdf#page=23|S23]]).
+
+> [!example] Worked example: predicting a similar study
+> The learning goals ask you to predict results for studies built like these. Suppose a language has one word for two shades and English has two words. Following the Winawer design, you would predict that English speakers are faster to discriminate pairs that cross their category boundary than pairs within it, and that this advantage disappears with verbal interference (digit memory) but not spatial interference (grid memory). Under determinism, the speakers of the one-word language could not discriminate the shades at all. (This prediction is my construction, not stated on a slide.) ([[COGS 101C Lecture 14 Slides.pdf#page=15|S15]], [[COGS 101C Lecture 14 Slides.pdf#page=22|S22]]).
+
+## Beyond color: smell, and some cautions
+
+The Jahai language, spoken by the Jahai people in Southern Thailand and Northern Malaysia, has "basic smell words" ([[COGS 101C Lecture 14 Slides.pdf#page=24|S24]]).
+
+> [!figure] Map and table: basic odor terms in Jahai (Majid & Burenhult, 2014)
+> A map of Orang Asli communities in Peninsular Malaysia beside a table of Jahai odor terms with approximate translations, such as 'to smell edible, tasty' (cooked food, sweets), 'to smell roasted', 'to stink' (feces, rotten meat, prawn paste), 'to be musty' (old dwellings, mushrooms, stale food), 'to have a stinging smell' (petrol, smoke, bat droppings) and 'to have a bloody smell which attracts tigers'. ([[COGS 101C Lecture 14 Slides.pdf#page=24|S24]])
+
+Color grouping differs too. When Majid asked Jahai speakers to group color chips by which are "similar," they paired colors like red and blue, and explained it with reasons like "Husband and wife go together." Such linguistic difficulties make this kind of work hard ([[COGS 101C Lecture 14 Slides.pdf#page=25|S25]]).
+
+Considerations before concluding too much ([[COGS 101C Lecture 14 Slides.pdf#page=26|S26]]):
+
+- Even without a word for a concept, it can often still be expressed, as in "paternal vs. maternal grandparents" ([[COGS 101C Lecture 14 Slides.pdf#page=26|S26]]).
+- New words are introduced to meet a need, borrowed or invented, such as Schadenfreude (taking pleasure in someone else's suffering) or Google ([[COGS 101C Lecture 14 Slides.pdf#page=26|S26]]).
+- These linguistic codes change and accumulate over long periods of time.
+
+## Takeaways
+
+Some version of linguistic relativism appears to be at play for some forms of perceiving and reasoning. Linguistic color categories can affect color perception. People are faster to perceive differences in color that cross a linguistic boundary, and the effect appears to be mediated by language, since linguistic interference knocks it out. So the way your language works might affect some aspects of how you think ([[COGS 101C Lecture 14 Slides.pdf#page=27|S27]]).
+
+In-class discussion: does the number of basic taste words limit your ability to distinguish tastes, and how does that relate to the linguistic relativity debate? The slide poses the question only ([[COGS 101C Lecture 14 Slides.pdf#page=28|S28]]).
+
+## Know for the exam
+
+- [ ] Understand that languages carve up the world in different ways ([[COGS 101C Lecture 14 Slides.pdf#page=29|S29]])
+- [ ] Define linguistic determinism vs. linguistic relativism ([[COGS 101C Lecture 14 Slides.pdf#page=29|S29]])
+- [ ] Interpret results for the Winawer et al. (2007) study ([[COGS 101C Lecture 14 Slides.pdf#page=29|S29]])
+- [ ] Make predictions about studies with similar experimental designs to studies discussed in lecture ([[COGS 101C Lecture 14 Slides.pdf#page=29|S29]])
+- [ ] State the Berlin & Kay claim: all cultures have black/dark and white/bright terms, and with three terms the third is red ([[COGS 101C Lecture 14 Slides.pdf#page=9|S9]])
+- [ ] Describe the Kay & Kempton task and result, and the critique of it ([[COGS 101C Lecture 14 Slides.pdf#page=17|S17]])
+- [ ] Explain why verbal, but not spatial, interference removes the Russian category advantage ([[COGS 101C Lecture 14 Slides.pdf#page=22|S22]])
