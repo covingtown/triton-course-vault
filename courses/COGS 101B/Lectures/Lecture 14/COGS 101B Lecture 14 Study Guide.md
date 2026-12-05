@@ -1,169 +1,158 @@
-# COGS 101B — Lecture 14: Review
+# COGS 101B Lecture 14: Review
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture provides a comprehensive, high-yield thematic synthesis of the entire COGS 101B curriculum, bridging historical paradigms of cognitive science with modern empirical models of learning, attention, memory, false autobiographical recall, and conceptual categorization. The syllabus arc traces the transition from strict behaviorism to the computational and transcendental methods of the Cognitive Revolution; maps associative and implicit learning systems; dissects attentional bottleneck, load, and binding frameworks; examines multi-store memory structures (sensory, working, and long-term systems along with synaptic/systems consolidation); dissects constructive memory errors, source misattributions, and the misinformation effect; and concludes with structural models of categorization (classical, prototype, exemplar, and theory-theory).
+## What this lecture is about
 
----
+The last lecture is a review of the whole class: a map of the topics to know for the final, organized as a list of topics (the guide groups them into eight units) ([[COGS 101B Lecture 14 Slides.pdf#page=3|S3]]). Each unit is a list of the terms, experiments and models that belong to it. The deck also gives nine practice questions and ends by asking how the science of learning, memory and attention should shape the way you study for the final ([[COGS 101B Lecture 14 Slides.pdf#page=25|S25]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+Gap: the deck has no new explanations. The practice questions carry no marked answers, so they are not answered here.
 
-### Historical Foundations & Behavioral Paradigms (Slides 3–10)
-- **History of Studying the Mind**: 
-  - *Pre-1880s / Introspectionism*: Early study relied on trained introspection (observing one's own thoughts). This failed because many cognitive operations occur unconsciously and subjective claims lack objective, falsifiable verification methods.
-  - *Behaviorism*: Rejected unobservable mental constructs, treating the mind as an unscrutable "black box." Focused exclusively on objective stimulus-response ($\text{S-R}$) pairings. Failed to account for complex, generative cognitive phenomena such as human language acquisition.
-  - *Cognitive Revolution & The Transcendental Method*: Adopted Immanuel Kant’s method of inference to the best explanation—observing observable behavioral data to work backward and mathematically/logically infer underlying unobservable mental mechanisms, information-processing architectures, and computational models.
-- **Learning Mechanics**:
-  - *Fixed Action Patterns & Non-associative Learning*: Innate behavioral sequences triggered by specific sign stimuli; non-associative forms include *habituation* (decreased behavioral response to repeated benign stimuli) and *sensitization* (increased response following noxious stimuli).
-  - *Classical Conditioning*: Pairing an unconditioned stimulus ($\text{US}$) with a neutral stimulus ($\text{NS}$) converts the $\text{NS}$ into a conditioned stimulus ($\text{CS}$) that elicits a conditioned response ($\text{CR}$). Involves involuntary, reflexive associations (Watson). Includes acquisition, extinction, spontaneous recovery, and preparatory/compensatory response theories.
-  - *Operant Conditioning*: Voluntary, goal-directed behaviors controlled by their environmental consequences. Modulated by reinforcement (increasing future probability) and punishment (decreasing probability), crossing with positive (stimulus presentation) and negative (stimulus removal) dimensions, guided by discriminative stimuli and various reinforcement schedules (fixed/variable, ratio/interval).
+## Housekeeping
 
-### Observational, Statistical, & Pattern Recognition (Slides 11–12)
-- **Advanced Learning Frameworks**:
-  - *Learning-Performance Distinction*: Competence or learning can occur without immediate overt behavioral manifestation; performance is constrained by motivational, motor, or contextual factors.
-  - *Expectancy Hypothesis & Rule Learning*: Organisms build internal cognitive expectancies about upcoming environmental events rather than relying purely on mechanical $\text{S-R}$ habit chains.
-  - *Observational Learning*: Social Cognitive Theory, imitation, over-imitation (fidelity of copying irrelevant actions), and generalized imitation.
-- **Pattern Recognition Architectures**:
-  - *Template Theory*: Matching an incoming sensory input against holistic stored structural templates in memory (suffers from inflexibility regarding scale, rotation, and variation).
-  - *Recognition by Components (RBC)*: Geons (geometric ions) serve as visual primitives; object recognition depends on identifying viewpoint-invariant volumetric primitives and their spatial arrangements.
-  - *Feature Nets & Word Superiority Effect*: Bottom-up feature detectors feed into letter detectors, bigram detectors, and word detectors, modulated top-down by resting activation levels and frequency/priming contexts.
+CAPES evaluations are open for both the course's instructor and the TA. If 75% of the class fills them out, everyone gets 3% extra credit ([[COGS 101B Lecture 14 Slides.pdf#page=2|S2]]).
 
-### Attention & Perceptual Selection (Slides 13–14)
-- **Attentional Functions & Bottleneck Models**:
-  - *Filtering Perceptual Information*: The cocktail party effect and dichotic listening experiments demonstrate selective attention and capacity limitations. Early selection models (filter before semantic analysis) vs. Late selection models (full semantic analysis before attenuation/filtering).
-  - *Perceptual Load Theory*: High-load tasks consume total attentional capacity early (acting like early selection), whereas low-load tasks leave spare capacity that spills over to process unattended distractors (acting like late selection).
-  - *Transient Attentional Failures*: Change blindness (failure to detect massive visual modifications across saccades/interruptions), inattentional blindness (missing unexpected objects when focused elsewhere), and attentional blink (temporal deficit in detecting a second target shortly after the first).
-- **Feature Binding & Executive Control**:
-  - *Feature Integration Theory (FIT)*: Preattentive stage extracts basic features automatically in parallel; focused attention stage binds features together into unified objects. Failures produce *illusory conjunctions* (e.g., seeing a green triangle as a red triangle when attention is overloaded).
-  - *Executive Control & Task Switching*: Controlled vs. automatic tasks; task switching introduces cognitive switching costs and residual attentional inertia ("attentional residue") when transitioning across successive task procedures.
+## Unit 1: History of studying the mind
 
-### Memory Systems & Structural Architecture (Slides 15–20)
-- **Sensory & Working Memory**:
-  - *Sperling’s Iconic Memory Experiments*: Full-report vs. partial-report methods proved that sensory memory possesses a massive capacity that decays rapidly within hundreds of milliseconds.
-  - *Modal Model & Short-Term Memory*: Digit span capacity limits ($7 \pm 2$ chunks), expandable via chunking.
-  - *Baddeley’s Working Memory Model*: 
-    - **Phonological Loop**: Handles verbal/auditory material; exhibits the *phonological similarity effect*, *word length effect*, and disruption via *articulatory suppression*.
-    - **Visuospatial Sketchpad**: Processes visual imagery and spatial layouts.
-    - **Central Executive**: Allocates attentional resources, switches tasks, and coordinates information flow.
-    - **Episodic Buffer**: Integrates information across modalities into coherent multidimensional episodes linked to long-term memory.
-- **Long-Term Memory & Consolidation**:
-  - *Serial Position Effect*: Primacy effect (items at list start transferred to LTM via rehearsal) and Recency effect (items at list end remain active in working memory).
-  - *Anterograde vs. Retrograde Amnesia*: Dissociations derived from patient H.M. (inability to form new declarative memories vs. loss of pre-existing memories).
-  - *Encoding & Retrieval Optimization*: Levels of Processing (deep semantic encoding vs. shallow structural processing), generation effect, spacing effect, transfer-appropriate processing, and state-dependent memory.
-  - *Consolidation*: Synaptic consolidation mediated by Hebbian learning and Long-Term Potentiation (LTP); Systems consolidation moving memories from hippocampal dependence to distributed neocortical representation (Standard vs. Multiple Trace Models).
+The history is a sequence of three answers to whether the mind can be studied ([[COGS 101B Lecture 14 Slides.pdf#page=5|S5]]).
 
-### Autobiographical Memory, Errors, & Concepts (Slides 21–24)
-- **Autobiographical Memory & False Memories**:
-  - *Reminiscence Bump*: Higher density of autobiographical memories from ages 10 to 30, explained by the self-image hypothesis, cultural life script hypothesis, and cognitive hypothesis.
-  - *False Memory Mechanisms*: DRM paradigm (Deese-Roediger-McDermott semantic intrusion lists), source misattribution, pragmatic inference, imagination inflation, misinformation effect (Loftus), and cryptomnesia.
-- **Concepts & Categorization Models**:
-  - *Classical View*: Categories defined by strict lists of necessary and sufficient conditions; fails due to typicality gradients, fuzzy boundaries, and atypical exemplars (e.g., 3-legged dogs, game definitions).
-  - *Prototype View*: Categorization based on comparison to an abstract statistical average or prototype embodying family resemblances.
-  - *Exemplar View*: Categorization based on comparison to a stored population of specific remembered past instances.
-  - *Theory-Theory*: Concepts function as intuitive explanatory theories about how the world works, integrating causal relationships rather than surface feature statistics.
+| Era | Position | Problem |
+| --- | --- | --- |
+| Until the early 1880s | The mind can't be studied. Introspection is observing your own thoughts. | Some thoughts are unconscious, and claims based on introspection can't be tested objectively. [[COGS 101B Lecture 14 Slides.pdf#page=5\|S5]] |
+| Behaviorism | Stimuli and behaviors are objectively observable, but the mind is a black box, so replace the mind with directly observable behavior. | Most complex behaviors (for example language) can't be explained in a satisfying way. [[COGS 101B Lecture 14 Slides.pdf#page=5\|S5]] |
+| Cognitive Revolution | To understand complex abilities, consider what observable behavior tells us about how the mind works. | The mental world can't be studied directly. [[COGS 101B Lecture 14 Slides.pdf#page=5\|S5]] |
 
----
+The Cognitive Revolution's solution is the **transcendental method**.
 
-## 2. Key Terminology & Comparative Taxonomy
+> [!definition] Transcendental method
+> Inference to the best explanation: use behavior to infer what is going on in the mind ([[COGS 101B Lecture 14 Slides.pdf#page=5|S5]]).
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Transcendental Method** | Working backward from observable behavioral output to logically and mathematically infer the hidden cognitive, computational, and information-processing operations of the unobservable mind. |
-| **Classical Conditioning** | Associative learning mechanism whereby a neutral stimulus ($\text{NS}$) is repeatedly paired with an unconditioned stimulus ($\text{US}$), causing the $\text{NS}$ to become a conditioned stimulus ($\text{CS}$) that elicits an involuntary conditioned response ($\text{CR}$). |
-| **Operant Conditioning** | Instrumental learning paradigm where the future probability of voluntary, goal-directed behavior is modified by its environmental consequences (reinforcements and punishments). |
-| **Feature Integration Theory (FIT)** | Treisman's two-stage model of attention proposing that basic visual features (color, orientation) are processed preattentively in parallel, requiring focused attention to bind features into coherent objects. |
-| **Perceptual Load Theory** | Lavie's model stating that early vs. late attentional selection depends on the task's perceptual load; high load consumes all capacity early, preventing distractor processing, while low load leaves spare capacity that automatically processes distractors. |
-| **Phonological Similarity Effect** | The empirical finding that working memory recall of visually presented similar-sounding letters or words is significantly worse than dissimilar-sounding items due to phonological loop confusions. |
-| **Articulatory Suppression** | The disruption of the phonological loop by forcing participants to repeat an irrelevant sound (e.g., "the, the, the"), which blocks subvocal rehearsal and eliminates the word length effect. |
-| **Transfer-Appropriate Processing** | The principle that memory retrieval is maximized when the cognitive processing operations engaged during encoding match the specific operations required during retrieval. |
-| **DRM Paradigm** | An experimental procedure (Deese-Roediger-McDermott) where participants study lists of semantic associates (e.g., bed, rest, awake) missing a central critical lure (e.g., sleep), resulting in high rates of false recognition for the non-presented lure. |
-| **Prototype View** | A model of conceptual categorization proposing that category membership is determined by comparing an incoming item to an abstracted prototype representing the central tendency or family resemblance of category members. |
-| **Theory-Theory** | The conceptual framework positing that human concepts do not merely rely on similarity statistics, but are structured like intuitive scientific theories incorporating causal explanations and deep relational mechanisms. |
+Information processing, the computer metaphor and cognitive models belong to this approach ([[COGS 101B Lecture 14 Slides.pdf#page=5|S5]]).
 
----
+## Unit 2: Implicit learning
 
-## 3. Structural Architecture & Systems Dynamics
+The unit's topics ([[COGS 101B Lecture 14 Slides.pdf#page=7|S7]]):
 
-```mermaid
-graph TD
-    A["Sensory Input"] --> B["Sensory Memory <br/> Iconic / Echoic"]
-    B -->|"Attention / Filtering"| C["Working Memory / STM"]
-    C -->|"Rehearsal & Encoding"| D["Long-Term Memory"]
-    
-    subgraph Attention["& Selection"]
-        C1["Early Selection Filter"] 
-        C2["Late Selection / Semantic Analysis"]
-        C3["Perceptual Load Allocation"]
-    end
+- Fixed action patterns.
+- Non-associative learning: habituation and sensitization.
+- Classical conditioning: information value; acquisition, extinction and spontaneous recovery; preparatory response theory and compensatory response theory; temporal arrangement of conditioning; generalization and discrimination. [[COGS 101B Lecture 14 Slides.pdf#page=7|S7]]
+- Operant conditioning: positive vs. negative, punishment vs. reinforcement; discriminative stimuli; schedules of reinforcement (variable vs. fixed, ratio vs. interval). [[COGS 101B Lecture 14 Slides.pdf#page=7|S7]]
 
-    subgraph Working["Memory Architecture"]
-        WM1["Phonological Loop"]
-        WM2["Visuospatial Sketchpad"]
-        WM3["Central Executive"]
-        WM4["Episodic Buffer"]
-    end
+### Classical vs. operant conditioning
 
-    subgraph Long-Term["Memory Taxonomy"]
-        LTM1["Explicit / Declarative <br/> Episodic & Semantic"]
-        LTM2["Implicit / Non-Declarative <br/> Priming & Conditioning"]
-    end
+Classical conditioning involves an involuntary, reflexive response to a stimulus. Operant behavior is more voluntary and is controlled by its consequences, so in operant conditioning the future probability of a behavior is affected by outcomes ([[COGS 101B Lecture 14 Slides.pdf#page=8|S8]]).
 
-    C -.-> WM3
-    WM3 ==> D
-    D -.-> LTM1
-    D -.-> LTM2
-```
+> [!definition] Classical conditioning
+> A neutral stimulus paired with a stimulus that elicits a response comes to elicit a response itself, for example learning by developing implicit associations between events. It is associated with John B. Watson ([[COGS 101B Lecture 14 Slides.pdf#page=9|S9]]).
 
----
+> [!warning] Common confusion
+> Telling the two apart: if a stimulus triggers a reflexive response, it is classical; if the behavior is voluntary and its likelihood changes because of what it produces, it is operant ([[COGS 101B Lecture 14 Slides.pdf#page=8|S8]]).
 
-## 4. Quantitative & Statistical Formalism
+### The operant 2x2
 
-While cognitive psychology heavily emphasizes experimental paradigms and information-processing models, signal detection and memory retention functions are formally expressed through mathematical frameworks:
+Reinforcement increases behavior and punishment decreases it. "Positive" means adding an outcome and "negative" means taking one away ([[COGS 101B Lecture 14 Slides.pdf#page=10|S10]]).
 
-- **Ebbinghaus Forgetting Curve**:
-  $$\text{Retention} = e^{-\frac{t}{S}}$$
-  where $t$ represents elapsed time and $S$ represents memory strength, showing logarithmic decay of memory over time unless reinforced via spaced practice.
+| | Negative: taking away | Positive: adding |
+| --- | --- | --- |
+| **Reinforcement: increase behavior** | An "undesirable" outcome does not occur as a consequence of behavior, and the behavior increases. Lever press → no shock | A "desirable" outcome occurs as a consequence of behavior, and the behavior increases. Lever press → food [[COGS 101B Lecture 14 Slides.pdf#page=10\|S10]] |
+| **Punishment: decrease behavior** | A "desirable" outcome does not occur as a consequence of behavior, and the behavior decreases. Lever press → no food | An "undesirable" outcome occurs as a consequence of behavior, and the behavior decreases. Lever press → shock [[COGS 101B Lecture 14 Slides.pdf#page=10\|S10]] |
 
-- **Signal Detection Theory ($d^\prime$)**:
-  $$d^\prime = Z(\text{Hit Rate}) - Z(\text{False Alarm Rate})$$
-  Quantifies a participant's perceptual sensitivity independent of their internal response bias ($\beta$).
+([[COGS 101B Lecture 14 Slides.pdf#page=10|S10]])
 
----
+## Unit 3: Observational learning, statistical learning and pattern recognition
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+Topics ([[COGS 101B Lecture 14 Slides.pdf#page=12|S12]]):
 
-> [!question] Drill 1: History of Cognitive Psychology
-> The first experiments in cognitive psychology were based on which methodological premise?
-> A. Mental events can only be studied directly by the person experiencing them via rigorous introspection.
-> B. Mental events must be inferred indirectly by analyzing observable participant behavior.
-> C. Mental events can be measured directly with absolute physical precision.
-> D. Mental events cannot be studied scientifically under any circumstance.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** B
-> > **Explanation:** Because the mind cannot be observed directly (ruling out A and C), and behaviorism's rejection of the mind was deemed insufficient for complex cognitive phenomena like language (ruling out D), the Cognitive Revolution adopted Kant's transcendental method: using observable behavior to infer internal mental processes (Option B).
+- Learning beyond behaviorism: the learning-performance distinction, the expectancy hypothesis, rule learning. [[COGS 101B Lecture 14 Slides.pdf#page=12|S12]]
+- Observational learning: imitation, social cognitive theory, over-imitation, generalized imitation.
+- Pattern recognition theories: template theory, recognition by components, modules, and feature nets (with the word superiority effect, bigram detectors and distributed representation). [[COGS 101B Lecture 14 Slides.pdf#page=12|S12]]
+- Statistical learning: the language experiment and translational probabilities.
 
----
+A practice question asks you to pick, from a list, which theories explain pattern recognition ([[COGS 101B Lecture 14 Slides.pdf#page=11|S11]]). The list mixes pattern-recognition theories with learning terms (expectancy hypothesis, learning-performance distinction, translational probabilities) from the same unit ([[COGS 101B Lecture 14 Slides.pdf#page=11|S11]], [[COGS 101B Lecture 14 Slides.pdf#page=12|S12]]).
 
-> [!question] Drill 2: Attentional Bottlenecks and Load
-> According to Perceptual Load Theory, why might a person walking through a quiet library notice a distant whispered conversation, whereas the same person inside a chaotic, packed rock concert would completely fail to notice someone calling their name?
-> A. The library represents a high-load environment that forces late selection, while the concert represents a low-load environment.
-> B. The library represents a low-load task that leaves spare attentional capacity to process unattended distractors, whereas the concert represents a high-load task that exhausts capacity early.
-> C. Sensory memory capacity expands during quiet conditions and contracts during loud conditions.
-> D. Attentional blink only occurs in musical environments.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** B
-> > **Explanation:** Perceptual Load Theory states that low-load tasks leave spare attentional capacity which spills over to process unattended background stimuli (acting like late selection), whereas high-load tasks consume all available perceptual capacity early (acting like early selection). Thus, a quiet library is low load (distractors processed), while a rock concert is high load (distractors filtered out early).
+## Unit 4: Attention
 
----
+Attention is organized by what it is for ([[COGS 101B Lecture 14 Slides.pdf#page=14|S14]]).
 
-> [!question] Drill 3: Working Memory Disruption
-> If a participant is asked to remember a visually presented list of letters while simultaneously repeating the spoken phrase "the, the, the" out loud, which specific component of working memory is most directly impaired, and what effect is blocked?
-> A. Visuospatial sketchpad; visuospatial imagery encoding
-> B. Central executive; task-switching costs
-> C. Phonological loop; the phonological similarity and word length effects
-> D. Episodic buffer; semanticizing memories
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** C
-> > **Explanation:** Repeating "the, the, the" is an *articulatory suppression* task. It occupies the phonological loop's articulatory rehearsal process, preventing subvocal rehearsal and blocking both the phonological similarity effect and the word length effect.
+| Function | Topics |
+| --- | --- |
+| Selecting relevant perceptual information | Cocktail party effect, dichotic listening results, selective attention and capacity limitations, change blindness, inattentional blindness, attentional blink, bottleneck models, early vs. late selection models, perceptual load theory [[COGS 101B Lecture 14 Slides.pdf#page=14\|S14]] |
+| Enhancing certain perceptual information | Spotlight metaphor, "pop-out effects" and visual capture, serial vs. parallel search, contextual cueing, schemas, same object advantage, increased perceived contrast [[COGS 101B Lecture 14 Slides.pdf#page=14\|S14]] |
+| Perceiving a coherent world | Feature binding, illusory conjunctions, feature integration theory, unilateral neglect and Balint's Syndrome [[COGS 101B Lecture 14 Slides.pdf#page=14\|S14]] |
+| Sustaining behavior and selecting appropriate actions | Divided attention, specific vs. general resources, executive control, tests of executive control, novelty of task, automatic vs. controlled tasks, task switching and switching costs, successive task procedure and attentional residue [[COGS 101B Lecture 14 Slides.pdf#page=14\|S14]] |
+
+([[COGS 101B Lecture 14 Slides.pdf#page=14|S14]])
+
+A practice question on change blindness offers the options that divided attention is possible when both tasks are easy, that selective attention enhances perception, that we need attention to bind features, that attention is limited so we see much less than we think, and "all of the above" ([[COGS 101B Lecture 14 Slides.pdf#page=13|S13]]). Each option names an idea from this unit ([[COGS 101B Lecture 14 Slides.pdf#page=14|S14]]).
+
+## Unit 5: Sensory, short-term and working memory
+
+Topics ([[COGS 101B Lecture 14 Slides.pdf#page=16|S16]]):
+
+- What memory is: encoding, storage, retrieval, forgetting; the modal model of memory; implicit memory (priming). [[COGS 101B Lecture 14 Slides.pdf#page=16|S16]]
+- Sensory memory: persistence of vision; iconic, echoic and haptic memory; Sperling's capacity and duration experiments, the recall method and the partial report procedure. [[COGS 101B Lecture 14 Slides.pdf#page=16|S16]]
+- Short-term and working memory: digit span, chunking, the capacity limit of short-term memory and its experiments. [[COGS 101B Lecture 14 Slides.pdf#page=16|S16]]
+- Baddeley's model of working memory: the phonological loop (phonological similarity effect, word length effect, articulatory suppression), the visuospatial sketchpad (visual imagery, brain decoding evidence), the central executive and the episodic buffer. [[COGS 101B Lecture 14 Slides.pdf#page=16|S16]]
+
+### Sperling's partial report, as a review question
+
+In Sperling (1960), people briefly saw a 3x4 grid of letters and, after it disappeared, reported about 3 letters. In the partial report version, arrows appeared immediately after the grid disappeared to indicate which line to report, and people still recalled 3-4 from that line ([[COGS 101B Lecture 14 Slides.pdf#page=15|S15]]). The question asks what this suggests about sensory memory, short-term memory, working memory and long-term memory ([[COGS 101B Lecture 14 Slides.pdf#page=15|S15]]).
+
+## Unit 6: Long-term memory, encoding and retrieval
+
+**Long-term memory** ([[COGS 101B Lecture 14 Slides.pdf#page=18|S18]]):
+
+- The serial position effect, with primacy and recency effects. It is the finding that, for a list of words presented one at a time, words at the beginning and end of the list are remembered best ([[COGS 101B Lecture 14 Slides.pdf#page=17|S17]]).
+- What was learned from HM; anterograde vs. retrograde amnesia.
+- Episodic vs. semantic memory; autobiographical memory, personal semantic memories, recognition memory, semanticizing memories, the remember/know procedure, future imagining, the constructive episodic simulation hypothesis. [[COGS 101B Lecture 14 Slides.pdf#page=18|S18]]
+
+**Encoding and retrieval** ([[COGS 101B Lecture 14 Slides.pdf#page=20|S20]]):
+
+| Theme | Topics |
+| --- | --- |
+| Learning type and depth | Incidental vs. intentional learning; levels of processing [[COGS 101B Lecture 14 Slides.pdf#page=20\|S20]] |
+| Factors that aid encoding: creating connections | Imagery, paired associate learning, self-reference effect, benefit for survival information [[COGS 101B Lecture 14 Slides.pdf#page=20\|S20]] |
+| Factors that aid encoding: active creation | Generation effect, retrieval practice and the testing effect, spacing effect [[COGS 101B Lecture 14 Slides.pdf#page=20\|S20]] |
+| Factors that aid encoding: organization | Recall by groups, presenting material in an organized way, a meaningful framework [[COGS 101B Lecture 14 Slides.pdf#page=20\|S20]] |
+| Matching encoding and retrieval | Transfer appropriate processing, encoding specificity and state-dependent memory, retrieval cues [[COGS 101B Lecture 14 Slides.pdf#page=20\|S20]] |
+| Memory consolidation | Synaptic consolidation (Hebbian learning, long term potentiation); system consolidation (Standard and Multiple Trace models) [[COGS 101B Lecture 14 Slides.pdf#page=20\|S20]] |
+
+([[COGS 101B Lecture 14 Slides.pdf#page=20|S20]])
+
+A practice question on logo drawing makes the encoding point: the question has a blank for "(two words)" describing how logos are learned and a blank for "(one word) to learn"; the setup says the way material is processed seems to determine whether it is remembered, while the one-word blank "doesn't add much" ([[COGS 101B Lecture 14 Slides.pdf#page=19|S19]]).
+
+## Unit 7: Autobiographical memory, memory errors and false memories
+
+Topics ([[COGS 101B Lecture 14 Slides.pdf#page=22|S22]]):
+
+- Autobiographical memory: the reminiscence bump (self-image hypothesis, cultural life script hypothesis, cognitive hypothesis); memory and emotion findings; flashbulb memories and the narrative rehearsal hypothesis. [[COGS 101B Lecture 14 Slides.pdf#page=22|S22]]
+- Memory errors: memory is the memory of the event plus schemas; the War of the Ghosts experiment and the waiting room experiment. [[COGS 101B Lecture 14 Slides.pdf#page=22|S22]]
+- False memories: source misattribution, unconscious inference, the DRM paradigm, pragmatic inference, cryptomnesia; the misinformation effect and Loftus's experiments and explanations; causing false memories (bogus evidence experiments, imagination inflation); real-world implications (false memory implantation, effects on the trustworthiness of eyewitness testimony, the post-identification feedback effect, the reconsolidation hypothesis); the Mandela Effect and its cognitive explanation. [[COGS 101B Lecture 14 Slides.pdf#page=22|S22]]
+- Exceptional memory: savants and mnemonists, the method of loci, highly superior autobiographical memory. [[COGS 101B Lecture 14 Slides.pdf#page=22|S22]]
+
+## Unit 8: Knowledge, concepts and categories
+
+Topics ([[COGS 101B Lecture 14 Slides.pdf#page=24|S24]]): concepts vs. categories; the models of conceptualization (the classic view with typicality, the prototype view with family resemblance, the exemplar view, theory theory); the privileged "basic" level of the hierarchy; semantic network models, cognitive economy, sentence verification tasks, and the lexical decision task.
+
+The classic view works with lists of necessary and sufficient conditions, and a practice question lists why that fails against evidence ([[COGS 101B Lecture 14 Slides.pdf#page=23|S23]]):
+
+- The lists don't account for variation (a three-legged dog).
+- Some concepts, such as games, are hard to turn into necessary and sufficient condition lists. [[COGS 101B Lecture 14 Slides.pdf#page=23|S23]]
+- Graded category membership isn't accounted for (carrots are more "vegetables" than pumpkins). [[COGS 101B Lecture 14 Slides.pdf#page=23|S23]]
+
+The question also lists the statement that technically correct definitions "feel weird" to apply in all situations (calling a priest a bachelor) ([[COGS 101B Lecture 14 Slides.pdf#page=23|S23]]).
+
+## Using the course to study
+
+The final slide asks what the course's findings on learning, memory and attention imply for studying ([[COGS 101B Lecture 14 Slides.pdf#page=25|S25]]). Not explained in lecture: it states the question only. The encoding topics listed in Unit 6, such as retrieval practice, the testing effect, the spacing effect, the generation effect, and organization, are the course's named factors that aid encoding ([[COGS 101B Lecture 14 Slides.pdf#page=20|S20]]).
+
+## Know for the exam
+
+- [ ] Explain how views of studying the mind moved from introspection to behaviorism to the Cognitive Revolution, and define the transcendental method ([[COGS 101B Lecture 14 Slides.pdf#page=5|S5]]).
+- [ ] Distinguish classical from operant conditioning, and fill in the reinforcement/punishment by positive/negative grid with the lever-press examples ([[COGS 101B Lecture 14 Slides.pdf#page=8|S8]], [[COGS 101B Lecture 14 Slides.pdf#page=10|S10]]).
+- [ ] Define every term in the implicit-learning list ([[COGS 101B Lecture 14 Slides.pdf#page=7|S7]]).
+- [ ] Name the theories of pattern recognition: template theory, recognition by components, modules, and feature nets ([[COGS 101B Lecture 14 Slides.pdf#page=12|S12]]).
+- [ ] Describe each attention topic by function: selecting, enhancing, binding and sustaining ([[COGS 101B Lecture 14 Slides.pdf#page=14|S14]]).
+- [ ] Describe Sperling's whole-report and partial-report results ([[COGS 101B Lecture 14 Slides.pdf#page=15|S15]]), and the parts of Baddeley's working memory model ([[COGS 101B Lecture 14 Slides.pdf#page=16|S16]]).
+- [ ] Define the serial position effect, primacy and recency ([[COGS 101B Lecture 14 Slides.pdf#page=17|S17]]), and anterograde vs. retrograde amnesia ([[COGS 101B Lecture 14 Slides.pdf#page=18|S18]]).
+- [ ] List the factors that aid encoding, and explain transfer appropriate processing, encoding specificity and the two kinds of consolidation ([[COGS 101B Lecture 14 Slides.pdf#page=20|S20]]).
+- [ ] Name unconscious inference and pragmatic inference among the false-memory topics, and describe the false-memory topics in Unit 7 ([[COGS 101B Lecture 14 Slides.pdf#page=21|S21]], [[COGS 101B Lecture 14 Slides.pdf#page=22|S22]]).
+- [ ] Compare the classic, prototype, exemplar and theory views of concepts, and give the evidence against the classic view ([[COGS 101B Lecture 14 Slides.pdf#page=23|S23]], [[COGS 101B Lecture 14 Slides.pdf#page=24|S24]]).
