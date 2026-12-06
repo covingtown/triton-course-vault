@@ -278,3 +278,8 @@ a.report:hover { color: var(--accent); }
   border-color: var(--accent); font-weight: 600; }
 main.report-page .meta { margin-bottom: 1.2rem; }
 .report-form .hint { margin: 0; color: var(--muted); font-size: .88rem; }
+
+/* ---------- course page: left sidebar (shares the guide's contents styling) ---------- */
+.guide-wrap main.course { padding-top: 1.2rem; }
+main.course h2#lectures { margin-top: 1.6rem; }
+aside .toc li.l3 a { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

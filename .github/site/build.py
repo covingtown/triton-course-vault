@@ -548,7 +548,7 @@ def course_page(c):
                                   f"{n} study guide{'s' * (n != 1)}") if x)
     out = [f'<h1><span class="code">{esc(c["code"])}</span> {esc(c["title"])}</h1>', f'<p class="meta">{esc(meta)}</p>',
            f'<section class="course-search"><div id="pagefind" data-course="{esc(c["code"])}"></div></section>',
-           '<ol class="lectures">']
+           '<h2 id="lectures">Lectures</h2><ol class="lectures">']
     for g in c["guides"]:
         pv = f'<span class="preview">{esc(g["preview"])}</span>' if g.get("preview") else ""
         out.append(f'<li><a href="{rel_url(dest, out_path(g["rel"]))}"><span class="num">{esc(g["label"])}</span>'
@@ -556,15 +556,26 @@ def course_page(c):
                    f'<span class="rt">{g.get("minutes", "")} min</span></a></li>')
     out.append("</ol>")
     out.append(f'<p class="report-line">{report_link(dest, c["code"] + ": " + c["title"])}</p>')
+    out.append('<section class="readings"><h2 id="readings">Assigned readings</h2>')
     if c.get("readings"):
-        out.append('<section class="readings"><h2>Assigned readings</h2>'
-                   '<p class="hint">Not included here: use your own course copy.</p><ul>')
+        out.append('<p class="hint">Not included here: use your own course copy.</p><ul>')
         for apa, labels in c["readings"]:
             used = f'<span class="rlec">{esc(", ".join(labels))}</span>' if labels else ""
             out.append(f'<li><p class="apa">{apa_html(apa)}</p>{used}</li>')
-        out.append("</ul></section>")
-    crumbs = [("Courses", "index.html"), (c["code"], None)]
-    page(dest, f'{c["code"]}: {c["title"]}', f'<main class="course">{"".join(out)}</main>', "course", crumbs,
+        out.append("</ul>")
+    else:
+        out.append('<p class="hint">No listed readings for this course.</p>')
+    out.append("</section>")
+    # Left sidebar, styled like a guide's contents: each lecture's guide, then the readings.
+    lecs = "".join(f'<li class="l3"><a href="{rel_url(dest, out_path(g["rel"]))}" title="{esc(g["title"])}">'
+                   f'{esc(g["label"])}{": " + esc(g["title"]) if g["title"] else ""}</a></li>' for g in c["guides"])
+    side = ('<details class="toc" open><summary>Contents</summary><ol>'
+            f'<li class="l2"><a href="#lectures">Lectures</a></li>{lecs}'
+            '<li class="l2"><a href="#readings">Assigned readings</a></li></ol></details>')
+    crumbs = crumbs_html(dest, [("Courses", "index.html"), (c["code"], None)], "crumbs side-crumbs")
+    page(dest, f'{c["code"]}: {c["title"]}',
+         f'<div class="guide-wrap"><aside><div class="side">{crumbs}{side}</div></aside>'
+         f'<main class="course">{"".join(out)}</main></div>', "course", "",
          extra_head=PAGEFIND_HEAD.format(root=rel_url(dest, "index.html")[: -len("index.html")]),
          desc=f'{n} lecture study guides for {c["code"]} {c["title"]} at UC San Diego.')
 
