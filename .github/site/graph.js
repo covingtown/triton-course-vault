@@ -37,7 +37,7 @@
 
   // Forces, as in Obsidian's graph view: each is a multiple of the starting value, set from
   // the cog menu and kept in this browser.
-  var F = { center: 1, link: 1, repel: 1, distance: 1 }, heat = 0;
+  var F = { center: 1, link: 1, repel: 1, distance: 1 }, live = false, homing = false, steps = 0;
   try {
     var saved = JSON.parse(localStorage.getItem("tcv-graph") || "{}");
     for (var key in F) if (saved[key] >= .2 && saved[key] <= 3) F[key] = saved[key];
@@ -62,13 +62,41 @@
       var d = Math.sqrt(x * x + y * y + z * z) || 1, s = .04 * F.link * (d - REST[q.kind] * F.distance) / d;
       p.dx += x * s; p.dy += y * s; p.dz += z * s; q.dx -= x * s; q.dy -= y * s; q.dz -= z * s;
     });
+    var most = 0;  // the furthest any node moved this step
     nodes.forEach(function (n) {
       if (n === held) return;
       // Nodes with many links are damped while live, so stiff settings don't make them shake.
       var soft = damped ? Math.min(1, .8 / (.04 * F.link * n.links + .05 * F.center + .05)) : 1;
       var d = Math.sqrt(n.dx * n.dx + n.dy * n.dy + n.dz * n.dz) || 1, s = Math.min(d * soft, cap) / d;
       n.x += n.dx * s; n.y += n.dy * s; n.z += n.dz * s;
+      most = Math.max(most, d * s);
     });
+    return most;
+  }
+
+  // One frame of movement. Three cases: a node is being dragged (the forces pull the others
+  // after it), a slider moved (the forces find a new resting shape), or something was let go
+  // (every node eases back to its resting place, however far away it was left).
+  var changing = false;
+  function settle() {
+    if (homing) {
+      var far = 0;
+      nodes.forEach(function (n) {
+        var x = n.rest[0] - n.x, y = n.rest[1] - n.y, z = n.rest[2] - n.z;
+        far = Math.max(far, Math.abs(x), Math.abs(y), Math.abs(z));
+        n.x += x * .12; n.y += y * .12; n.z += z * .12;
+      });
+      if (far < rxz * .001) {
+        nodes.forEach(function (n) { n.x = n.rest[0]; n.y = n.rest[1]; n.z = n.rest[2]; });
+        homing = live = false;
+      }
+      return;
+    }
+    // The step limit follows the size of the graph, and shrinks after a while so a stiff
+    // setting can't keep it trembling.
+    var moved = tick(rxz * .012 * Math.pow(.99, Math.max(0, steps++ - 200)), true);
+    if (changing) nodes.forEach(function (n) { n.rest = [n.x, n.y, n.z]; });
+    if (moved < rxz * .0002 && !held) live = changing = false;
   }
 
   // The i-th of n points spread evenly over a sphere of radius r around a center.
@@ -102,10 +130,17 @@
       place(d, [m[0] * .5, m[1] * .5, m[2] * .5]);
     });
     edges.forEach(function (e) { e[0].links++; e[1].links++; });
+    var mine = {};
+    for (var key in F) { mine[key] = F[key]; F[key] = 1; }
     for (var k = 0; k < 300; k++) tick(20 * (1 - k / 320));
     var mid = [0, 0, 0];
     nodes.forEach(function (n) { mid[0] += n.x / N; mid[1] += n.y / N; mid[2] += n.z / N; });
-    nodes.forEach(function (n) { n.x -= mid[0]; n.y -= mid[1]; n.z -= mid[2]; });
+    nodes.forEach(function (n) { n.x -= mid[0]; n.y -= mid[1]; n.z -= mid[2]; n.home = [n.x, n.y, n.z]; });
+    var own = false;
+    for (var f in F) { F[f] = mine[f]; own = own || mine[f] !== 1; }
+    fit();
+    for (var j = 0; own && j < 300; j++) tick(rxz * .012, true);
+    nodes.forEach(function (n) { n.rest = [n.x, n.y, n.z]; });
     fit();
   }
 
@@ -121,13 +156,20 @@
     });
   }
 
-  // Let the forces act again, after a drag or a slider change.
-  function wake(h) {
-    heat = Math.max(heat, h);
+  // Start moving: "drag" while a node is held, "forces" after a slider change, "back" after
+  // letting go, and "defaults" to return to the starting shape.
+  function wake(why) {
+    live = true; steps = 0;
+    homing = why === "back" || why === "defaults";
+    if (why === "forces") changing = true;
+    if (why === "defaults") {
+      changing = false;
+      nodes.forEach(function (n) { n.rest = n.home.slice(); });
+    }
     if (calm && !held) {  // reduced motion: jump to the result
-      for (; heat > .02; heat *= .97) tick(20 * heat, true);
+      for (var i = 0; live && i < 600; i++) settle();
       redraw();
-    } else if (calm) redraw();
+    } else if (calm) { settle(); redraw(); }
     else start();
   }
 
@@ -252,16 +294,16 @@
     if (t - last < 33) return;  // about 30 frames a second
     var dt = Math.min(t - last, 100);
     last = t;
-    if (heat > .02) { tick(20 * heat, true); if (!held) heat *= .97; }
+    if (live) settle();
     if (!still) {
       if (!hover && !drag && !held) angle += dt * .00004;  // a full turn in about 2.5 minutes
       if (t - born > 3000) grown = true;
       signals(t, dt);
     }
     draw(t);
-    if (still && heat <= .02) stop();
+    if (still && !live) stop();
   }
-  function start() { if ((!still || heat > .02) && !calm && !raf && !document.hidden) raf = requestAnimationFrame(frame); }
+  function start() { if ((!still || live) && !calm && !raf && !document.hidden) raf = requestAnimationFrame(frame); }
   function stop() { cancelAnimationFrame(raf); raf = 0; }
   document.addEventListener("visibilitychange", function () { document.hidden ? stop() : start(); });
 
@@ -327,7 +369,7 @@
     if (held) {
       pull(held, fromMiddle(e));
       hover = held; tip.hidden = true;
-      wake(.6);
+      wake("drag");
       return;
     }
     angle -= dx * .006;
@@ -340,7 +382,7 @@
     if (held) {
       var wasMoved = moved;
       held = null;
-      if (wasMoved) { setHover(null); wake(1); }
+      if (wasMoved) { setHover(null); wake("back"); }
     }
     delete touches[e.pointerId];
     var left = Object.keys(touches)[0];
@@ -372,17 +414,17 @@
     if (!panel.hidden && !panel.contains(e.target) && e.target !== cog) openForces(false);
   });
   addEventListener("keydown", function (e) { if (e.key === "Escape") openForces(false); });
-  function setForces() {
+  function setForces(why) {
     localStorage.setItem("tcv-graph", JSON.stringify(F));
     reset.disabled = false;
-    if (nodes) wake(.7);
+    if (nodes) wake(why);
   }
   sliders.forEach(function (i) {
-    i.addEventListener("input", function () { F[i.name] = +i.value; setForces(); });
+    i.addEventListener("input", function () { F[i.name] = +i.value; setForces("forces"); });
   });
   document.getElementById("graph-defaults").addEventListener("click", function () {
     for (var key in F) F[key] = 1;
-    showForces(); setForces();
+    showForces(); setForces("defaults");
   });
 
   // The canvas sits behind the page, so pointer events are read from the document and
