@@ -1,18 +1,22 @@
-// Home page background: the vault as a slowly drifting graph (courses and their lectures).
-// Data comes from graph.json, written by build.py. No libraries.
+// Home page background: the vault as a slowly turning 3D network (school, departments,
+// courses, lectures). Data comes from graph.json, written by build.py. No libraries.
 (function () {
   var canvas = document.getElementById("graph");
   if (!canvas) return;
   var tip = document.getElementById("graph-tip");
   var ctx = canvas.getContext("2d");
-  var still = matchMedia("(prefers-reduced-motion: reduce)").matches ||
-              matchMedia("(max-width: 700px), (pointer: coarse)").matches;
+  var calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var still = calm || matchMedia("(max-width: 700px), (pointer: coarse)").matches;
+  var RADIUS = [9, 7, 5, 2.6], REST = [0, 120, 110, 75];  // by kind: school, department, course, lecture
   var nodes, edges, W = 0, H = 0, raf = 0, last = 0, hover = null;
+  var angle = .6, born = 0, rxz = 1, ry = 1, grown = still;
 
   fetch(canvas.dataset.src).then(function (r) { return r.json(); }).then(function (g) {
     nodes = g.nodes;
     edges = g.edges.map(function (e) { return [nodes[e[0]], nodes[e[1]]]; });
-    layout();
+    layout3d();
+    size();
+    draw(0);
     start();
   }).catch(function () {});
 
@@ -23,75 +27,84 @@
     ctx.setTransform(d, 0, 0, d, 0, 0);
   }
 
-  // Course hubs sit on a jittered grid over the whole window; lectures start around their hub.
-  function layout() {
-    size();
-    var hubs = nodes.filter(function (n) { return n.hub; });
-    var cols = Math.max(2, Math.round(Math.sqrt(hubs.length * W / H)));
-    var rows = Math.ceil(hubs.length / cols), byGroup = {};
-    hubs.forEach(function (h, i) {
-      var inRow = Math.min(cols, hubs.length - Math.floor(i / cols) * cols);
-      h.ax = W * ((i % cols) + .5 + (i * 7 % 5 - 2) * .06) / inRow;
-      h.ay = H * (Math.floor(i / cols) + .5 + (i * 3 % 5 - 2) * .07) / rows;
-      h.x = h.ax; h.y = h.ay; h.hue = Math.round(i * 137.5) % 360;
-      byGroup[h.group] = h; h.count = 0;
-    });
+  // Settle the network once, then only turn it: no jitter. The start positions are fixed
+  // (a spiral on a sphere), so the shape is the same on every visit.
+  function layout3d() {
+    var N = nodes.length;
     nodes.forEach(function (n, i) {
-      var h = byGroup[n.group];
-      n.vx = n.vy = 0; n.phase = i * 2.4; n.hue = h.hue;
-      if (n.hub) return;
-      var a = h.count * 2.4, r = 16 + 8 * Math.sqrt(h.count++);
-      n.x = h.x + r * Math.cos(a); n.y = h.y + r * Math.sin(a);
+      var y = 1 - 2 * (i + .5) / N, r = Math.sqrt(1 - y * y), a = i * 2.39996;
+      n.x = 250 * r * Math.cos(a); n.y = 250 * y; n.z = 250 * r * Math.sin(a);
+      n.at = n.kind * 500 + (i % 37) * 14;  // when it appears as the network builds, in ms
     });
-    for (var k = 0; k < 150; k++) step(0);
-    draw();
-  }
-
-  function step(t) {
-    var i, j, a, b, dx, dy, d2, f;
-    for (i = 0; i < nodes.length; i++) {
-      a = nodes[i];
-      for (j = i + 1; j < nodes.length; j++) {
-        b = nodes[j]; dx = a.x - b.x; dy = a.y - b.y; d2 = dx * dx + dy * dy + .1;
-        if (d2 > 6400) continue;
-        f = 22 / d2;
-        a.vx += dx * f; a.vy += dy * f; b.vx -= dx * f; b.vy -= dy * f;
+    for (var k = 0; k < 300; k++) {
+      var cool = 1 - k / 320;
+      nodes.forEach(function (n) { n.dx = -n.x * .004; n.dy = -n.y * .017; n.dz = -n.z * .004; });
+      for (var i = 0; i < N; i++) {
+        var a = nodes[i];
+        for (var j = i + 1; j < N; j++) {
+          var b = nodes[j], x = a.x - b.x, y = a.y - b.y, z = a.z - b.z;
+          var f = (a.kind < 3 && b.kind < 3 ? 900 : 420) / (x * x + y * y + z * z + 1);
+          a.dx += x * f; a.dy += y * f; a.dz += z * f; b.dx -= x * f; b.dy -= y * f; b.dz -= z * f;
+        }
       }
+      edges.forEach(function (e) {
+        var p = e[0], q = e[1], x = q.x - p.x, y = q.y - p.y, z = q.z - p.z;
+        var d = Math.sqrt(x * x + y * y + z * z) || 1, s = .04 * (d - REST[q.kind]) / d;
+        p.dx += x * s; p.dy += y * s; p.dz += z * s; q.dx -= x * s; q.dy -= y * s; q.dz -= z * s;
+      });
+      nodes.forEach(function (n) {
+        var d = Math.sqrt(n.dx * n.dx + n.dy * n.dy + n.dz * n.dz) || 1, s = Math.min(d, 20 * cool) / d;
+        n.x += n.dx * s; n.y += n.dy * s; n.z += n.dz * s;
+      });
     }
-    edges.forEach(function (e) {
-      var p = e[0], q = e[1], x = q.x - p.x, y = q.y - p.y, d = Math.sqrt(x * x + y * y) || 1;
-      var k = p.group === q.group ? .006 * (d - 48) / d : .0002;
-      p.vx += x * k; p.vy += y * k; q.vx -= x * k; q.vy -= y * k;
-    });
+    var mid = [0, 0, 0];
+    nodes.forEach(function (n) { mid[0] += n.x / N; mid[1] += n.y / N; mid[2] += n.z / N; });
     nodes.forEach(function (n) {
-      if (n.hub) { n.vx += (n.ax - n.x) * .02; n.vy += (n.ay - n.y) * .02; }
-      if (t) { n.vx += Math.cos(t / 4000 + n.phase) * .012; n.vy += Math.sin(t / 5000 + n.phase) * .012; }
-      n.vx *= .85; n.vy *= .85;
-      if (n !== hover) { n.x += n.vx; n.y += n.vy; }
+      n.x -= mid[0]; n.y -= mid[1]; n.z -= mid[2];
+      rxz = Math.max(rxz, Math.sqrt(n.x * n.x + n.z * n.z)); ry = Math.max(ry, Math.abs(n.y));
     });
   }
 
-  function draw() {
-    var dark = getComputedStyle(document.documentElement).colorScheme === "dark";
-    var light = dark ? "68%" : "46%";
+  // Turn around the vertical axis and project with a little perspective.
+  function project(t) {
+    var c = Math.cos(angle), s = Math.sin(angle);
+    var k = Math.min(W / (2 * rxz), H / (2 * ry)) * .82, far = rxz * 4;
+    nodes.forEach(function (n) {
+      var x = n.x * c - n.z * s, z = n.x * s + n.z * c, p = far / (far + z);
+      n.sx = W / 2 + x * k * p; n.sy = H / 2 + n.y * k * p; n.p = p;
+      n.near = Math.max(0, Math.min(1, .5 - z / (2 * rxz)));  // 0 at the back, 1 at the front
+      n.show = grown ? 1 : Math.max(0, Math.min(1, (t - born - n.at) / 600));
+    });
+  }
+
+  function draw(t) {
+    var color = getComputedStyle(document.documentElement).getPropertyValue("--accent").trim();
+    project(t);
     ctx.clearRect(0, 0, W, H);
+    ctx.strokeStyle = ctx.fillStyle = color;
     ctx.lineWidth = 1;
     edges.forEach(function (e) {
-      var on = hover && (e[0].group === hover.group);
-      ctx.strokeStyle = "hsla(" + e[1].hue + ",60%," + light + "," + (on ? .7 : .22) + ")";
-      ctx.beginPath(); ctx.moveTo(e[0].x, e[0].y); ctx.lineTo(e[1].x, e[1].y); ctx.stroke();
+      var a = e[0], b = e[1], g = b.show;  // a link reaches out from its parent as the child appears
+      if (!g) return;
+      ctx.globalAlpha = hover === a || hover === b ? .8 : .08 + .22 * (a.near + b.near) / 2;
+      ctx.beginPath(); ctx.moveTo(a.sx, a.sy);
+      ctx.lineTo(a.sx + (b.sx - a.sx) * g, a.sy + (b.sy - a.sy) * g); ctx.stroke();
     });
     nodes.forEach(function (n) {
-      var on = hover && n.group === hover.group;
-      ctx.fillStyle = "hsla(" + n.hue + ",65%," + light + "," + (on ? .95 : .45) + ")";
-      ctx.beginPath(); ctx.arc(n.x, n.y, (n.hub ? 7 : 3.2) + (n === hover ? 2 : 0), 0, 6.283); ctx.fill();
+      ctx.globalAlpha = (n === hover ? 1 : .18 + .55 * n.near) * n.show;
+      ctx.beginPath(); ctx.arc(n.sx, n.sy, RADIUS[n.kind] * n.p + (n === hover ? 2 : 0), 0, 6.283); ctx.fill();
     });
+    ctx.globalAlpha = 1;
   }
 
   function frame(t) {
     raf = requestAnimationFrame(frame);
-    if (t - last < 33) return;  // about 30 frames a second is plenty for a slow drift
-    last = t; step(t); draw();
+    if (!born) born = t;
+    if (t - last < 33) return;  // about 30 frames a second
+    if (!hover) angle += Math.min(t - last, 100) * .00004;  // a full turn in about 2.5 minutes
+    last = t;
+    if (t - born > 3000) grown = true;
+    draw(t);
   }
   function start() { if (!still && !raf && !document.hidden) raf = requestAnimationFrame(frame); }
   function stop() { cancelAnimationFrame(raf); raf = 0; }
@@ -101,10 +114,10 @@
   addEventListener("resize", function () {
     clearTimeout(timer);
     timer = setTimeout(function () {
-      if (nodes && (canvas.clientWidth !== W || canvas.clientHeight !== H)) layout();
+      if (nodes) { size(); draw(last); }
     }, 200);
   });
-  new MutationObserver(function () { if (nodes) draw(); })
+  new MutationObserver(function () { if (nodes) draw(last); })
     .observe(document.documentElement, { attributes: true });
 
   // The canvas sits behind the page, so pointer events are read from the document and
@@ -115,7 +128,8 @@
     var r = canvas.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
     var best = null, bd = e.pointerType === "touch" ? 324 : 100;
     nodes.forEach(function (n) {
-      var d = (n.x - x) * (n.x - x) + (n.y - y) * (n.y - y);
+      if (!n.show) return;
+      var d = (n.sx - x) * (n.sx - x) + (n.sy - y) * (n.sy - y);
       if (d < bd) { bd = d; best = n; }
     });
     return best;
@@ -126,10 +140,10 @@
     tip.hidden = !n;
     if (n) {
       tip.textContent = n.label;
-      tip.style.left = Math.max(8, Math.min(n.x + 12, W - tip.offsetWidth - 8)) + "px";
-      tip.style.top = (n.y + canvas.getBoundingClientRect().top - 12) + "px";
+      tip.style.left = Math.max(8, Math.min(n.sx + 12, W - tip.offsetWidth - 8)) + "px";
+      tip.style.top = (n.sy + canvas.getBoundingClientRect().top - 12) + "px";
     }
-    if (still && nodes) draw();
+    if (still && nodes) draw(last);
   }
   document.addEventListener("pointermove", function (e) {
     var n = nodeAt(e);

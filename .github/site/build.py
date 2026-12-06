@@ -418,16 +418,28 @@ def page(dest, title, content, kind, crumbs="", extra_head="", updated="", desc=
 
 # ------------------------------------------------------------------ pages
 def graph_data(courses, texts, pages):
-    """The home page's background graph: a node per course and per study guide, an edge from
-    each guide to its course, and one for every link from one guide to another."""
-    nodes, edges, index = [], [], {}
+    """The home page's background graph: schools, their departments, courses and study guides,
+    each linked to the one above it, plus an edge for every link from one guide to another."""
+    nodes, edges, index, above = [], [], {}, {}
+
+    def parent(key, label, kind, up=None):
+        if key not in above:
+            above[key] = len(nodes)
+            nodes.append({"label": label, "url": "courses.html", "kind": kind})
+            if up is not None:
+                edges.append([up, above[key]])
+        return above[key]
+
     for c in sorted(courses.values(), key=lambda c: natural(c["code"])):
+        school = parent(c["school"], c["school"], 0)
+        dept = parent((c["school"], c["dept"]), c["dept"], 1, school)
         hub = len(nodes)
-        nodes.append({"label": f'{c["code"]}: {c["title"]}', "url": quote(out_path(c["hub"])), "group": c["code"], "hub": 1})
+        nodes.append({"label": f'{c["code"]}: {c["title"]}', "url": quote(out_path(c["hub"])), "kind": 2})
+        edges.append([dept, hub])
         for g in c["guides"]:
             index[g["rel"]] = len(nodes)
             edges.append([hub, len(nodes)])
-            nodes.append({"label": f'{c["code"]} {g["label"]}: {g["title"]}', "url": quote(out_path(g["rel"])), "group": c["code"]})
+            nodes.append({"label": f'{c["code"]} {g["label"]}: {g["title"]}', "url": quote(out_path(g["rel"])), "kind": 3})
     seen = set()
     for rel, i in index.items():
         here = os.path.dirname(rel)
