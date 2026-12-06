@@ -1,121 +1,88 @@
-# COGS 1 — Lecture 17: Sleep Evolved Before Brains: Hydras Are Living Proof
+# COGS 1 Lecture 17: Sleep Evolved Before Brains: Hydras Are Living Proof
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture explores the evolutionary origins of sleep, challenging the traditional "brain-centric" view that sleep is exclusively a neurological phenomenon tied to advanced cognitive functions and complex neural circuits. Drawing on historical insights from Henri Piéron and pioneering behavioral criteria established by Irene Tobler, modern chronobiology has demonstrated that sleep-like quiescent states are ubiquitous across simple invertebrates lacking centralized brains—including fruit flies (*Drosophila*), roundworms (*C. elegans*), *Cassiopea* jellyfish, and the brainless freshwater polyp, the hydra. These findings suggest that sleep evolved over a billion years ago primarily for metabolic reasons—such as tissue repair, cellular growth, and energy allocation—long before centralized nervous systems emerged.
+## What this lecture is about
 
----
+The material is one article, the assigned reading, on sleep in animals with very little or no brain. The traditional picture treats sleep as a brain process. Behavioral evidence from cockroaches, flies, worms, jellyfish and hydras points to sleep being far older than brains, with an original job that may have been metabolic. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=2&selection=0,47,1,69|Greenwood-2021 PDF p. 2]] %%q: some of nature’s simplest animals suggest that sleep evolved for metabolic reasons, long before%%
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## The brain-centric view and its counterpoint
 
-### The Brain-Centric Paradigm vs. The Evolutionary Counterpoint `(Slides 1–3)`
-* **Historical Neuroscience Framework:** 
-  * For over a century, sleep research focused heavily on higher-order mammals, associating sleep with memory consolidation, learning, and distinct electroencephalogram (EEG) brain-wave signatures `(Slides 2–3)`.
-  * Researchers mapped neural circuits governing sleep-wake transitions and measured electrical oscillations, reinforcing the dogma that sleep requires a complex brain `(Slide 3)`.
-* **Emergence of the Non-Neurological Perspective:**
-  * Peripheral tissues (muscles, liver cells) produce molecules that regulate sleep, indicating pervasive metabolic involvement `(Slide 3)`.
-  * A growing body of decades-old research demonstrates that simple organisms with minimal or absent nervous systems spend significant time in quiescent states meeting functional criteria for sleep `(Slide 3)`.
-* **The Hydra Discovery:**
-  * Recent studies by South Korean and Japanese research teams revealed that the freshwater hydra—a tiny aquatic animal (less than half an inch long) with a tubular body, foot, and tentacle-ringed mouth, but **no brain or centralized nervous system**—periodically drops into a rest state that fulfills all essential criteria for sleep `(Slides 2–3)`.
+For more than a century, researchers looked for sleep's purpose and structure in the brain: memory and learning, the neural circuits that push us into and out of sleep, and the brain-wave changes that mark sleep stages. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=3&selection=19,0,19,72|Greenwood-2021 PDF p. 3]] %%q: researchers who study sleep have looked for its purpose and structure in%%
 
-### Defining Sleep Behaviorally: Irene Tobler’s Criteria `(Slides 4–6)`
-* **The Limitations of EEGs:** Mid-20th-century dependence on EEG electrodes created a methodological bias, defining sleep almost exclusively through mammalian brain activity `(Slide 4)`.
-* **Tobler’s Behavioral Framework (Late 1970s):**
-  * Frustrated by this restriction, sleep physiologist Irene Tobler (University of Zurich) championed Henri Piéron's 1913 assertion that sleep is distinct from hibernation, coma, or inebriation and can be defined behaviorally `(Slide 4)`.
-  * **Core Behavioral Criteria for Sleep:**
-    1. **Quiescence:** The animal does not move around actively `(Slide 4)`.
-    2. **Elevated Arousal Threshold:** It is harder to rouse than an animal that is simply resting `(Slide 4)`.
-    3. **Specific Posture/Location:** It adopts a distinct posture or seeks out a specific micro-location for sleep `(Slide 4)`.
-    4. **Rapid Reversibility:** Once awakened, it behaves normally rather than sluggishly `(Slide 4)`.
-    5. **Sleep Homeostasis (Tobler's Addition):** A sleeping animal that has been artificially disturbed will later sleep longer or more deeply than usual `(Slides 4–5)`.
-* **Scientific Resistance:** Tobler's early work on cockroaches, scorpions, giraffes, hamsters, and cats (22 species total) was initially dismissed as "heresy" by mammalian sleep researchers before time validated the universality of behavioral sleep `(Slides 5–6)`.
+A counterpoint has emerged from three observations ([[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=3&selection=34,30,43,45|Greenwood-2021 PDF p. 3]] %%q: molecules produced by muscles and some other tissues outside the nervous system can regulate sleep%%):
+- Molecules from muscles and other tissues outside the nervous system can regulate sleep.
+- Sleep affects metabolism throughout the body, so its influence is not only neurological.
+- Simple organisms with less and less brain spend significant time doing something that looks a lot like sleep.
 
-### Expanding the Phylogenetic Tree: Flies, Worms, and Jellyfish `(Slides 6–9)`
-* **Invertebrate Model Organisms:**
-  * In 2000, independent research groups led by Amita Sehgal and Paul Shaw published landmark papers confirming that fruit flies (*Drosophila*) sleep, linking sleep research with circadian clock genetics `(Slides 6–7)`.
-  * In 2008, David Raizen demonstrated that the roundworm *Caenorhabditis elegans* (possessing only 959 somatic cells and 302 neurons) sleeps during specific developmental stages and after adult stress `(Slide 7)`.
-* **The Cassiopea Jellyfish Study (2017):**
-  * Researchers Michael Abrams and Caltech collaborators investigated the upside-down Cassiopea jellyfish, which possesses **no brain or centralized nervous system** `(Slides 7–9)`.
-  * *Behavioral Verification:* Cassiopea pulsated at a significantly slower rate at night, exhibited an elevated arousal threshold, and demonstrated clear **sleep homeostasis** (when gently disturbed by dropping their platform, they moved less the following day) `(Slides 8–9)`.
+If sleep does not require a brain, its original role may have been very different from the standard human conception of it. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=4&selection=1,57,2,63|Greenwood-2021 PDF p. 4]] %%q: If sleep does not require a brain, then it may be a profoundly broader phenomenon%%
 
-### The Extreme Case: Brainless Hydras and Evolutionary Implications `(Slides 9–11)`
-* **Hydra Sleep Characteristics:**
-  * Researchers in Japan and South Korea demonstrated that hydras enter a rest state reversible by light pulses, exhibit homeostatic rebound after sleep deprivation, and operate on a non-24-hour ultradian cycle (sleeping part of every four hours) `(Slide 9)`.
-  * Surprisingly, **dopamine**—which typically promotes wakefulness in many animals—caused hydras to go still `(Slide 9)`.
-* **Genomic Conservation:**
-  * Sleep deprivation in hydras alters gene expression in familiar pathways, indicating that core genetic components of sleep regulation pre-dated the divergence of the Cnidaria phylum over a billion years ago `(Slide 10)`.
-* **Metabolic Functions Over Neuronal Maintenance:**
-  * Without a brain, sleep serves fundamental metabolic purposes: diverting energy from movement and alertness into cellular repair, tissue growth, and cell division (e.g., cell division pauses in sleep-deprived hydras, similar to findings in rat brains and fruit flies) `(Slides 10–11)`.
-  * As David Raizen summarizes: *"Before we had a brain, we had a gut"* `(Slide 11)`. Future inquiries explore whether organisms entirely devoid of neurons (such as placozoans or sponges) also exhibit sleep-like states `(Slide 11)`.
+## Defining sleep by behavior, not by EEG
 
----
+Piéron argued in 1913 that sleep is not the same as hibernation, coma or inebriation: all involve a similar absence of movement, but each has distinctive qualities. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=4&selection=7,0,7,75|Greenwood-2021 PDF p. 4]] %%q: Sleep is not the same as hibernation, or coma, or inebriation, or any other%%
 
-## 2. Key Terminology & Comparative Taxonomy
+In the mid-20th century, studying sleep meant reading electroencephalograms (EEGs), which could tell whether a subject was asleep and in what stage. This produced insights but also a bias: almost everything learned came from animals that could be fitted with electrodes, and sleep came to be defined by brain activity. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=4&selection=19,68,21,15|Greenwood-2021 PDF p. 4]] %%q: Almost everything we learned about sleep came from animals that could be fitted with electrodes%%
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Sleep Homeostasis** | An empirical regulatory mechanism where an animal deprived of sleep subsequently compensates by sleeping longer or more deeply than baseline. Measured in invertebrates by tracking increased latency or suppressed activity following mechanical disturbance `(Slides 4–5, 9)`. |
-| **Behavioral Quiescence** | A state of halted or markedly reduced motor activity distinct from coma or paralysis. In *Cassiopea*, measured via a characteristic nocturnal deceleration of bell pulsations `(Slides 4, 8)`. |
-| **Arousal Threshold** | The magnitude of sensory or environmental stimulation required to awaken a resting subject. Sleeping animals exhibit an elevated threshold compared to animals in a passive waking state `(Slides 4, 8–9)`. |
-| **Hydra** | A tiny aquatic cnidarian (<0.5 inches) with a tubular body, foot, and tentacles, lacking a brain or centralized nervous system, yet exhibiting true behavioral sleep and homeostatic regulation `(Slides 2–3, 9–10)`. |
-| **Cassiopea Jellyfish** | An upside-down marine cnidarian lacking a centralized nervous system that displays nocturnal pulsation slowing, specialized resting posture, and sleep homeostatic rebound `(Slides 7–9)`. |
-| **$C. elegans$ (Roundworm)** | A microscopic nematode possessing exactly 302 neurons that sleeps during specific developmental larval molting stages and following adult environmental stress `(Slide 7)`. |
-| **Brain-Centric View of Sleep** | The historical scientific assumption that sleep functions exclusively to maintain complex neural circuits, synaptic plasticity, and EEG-defined brain states in higher vertebrates `(Slides 3–4)`. |
+Irene Tobler (University of Zurich, late 1970s) studied cockroaches and knew sleep could be defined behaviorally. Her criteria for sleep without an EEG: [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=4&selection=33,78,34,75|Greenwood-2021 PDF p. 4]] %%q: A sleeping animal does not move around. It is harder to rouse than one that’s%%
 
----
+| Behavioral criterion | Detail |
+| --- | --- |
+| Quiescence | The animal does not move around. |
+| Raised arousal threshold | It is harder to rouse than one that is simply resting. |
+| Posture or place | It may take a different pose than when awake, or seek out a specific location. |
+| Normal behavior on waking | Once awakened it behaves normally, not sluggishly. |
+| Sleep homeostasis | A disturbed animal later sleeps longer or more deeply than usual (Tobler's own addition, from her work with rats). |
 
-## 3. Structural Architecture & Systems Dynamics
+All rows: [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=4&selection=35,16,35,74|Greenwood-2021 PDF p. 4]] %%q: It may take on a different pose than when awake, or it may%% and [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=5&selection=0,67,1,71|Greenwood-2021 PDF p. 5]] %%q: will later sleep longer or more deeply than usual, a phenomenon called sleep%%
 
-```mermaid
-graph TD
-    A["Phylogenetic Tree of Sleep Architecture"] --> B["Brainless / Atonic Organisms"]
-    A --> C["Invertebrates with Simple Neural Clusters"]
-    A --> D["Vertebrates with Centralized Brains"]
+> [!definition]
+> **Sleep homeostasis**: a sleeping animal that has been disturbed will later sleep longer or more deeply than usual. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=5&selection=0,67,1,71|Greenwood-2021 PDF p. 5]] %%q: will later sleep longer or more deeply than usual, a phenomenon called sleep%%
 
-    B --> B1["Sponges & Placozoans (Hypothesized Sleep Targets)"]
-    B --> B2["Hydra (Cnidaria: Non-24h Ultradian Rest, Dopamine Immobility, Homeostasis)"]
-    B --> B3["Cassiopea Jellyfish (Cnidaria: Nocturnal Pulse Slowing & Homeostatic Rebound)"]
+Tobler's colleagues mostly studied mammals; Tobler recalled that they thought it heresy to consider this. She went on to study 22 species and expected science to confirm that sleep is widespread; her behavioral criteria proved critical in later work. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=6&selection=0,0,0,73|Greenwood-2021 PDF p. 6]] %%q: even consider this,” Tobler said. “They really made fun of me in my early%%
 
-    C --> C1["Caenorhabditis elegans (Nematode: Developmental & Stress-Induced Sleep)"]
-    C --> C2["Drosophila Melanogaster (Insect: Circadian Clock & Sleep Deprivation)"]
+## Flies, worms and jellyfish
 
-    D --> D1["Mammals & Birds (EEG-Defined Stages, Unihemispheric Sleep)"]
+**Fruit flies.** Flies cannot easily be hooked up to an EEG, but they can be observed closely and their responses to deprivation recorded. Sehgal's group published in January 2000 that flies were sleeping, and Shaw's group confirmed it that March. More than 50 labs now use flies to study sleep, and the findings suggest sleep has core features present across the animal kingdom. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=6&selection=42,0,46,9|Greenwood-2021 PDF p. 6]] %%q: In January 2000, Sehgal and her colleagues published their paper asserting%% [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=6&selection=54,0,54,74|Greenwood-2021 PDF p. 6]] %%q: Today more than 50 labs use flies to study sleep, generating findings that%% In Shaw's words, once flies were shown to sleep, "it became possible to say that anything slept." [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=7&selection=0,49,0,75|Greenwood-2021 PDF p. 7]] %%q: “Once we showed that flies%%
 
-    style A fill:#f9f,stroke:#333,stroke-width:2px
-    style B fill:#bbf,stroke:#333,stroke-width:1px
-    style C fill:#bfb,stroke:#333,stroke-width:1px
-    style D fill:#fbb,stroke:#333,stroke-width:1px
-```
+**Sleep varies across species.** Dolphins and migrating birds can send half their brain to sleep while appearing awake; elephants spend almost every hour awake, while little brown bats spend almost every hour asleep. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=7&selection=6,0,8,13|Greenwood-2021 PDF p. 7]] %%q: Dolphins and migrating birds can send half%%
 
----
+**C. elegans.** David Raizen and colleagues reported sleep in this roundworm in 2008. It has 959 body cells (apart from its gonads), 302 of them neurons, mostly clustered in the head. It does not sleep daily. It sleeps in short bouts during development and after stress as an adult. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=7&selection=23,25,23,72|Greenwood-2021 PDF p. 7]] %%q: They have only 959 body cells (apart from their%% [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=7&selection=30,34,30,79|Greenwood-2021 PDF p. 7]] %%q: Instead, it sleeps for short bouts during its%%
 
-## 4. Quantitative & Statistical Formalism
+**Cassiopea jellyfish.** Cassiopea have no brain and no centralized nervous system, yet they move and have rest periods; Abrams and his Cal Tech collaborators reasoned that the behavioral criteria could therefore be applied. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=8&selection=17,0,19,73|Greenwood-2021 PDF p. 8]] %%q: Cassiopea have no brain, no centralized nervous system. But they can move, and they%% Jellyfish are evolutionarily about as far from mammals as an animal can be. If they sleep, sleep may have evolved more than 1 billion years ago. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=7&selection=49,11,49,72|Greenwood-2021 PDF p. 7]] %%q: If jellyfish sleep, that suggests sleep may have evolved more%%
 
-*(Note: The primary source text focuses on qualitative behavioral criteria, comparative phylogenetics, and molecular genetics rather than formal mathematical modeling. Therefore, no quantitative equations are derived from this specific lecture corpus.)*
+Checking Tobler's criteria in Cassiopea (Abrams and colleagues, published 2017):
+1. Quiescence: the pulsing rate slowed in a characteristic way at night. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=8&selection=24,63,25,47|Greenwood-2021 PDF p. 8]] %%q: the rate of pulsing slowed in a characteristic way at night%%
+2. Arousal threshold: animals could be roused from this state with some effort. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=8&selection=25,58,26,39|Greenwood-2021 PDF p. 8]] %%q: animals could be roused from this state with some effort%%
+3. Posture: a preferred posture on a platform during quiet periods, which Abrams considers anecdotal. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=8&selection=28,27,28,69|Greenwood-2021 PDF p. 8]] %%q: Abrams considers that evidence to still be%%
+4. Homeostasis: the hardest to test. Dropping the platform from under the jellyfish disturbed them gently; the more they were disturbed, the less they moved the next day. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=9&selection=19,64,19,76|Greenwood-2021 PDF p. 9]] %%q: The more the%%  Abrams: "We weren't sold on it until we saw the homeostatic regulation." [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=9&selection=20,69,20,72|Greenwood-2021 PDF p. 9]] %%q: “We%%
 
----
+## Hydras
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+The hydra is under half an inch long, with a tubular body, a foot at one end and a tentacle-ringed mouth at the other. It has no brain and not much of a nervous system. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=3&selection=8,41,8,74|Greenwood-2021 PDF p. 3]] %%q: It does not have a brain, or even%%
 
-> [!question] Drill 1: Defining Sleep Without EEGs
-> According to Irene Tobler's historical framework, which of the following is **NOT** a required behavioral criterion for identifying sleep in organisms lacking EEG instrumentation?
-> A. Elevated arousal threshold compared to quiet wakefulness
-> B. Complete and irreversible paralysis of all muscular tissue
-> C. Sleep homeostasis (compensatory deeper or longer sleep following deprivation)
-> D. Specific species-typical posture or micro-location selection
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **B**
-> > **Explanation:** Complete and irreversible paralysis describes pathological states or death, not sleep. Sleep is defined by *rapid reversibility* (an animal can be roused and will subsequently behave normally), along with quiescence, elevated arousal thresholds, specific postural habits, and sleep homeostasis.
+A team in South Korea and Japan showed that hydras meet the essential criteria for sleep. A pulse of light rouses a resting hydra, and after repeated deprivation it sleeps longer. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=9&selection=37,40,37,67|Greenwood-2021 PDF p. 9]] %%q: once a hydra entered a rest%% Its sleep has peculiarities: dopamine, which usually makes animals sleep less, made the hydra go still, and it does not seem to sleep on a 24-hour cycle, instead spending part of every four hours asleep. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=9&selection=41,35,41,72|Greenwood-2021 PDF p. 9]] %%q: Dopamine, which usually makes animals%%
 
----
+> [!warning] Common confusion
+> Brainless animals' behavior has sometimes been pigeonholed as only "sleeplike", but as more details are uncovered, it has become less clear why that distinction is necessary. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=3&selection=49,28,49,70|Greenwood-2021 PDF p. 3]] %%q: it has become less and less clear why that%%
 
-> [!question] Drill 2: Evolutionary Origins of Sleep
-> What critical empirical finding from the study of brainless hydras and *Cassiopea* jellyfish challenges the traditional brain-centric model of sleep?
-> A. They require dopamine to maintain active wakefulness during daylight hours.
-> B. They exhibit 24-hour circadian EEG wave oscillations identical to mammalian REM sleep.
-> C. They display behavioral quiescence accompanied by sleep homeostasis and conserved sleep regulatory genes despite lacking a centralized brain.
-> D. They sleep continuously throughout their entire adult lifespan without interruption.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **C**
-> > **Explanation:** The discovery that brainless animals like hydras and jellyfish satisfy behavioral criteria for sleep (including sleep homeostasis) and share conserved genetic regulatory pathways proves that sleep evolved over a billion years ago—long before brains existed—primarily to serve metabolic and cellular maintenance functions rather than purely neurological ones.
+Sleep deprivation alters the activity of a few familiar genes in hydras, and Taichi Itoh, a leader of the study, wrote that at least some genes conserved in other animals are involved in sleep regulation in hydra. That finding suggests the phylum Cnidaria (hydras and jellyfish) had genetic components of sleep regulation before it diverged from the ancestors of other animal groups. As centralized nervous systems evolved, sleep may have taken on new functions to maintain them. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=10&selection=20,22,21,29|Greenwood-2021 PDF p. 10]] %%q: already had some genetic components of sleep regulation before it diverged%%
+
+## What sleep might be for
+
+Raizen suspects that, at least for some animals, sleep has a primarily metabolic function: it allows biochemical reactions that cannot happen while awake, diverting energy from alertness and movement into processes too costly to run while awake. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=10&selection=26,24,26,74|Greenwood-2021 PDF p. 10]] %%q: sleep has a primarily metabolic function, allowing%% Examples: [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=11&selection=3,0,5,28|Greenwood-2021 PDF p. 11]] %%q: C. elegans seems to use sleep to enable%%
+- C. elegans appears to use sleep for body growth and tissue repair.
+- In sleep-deprived hydras, everyday cell divisions are paused; something similar is seen in the brains of sleep-deprived rats and in fruit flies. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=11&selection=7,9,7,78|Greenwood-2021 PDF p. 11]] %%q: In sleep-deprived hydras, the cell divisions that are part of everyday life are paused.%%
+
+Managing the flow of energy may be a central role for sleep. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=11&selection=9,13,9,73|Greenwood-2021 PDF p. 11]] %%q: Managing the flow of energy may be a central role for sleep.%%
+
+## The first sleeper and open questions
+
+The first sleeper probably vanished more than 1 billion years ago. If it was the common ancestor of hydras and humans, it likely had neurons and something like muscle, and lack of movement characterized its sleep. Its sleep might have maintained its nervous system, or served metabolism or digestion: Abrams: "Before we had a brain, we had a gut." [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=11&selection=13,40,14,48|Greenwood-2021 PDF p. 11]] %%q: If it was the common ancestor between hydras and humans, it likely had neurons%% [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=11&selection=21,25,21,72|Greenwood-2021 PDF p. 11]] %%q: “Before we had a brain, we had a gut,” he said.%%
+
+Open questions, from a 2019 opinion paper by Raizen and co-authors: what is the minimum number of neurons that can sleep, and can other cells (work implicating liver and muscle cells) drive the need for sleep? Raizen also asks whether animals with no neurons at all sleep. Placozoans and sponges have no neurons or muscles but respond to their surroundings, so they might someday answer it; Abrams says there might be ways to test that. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=11&selection=28,0,28,53|Greenwood-2021 PDF p. 11]] %%q: what is the minimum number of neurons that can sleep?%% [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=11&selection=36,12,36,73|Greenwood-2021 PDF p. 11]] %%q: Placozoans, the microscopic multicellular creatures that seem%% The article does not report whether sponges or placozoans sleep.
+
+## Know for the exam
+
+- [ ] State the brain-centric view of sleep and the evidence for a metabolic, non-neural view. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=3&selection=34,30,43,45|Greenwood-2021 PDF p. 3]] %%q: molecules produced by muscles and some other tissues outside the nervous system can regulate sleep%%
+- [ ] List Tobler's behavioral criteria for sleep and define sleep homeostasis. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=5&selection=0,67,1,71|Greenwood-2021 PDF p. 5]] %%q: will later sleep longer or more deeply than usual, a phenomenon called sleep%%
+- [ ] Explain why EEG-based definitions biased sleep research. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=4&selection=19,68,21,15|Greenwood-2021 PDF p. 4]] %%q: Almost everything we learned about sleep came from animals that could be fitted with electrodes%%
+- [ ] Describe the evidence for sleep in flies, C. elegans, Cassiopea and hydras, and what is unusual about each. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=7&selection=30,34,30,79|Greenwood-2021 PDF p. 7]] %%q: Instead, it sleeps for short bouts during its%%
+- [ ] Explain what hydra sleep implies about when sleep evolved and what it was originally for. [[Greenwood (2021) - Sleep Evolved Before Brains Hydras Are Living Proof.pdf#page=10&selection=26,24,26,74|Greenwood-2021 PDF p. 10]] %%q: sleep has a primarily metabolic function, allowing%%

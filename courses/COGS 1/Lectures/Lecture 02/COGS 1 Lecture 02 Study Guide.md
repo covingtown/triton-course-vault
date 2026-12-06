@@ -1,173 +1,206 @@
-# COGS 1 — Lecture 02: A Tour of the Central Nervous System and Neural Signaling
+# COGS 1 Lecture 02: Brain Tour (Deák)
 
-> [!abstract] Executive Summary & Scope
-> This study guide synthesizes fundamental concepts of neuroanatomy and neural signaling from lecture slide decks and foundational readings (Deák, 2026; Society for Neuroscience, 2012). It examines the macro-level architecture of the Central Nervous System (CNS) and Peripheral Nervous System (PNS), detailing the functional roles of the forebrain, midbrain, hindbrain, spinal cord, and cerebral cortex. Furthermore, it explores the micro-level mechanics of cellular neurophysiology, including neuronal ultrastructure, synaptic transmission, ionic membrane potentials, action potential generation, and the specific biochemical mechanisms of classical neurotransmitters, amino acids, catecholamines, peptides, gases, and second-messenger cascades.
+## What this lecture is about
 
----
+Start with a map of the central nervous system (CNS), from the big cerebrum down to the spinal cord, and then zooms in to the single cell that all of it is built from, the neuron. You learn what each major structure does, what grey and white matter are, and what "afferent" and "efferent" mean. The second half introduces how neurons connect through synapses and previews the action potential, the electrical event that makes neurotransmitter signaling possible. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=6|S6]], [[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=26|S26]], [[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=35|S35]])
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## How to study for this course
 
-### Part 1: Macro-Level Anatomy of the Central Nervous System (CNS)
-- **Central Nervous System (CNS) Definition & Boundaries**: 
-  - The CNS comprises the brain (protected within the skull) and the spinal cord (protected within the vertebral column) `(Slides 6, 8; SfN Ch. 1, pp. 6–7)`.
-  - Contrasted with the Peripheral Nervous System (PNS), which consists of nerves and peripheral ganglia, and the Enteric Nervous System (ENS) controlling the gastrointestinal tract `(Slide 5; SfN Ch. 1, p. 7)`.
-- **Macro-Structural Hierarchical Organization of the Brain**:
-  - **Forebrain**: Comprises the cerebrum (divided into left and right hemispheres bridged by the corpus callosum), the cerebral cortex (gray matter), basal ganglia (subcortical nuclei), thalamus, and hypothalamus `(Slides 6, 13; SfN Ch. 1, p. 6)`.
-  - **Midbrain**: Contains paired hill structures called colliculi (superior and inferior colliculi) that mediate visual and auditory reflexes, relay sensory information to the thalamus, and house clusters regulating reward mechanisms and mood `(Slide 6; SfN Ch. 1, p. 6)`.
-  - **Hindbrain**: Comprises the pons, cerebellum, and medulla oblongata `(Slide 6; SfN Ch. 1, p. 6)`.
-- **Anatomical Dimensions & Cellular Demographics**:
-  - Adult human brain mass: $1.3\text{--}1.5\text{ kg}$ (~$170 \times 140\text{ mm}$); Neonate brain mass: $0.3\text{--}0.4\text{ kg}$ `(Slide 7)`.
-  - Adult neuronal count: $8.6 \times 10^{11}$ neurons (or $100\text{ billion}$ per general estimates), accompanied by glial cells outnumbering neurons by up to $10:1$ `(Slide 7; SfN Ch. 1, pp. 4, 7)`.
-- **Cerebral Cortex Anatomy & Laminar Architecture**:
-  - The cerebral cortex ("bark") accounts for $20\text{--}25\%$ of total CNS neurons and exhibits a highly organized laminar structure based on cell types, local connections, and signaling properties `(Slide 10)`.
-  - Folded into extensive grooves (sulci and gyri) that maximize surface area within the cranial vault, with more than two-thirds hidden within folds `(SfN Ch. 1, p. 6)`.
-- **Gray Matter vs. White Matter**:
-  - **Gray Matter**: Composed primarily of neuronal cell bodies, unmyelinated axons, dendrites, and synapses (e.g., cerebral cortex, subcortical nuclei, ganglia) `(Slide 11; SfN Ch. 1, pp. 6–7)`.
-  - **White Matter**: Composed of bundled, myelinated axonal tracts connecting disparate gray matter regions `(Slide 11; SfN Ch. 1, p. 7)`. Myelin consists of lipid-rich wrappings produced by oligodendrocytes (CNS) or Schwann cells (PNS) that accelerate electrical propagation `(SfN Ch. 1, pp. 7–8)`.
-- **Cerebral Hemispheric Functional Properties**:
-  - **Afferent (Acceptor) Pathways**: Receive sensory input from the PNS, midbrain/hindbrain structures, and intra-cortical/subcortical forebrain regions `(Slide 12)`.
-  - **Efferent (Effector) Pathways**: Send motor or secretory commands directly or indirectly to other cortical areas, subcortical structures, brainstem nuclei, and spinal motor tracts `(Slide 12)`.
-  - **Four Lobes of the Cerebral Cortex**:
-    - *Frontal Lobe*: Motor coordination, executive function (planning, problem-solving, organizing), personality, and emotional regulation `(SfN Ch. 1, p. 6)`.
-    - *Parietal Lobe*: Somatosensory processing, spatial attention, and language comprehension `(SfN Ch. 1, p. 6)`.
-    - *Occipital Lobe*: Visual processing, shape, and color recognition `(SfN Ch. 1, p. 6)`.
-    - *Temporal Lobe*: Auditory processing, multimodal sensory integration, short-term memory (via the hippocampal formation), and emotional learning (via the amygdala) `(SfN Ch. 1, p. 6)`.
-- **Subcortical & Brainstem Structures**:
-  - **Thalamus**: Termed the "Grand Central Station" of the brain; processes and prioritizes all sensory input (excluding olfaction) and relays it to appropriate areas of the cerebral cortex `(Slides 14–15; SfN Ch. 1, p. 6)`.
-  - **Hypothalamus**: Master control center for appetites, autonomic regulation, defensive/reproductive behaviors, and sleep-wake cycles `(SfN Ch. 1, p. 6)`.
-  - **Basal Ganglia**: Deep cerebral nuclei that coordinate muscle movements and mediate reward circuitry `(SfN Ch. 1, p. 6)`.
-  - **Pons**: Serves as a neural bridge ("bridge") connecting the spinal cord and medulla to the cerebellum and cerebrum; contains nuclei governing somatic functions (sleep, respiration), sensory modalities (audition, balance, gustation), and motor control (eye movements, posture) `(Slide 18)`.
-  - **Cerebellum**: The "little brain" containing its own cortex and white matter tracts; governs motor control, precise timing of skilled actions, balance, Pavlovian conditioning, and cognitive functions `(Slide 20; SfN Ch. 1, p. 6)`.
-  - **Medulla Oblongata**: Contains vital autonomic nuclei regulating involuntary functions (heart rate, respiration, blood pressure, emesis); includes specialized clusters such as the *nucleus ambiguus* (projecting fibers via the vagus nerve) `(Slide 22; SfN Ch. 1, p. 6)`.
-- **Spinal Cord Architecture**:
-  - Measures approximately $44\text{ cm}$ in length and a maximum of $13\text{ mm}$ in diameter, segmented into $\sim 31$ vertical segments containing ascending sensory tracts and descending motor tracts `(Slide 23; SfN Ch. 1, p. 6)`.
+Learning and memory research gives three principles: depth of processing, repetition and spacing. In practice that means re-watching lectures and making notes and connections, reading *before* class and then re-reading and outlining, and using sections and office hours. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=2|S2]])
 
----
+## Part 1: A tour of the CNS
 
-### Part 2: Micro-Level Neural Signaling & Cellular Neurophysiology
-- **Neuronal Ultrastructure**:
-  - **Soma (Cell Body)**: Contains the nucleus, cytoplasm, and metabolic machinery; diameter ranges from $5\text{--}100\text{ }\mu\text{m}$ `(Slide 29; SfN Ch. 1, p. 7)`.
-  - **Dendrites**: Specialized branching arborizations covered in synaptic contacts designed to receive electrochemical messages from presynaptic neurons `(Slides 28, 33; SfN Ch. 1, p. 7)`.
-  - **Axon**: A single long fiber extending from the soma (lengths ranging from a fraction of a millimeter to over a meter) that propagates action potentials `(Slides 29, 35; SfN Ch. 1, pp. 7–8)`.
-- **Synaptic Architecture & Interconnectivity**:
-  - Estimated brain synapses: $0.15\text{ quadrillion}$ ($1.5 \times 10^{14}$) globally; $60\text{ trillion}$ ($6 \times 10^{13}$) within the cerebral cortex alone `(Slide 31)`. Connectivity is highly heterogeneous `(Slide 31)`.
-  - **Synapse Definition**: Specialized junction between two neurons consisting of aligned presynaptic and postsynaptic membrane specializations separated by a synaptic cleft that permits the release, diffusion, and receptor binding of neurotransmitters `(Slide 32; SfN Ch. 1, p. 7)`.
-  - **Synaptic Transmission Mechanics**:
-    1. An action potential invades the presynaptic terminal, triggering the influx of voltage-gated calcium ($\text{Ca}^{2+}$) ions `(Slide 35; SfN Ch. 1, p. 9)`.
-    2. Vesicular fusion releases neurotransmitter molecules into the synaptic cleft via exocytosis `(Slides 34–35; SfN Ch. 1, p. 8)`.
-    3. Neurotransmitters diffuse across the cleft and bind to specific receptor proteins (ion channels or pumps) on the postsynaptic membrane, altering its electrical potential `(Slides 34–35; SfN Ch. 1, p. 8)`.
-- **Electrophysiology & Resting Membrane Potential**:
-  - **Electrical Potential**: The difference in electrical charge between the intracellular fluid and extracellular fluid, maintained by differential concentrations of cations (e.g., $\text{Na}^{+}$, $\text{K}^{+}$, $\text{Ca}^{2+}$) and anions `(Slide 35)`.
-  - **Resting Membrane Potential**: Typically maintained at approximately $-70\text{ mV}$ inside the neuron relative to the outside `(Slide 35)`.
-  - **Action Potential**: A rapid, transient all-or-none reversal of the resting potential from negative ($\sim -70\text{ mV}$) to slightly positive ($\sim +5\text{ mV}$) driven by a sudden influx of cations through voltage-gated ion channels `(Slide 35; SfN Ch. 1, p. 8)`.
-- **Biochemical Classes of Neurotransmitters & Neuromodulators**:
-  - **Acetylcholine (ACh)**: First identified neurotransmitter; released at neuromuscular junctions to induce muscle contraction, regulates heart rate via autonomic synapses, and plays critical roles in attention, memory, and sleep within CNS circuits `(SfN Ch. 1, p. 9)`.
-  - **Amino Acids**:
-    - *GABA & Glycine*: Primary inhibitory neurotransmitters in the CNS; GABA activity is enhanced by benzodiazepines (e.g., Valium) and anticonvulsants `(SfN Ch. 1, p. 9)`.
-    - *Glutamate & Aspartate*: Primary excitatory neurotransmitters; activate NMDA receptors critical for synaptic plasticity, learning, and memory development. Overstimulation leads to excitotoxic cell death during stroke or trauma `(SfN Ch. 1, pp. 9–10)`.
-  - **Catecholamines**:
-    - *Dopamine*: Operates in three principal circuits regulating movement (deficits cause Parkinson's disease), emotion/cognition (abnormalities linked to schizophrenia), and endocrine regulation via the hypothalamus `(SfN Ch. 1, p. 10)`.
-    - *Norepinephrine*: Regulates heart rate and blood pressure in the sympathetic nervous system; brain deficits contribute to Alzheimer's, Parkinson's, and Korsakoff's syndrome, implicating it in arousal, learning, and memory `(SfN Ch. 1, p. 10)`.
-  - **Serotonin (5-HT)**: Localized in brain raphe nuclei, blood platelets, and GI tract; governs sleep quality, mood, depression, and anxiety. Modulated by selective serotonin reuptake inhibitors (SSRIs) like fluoxetine `(SfN Ch. 1, p. 10)`.
-  - **Peptides**: Short chains of amino acids (e.g., endogenous opioid peptides: enkephalins and endorphins; substance P mediating burning pain) `(SfN Ch. 1, p. 10)`.
-  - **Gases**: Nitric oxide ($\text{NO}$) and carbon monoxide ($\text{CO}$); synthesized on demand without vesicular storage, acting via simple diffusion into adjacent cells to regulate vascular tone, intestinal motility, and second-messenger cascades `(SfN Ch. 1, p. 12)`.
-  - **Lipids & Second Messengers**: Prostaglandins (inflammation/pain) and endocannabinoids (stress response); second-messenger cascades (e.g., cAMP via G-protein coupled receptors and adenylyl cyclase) mediate intracellular signal amplification and long-term genomic changes `(SfN Ch. 1, p. 12)`.
+### Not phrenology
 
----
+The tour is an anatomy tour, not a map of bumps on the skull. Phrenology, shown in an 1880s image of a head divided into regions labeled with traits, is the answer to "Like this?": No. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=4|S4]])
 
-## 2. Key Terminology & Comparative Taxonomy
+> [!figure] Illustration: a phrenology head from the 1880s
+> A line drawing of a head whose skull is divided into small labeled regions, each with a little scene (traits such as friendship and sublimity). It is shown as the thing the tour is *not*. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=4|S4]])
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Central Nervous System (CNS)** | The core computational network comprising the brain and spinal cord, protected within the bony encasements of the skull and vertebral column `(Slides 6, 8; SfN Ch. 1, pp. 6–7)`. |
-| **Cerebral Cortex** | The folded outer sheet of gray matter ($20\text{--}25\%$ of total CNS neurons) organized into a complex laminar architecture specialized for higher cognitive, sensory, and motor processing `(Slides 10, 12; SfN Ch. 1, p. 6)`. |
-| **Gray Matter** | CNS regions consisting densely of neuronal cell bodies, unmyelinated fibers, dendrites, and local synaptic contact zones `(Slide 11; SfN Ch. 1, p. 6)`. |
-| **White Matter** | Subcortical tracts composed of bundled, lipid-myelinated axons that interconnect disparate gray matter regions across the nervous system `(Slide 11; SfN Ch. 1, p. 7)`. |
-| **Afferent Pathway** | Neural pathways that accept and transmit sensory information or commands *toward* the central processing structures from the PNS and lower brain regions `(Slide 12)`. |
-| **Efferent Pathway** | Neural pathways that send motor or secretory commands *away* from central structures to target muscles, glands, and subordinate neural circuits `(Slide 12)`. |
-| **Thalamus** | A subcortical forebrain diencephalon structure acting as "Grand Central Station," processing and prioritizing all incoming sensory modalities (except olfaction) prior to cortical relay `(Slides 14–15; SfN Ch. 1, p. 6)`. |
-| **Cerebellum** | The "little brain" containing a distinct folded cortex and internal white matter tracts, essential for motor coordination, procedural action automaticity, balance, and timing `(Slide 20; SfN Ch. 1, p. 6)`. |
-| **Synapse** | A specialized intercellular junction comprising aligned presynaptic and postsynaptic membrane specializations separated by a synaptic cleft, mediating chemical and electrical communication `(Slide 32; SfN Ch. 1, p. 7)`. |
-| **Resting Membrane Potential** | The electrical potential difference maintained across a neuron's plasma membrane at rest, typically measuring approximately $-70\text{ mV}$ intracellularly relative to the extracellular fluid `(Slide 35)`. |
-| **Action Potential** | A rapid, transient, all-or-none electrochemical depolarization of the neuronal membrane shifting potential from $-70\text{ mV}$ to $+5\text{ mV}$ via massive cation influx `(Slide 35; SfN Ch. 1, p. 8)`. |
-| **Neurotransmitter** | Endogenous chemical messenger synthesized within neurons, stored in vesicles, released exocytotically into the synaptic cleft, and bound by specific postsynaptic receptor proteins `(Slides 34–35; SfN Ch. 1, p. 8)`. |
+### CNS versus PNS
 
----
+The central nervous system is the brain plus the spinal cord. It is contrasted with the PNS, where P means peripheral, and with the ENS (enteric). ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=5|S5]]) The forebrain, midbrain, hindbrain and spinal cord form the CNS, while the PNS consists of nerves and small concentrations of gray matter called ganglia. ([[Society for Neuroscience (2012) - Brain Facts A Primer on the Brain and Nervous System (Chapter 1).pdf#page=7&selection=40,0,42,20|SfN-2012 PDF p. 7]] %%q: The forebrain, midbrain, hindbrain, and spinal cord form the central nervous system (CNS)%%) What the ENS is, beyond the word "enteric," is not explained in lecture.
 
-## 3. Structural Architecture & Systems Dynamics
+> [!figure] Diagram: the CNS highlighted on a human body outline
+> A body silhouette with the brain and spinal cord marked as the CNS, plus a small cross-section of the brain. It marks the CNS on the body. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=5|S5]])
+
+### The main components
+
+The CNS divides into the spinal cord and the brain. The brain has three parts, and the forebrain splits further. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=6|S6]])
 
 ```mermaid
-graph TD
-    A["Central Nervous System CNS"] --> B["Forebrain"]
-    A --> C["Midbrain"]
-    A --> D["Hindbrain"]
-    A --> E["Spinal Cord"]
-
-    B --> B1["Cerebrum & Cerebral Cortex"]
-    B --> B2["Diencephalon Thalamus & Hypothalamus"]
-    B --> B3["Basal Ganglia"]
-
-    C --> C1["Superior & Inferior Colliculi"]
-    C --> C2["Reward & Mood Regulatory Nuclei"]
-
-    D --> D1["Pons Bridge"]
-    D --> D2["Cerebellum"]
-    D --> D3["Medulla Oblongata"]
-
-    E1["Sensory Receptors / PNS"] -->|"Afferent Projections"| F["Thalamus Grand Central Station"]
-    F -->|"Sensory Relay"| B1
-    B1 -->|"Efferent Motor Commands"| E
+flowchart TD
+    CNS[CNS] --> SC[Spinal cord]
+    CNS --> B[Brain]
+    B --> FB[Forebrain]
+    B --> MB["Midbrain (small)"]
+    B --> HB[Hindbrain]
+    FB --> CE[Cerebrum]
+    FB --> DI[Diencephalon]
+    HB --> P[Pons]
+    HB --> CB[Cerebellum]
+    HB --> M[Medulla]
 ```
 
----
+([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=6|S6]])
 
-## 4. Quantitative & Statistical Formalism
-*(Note: While the primary source texts emphasize structural neuroanatomy and cellular neurophysiology over complex mathematical modeling, the fundamental electrical gradient of the neuron can be conceptualized via biophysical principles such as the Nernst equilibrium potential formulation for ion species $X$)*:
+A sagittal brain scan labels these on a real head: cerebrum on top, corpus callosum and thalamus in the middle, hypothalamus below the thalamus, then pons, medulla, cerebellum and the spinal cord running down the neck. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=6|S6]])
 
-$$E_x = \frac{R T}{z F} \ln \left( \frac{[X]_{\text{out}}}{[X]_{\text{in}}} \right)$$
+> [!figure] Brain scan: midline slice with the main components outlined
+> A side-view scan of a head with the forebrain outlined in red, the diencephalon in blue and the midbrain in green, and labels for cerebrum, corpus callosum, thalamus, hypothalamus, pons, cerebellum, medulla and spinal cord. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=6|S6]])
 
-- Where:
-  - $E_x$ = Equilibrium potential for ion $X$ (measured in volts or millivolts, e.g., resting potential $-70\text{ mV}$) `(Slide 35)`.
-  - $R$ = Universal gas constant.
-  - $T$ = Absolute temperature in Kelvin.
-  - $z$ = Valence of the ionic species (e.g., $+1$ for $\text{Na}^{+}$ and $\text{K}^{+}$, $+2$ for $\text{Ca}^{2+}$).
-  - $F$ = Faraday's constant.
-  - $[X]_{\text{out}}$ and $[X]_{\text{in}}$ = Extracellular and intracellular concentrations of the ion, respectively `(Slide 35)`.
+### Size and contents
 
----
+An adult brain weighs 1.3 to 1.5 kg and measures about 170 x 140 mm; a neonate's brain weighs 0.3 to 0.4 kg. An adult brain holds about 8.6 x 10^11 neurons, and glial cells can outnumber neurons by up to 10 times. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=7|S7]]) Another estimate puts glia at "at least ten times" the neurons. ([[Society for Neuroscience (2012) - Brain Facts A Primer on the Brain and Nervous System (Chapter 1).pdf#page=8&selection=38,0,39,8|SfN-2012 PDF p. 8]] %%q: The brain contains at least ten times more glia than neurons.%%) Across mammal species the range is 100 million to 100 billion neurons. ([[Society for Neuroscience (2012) - Brain Facts A Primer on the Brain and Nervous System (Chapter 1).pdf#page=7&selection=105,53,107,42|SfN-2012 PDF p. 7]] %%q: The mammalian brain contains between 100 million and 100 billion neurons, depending on the species.%%)
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+### Orientation on the surface
 
-> [!question] Drill 1: Macro-Level CNS Anatomy & Functional Routing
-> A patient presents with profound impairments in sensory integration, where all incoming visual, auditory, and somatosensory inputs fail to be properly prioritized before reaching the cerebral cortex. However, olfactory processing remains completely unaffected. Based on the CNS structures covered in lecture, which specific anatomical region is most likely damaged?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The **Thalamus** (specifically located within the diencephalon of the forebrain).
-> > **Explanation:** The thalamus acts as the brain's "Grand Central Station," receiving ascending sensory projections from all sensory modalities *except* olfaction and relaying them to the appropriate regions of the cerebrum. Damage to this critical structure disrupts sensory prioritization and relay functions `(Slides 14–15; SfN Ch. 1, p. 6)`.
+Anatomical views come with direction words. In the lateral view of the brain, the left side of the picture is the front (anterior) and the right is the back (posterior); superior is up and inferior is down. The superior view shows the right and left cerebral hemispheres, separated by the longitudinal fissure, with the cerebellum at the back. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=8|S8]])
 
----
+> [!figure] Photos: superior, inferior and lateral views of a real brain
+> Three photographs of a preserved brain. The superior view is labeled anterior to posterior with the two hemispheres, longitudinal fissure, corpus callosum and cerebellum; the lateral view is labeled superior and inferior, and the inferior view is labeled "Inferior view." ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=8|S8]])
 
-> [!question] Drill 2: Cellular Neurophysiology & Membrane Dynamics
-> During an extracellular recording of a pyramidal neuron, an experimental intervention triggers a rapid, all-or-none electrochemical shift across the axonal membrane, driving the internal electrical potential from its baseline of $-70\text{ mV}$ up to $+5\text{ mV}$. What physiological mechanism directly accounts for this rapid upward deflection?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** A sudden, massive influx of positively charged cations ($\text{Na}^{+}$) through voltage-gated ion channels.
-> > **Explanation:** The resting membrane potential of approximately $-70\text{ mV}$ is depolarized during an action potential due to the opening of selectively permeable ion channels, resulting in a sudden influx of cations that reverses the internal charge to a slightly positive state ($\sim +5\text{ mV}$) `(Slide 35; SfN Ch. 1, p. 8)`.
+### Internal structure
 
----
+Cutting the brain open shows structures that the surface hides: a horizontal section labels the corpus callosum, lateral ventricles, caudate nucleus, lentiform nucleus, insula, internal capsule, third ventricle, fornix, septum pellucidum, pineal gland, thalamus and cerebellum. A coronal section labels the longitudinal fissure, corpus callosum, lateral ventricle, caudate nucleus, basal nuclei, putamen, internal and external capsules (white matter), and the temporal lobe. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=9|S9]]) Functions for most of these labels are not explained in lecture.
 
-> [!question] Drill 3: Neurotransmitter Systems & Pathology
-> A pharmaceutical researcher is investigating a neurodegenerative condition characterized by progressive muscle weakness and profound cognitive deficits in attention and memory. Post-mortem analysis reveals a selective loss of neurons that synthesize and release acetylcholine (ACh). Which enzyme's inhibition represents the primary current pharmacological strategy used to mitigate these deficits in conditions such as Alzheimer's disease?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **Acetylcholinesterase**.
-> > **Explanation:** Acetylcholine (ACh) is broken down in the synaptic cleft by the enzyme acetylcholinesterase. In conditions like Alzheimer's disease where ACh-releasing neurons degenerate, drugs that inhibit acetylcholinesterase are administered to prevent the degradation of ACh, thereby increasing its concentration and signaling duration in the brain `(SfN Ch. 1, p. 9)`.
+> [!figure] Photos and diagrams: horizontal, coronal and medial sections of the brain
+> Labeled cross-sections that reveal the deep structures. A medial view carries unlabeled numbers 1 to 6 marking structures along the midline. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=9|S9]])
 
----
+## The cerebrum and the cortex
 
-> [!question] Drill 4: Comparative Tissue Taxonomy
-> A neuroscience student is examining histological slides of the central nervous system. Slide A exhibits dense aggregations of neuronal cell bodies and unmyelinated dendrites, while Slide B reveals bright bundles of lipid-rich axonal wrappings formed by oligodendrocytes. How should the student classify these two distinct tissue samples?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** Slide A is **Gray Matter**, and Slide B is **White Matter**.
-> > **Explanation:** Gray matter consists of cell bodies, unmyelinated fibers, and synapses (found in the cortex and subcortical nuclei). White matter consists of myelinated axonal tracts (myelinated by oligodendrocytes in the CNS) that facilitate rapid inter-regional communication `(Slide 11; SfN Ch. 1, pp. 6–7)`.
+The cerebrum is the largest part of the brain and is associated with higher-order functioning. ([[Society for Neuroscience (2012) - Brain Facts A Primer on the Brain and Nervous System (Chapter 1).pdf#page=6&selection=81,0,85,56|SfN-2012 PDF p. 6]] %%q: The cerebrum, the largest part of the human brain, is associated with higher order%%) It is divided into two hemispheres joined by a bundle of fibers, the corpus callosum. ([[Society for Neuroscience (2012) - Brain Facts A Primer on the Brain and Nervous System (Chapter 1).pdf#page=6&selection=90,17,91,2|SfN-2012 PDF p. 6]] %%q: Bridging the two hemispheres is a bundle of fibers called the corpus callosum.%%)
+
+### Cortex
+
+*Cortex* means "bark." The cerebral cortex holds 20 to 25% of all CNS neurons and has a laminar (layered) structure, organized by cell types, connections and signaling. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=10|S10]]) The wrinkled look has a cause: more than two-thirds of the cortex is folded into grooves, which increases surface area and lets the brain include many more neurons. ([[Society for Neuroscience (2012) - Brain Facts A Primer on the Brain and Nervous System (Chapter 1).pdf#page=6&selection=108,21,109,18|SfN-2012 PDF p. 6]] %%q: The grooves increase the brain's surface area, allowing for inclusion of many more neurons.%%)
+
+> [!figure] Stained tissue and drawings: layers of the cerebral cortex
+> A stained slice of rat cortex (Rosen et al., 1998, Nissl stain) with layers labeled I through VIb above the white matter ("wm"), next to drawings of neuron types A to G arranged by layer 1 to 6. The point is that cortex is built in layers that differ in cell type and connections. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=10|S10]])
+
+### Grey matter and white matter
+
+Grey matter is cell bodies; white matter is myelinated fibers. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=11|S11]]) Because of its gray color, the cerebral cortex is often called gray matter. ([[Society for Neuroscience (2012) - Brain Facts A Primer on the Brain and Nervous System (Chapter 1).pdf#page=6&selection=100,2,104,1|SfN-2012 PDF p. 6]] %%q: Because of its gray color, the cerebral cortex is often referred to as gray matter.%%)
+
+> [!definition] Myelin
+> A layered sheath around many axons that speeds up the transmission of electrical signals along the axon. In the brain it is made by glia called oligodendrocytes; in the peripheral nervous system the glia are Schwann cells. ([[Society for Neuroscience (2012) - Brain Facts A Primer on the Brain and Nervous System (Chapter 1).pdf#page=8&selection=26,41,31,34|SfN-2012 PDF p. 8]] %%q: Many axons are covered with a layered myelin sheath, which accelerates the transmission of electrical signals%%)
+
+> [!figure] Diagram and photo: myelin and white matter
+> A drawing of an oligodendrocyte reaching out to wrap several axon segments in myelin sheath, labeled neuron, oligodendrocyte, myelin sheath and axon; beside it, a dissected brain with yellow arrows pointing at the bundles of fibers that make up white matter. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=11|S11]])
+
+### What the cerebrum does: afferent and efferent
+
+The cerebrum does three things. It receives information from all* senses and more (the asterisk is not explained). It sends information, directly or indirectly, to other cortical areas, subcortical cerebral structures, all midbrain and hindbrain structures and spinal tracts. It receives information from the PNS, midbrain and hindbrain structures, and other cortical and subcortical structures in the forebrain. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=12|S12]])
+
+> [!definition] Efferent and afferent
+> **Efferent** (think *effect*): sending a motor or secretory command. **Afferent** (think *accept*): receiving information or a command. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=12|S12]])
+
+> [!warning] Common confusion
+> Use the memory hooks: **eff**erent goes out as an **eff**ect (a command), **aff**erent is what you **ac**cept. A structure such as the cerebrum is both: it receives afferent information and sends efferent commands. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=12|S12]])
+
+## The diencephalon: thalamus
+
+The diencephalon is part of the forebrain ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=6|S6]]), and its critical structure is the thalamus, nicknamed "Grand Central Station." ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=14|S14]]) It gets input from all senses except olfaction and sends output to sensory and other areas of the cerebrum. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=15|S15]]) It passes most sensory information on to the cerebral cortex after helping to prioritize it. ([[Society for Neuroscience (2012) - Brain Facts A Primer on the Brain and Nervous System (Chapter 1).pdf#page=6&selection=168,39,170,24|SfN-2012 PDF p. 6]] %%q: the thalamus passes most sensory information on to the cerebral cortex after helping to prioritize it%%)
+
+> [!figure] Photos: the thalamus in medial and coronal views
+> A medial view with the thalamus shaded, a coronal slice with a numbered region boxed, and a close-up with four outlined regions a to d, where the thalamus is labeled c. The label "[C]" marks the thalamus. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=14|S14]])
+
+## Midbrain and hindbrain
+
+The midbrain is small ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=6|S6]]). "Where we are" views reveal more labeled structures as the tour moves down the brain. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=16|S16]], [[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=17|S17]], [[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=21|S21]])
+
+| Structure | Key facts | Slide |
+| --- | --- | --- |
+| Pons | A "bridge" from the spinal cord and medulla to the cerebellum and cerebrum. Many nuclei: somatic functions (sleep, breathing); sensory (audition, balance, gustation); motor (eye movements, posture). | [[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=18\|S18]] |
+| Cerebellum | "Little brain": has its own cortex and white matter tracts, quite different from the cerebrum. Motor control; also learning, automaticity of skilled actions, balance, and some role in cognition. | [[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=20\|S20]] |
+| Medulla oblongata | Medulla means "middle" or "marrow." Nuclei for critical involuntary functions: heart rate, respiration, blood pressure, vomiting. Also nuclei for ascending touch and position fiber tracts. | [[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=22\|S22]] |
+
+A *nucleus* here is a cluster of cell bodies of similar type and function. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=22|S22]]) The medulla includes a nucleus named "nucleus ambiguous", which projects fibers into the vagus ("wandering") nerve. Brain stem injuries are often fatal. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=22|S22]])
+
+In sum, the pons and medulla oblongata control respiration, heart rhythms and blood glucose levels, and the cerebellum's two hemispheres help control movement and cognitive processes that require precise timing. ([[Society for Neuroscience (2012) - Brain Facts A Primer on the Brain and Nervous System (Chapter 1).pdf#page=6&selection=184,0,193,51|SfN-2012 PDF p. 6]] %%q: The hindbrain includes the pons and the medulla oblongata, which control respiration, heart rhythms%%)
+
+> [!figure] Photos: the pons from below and in midsagittal section
+> A view of the underside of the brain labels the frontal lobe, olfactory bulb, optic chiasma, optic nerve and tract, mammillary body, midbrain, pons (boxed), temporal lobe, medulla oblongata, cerebellum and spinal cord. A midsagittal section shows the pons, fourth ventricle, medulla oblongata and choroid plexus. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=18|S18]])
+
+## The spinal cord
+
+The spinal cord is about 44 cm long with a maximum diameter of 13 mm, has about 31 vertical segments, and carries many ascending and descending *tracts*. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=23|S23]]) Another count puts the length at about 17 inches (43 cm). ([[Society for Neuroscience (2012) - Brain Facts A Primer on the Brain and Nervous System (Chapter 1).pdf#page=7&selection=44,17,45,8|SfN-2012 PDF p. 7]] %%q: the spinal cord, which is about 17 inches (43 cm) long%%)
+
+> [!figure] Anatomy drawings: the spinal cord and its coverings
+> A side view of the body with three circled regions along the cord, and a close-up of a vertebra with the cord's membrane layers (pia mater, subarachnoid space, arachnoid mater, dura mater) and spinal nerves leaving it. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=23|S23]])
+
+> [!figure] Stained cross-section: inside the spinal cord
+> A cross-section labels the posterior white columns, posterior and anterior gray horns, the central canal, dorsal nerve root, spinal ganglion, ventral root and spinal nerve. Grey matter sits in the middle and white matter around it. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=24|S24]])
+
+Tracts run in two directions. Motor and descending pathways are efferent (shown in red); sensory and ascending pathways are afferent (shown in blue). ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=25|S25]])
+
+| | Motor / descending | Sensory / ascending |
+| --- | --- | --- |
+| Direction type | Efferent | Afferent |
+| Colour in the diagram | Red | Blue |
+| Named tracts | Pyramidal: lateral and anterior corticospinal. Extrapyramidal: rubrospinal, reticulospinal, olivospinal, vestibulospinal | Dorsal column medial lemniscus system: gracile and cuneate fasciculus. Spinocerebellar: posterior and anterior. Anterolateral system: lateral and anterior spinothalamic; spino-olivary fibers ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=25\|S25]]) |
+
+([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=25|S25]])
+
+## Part 2: Intro to neural signaling
+
+### The neuron
+
+A neuron has a cell body (with the nucleus), dendrites, an axon (leaving the cell body at the axon hillock) and synaptic terminals. A *multipolar* neuron is one type. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=28|S28]]) The axon extends from the cell body, dendrites receive messages from other neurons, and the neuron is the basic working unit of the brain. ([[Society for Neuroscience (2012) - Brain Facts A Primer on the Brain and Nervous System (Chapter 1).pdf#page=7&selection=100,44,102,49|SfN-2012 PDF p. 7]] %%q: The neuron is the basic working unit of the brain, a specialized cell designed to transmit information%%)
+
+> [!figure] Labeled drawing: a multipolar neuron
+> A neuron with boxed labels for cell body, nucleus, axon hillock, axon, dendrites and synaptic terminals, and unboxed labels for endoplasmic reticulum, Golgi apparatus, mitochondrion and dendritic branches. A second neuron at the right receives the first one's synaptic terminals on its dendrites. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=28|S28]])
+
+Neurons come in many shapes, sizes and chemical properties. Cell bodies range from 5 to 100 micrometers, but an axon can be up to meters long. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=29|S29]])
+
+> [!figure] Drawings: varieties of neurons
+> A gallery of neuron outlines (pyramidal cell, Purkinje cell, granule cell, spindle-shaped cell, double pyramidal cell and others) differing widely in branching and shape. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=29|S29]])
+
+### What neurons do: clues from their properties
+
+Three properties hint at function: dense interconnectivity, "all or none" firing states, and the propagation of action potentials. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=30|S30]])
+
+### Interconnectivity
+
+The brain has an estimated .15 quadrillion (1.5 x 10^14) synapses, of which 60 trillion (6 x 10^13) are in the cerebral cortex. The connectivity is heterogeneous, another clue to function. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=31|S31]])
+
+> [!figure] Network plot: connections among cortical regions (Hagmann et al., 2008)
+> Two brain views (side and top) covered in a web of blue lines between labeled cortical regions. Thicker lines mark higher values in the legend (greater than 0.167, 0.330 and 0.500). The thick bundles in some places and thin ones in others show connectivity is uneven. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=31|S31]])
+
+### Synapses
+
+> [!definition] Synapse
+> A structure between two neurons: aligned, specialized modifications of the cell membrane, separated by a gap that allows release, diffusion, and binding or uptake of specific ions and/or molecules. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=32|S32]])
+
+Synapses are mostly between one neuron's axon (the sender) and other neurons' dendrites (the receivers), though there are other arrangements. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=33|S33]]) Dendrites are covered with synapses formed by the ends of axons from other neurons. ([[Society for Neuroscience (2012) - Brain Facts A Primer on the Brain and Nervous System (Chapter 1).pdf#page=7&selection=127,0,130,26|SfN-2012 PDF p. 7]] %%q: Synapses are the contact points where one neuron communicates with another.%%)
+
+How a synapse works, step by step:
+
+1. The presynaptic membrane efficiently releases cellular products, neurotransmitters, often in vesicles (bubbles), into the synaptic cleft. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=34|S34]])
+2. The postsynaptic membrane has special protein assemblies, receptor sites (channels or pumps), that react to the neurotransmitter. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=34|S34]])
+3. These reactions cause chemical changes in the postsynaptic cell. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=34|S34]])
+
+A neurotransmitter fits into a receptor's region the way a key fits into a lock. ([[Society for Neuroscience (2012) - Brain Facts A Primer on the Brain and Nervous System (Chapter 1).pdf#page=8&selection=88,21,89,23|SfN-2012 PDF p. 8]] %%q: A neurotransmitter fits into this region in much the same way that a key fits into a lock.%%)
+
+> [!figure] Labeled drawing: a synapse
+> A neural impulse travels down an axon to the axon terminal (synaptic bulb), where synaptic vesicles release neurotransmitter molecules across the synaptic cleft onto receptor sites on the dendrite of the receiving neuron. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=30|S30]])
+
+### Action potentials (preview)
+
+An action potential is the key to how neurotransmitters work, so it comes first. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=35|S35]])
+
+> [!definition] Electrical potential of a neuron and action potential
+> A neuron's electrical potential is the difference in charge between intracellular and extracellular fluid, due to different concentrations of positive ions (cations) and negative ions (anions). An **action potential** is a rapid change in the neuron's *resting potential* from negative (about -70 mV) to slightly positive (+5 mV), due to a sudden influx of cations. It causes other molecular changes in the cell, and some of these affect other neurons. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=35|S35]])
+
+For scale, 1 mV is 1/1000 of a volt, and a USB output of 5 V is 5000 mV. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=35|S35]]) A neuron's ability to generate an impulse depends on a difference in charge between the inside and outside of the cell. ([[Society for Neuroscience (2012) - Brain Facts A Primer on the Brain and Nervous System (Chapter 1).pdf#page=8&selection=60,19,62,4|SfN-2012 PDF p. 8]] %%q: depends on a difference in charge between the inside and outside of the cell%%) When the voltage change reaches the end of an axon, it triggers the release of neurotransmitters. ([[Society for Neuroscience (2012) - Brain Facts A Primer on the Brain and Nervous System (Chapter 1).pdf#page=8&selection=80,12,82,32|SfN-2012 PDF p. 8]] %%q: Neurotransmitters are released at nerve terminals, diffuse across the synapse, and bind to receptors on the surface%%)
+
+## Know for the exam
+
+- [ ] Say what the cerebellum does. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=26|S26]], [[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=20|S20]])
+- [ ] Name the structure that receives projections (axons) from almost all types of sensory receptors and sends projections to most areas of the cerebrum: the thalamus. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=26|S26]], [[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=15|S15]])
+- [ ] State the difference between white and grey matter. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=26|S26]], [[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=11|S11]])
+- [ ] Define afferent (and efferent). ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=26|S26]], [[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=12|S12]])
+- [ ] Give the approximate size of the average adult human brain: 1.3 to 1.5 kg, about 170 x 140 mm. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=26|S26]], [[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=7|S7]])
+- [ ] List the CNS components and which belong to the forebrain and hindbrain. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=6|S6]])
+- [ ] Describe the parts of a neuron and what a synapse is and does. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=28|S28]], [[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=32|S32]], [[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=34|S34]])
+- [ ] Describe the action potential: from about -70 mV to +5 mV, from a sudden influx of cations. ([[COGS 1 Lecture 02 Slides - Brain Tour (Deák).pdf#page=35|S35]])

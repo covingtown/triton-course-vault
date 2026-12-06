@@ -1,150 +1,81 @@
-# COGS 1 — Lecture 08: The Data Science Future of Neuroscience Theory
+# COGS 1 Lecture 08: The data science future of neuroscience theory
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture and accompanying commentary by Bradley Voytek (2022) examine the historical fragmentation of neuroscience—characterized as "data rich but theory poor"—and introduce the open-source Python package `neuromaps` as a transformative data-science solution. `neuromaps` (Markello, Hansen et al., 2022) provides standardized coordinate transformations across multiple human brain template atlases (`fsaverage`, `fsLR`, `CIVET`, `MNI-152`) and aligns heterogeneous datasets spanning architecture, cellular composition, neural dynamics, and macro-scale function. To overcome the profound methodological challenge of spatial autocorrelation (which inflates standard correlation p-values), `neuromaps` implements spatial permutation testing. Ultimately, this framework enables cross-domain data mining and semiautomated hypothesis generation, allowing researchers to bridge historical explanatory gaps between micro-scale genetics and macro-scale cognitive behavior. `(Slides 1–2)`
+## What this lecture is about
 
----
+The material is one article: Voytek's commentary on the neuromaps software package ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=1&selection=7,0,19,6|Voytek-2022 PDF p. 1]] %%q: The data science future of neuroscience theory%%). The commentary asks how neuroscience can integrate its wealth of heterogeneous brain data into theory ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=1&selection=23,0,23,38|Voytek-2022 PDF p. 1]] %%q: An approach for integrating the wealth%%). Its answer is to put many kinds of brain data into one shared spatial framework, so a single result can be compared against genes, cell types, brain dynamics and function. It also warns about the statistical trap this creates, and asks whether more data alone will be enough.
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## The problem: data rich, theory poor
 
-### The Crisis of Fragmented Neuroscience & The "Data Rich, Theory Poor" Paradigm
-- **The Epistemic Gap in Human Neuroimaging:** 
-  - Standard neuroimaging experiments isolate specific regional activations (e.g., Brodmann area 46 scaling with task demands and aging) `(Slide 1)`.
-  - While domain experts understand localized functional correlates (e.g., working memory, attention), they typically experience severe knowledge gaps regarding neurogenetics, neurochemistry, and cortical evolution `(Slide 1)`.
-- **The "Data-Rich, Theory-Poor" Critique:** 
-  - Individual research groups accumulate massive, heterogeneous datasets (gene expression, receptor densities, structural connectivity, functional dynamics) that remain siloed `(Slide 1)`.
-  - The inability to integrate these facets across spatial and organizational scales prevents the development of unified mechanistic theories of behavior, cognition, and disease `(Slide 1)`.
+Suppose a neuroimaging experiment finds that activity in Brodmann area 46 grows with task demands and is higher in older than in younger adults. An expert might guess the task tapped working memory or attention, but would still not know how the result fits with neurogenetics, neurochemistry or cortical evolution ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=1&selection=30,0,30,67|Voytek-2022 PDF p. 1]] %%q: that neural activity in Brodmann area 46 scales with the demands of%%).
 
-### The Architecture and Capabilities of the `neuromaps` Package
-- **Template Coordinate Standardization:** 
-  - A primary technical barrier solved by Markello and colleagues is the disparate coordinate systems used across neuroimaging platforms `(Slide 1)`.
-  - `neuromaps` provides native functions to transform and harmonize data across four standard human brain template atlases:
-    - `fsaverage` `(Slide 1)`
-    - `fsLR` `(Slide 1)`
-    - `CIVET` `(Slide 1)`
-    - `MNI-152` `(Slide 1)`
-- **Heterogeneous Data Domains Integrated by `neuromaps`: (Slides 1–2)**
-  - **1. Architecture:** Includes cortical thickness, MRI T1-weighted/T2-weighted myelination ratios, structural/functional connectivity graphs, and intersubject morphological variability `(Slides 1–2)`.
-  - **2. Cellular:** Includes categorical gene expression profiles from the Allen Human Brain Atlas and tracer-based neurotransmitter receptor density maps derived from positron emission tomography (PET) `(Slides 1–2)`.
-  - **3. Dynamics:** Includes canonical magnetoencephalography (MEG) frequency bands, intrinsic neuronal timescales, cerebral blood flow/volume, and glucose/oxygen metabolic rates `(Slides 1–2)`.
-  - **4. Function:** Includes evolutionary expansion metrics, developmental expansion trajectories, and text-mining-derived functional maps from the Neurosynth platform `(Slides 1–2)` (Yarkoni et al., 2011).
+No single group, let alone one scientist, can hold all of this in mind, so failing to integrate it is understandable. The cost is that data and knowledge stay separate, and neuroscience gets described as "data rich but theory poor": every group collects more data and cannot fit the pieces into a unified whole ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=1&selection=57,56,58,44|Voytek-2022 PDF p. 1]] %%q: neuroscience being described as data rich but theory poor%%).
 
-### Methodological Controls: Spatial Autocorrelation & Permutation Testing
-- **The Spatial Autocorrelation Confound:** 
-  - Standard Pearson or Spearman correlations cannot be directly applied to neural spatial maps because neural data is **spatially autocorrelated**—adjacent brain regions inherently share similar anatomical, chemical, or functional properties `(Slide 2)`.
-  - Ignoring spatial autocorrelation guarantees statistically significant correlations between virtually any two brain maps (analogous to correlating population density with economic activity), yielding mathematically correct but **mechanistically vacuous** results `(Slide 2)`.
-- **Spatial Permutation Testing Solution:** 
-  - To control for inflated Type I error rates (false positives) caused by spatial dependency, `neuromaps` integrates spatial permutation algorithms designed to preserve spatial covariance structures while generating valid null distributions for statistical significance testing `(Slide 2)`.
+> [!definition] Data rich but theory poor
+> A description of neuroscience in which many separate datasets pile up without being fitted together into a unified account of how the brain gives rise to behavior, cognition and disease ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=1&selection=57,56,58,44|Voytek-2022 PDF p. 1]] %%q: neuroscience being described as data rich but theory poor%%).
 
-### Empirical Cross-Domain Discoveries & Semiautomated Hypothesis Generation
-- **Cross-Domain Empirical Findings:** 
-  - *Schizophrenia Cortical Thinning:* Integrating chronic schizophrenia cortical thinning data with developmental datasets reveals that cortical thinning is most pronounced in regions displaying the greatest neurodevelopmental expansion `(Slide 2)`.
-  - *Evolutionary Expansion and Variability:* Brain regions exhibiting the greatest evolutionary expansion also demonstrate the highest interindividual variability in regional functional connectivity `(Slide 2)`.
-- **Semiautomated Hypothesis Generation Workflow:** 
-  - Rather than relying solely on manual, confirmation-biased literature reviews, researchers can leverage `neuromaps` for data-driven discovery `(Slide 2)`.
-  - *Hypothetical Alzheimer’s Disease Application:* 
-    1. Extract brain regions associated with Alzheimer's disease via Neurosynth text-mining `(Slide 2)`.
-    2. Compare spatial topographies against human brain gene expression maps to identify statistically over- or under-expressed genes in disease-linked regions `(Slide 2)`.
-    3. Cross-reference regional cell-type densities (e.g., neuronal vs. glial populations) against disease maps to uncover overlooked cellular drivers of pathology `(Slide 2)`.
-- **Philosophical and Future Outlook:** 
-  - Addresses whether massive data integration ("unreasonably effective data") will automatically yield mechanistic understanding or whether algorithmic data-churning risks encoding historical researcher biases (e.g., Beam et al., 2021) `(Slide 2)`.
-  - Future iterations aim to incorporate single-neuron electrophysiological properties, laminar profiles of cell types, and detailed dendritic geometry to further bridge micro- and macro-scales `(Slide 2)`.
+## What neuromaps does
 
----
+neuromaps is an open-source Python package introduced by Markello, Hansen and colleagues, and it is the tool the commentary is about ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=1&selection=41,53,42,24|Voytek-2022 PDF p. 1]] %%q: The open-source Python package neuromaps%%). It solves several technical problems to allow easy data integration, including these two ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=1&selection=62,7,62,71|Voytek-2022 PDF p. 1]] %%q: solved several technical problems to allow easy data integration%%):
 
-## 2. Key Terminology & Comparative Taxonomy
+1. **Different coordinate systems.** neuromaps transforms between four standard human brain template atlases: fsaverage, fsLR, CIVET and MNI-152 ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=1&selection=64,0,65,11|Voytek-2022 PDF p. 1]] %%q: four standard human brain template atlases: fsaverage, fsLR, CIVET and MNI-152%%).
+2. **Many kinds of data.** The authors gathered heterogeneous datasets and placed them into the same coordinate system ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=1&selection=66,20,66,59|Voytek-2022 PDF p. 1]] %%q: Markello, Hansen et al. then sought out%%).
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **`neuromaps`** | An open-source Python package (Markello, Hansen et al., 2022) designed to integrate heterogeneous human brain datasets by providing coordinate transformations across standard atlases and aligning multi-domain spatial maps for statistical comparison and data mining. |
-| **Spatial Autocorrelation** | A statistical phenomenon in brain mapping where neurobiological features located closer together in physical space are inherently more similar than features located farther apart, which artificially inflates standard correlation coefficients if uncorrected. |
-| **Spatial Permutation Testing** | A resampling and significance-testing methodology incorporated in `neuromaps` that controls for spatial autocorrelation by generating appropriate null distributions, thereby preventing inflated Type I error rates when comparing brain maps. |
-| **Allen Human Brain Atlas** | A comprehensive genomic and anatomical database providing high-resolution, genome-wide spatial gene expression data across the human brain, integrated as a core "Cellular" data domain within `neuromaps`. |
-| **Neurosynth Platform** | An automated text-mining and meta-analytic platform (Yarkoni et al., 2011) that extracts probabilistic functional-cognitive associations from thousands of published neuroimaging articles, supplying standardized functional maps for `neuromaps`. |
-| **Intrinsic Neuronal Timescale** | A dynamical neurophysiological metric characterizing the temporal window of integration within local cortical circuits, categorized under the "Dynamics" domain in `neuromaps`. |
-| **Evolutionary Expansion** | A macro-scale structural metric quantifying the disproportionate physical expansion of specific cortical zones across primate and human evolution, utilized to study interindividual variability and neurodevelopmental pathology. |
+Once everything shares one spatial framework, researchers can statistically compare the spatial profiles of different datasets and ask new questions ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=2&selection=181,27,182,28|Voytek-2022 PDF p. 2]] %%q: statistically compare their spatial profiles to ask novel research questions%%).
 
----
+### The four categories of data
 
-## 3. Structural Architecture & Systems Dynamics
+The included datasets fall into four groups ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=2&selection=156,48,157,45|Voytek-2022 PDF p. 2]] %%q: four broad categories: architecture, cellular, dynamics and function%%):
 
-```mermaid
-graph TD
-    A["Raw Heterogeneous Brain Data Sources"] --> B["neuromaps Python Package Framework"]
-    
-    B --> C1["Template Standardization"]
-    B --> C2["Cross-Domain Data Integration"]
-    B --> C3["Methodological Validation"]
-    
-    C1 --> D1["fsaverage Atlas"]
-    C1 --> D2["fsLR Atlas"]
-    C1 --> D3["CIVET Atlas"]
-    C1 --> D4["MNI-152 Atlas"]
-    
-    C2 --> E1["Architecture Domain (Cortical thickness, Myelination, Connectivity)"]
-    C2 --> E2["Cellular Domain (Gene expression, Receptor PET tracers)"]
-    C2 --> E3["Dynamics Domain (MEG bands, Timescales, Metabolism)"]
-    E2 --> E2A["Allen Human Brain Atlas"]
-    C2 --> E4["Function Domain (Evolutionary/Developmental expansion, Neurosynth maps)"]
-    E4 --> E4A["Neurosynth Text-Mining Platform"]
-    
-    C3 --> F1["Detection of Spatial Autocorrelation Confound"]
-    F1 --> F2["Spatial Permutation Testing for Significance"]
-    
-    F2 --> G["Semiautomated Hypothesis Generation & Cross-Scale Mechanism Discovery"]
-```
+| Category | Datasets named in the commentary |
+| --- | --- |
+| Architecture | cortical thickness; MRI T1-weighted/T2-weighted ratio; functional connectivity; intersubject variability |
+| Cellular | gene expression from the Allen Human Brain Atlas; tracer images from neurotransmitter receptor positron emission tomography |
+| Dynamics | canonical magnetoencephalography frequency bands; intrinsic neuronal timescale; glucose and oxygen metabolism; cerebral blood flow and volume |
+| Function | evolutionary expansion; developmental expansion; Neurosynth-derived functional maps |
 
----
+> [!figure] Diagram: neuromaps links features of any brain region across domains
+> For any region of the human brain, the figure lists what is known about its architecture, cellular composition and genetics, neural dynamics, and functions (top), and shows that neuromaps collates and aligns these features to facilitate comparisons across domains, potentially allowing data-driven, semiautomated hypothesis generation (bottom). The figure's own feature lists (for example cortical thickness, white matter connectivity and myelination under architecture; cell type, gene expression and receptors under cellular; single-unit activity and field potentials under dynamics; cognitive correlates, disease relationships and development and aging under function) are broader than the datasets the text names. ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=1&selection=106,0,106,47|Voytek-2022 PDF p. 1]] %%q: The neuromaps package collates and aligns these%%)
 
-## 4. Quantitative & Statistical Formalism
+## The statistical trap: spatial autocorrelation
 
-*(Note: While the primary source emphasizes data integration architecture and methodological controls rather than closed-form mathematical derivations, the core statistical correction challenge resolved by the package involves bivariate spatial mapping adjusted for spatial autocorrelation).*
+Two brain maps cannot be compared with simple correlations, because neural data are spatially autocorrelated: features that are closer together in space are inherently likely to look more similar than features that are farther apart ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=2&selection=184,57,185,67|Voytek-2022 PDF p. 2]] %%q: features that are closer together in space are inherently likely to look more similar%%).
 
-Let $X$ and $Y$ represent two spatial brain maps defined across $N$ spatial regions or cortical vertices. The unadjusted Pearson correlation coefficient $r_{xy}$ is calculated as:
+Because nearly all neural data are autocorrelated, correlations between maps are practically guaranteed to turn up. The commentary compares this to maps of population density correlating strongly with maps of economic activity: technically correct, but not mechanistically insightful ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=2&selection=190,2,190,56|Voytek-2022 PDF p. 2]] %%q: technically correct but not mechanistically insightful%%).
 
-$$r_{xy} = \frac{\sum_{i=1}^{N} (x_i - \bar{x})(y_i - \bar{y})}{\sqrt{\sum_{i=1}^{N} (x_i - \bar{x})^2 \sum_{i=1}^{N} (y_i - \bar{y})^2}}$$
+neuromaps responds with several spatial permutation approaches for significance testing, which help minimize the inflated P-values that spatial autocorrelation produces ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=2&selection=193,13,196,49|Voytek-2022 PDF p. 2]] %%q: inflated P-values that result from spatial autocorrelations%%).
 
-Due to **spatial autocorrelation**, the effective degrees of freedom $N_{\text{eff}}$ is substantially smaller than the nominal sample size $N$ ($N_{\text{eff}} < N$), because adjacent spatial observations are not independent ($Cov(x_i, x_{i+1}) \neq 0$). 
+> [!warning] Common confusion
+> A strong correlation between two brain maps is not evidence of a mechanistic link. Nearby locations look alike in almost any neural map, so some correlation is expected anyway. Spatial permutation approaches for significance testing help minimize the inflated P-values that result ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=2&selection=187,25,187,70|Voytek-2022 PDF p. 2]] %%q: practically guarantees that correlations will%%).
 
-To prevent inflated statistical significance ($p < 0.05$ Type I errors), `neuromaps` employs **spatial permutation null models** (e.g., spin tests or spatial block permutations) that generate a null distribution of correlation coefficients $\{r^{(1)}, r^{(2)}, \dots, r^{(M)}\}$ by spatially rotating or shuffling map coordinates while preserving spatial covariance structures, yielding an empirically corrected p-value:
+## Findings from the authors' tests
 
-$$p_{\text{corrected}} = \frac{1 + \sum_{m=1}^{M} \mathbb{I}\left(|r^{(m)}| \ge |r_{xy}|\right)}{1 + M}$$
+Using open datasets, Markello, Hansen and colleagues ran comparisons across data types ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=2&selection=198,19,198,70|Voytek-2022 PDF p. 2]] %%q: leveraged multiple open datasets to run several com%%):
 
----
+- Cortical thinning in patients with chronic schizophrenia is greatest in the regions with the greatest neurodevelopmental expansion, which was measured from an entirely different, independent set of data ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=2&selection=201,30,202,28|Voytek-2022 PDF p. 2]] %%q: greatest in regions that show the greatest neurodevelopmental expansion%%).
+- The regions with the greatest evolutionary expansion also have the greatest interindividual variability in regional functional connectivity ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=2&selection=225,0,225,72|Voytek-2022 PDF p. 2]] %%q: greatest interindividual variability in regional functional connectivity%%)
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+## From answering questions to generating hypotheses
 
-> [!question] Drill 1: The "Data Rich, Theory Poor" Critique
-> Why has traditional neuroscience been characterized as "data rich but theory poor," and how does the `neuromaps` package address this structural limitation?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** Traditional neuroscience has been characterized as "data rich but theory poor" because individual research groups and scientists continually collect vast amounts of heterogeneous data (e.g., gene expression, receptor densities, structural connectivity, and functional dynamics) that remain siloed in separate literature domains. A single research group cannot easily integrate these disparate facets of brain organization. The `neuromaps` package addresses this by providing standardized template coordinate transformations (`fsaverage`, `fsLR`, `CIVET`, `MNI-152`) and aligning diverse datasets into a unified spatial framework, enabling researchers to bridge scales—such as connecting micro-scale genetics to macro-scale neuroimaging—and facilitating data-driven, semiautomated hypothesis generation. `(Slides 1–2)`
+The commentary revisits its opening scenario from the neuromaps side, starting from a wish to understand the neurogenetic underpinnings of Alzheimer's disease ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=2&selection=25,59,26,46|Voytek-2022 PDF p. 2]] %%q: Here, we begin from a desire to understand the possible%%):
 
----
+1. Take the maps of brain regions associated with Alzheimer's disease, extracted by text mining with the Neurosynth platform.
+2. Compare their spatial topography with maps of gene expression, to find genes over- or underexpressed in those regions, possibly genes that were historically overlooked.
+3. Or check whether those regions have a greater density of particular neuronal or glial cell types than other regions, which might reveal an overlooked cellular driver.
 
-> [!question] Drill 2: Methodological Control of Spatial Autocorrelation
-> A researcher uses `neuromaps` to compare a spatial map of neurotransmitter receptor density against a spatial map of regional brain glucose metabolism. They calculate a standard Pearson correlation of $r = 0.65$ with $p < 0.0001$ across cortical vertices. Why is this standard statistical test invalid on its own, and how does `neuromaps` rectify it?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** A standard Pearson correlation is invalid because neural data maps are **spatially autocorrelated**—features located physically closer together in the brain are inherently more likely to share similar values. This spatial dependency violates the assumption of observation independence, artificially inflating the degrees of freedom and yielding spuriously low p-values (analogous to correlating population density with economic activity). To rectify this, `neuromaps` includes **spatial permutation testing** approaches, which generate appropriate null distributions by accounting for spatial covariance structures, thereby controlling Type I error rates and providing valid significance testing. `(Slide 2)`
+This shows neuromaps being used to form new hypotheses as well as to answer questions, which the commentary calls data-driven, semiautomated hypothesis generation ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=2&selection=41,44,42,51|Voytek-2022 PDF p. 2]] %%q: powerful potential for data-driven semiautomated hypothesis generation%%). The commentary states that we are no longer living in a fractured, data rich and theory poor world, but in a data-rich neuroscience ecosystem that may lead to a theory-rich one ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=2&selection=50,15,50,66|Voytek-2022 PDF p. 2]] %%q: data-rich neuroscience ecosystem that may lead to a%%).
 
----
+## Limits and open questions
 
-> [!question] Drill 3: Cross-Domain Data Integration Domains
-> Which of the following four broad data categories are collated, aligned, and integrated within the `neuromaps` package framework?
-> A) Architecture, Cellular, Dynamics, Function  
-> B) Genetics, Histology, Psychophysics, Pharmacology  
-> C) Genomics, Proteomics, Metabolomics, Epigenomics  
-> D) Structural MRI, Task fMRI, Resting-state fMRI, Diffusion MRI  
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **A) Architecture, Cellular, Dynamics, Function**
-> > *Explanation:* As outlined by Markello and Hansen et al. (reviewed by Voytek, 2022), `neuromaps` categorizes its integrated datasets into four primary domains: **Architecture** (cortical thickness, myelination, connectivity), **Cellular** (Allen Human Brain Atlas gene expression, PET neurotransmitter receptors), **Dynamics** (MEG frequency bands, intrinsic neuronal timescales, cerebral blood flow/metabolism), and **Function** (evolutionary/developmental expansion, Neurosynth-derived functional maps). Options B, C, and D represent narrower or alternative taxonomic classifications not matching the core structural framework of the package. `(Slides 1–2)`
+- **Historical bias.** One criticism of data-driven approaches is that the data reflect the historical biases of researchers and research trends, just as Beam, Potts, Poldrack and Etkin (2021) demonstrated for data-driven clustering of functional domains in human neuroimaging. In theory, more data from more data types and more people should improve the maps' fidelity ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=2&selection=12,19,12,72|Voytek-2022 PDF p. 2]] %%q: the data reflect the historical biases of researchers%%).
+- **A beginning, not an end.** neuromaps could grow to include single-neuron electrophysiological properties, laminar profiles for neuron and glial cell types, dendritic geometry and more ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=2&selection=11,7,11,33|Voytek-2022 PDF p. 2]] %%q: is a beginning, not an end%%).
+- **Bridging scales.** A common refrain is that understanding behavior and cognition mechanistically is limited by the difficulty of bridging scales, such as between genetics and structure or between dynamics and function ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=2&selection=233,55,234,23|Voytek-2022 PDF p. 2]] %%q: the difficulty in bridging between scales%%).
+- **Is more data enough?** Algorithmically churning through massive data is no guarantee of mechanistic understanding (Jonas & Kording, 2017), yet the commentary asks whether a systems-level mechanistic understanding is possible without massive data, and whether more neural data will be as "unreasonably effective" as more data has been for deep learning and AI (Halevy, Norvig & Pereira, 2009) ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=2&selection=248,36,249,13|Voytek-2022 PDF p. 2]] %%q: is no guarantee of mechanistic understanding%%).
 
----
+## Know for the exam
 
-> [!question] Drill 4: Semiautomated Hypothesis Generation Scenario
-> Describe how a researcher investigating Alzheimer's disease can utilize `neuromaps` to move beyond confirmatory testing into semiautomated hypothesis generation.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** To generate novel hypotheses regarding Alzheimer's disease, a researcher can begin by algorithmically extracting brain regions associated with Alzheimer's disease using text-mining via the **Neurosynth** platform. Using `neuromaps`, the researcher can then compare the spatial topography of these disease-associated brain regions directly against human brain gene expression maps (from the Allen Human Brain Atlas) to identify specific genes that are statistically over- or under-expressed in those regions. Alternatively, they can compare regional cell-type densities to determine if an overlooked glial or neuronal cellular driver exists in putative Alzheimer's-linked areas compared to unaffected regions. This enables data-driven, semiautomated generation of entirely new research hypotheses. `(Slide 2)`
+- [ ] Explain what "data rich but theory poor" means and why integration across data types is hard ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=1&selection=57,56,58,44|Voytek-2022 PDF p. 1]] %%q: neuroscience being described as data rich but theory poor%%).
+- [ ] Say what neuromaps does: converts between four template atlases and places heterogeneous datasets in one spatial framework ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=1&selection=64,0,65,11|Voytek-2022 PDF p. 1]] %%q: four standard human brain template atlases: fsaverage, fsLR, CIVET and MNI-152%%).
+- [ ] Name the four categories of data (architecture, cellular, dynamics, function) with an example of each ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=2&selection=156,48,157,45|Voytek-2022 PDF p. 2]] %%q: four broad categories: architecture, cellular, dynamics and function%%).
+- [ ] Explain why spatial autocorrelation rules out simple correlations between maps and how permutation testing helps ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=2&selection=184,57,185,67|Voytek-2022 PDF p. 2]] %%q: features that are closer together in space are inherently likely to look more similar%%).
+- [ ] Walk through the Alzheimer's disease example of hypothesis generation ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=2&selection=41,44,42,51|Voytek-2022 PDF p. 2]] %%q: powerful potential for data-driven semiautomated hypothesis generation%%).
+- [ ] State the commentary's caveats: historical bias in the data and the open question of whether more data is enough ([[Voytek (2022) - The Data Science Future of Neuroscience Theory.pdf#page=2&selection=12,19,12,72|Voytek-2022 PDF p. 2]] %%q: the data reflect the historical biases of researchers%%).

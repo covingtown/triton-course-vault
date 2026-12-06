@@ -1,125 +1,203 @@
-# COGS 1 — Lecture 06: The Biopsychosocial Science of Swearing
+# COGS 1 Lecture 06: Swearing
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This study guide provides a comprehensive, 100% source-grounded analysis of human profanity and swearing, synthesizing the lecture slides (Coulson) and assigned reading (Vingerhoets et al., 2013). Swearing is defined as a linguistic activity utilizing culturally taboo words to convey strong positive or negative emotions without literal interpretation. The guide examines the linguistic properties of profanity (orthography, syllable structure), psycholinguistic experimental paradigms (speech errors, picture-word interference), neurobiological dual-pathway architectures and hemispheric lateralization (right hemisphere and limbic/basal ganglia involvement vs. left-hemisphere propositional speech), and the biopsychosocial model of swearing incorporating cognitive appraisal, intra-individual stress/pain relief (cold-pressor tests), and inter-individual functions (credibility, group solidarity, expectancy violations).
+## What this lecture is about
 
----
+Swearing is a linguistic activity built on taboo words, and it turns out to be a useful window onto language, the body and the brain. The topic is introduced with Benjamin Bergen's book *What the F: What Swearing Reveals About Our Language, Our Brains, and Ourselves* [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=1|S1]]. Definitions, the functions of swearing and the role of context come from the assigned review by Vingerhoets, Bylsma and de Vlam [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=1&selection=33,0,33,87|Vingerhoets-2013 p. 287]] %%q: Swearing, also known as cursing, can be best described as a form of linguistic activity%%.
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## What counts as swearing
 
-### Linguistic Structure and Cross-Cultural Dimensions of Profanity
-- **Definition & Criteria:** Swearing (or cursing) involves language use where an expression refers to something taboo or stigmatized in the speaker's culture, is not interpreted literally, and expresses strong emotions or attitudes `(Slides 8-16; Vingerhoets et al., 2013, Slides 2-3)`.
-- **Taboo Categories:** Cross-cultural and English-specific categories of profanity include religion, copulation, body functions/parts, slurs, and (in cultures like the Netherlands) diseases `(Slides 8-10; Vingerhoets et al., 2013, Slides 2-3)`.
-- **Orthographic & Phonotactic Patterns:** 
-  - Profane English monosyllables display distinct structural properties compared to general English monosyllables. While general English monosyllables feature ~31% non-stops and ~47% stops, profane monosyllables show a significantly higher concentration of stop consonants (~69% stops, ~53% non-stops) `(Slide 12)`.
-  - Syllable structure shows that roughly 95% of profane English monosyllabic words are *closed* syllables (ending in a consonant, e.g., *sass*, *spit*, *runt*), whereas open syllables (ending in a vowel, e.g., *see*, *spy*) represent only ~5% `(Slide 10)`. Ratings of profaneness peak when closed-syllable structures are combined with stop consonant onsets `(Slide 11)`.
-- **Cross-Cultural Variance:** Not all languages possess equivalent categories of profanity. For example, Japanese lacks intrinsically offensive words (with *baka* 'fool' or *chinchin* 'wee-wee' serving as minor infractions), whereas in parts of Afghanistan, blasphemy is a capital crime. In France, *gros mots* ("big words") do not require electronic bleeping `(Slide 13)`.
+Swearing, or cursing, is a linguistic activity involving the use of taboo words [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=2&selection=45,12,45,69|Vingerhoets-2013 p. 288]] %%q: is a linguistic activity involving the use of taboo words%%. Andersson and Trudgill (2007) give a fuller definition with three parts: the expression refers to something taboo or stigmatized in the swearer's culture, it is not meant to be taken literally, and it can express strong emotions or attitudes [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=2&selection=51,31,51,74|Vingerhoets-2013 p. 288]] %%q: is not intended to be interpreted literally%%. That combination gives swear words more expressive power than neutral words, which is why swearing can be the more useful choice in some circumstances [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=2&selection=53,0,53,56|Vingerhoets-2013 p. 288]] %%q: results in an expression with a greater expressive power%%.
 
-### Psycholinguistic Paradigms: Speech Errors and Interference
-- **Freudian Speech Errors:** Freud (1901) proposed that speech errors reflect unstated, repressed thoughts. Because repressed thoughts frequently concern taboo topics, speech errors should theoretically result in taboo language more often than neutral language `(Slide 18)`.
-- **Laboratory Induction of Errors:** Motley et al. (1981, 1982) experimentally tested this using paired associate tasks (e.g., priming participants with taboo vs. neutral contexts before prompting word generation like *shelf heat* vs. *hit shed*) `(Slide 21)`. Results demonstrated that anxiety-arousing conditions significantly increased taboo speech errors `(Slide 22)`.
-- **Neural Correlates of Inhibition:** Severens et al. (2012) utilized fMRI to examine error-free taboo-eliciting pairs versus neutral pairs, revealing that successful suppression of taboo speech errors recruits the **right inferior frontal gyrus**, a critical region implicated in inhibitory control `(Slide 23)`.
-- **Picture-Word Interference Paradigm:** Dhooge and Hartsuiker (2011) investigated attentional capture by presenting participants with pictures to name while superimposed with distractor words (taboo vs. neutral). Naming times (in milliseconds) reveal how taboo distractors automatically capture attentional resources, modulating lexical access and processing speed `(Slides 24-26)`.
+Swearing comes in several kinds:
 
-### Neurobiology and Brain Systems of Swearing
-- **Hemispheric Lateralization:** While standard propositional language is heavily lateralized to the left cerebral hemisphere in most humans, clinical case studies demonstrate that emotional expletives and automatic swearing are subserved primarily by the **right hemisphere** and subcortical structures `(Slide 29; Vingerhoets et al., 2013, Slide 4)`.
-- **Clinical Case Evidence:**
-  - *Lordat (1843):* Documented aphasic patients retaining forceful emotional expletives starting with 'f' despite losing propositional speech `(Slide 29)`.
-  - *Smith (1966):* Patient E.C. was completely unable to organize meaningful speech post-operatively, yet automatically uttered well-articulated, understandable expletives like *"Goddamit!"* `(Slide 30)`.
-  - *Speedie et al. (1993):* "Automatic aphasia" patients could utter emotional curses spontaneously but were unable to intentionally provide the correct expletive for a described situation or complete a prompted curse `(Slide 31)`.
-- **Limbic and Basal Ganglia Dysfunction:** Automatic, impulsive swearing is mediated by the limbic system and basal ganglia `(Vingerhoets et al., 2013, Slide 4)`. When these structures are structurally or functionally impaired, it can manifest as **coprolalia**—the involuntary, frequent utterance of taboo words—present in 10% to 50% of individuals with **Gilles de la Tourette syndrome** `(Slides 33-34)`.
-- **Prefrontal Cortex & Executive Control:** The prefrontal cortex regulates "swearing etiquette," evaluating social contexts and inhibiting inappropriate expletive production. Damage to the prefrontal cortex (e.g., advanced Alzheimer's disease) compromises inhibitory control, resulting in socially inappropriate swearing `(Vingerhoets et al., 2013, Slides 4-5)`.
-- **Dual Vocalization Pathways:** Owren, Amoss, and Rendall (2011) differentiate primate vocalization pathways into **production-first** systems (governing emotional expressions like crying and laughing) and **reception-first** systems (governing formal language). Swearing represents a unique intersection of these dual neural pathways `(Vingerhoets et al., 2013, Slide 5)`.
+- By taboo category. According to Pinker (2007) and Stapleton (2010), the most commonly used taboo categories across the world are bodily functions, body parts, sex and religion [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=2&selection=61,7,62,40|Vingerhoets-2013 p. 288]] %%q: the most commonly used taboo categories for swearing involve bodily functions, body parts, sex, and religion%%.
+- By control. Jay and Janschewitz (2008) distinguish automatic (unconscious, reflexive) from more consciously controlled swearing, and Jay (2009a) has argued for a continuum between them [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=3&selection=38,0,47,40|Vingerhoets-2013 p. 289]] %%q: automatic (unconscious, reflexive) versus more consciously controlled forms of swearing%%.
+- By use. Pinker (2007) distinguishes at least five ways to swear: descriptive, idiomatic, abusive, emphatic and cathartic [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=3&selection=65,70,66,59|Vingerhoets-2013 p. 289]] %%q: Pinker (2007) even distinguishes at least five different ways of swearing%%.
 
-### Biopsychosocial Functions and Contextual Determinants
-- **Intra-Individual Functions (Catharsis & Stress Relief):**
-  - Swearing is frequently motivated by anger and frustration (53%–64% of instances), followed by humor (9%–12%) and pain (6%) `(Vingerhoets et al., 2013, Slides 5, 7)`.
-  - *The Cold-Pressor Paradigm:* Stephens, Atkins, and Kingston (2009) demonstrated that participants submerged their hands in ice water significantly longer while repeating a swear word compared to a neutral word, accompanied by elevated heart rates and reduced pain perception `(Vingerhoets et al., 2013, Slide 7)`. This is mediated by activation of physical arousal systems (fight-or-flight response). However, daily high swearing frequency reduces this analgesic effect via habituation (Stephens & Umland, 2011) `(Vingerhoets et al., 2013, 7–8)`.
-  - *Catharsis Debate:* While survey respondents report stress relief, experimental research (e.g., Bushman et al., 1999) cautions that venting aggressive drives can reinforce rather than reduce subsequent aggression `(Vingerhoets et al., 2013, Slide 7)`.
-- **Inter-Individual Functions & Social Dynamics:**
-  - *Expectancy Violations Theory:* Johnson and Lewis (2010) show that swearing outside expected contexts violates social norms, leading to negative evaluations, loss of social status, and diminished perceived credibility `(Vingerhoets et al., 2013, Slides 8-9)`. Conversely, in informal contexts, swearing can signal genuineness, increase speech intensity, and enhance persuasiveness (Scherer & Sagarin, 2006) `(Vingerhoets et al., 2013, Slide 9)`.
-  - *Group Solidarity & In-Group Bonding:* Daly et al. (2004) observed factory workers and found that collective frustration swearing boosted social connectedness, in-group solidarity, and workplace atmosphere `(Vingerhoets et al., 2013, Slide 9)`.
-- **Individual and Demographic Differences:**
-  - *Personality Traits:* Individuals scoring low on **agreeableness** and **conscientiousness**, or high on **extraversion**, hostility (Type-A personality, antisocial personality), and impulsivity swear significantly more often. Conversely, high religiosity, sexual anxiety, and sexual repression predict lower swearing frequencies `(Vingerhoets et al., 2013, Slide 11)`.
-  - *Gender Effects:* Historically documented as a masculine behavior (men knowing and using more swear words), contemporary research demonstrates that contextual factors and group composition (e.g., women swearing more in mixed-gender settings or nursing homes) challenge rigid gender dichotomies `(Vingerhoets et al., 2013, Slides 11-12)`.
+Societies have long pushed back. According to Pinker (2007) and Stone and Hazelton (2008), in the 15th century cursing was punished by imprisonment, excising of the tongue, or even the death penalty [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=2&selection=10,10,10,66|Vingerhoets-2013 p. 288]] %%q: In the 15th century cursing was punished by imprisonment%%.
 
----
+## What swearing does to the body
 
-## 2. Key Terminology & Comparative Taxonomy
+Swearing is not just words. It changes your physiology.
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Swearing / Cursing** | A linguistic activity utilizing culturally taboo words to convey strong emotions without literal interpretation, possessing heightened expressive power `(Vingerhoets et al., 2013, Slide 2)`. |
-| **Expectancy Violations Theory** | A framework explaining that individuals who swear in contexts where profanity is unanticipated are judged negatively, leading to a loss of status and social support `(Vingerhoets et al., 2013, Slide 8)`. |
-| **Coprolalia** | The involuntary, uncontrollable utterance of obscene words and socially taboo phrases, occurring in 10%–50% of individuals with Tourette Syndrome due to limbic and basal ganglia dysfunction `(Slides 33-34; Vingerhoets et al., 2013, Slide 4)`. |
-| **Automatic Aphasia** | A neurological condition where patients cannot intentionally generate or complete curse words on demand, yet retain the ability to utter well-articulated emotional expletives reflexively `(Slide 31)`. |
-| **Closed Syllable Structure** | A phonetic structure ending in a consonant (e.g., *spit*, *runt*), representing ~95% of profane English monosyllables and heavily correlated with high subjective profaneness ratings `(Slides 10-11)`. |
-| **Cold-Pressor Test** | An experimental pain paradigm where participants immerse their hand in ice water; repeating swear words during this task increases pain tolerance, elevates heart rate, and reduces subjective pain perception `(Vingerhoets et al., 2013, Slide 7)`. |
-| **Right Inferior Frontal Gyrus** | A prefrontal brain region implicated in inhibitory control, actively recruited during successful suppression of taboo speech errors in experimental paradigms `(Slide 23)`. |
-| **Cognitive Appraisal Model of Swearing** | A biopsychosocial framework adapted from crying models (Vingerhoets et al., 2000) where objective situational events undergo cognitive appraisal, triggering specific emotional states that determine whether swearing occurs and what intra-/inter-individual functions it serves `(Vingerhoets et al., 2013, Slides 12-14)`. |
+> [!figure] Line plot: change in heart rate when swearing and not swearing
+> Change in heart rate (bpm) is plotted for "Nonswearing" and "Swearing" conditions, with one line for males and one for females. Both lines rise from nonswearing to swearing, and the females' line rises further than the males' line. No values are printed. [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=3|S3]]
 
----
+> [!figure] Line plot: skin conductance response by type of word
+> Skin conductance response (a measure of sweat) is plotted across five kinds of word: Neutral, Positive, Negative, Reprimands and Taboo. Three lines are labeled English Monolinguals, Turkish (L1) and English (L2). All three lines are highest for Taboo words; the English Monolinguals line sits highest at Taboo. Who the participants were is not explained in lecture. [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=4|S4]]
 
-## 3. Structural Architecture & Systems Dynamics
+Taboo words produce a larger sweat response than neutral, positive, negative or reprimand words, and swearing raises the heart rate [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=3|S3]] [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=4|S4]].
 
-```mermaid
-graph TD
-    A["Objective Situation / Event"] --> B["Cognitive Appraisal Mechanism"]
-    B -->|"Personal Relevance & Evaluation"| C["Intense Emotional Activation"]
-    C -->|"Anger, Frustration, Pain, or Humor"| D["Swearing Decision Gate"]
-    D -->|"Prefrontal Cortex & Swearing Etiquette"| E{"Context Appropriate?"}
-    E -->|"Yes (Informal, In-Group, Sports)"| F["Profane Utterance Production"]
-    E -->|"No (Formal, Public, Higher Status)"| G["Inhibition via Right Inferior Frontal Gyrus"]
-    
-    F --> H["Intra-Individual Effects"]
-    F --> I["Inter-Individual Effects"]
-    
-    H -->|"Stress Relief & Pain Tolerance"| J["Arousal Baseline Return"]
-    H -->|"Catharsis / Venting"| K["Potential Aggression Reinforcement"]
-    
-    I -->|"Credibility & Group Binding"| L["Positive Social Feedback"]
-    I -->|"Expectancy Violation"| M["Negative Social Judgment & Loss of Status"]
-```
+> [!figure] Photo: a man with his arm in a bowl of ice water beside a clock
+> A man sits with one arm in a bowl of ice water next to a large clock, no label says what the setup is for. [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=5|S5]]
 
----
+The same arousal shows up as pain tolerance. In the cold-pressor test, participants hold a hand in ice water as long as they can bear it while repeating either a chosen swear word or a neutral word. Those who swore endured the pain longer, perceived less pain and had an elevated heart rate [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=7&selection=36,18,36,84|Vingerhoets-2013 p. 293]] %%q: could endure the painful stimulus longer in the swearing condition%%. A follow-up study (Stephens and Umland, 2011) suggests the pain relief might be explained by the body's emotional reaction to swearing; the reduced pain perception can be attributed to increased physical arousal, very similar to the fight-flight response [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=7&selection=65,21,66,8|Vingerhoets-2013 p. 293]] %%q: increased physical arousal, very similar to the fight-flight response%%. The benefit fades with habit, because a high swearing frequency reduced the pain-lessening effect, probably through habituation [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=8&selection=13,10,13,72|Vingerhoets-2013 p. 294]] %%q: reduced the pain lessening effect probably through habituation%%.
 
-## 4. Quantitative & Statistical Formalism
-*(Note: While the primary empirical data in this lecture comprises behavioral percentages, linguistic corpus distributions, and psycholinguistic response latencies rather than complex mathematical formulas, the structural phonetic distribution is represented formally below).*
+> [!warning] Common confusion
+> The idea that swearing relieves stress (catharsis) is widely repeated but weakly supported. The empirical support for a catharsis effect of swearing is scant at best [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=4&selection=17,75,18,69|Vingerhoets-2013 p. 290]] %%q: the empirical support for a catharsis effect of swearing is scant at best%%. Research on it is mostly surveys, and experiments are needed [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=7&selection=27,12,27,83|Vingerhoets-2013 p. 293]] %%q: actual research into the catharsis effect is confined to survey studies%%. Bushman, Baumeister and Stack (1999) found that venting anger may even reinforce future aggression instead of reducing it [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=7&selection=23,18,24,10|Vingerhoets-2013 p. 293]] %%q: venting anger may actually reinforce engagement in future aggression%%.
 
-Let $M$ represent the set of English monosyllabic words, partitioned into profane ($P$) and non-profane ($NP$) subsets. 
+## How people judge swearers, and what is actually true of them
 
-Let $S_{\text{closed}}$ denote words ending in a consonantal coda (closed syllables) and $S_{\text{open}}$ denote words ending in a vocalic nucleus (open syllables). The empirical linguistic distribution established across corpora indicates:
+People hold stereotypes about swearers. The measured correlations only partly match them.
 
-$$P(S_{\text{closed}} \mid P) \approx 0.95, \quad P(S_{\text{open}} \mid P) \approx 0.05$$
+Judgments of swearers (not paired with the list below) [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=6|S6]]:
 
-Furthermore, analyzing the onset phonemes $O$ partitioned into stop consonants ($O_{\text{stop}}$) versus non-stop phonemes ($O_{\text{non-stop}}$):
+- More honest
+- More passionate
+- More humorous
+- Less intelligent
+- Less educated
+- Less articulate
 
-$$P(O_{\text{stop}} \mid P) \approx 0.69, \quad P(O_{\text{non-stop}} \mid P) \approx 0.31$$
+Actual correlations with swearing [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=7|S7]]:
 
-This demonstrates that English profanity is statistically constrained toward closed-syllable, stop-onset phonotactic architectures.
+- Better verbal fluency
+- More open to new experiences
+- Higher IQ
+- More socially honest
+- More relational aggression
+- Less financial honesty
 
----
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+Swearers are judged less intelligent, less educated and less articulate, yet swearing actually goes with better verbal fluency and higher IQ [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=6|S6]] [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=7|S7]]. Swearers are judged more honest, and the actual picture is mixed: more socially honest but less financially honest [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=6|S6]] [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=7|S7]].
 
-> [!question] Drill 1: Neuroanatomical Dissociations in Aphasia
-> A neurological patient suffers a stroke affecting the left hemisphere language centers. During clinical evaluation, the physician asks the patient to intentionally complete a common curse phrase ("What the h..."). The patient is utterly unable to produce the word. However, immediately afterward, when dropping a heavy medical instrument on their foot, the patient fluently and clearly shouts, *"Goddamit!"*. What clinical and neurobiological phenomenon explains this dissociation?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** This scenario exemplifies **automatic aphasia** (Speedie et al., 1993) and the dual neural organization of human vocalization. Propositional, intentional speech relies on left-hemisphere cortical language areas, which are damaged in this patient, rendering intentional completion impossible. Conversely, emotional expletives, cursing, and automatic vocalizations are subserved by subcortical structures (limbic system, basal ganglia) and the **right hemisphere**, which remain intact and allow reflexive emotional outbursts during sudden pain or frustration.
+Judgments can be harsh for a reason. Swear words come from a culture's taboo categories and can shock, so swearers are often considered antisocial and offensive [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=8&selection=47,27,48,13|Vingerhoets-2013 p. 294]] %%q: swearing people are often considered to be antisocial and offensive%%. Johnson and Lewis (2010) found that the judgment depends on expectation: swearers are judged negatively in contexts where swearing is not anticipated [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=8&selection=51,70,52,77|Vingerhoets-2013 p. 294]] %%q: individuals who swear are judged negatively in contexts where swearing is not anticipated%%. In an appropriate context swearing may raise a speaker's credibility and persuasiveness, and the effects depend heavily on that context [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=9&selection=16,69,17,31|Vingerhoets-2013 p. 295]] %%q: turn out to be highly dependent on its context%%.
 
----
+## What makes a word profane
 
-> [!question] Drill 2: Psycholinguistic Speech Errors & Inhibitory Control
-> Researchers design a laboratory speech error paradigm where participants rapidly read word pairs aloud (e.g., *shelf heat*, *shoe high*). Under high-anxiety experimental priming, participants frequently commit speech errors resulting in taboo utterances (e.g., *hit shed*). Functional neuroimaging during error-free trials reveals heightened activation in a specific prefrontal brain region. Which brain region is primarily responsible for suppressing these taboo speech errors, and what cognitive mechanism does it govern?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The **right inferior frontal gyrus** is the key brain region implicated in inhibitory control (Severens et al., 2012). It governs executive inhibitory control by monitoring ongoing lexical output and suppressing prepotent or socially inappropriate taboo speech errors before articulation occurs.
+### Which words offend
 
----
+English profanity falls into four types: Religion, Copulation, Body (Functions) and Slurs. Words in each type vary in how offensive they are, and the type with the highest ratings is slurs [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=8|S8]].
 
-> [!question] Drill 3: Biopsychosocial Context and Pain Mitigation
-> In an experimental cold-pressor study (Stephens et al., 2009), participants immerse their hands in ice water. Participants who repeat a swear word endure the painful stimulus significantly longer, exhibit elevated heart rates, and report reduced subjective pain compared to those repeating a neutral word. However, a follow-up study (Stephens & Umland, 2011) finds that individuals who swear frequently in daily life experience a diminished pain-reduction benefit. Why does daily swearing reduce this analgesic effect?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The pain-reducing (analgesic) effect of swearing is mediated by the body's autonomic sympathetic arousal response (the fight-or-flight response triggered by emotional and physiological activation). Individuals with a high daily swearing frequency undergo **habituation**, wherein the novelty and emotional arousal associated with the taboo words decrease over time, blunting the physiological sympathetic spike required to trigger stress-induced analgesia.
+> [!figure] Scatterplot: offensiveness ratings of English taboo words by type
+> Each dot is a word, plotted by offensiveness (a 1 to 7 scale) within four types: Religion, Copulation, Body (Functions) and Slurs. A black bar marks each type's average. Labeled examples include goddamn (Religion), cocksucker, motherfucker and buttfuck (Copulation), shithead and asshole (Body) and a set of slurs. The Slurs average sits highest, and one slur sits highest on the chart. [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=8|S8]]
+
+A list titled "the worst words in the world" includes many slurs [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=2|S2]].
+
+### What profane words sound like
+
+Profane English words are not random strings. Their sound structure is distinctive.
+
+> [!figure] Histogram: word length in letters, profanity against the whole language
+> Number of words at each length from 1 to 16 letters, for profanity (black) and for the whole language (gray). Profanity peaks at four letters, with a long tail of the whole language at lengths of 9 letters and above where profanity has few or no words. The bars are raw counts: profanity is taller than the whole language at 3, 4 and 5 letters. [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=9|S9]]
+
+A syllable that ends in a vowel is open (see, spy, rue). A syllable that ends in a consonant is closed (sass, spit, runt) [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=10|S10]]. Only about 5% of profane English monosyllabic words are open, and about 95% are closed [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=10|S10]].
+
+> [!figure] Bar chart: profaneness ratings of made-up syllables by onset and syllable type
+> Profaneness ratings for four groups of made-up syllables: open syllables with a single-consonant (C) onset (dee, foo, vurr), closed syllables with a C onset (deeve, fooze, vurd), open syllables with an sC onset (skoo, smurr, stee) and closed syllables with an sC onset (skoom, smurb, steet). For both onsets the closed syllables are rated more profane than the open ones, and the sC onsets are rated more profane than the C onsets. No values are printed. [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=11|S11]]
+
+The sound profile extends to the first consonant. Compare the share of stops among all English monosyllables, 47% stops and 53% non-stops, with their share among profane English monosyllables, 69% stops and 31% non-stops [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=12|S12]]. Stops: not explained in lecture.
+
+| Group | Stops | Non-stops |
+| --- | --- | --- |
+| All English monosyllables | 47% | 53% |
+| Profane English monosyllables | 69% | 31% |
+
+Source of the percentages is [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=12|S12]].
+
+Why do profane words sound like this? Three candidate explanations are posed, and none is chosen: snowballing from a random seed, non-childlike language, or suitability to the functions of profanity [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=12|S12]].
+
+### Profanity differs across cultures
+
+Some languages and cultures have been reported to have no equivalent to profanity [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=13|S13]]. In Japan there is no class of words deemed intrinsically offensive, and *baka* "fool" or *chinchin* "wee-wee" are about as bad as words get [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=13|S13]]. In parts of Afghanistan blasphemy is a capital crime [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=13|S13]]. In France *gros mots* ("big words") aren't so bad that they need to be bleeped [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=13|S13]].
+
+> [!figure] Line plot: births of the names Dick and Rick, 1880 to 2010
+> Number of live births per year (0 to 1000) for two names. "Dick" climbs from the early 1900s, peaks in the 1930s, then falls close to zero by 2010. "Rick" rises from the 1930s, peaks in the 1950s, dips around 1960, rises again around 1970, then declines. Titled "Why you don't know Dick", the pattern is not explained in lecture. [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=14|S14]]
+
+### The recipe for profanity
+
+A word is profane only when several pieces are in place [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=16|S16]]:
+
+- a cultural belief that some words are bad (in some contexts),
+- that belief applied to specific words, which are likely to be drawn from certain semantic fields and may pattern together in sound,
+- cultural structures for reinforcing those norms (punishment, censorship, etc.).
+
+The sounds of profane words *may* pattern together [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=16|S16]].
+
+## Swearing slips: taboo words in speech errors
+
+Speech is peppered with errors [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=18|S18]]. Freud (1901) proposed that errors may reflect otherwise unstated and repressed thought [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=18|S18]]. If repressed thoughts are more likely to be about taboo topics, then speech errors should be more likely to result in taboo language than not [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=18|S18]]. That is a testable prediction.
+
+Motley and colleagues tested it in the lab, using word pairs such as shelf heat, shoe high, shine hue and hot shed (neutral) or hit shed (taboo) [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=21|S21]]. How the errors are elicited is not explained in lecture.
+
+> [!figure] Bar chart: mean speech errors per participant, taboo against neutral pairs, 1981 and 1982 versions
+> Number of errors (axis 0 to 60) for Taboo (blue) and Neutral (yellow) pairs in two versions of the study, 1981 and 1982. In both versions the Neutral bar is taller than the Taboo bar, and the gap is much larger in 1982. No values are printed and no interpretation is given. [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=22|S22]]
+
+The chart does not show more taboo errors than neutral ones, so it does not match the simple prediction above. Not explained in lecture.
+
+Brain imaging adds another angle. Severens and colleagues compared error-free taboo-eliciting pairs (*hit shed*) minus neutral pairs (*hit said*) and found activity in the right inferior frontal gyrus, a region implicated in inhibitory control [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=23|S23]]. The difference map for error-free trials shows one labeled region, one implicated in inhibitory control.
+
+> [!figure] Brain image: right inferior frontal gyrus activation
+> A side view of the brain with one small bright patch in the right inferior frontal gyrus, labeled as implicated in inhibitory control. The patch marks the difference (error-free taboo-eliciting minus neutral pairs). [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=23|S23]]
+
+### Picture-word interference
+
+In picture-word interference a word is printed on top of a picture. S24 shows a drawing of a dog with the word LUCK across it, and S25 uses the same format with a taboo word [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=24|S24]] [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=25|S25]]. Dhooge and Hartsuiker (2011) measured naming time (msec) with taboo and neutral distractor words.
+
+> [!figure] Bar chart: naming time with taboo and neutral distractor words
+> Naming time (msec) for pictures with a taboo distractor word and a neutral distractor word, with an axis running from 760 to 860. The Taboo bar is taller than the Neutral bar, so naming is slower with a taboo distractor. No values are printed. [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=26|S26]]
+
+Naming is slower with a taboo distractor than with a neutral one [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=26|S26]].
+
+## Swearing in the brain
+
+### The language centers
+
+The classic language centers are Broca's area, Wernicke's area and the primary auditory cortex [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=28|S28]].
+
+> [!figure] Brain diagram: language centers
+> A side view of the brain with three regions shaded black and labeled: Broca's Area, Wernicke's Area and Primary Auditory Cortex. [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=28|S28]]
+
+In most Western people the speech areas are in the left hemisphere, but case studies find that areas associated with swearing are primarily in the right hemisphere [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=4&selection=69,49,70,45|Vingerhoets-2013 p. 290]] %%q: brain areas associated with swearing are primarily located in the right hemisphere%%. When swearing is used purposefully within speech, the left hemisphere is engaged too [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=4&selection=71,79,72,45|Vingerhoets-2013 p. 290]] %%q: the left hemisphere will also be actively engaged%%.
+
+### When language is lost, curses can remain
+
+A quote from Jacques Lordat (1843) mentions "the most forceful oath of the tongue, which begins with an 'f'" that dictionaries have never dared to print [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=29|S29]]. A patient E.C. studied by Smith (1966) was unable to reply meaningfully to questions right after an operation. He struggled to organize words, recognized his inability and uttered expletives or short emotional phrases such as "Goddamit!". His expletives and curses were well articulated and clearly understandable [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=30|S30]].
+
+The opposite pattern also occurs. In automatic aphasia (Speedie et al., 1993), the patient could not provide the correct expletive for situations described to him nor complete a curse [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=31|S31]]. Taken together, curses can be spared when ordinary speech is lost, and can also be lost on their own [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=30|S30]] [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=31|S31]].
+
+### Coprolalia and the basal ganglia
+
+Coprolalia is a condition in which a person frequently and uncontrollably utters swear words [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=4&selection=79,2,80,11|Vingerhoets-2013 p. 290]] %%q: a condition in which a person frequently and uncontrollably utters swear words%%. It is associated with Tourette syndrome, with a reported incidence of 10%-50% [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=33|S33]]. A list of characteristic, attested phrases from Lancker and Cummings (1999) is mainly taboo words and insults [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=34|S34]]. Both S33 and S34 pose the question of which brain mechanisms are impaired in Tourette syndrome, and the next slides show the basal ganglia [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=33|S33]] [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=34|S34]] [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=35|S35]].
+
+> [!figure] Brain diagram: the basal ganglia
+> A side view of the brain with the basal ganglia highlighted in the center, labeled "Basal Ganglia". [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=35|S35]]
+
+The same dots connect in the Vingerhoets review. More automatic or impulsive swearing results from activity in the limbic system and basal ganglia, and damage to these structures can lead to coprolalia [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=4&selection=72,59,74,7|Vingerhoets-2013 p. 290]] %%q: More automatic or impulsive forms of swearing result from activity in the limbic system and basal ganglia%%. In some patients with Tourette's disease swearing manifests as an uncontrollable tic [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=4&selection=81,18,81,61|Vingerhoets-2013 p. 290]] %%q: swearing manifests as an uncontrollable tic%%.
+
+The prefrontal cortex acts as the brake. It is responsible for evaluating social situations and inhibiting inappropriate behavior such as swearing in certain contexts [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=5&selection=6,23,7,36|Vingerhoets-2013 p. 291]] %%q: responsible for the evaluation of social situations and the inhibition of inappropriate behavior%%. When it is damaged, as in advanced Alzheimer's disease, inhibiting inappropriate swearing becomes harder [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=5&selection=17,11,22,7|Vingerhoets-2013 p. 291]] %%q: the ability to inhibit inappropriate swearing becomes reduced%%.
+
+### Two vocalization pathways
+
+Humans have two vocalization pathways, labeled the Old (basal ganglia) and the New (Broca's area, Wernicke's area, primary auditory cortex) [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=36|S36]].
+
+> [!figure] Brain diagrams: the old and new vocalization pathways
+> Two side views of the brain. "The Old" highlights the basal ganglia. "The New" highlights Broca's area, Wernicke's area and the primary auditory cortex. [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=36|S36]]
+
+Automatic, impulsive swearing comes from activity in the limbic system and basal ganglia [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=4&selection=72,59,74,7|Vingerhoets-2013 p. 290]] %%q: More automatic or impulsive forms of swearing result from activity in the limbic system and basal ganglia%%.
+
+## Functions of swearing
+
+Effects sort into intra-individual (within the person) and inter-individual (between people) functions, each with positives and negatives.
+
+| Effects of swearing | Positive | Negative |
+| --- | --- | --- |
+| Intra-individual | Stress relief; Pain reduction; Inhibition of aggression; Confidence | Negative affect |
+| Inter-individual | Stops unwanted behaviors; Signaling function; Credibility; Persuasiveness; Group binding; Identity marker; Humor elicitation | Fear; Hostility; Decreased social support; Loss of status; Insult |
+
+This is Table 1 of the Vingerhoets review [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=10&selection=57,0,57,42|Vingerhoets-2013 p. 296]] %%q: Possible Interpersonal Effects of Swearing%%.
+
+Which function wins depends on context. Swearing is more tolerated in informal, private or in-group settings than in formal and public settings [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=6&selection=15,15,15,58|Vingerhoets-2013 p. 292]] %%q: relative to more formal and public settings%%. The best suited context is an informal setting with familiar people of the same status and gender, such as a locker room or a pub with friends [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=6&selection=58,36,59,16|Vingerhoets-2013 p. 292]] %%q: The best suited context to swear seems to be an informal setting%%. Anger and frustration were the most frequently mentioned triggers in one survey of college students (53%) [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=5&selection=75,29,76,18|Vingerhoets-2013 p. 291]] %%q: anger and frustration were the most frequently mentioned emotions%%.
+
+## Know for the exam
+
+- [ ] Define swearing and give the three parts of Andersson and Trudgill's (2007) definition [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=2&selection=51,31,51,74|Vingerhoets-2013 p. 288]] %%q: is not intended to be interpreted literally%%.
+- [ ] Name the common taboo categories [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=2&selection=61,7,62,40|Vingerhoets-2013 p. 288]] %%q: the most commonly used taboo categories for swearing involve bodily functions, body parts, sex, and religion%% and the four English profanity types: Religion, Copulation, Body (Functions), Slurs [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=8|S8]].
+- [ ] Describe the physiological effects of swearing: heart rate, sweat response and pain tolerance [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=3|S3]] [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=4|S4]] [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=7&selection=36,18,36,84|Vingerhoets-2013 p. 293]] %%q: could endure the painful stimulus longer in the swearing condition%%.
+- [ ] Explain why the catharsis claim is weakly supported [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=4&selection=17,75,18,69|Vingerhoets-2013 p. 290]] %%q: the empirical support for a catharsis effect of swearing is scant at best%%.
+- [ ] Contrast the social judgments of swearers with their actual correlates [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=6|S6]] [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=7|S7]].
+- [ ] Describe the sound profile of profane English words: short words, closed syllables, stops [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=9|S9]] [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=10|S10]] [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=12|S12]].
+- [ ] State the three parts that make profanity and the cross-cultural contrasts (Japan, Afghanistan, France) [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=13|S13]] [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=16|S16]].
+- [ ] State Freud's prediction about speech errors and what the lab data (Motley, Severens, Dhooge and Hartsuiker) show [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=18|S18]] [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=22|S22]] [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=23|S23]] [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=26|S26]].
+- [ ] Explain automatic aphasia, E.C.'s case and coprolalia, and name the basal ganglia's role [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=30|S30]] [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=31|S31]] [[COGS 1 Lecture 06 Slides - Swearing (Coulson).pdf#page=33|S33]] [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=4&selection=72,59,74,7|Vingerhoets-2013 p. 290]] %%q: More automatic or impulsive forms of swearing result from activity in the limbic system and basal ganglia%%.
+- [ ] Give the positive and negative intra- and inter-individual functions of swearing, and the role of context [[Vingerhoets et al. (2013) - Swearing A Biopsychosocial Perspective.pdf#page=10&selection=57,0,57,42|Vingerhoets-2013 p. 296]] %%q: Possible Interpersonal Effects of Swearing%%.

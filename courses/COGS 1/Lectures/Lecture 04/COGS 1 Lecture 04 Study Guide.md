@@ -1,137 +1,202 @@
-# COGS 1 — Lecture 04: Cognitive Science of Bilingualism
+# COGS 1 Lecture 04: Bilingualism
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This study guide synthesizes empirical research and theoretical frameworks regarding the cognitive science of bilingualism, drawing from lecture slides presented by Dr. Anne L. Beatty-Martínez and the assigned expert interview with developmental psychologist Dr. Adriana Weisleder (Zimmer, 2025). The traditional psycholinguistic model—which treated monolingual English speakers as the baseline standard and viewed bilingualism through deficit-based myths—has been replaced by a dynamic, systems-level approach. Modern cognitive science establishes three foundational discoveries: (1) bilinguals are not two monolinguals in one, exhibiting obligatory *parallel activation* across target and non-target languages during perception, reading, and speech planning; (2) the bilingual language system is bi-directionally *permeable*, meaning the native language (L1) physically and functionally changes in response to learning and using a second language (L2); and (3) bilinguals are deeply heterogeneous, shaped by sociolinguistic environments, age of acquisition, exposure distributions, and codeswitching habits. Furthermore, early bilingual language development tracks monolingual milestones while managing dual linguistic systems under vocabulary-exposure trade-offs. Societal misconceptions, English-only educational policies, and testing biases often mask the true cognitive and academic competence of bilingual children. Ultimately, lifelong bilingualism confers profound neurological resilience, delaying Alzheimer’s-type dementia symptoms by 4 to 5 years.
+## What this lecture is about
 
----
+Bilingualism used to be treated as a special case, and research on language mostly studied monolinguals. Studying bilinguals shows aspects of cognition that monolinguals hide [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=17|S17]]. Three discoveries organize it: bilinguals are not two monolinguals in one, the first language (L1) changes when a second language (L2) is learned, and bilinguals differ from one another in how they live with their languages [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=19|S19]]. An interview with developmental psychologist Adriana Weisleder adds how children become bilingual and why the U.S. context makes it hard [[Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There.pdf#page=2|Zimmer-2025 PDF p. 2]].
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Who counts as bilingual
 
-### Introduction to Bilingual Terminology & Demographic Context
-* **Broad Definition of Bilingualism:** Bilingualism encompasses all individuals who use more than one language, categorized across dimensions of proficiency, language dominance, age of acquisition, geographical context, and functional usage demands `(Slides 1–2; COGS 1 Lecture 04)`.
-* **Terminology Conventions:** 
-  * $L_1$: First or native language `(Slide 2)`.
-  * $L_2$: Second language acquired subsequently `(Slide 2)`.
-* **Global and Domestic Demographics:** With a world population exceeding 8.2 billion people `(Slide 3)`, a significant majority of the global population is bilingual or multilingual. In the United States, over 22% of households speak a language other than English at home, led by Spanish, Chinese, Tagalog, and Hindi `(Slides 6–9; Zimmer 2025)`.
+A broad definition covers everyone who uses more than one language. Bilingual groups are then told apart by proficiency, dominance and age of acquisition in each language, and also by where they live and what demands are placed on them to use each language [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=2|S2]]. **L1** is the first (native) language and **L2** is the second language [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=2|S2]].
 
-### The Paradigm Shift: From Monolingual Norms to Plasticity
-* **Traditional Psycholinguistic Monoculture:** Historical psycholinguistics treated monolinguals (typically English speakers) as normative models of the human language faculty, assuming the native language provided the sole ideal window into cognition `(Slide 10)`.
-* **Critical Period & Age of Acquisition Hypotheses:** Early foundational research emphasized limitations in late-acquired second languages. Flege et al. (1995) and Johnson & Newport (1989) demonstrated that the older individuals are when first exposed to an $L_2$, the stronger their perceived foreign accent and the greater their susceptibility to subtle grammatical deviations `(Slides 12–13)`.
-* **Historical Misconceptions:** Common myths incorrectly posited that bilinguals should maintain two isolated "monolingual" modules, that late bilinguals possess a "funky" or defective $L_2$ layered over a pristine $L_1$, that transfer operates strictly unidirectionally ($L_1 \rightarrow L_2$), and that bilingualism is cognitively unnatural `(Slides 14–15; Zimmer 2025)`.
-* **Contemporary Scientific Consensus:** Exponential growth in bilingualism publications `(Slide 16)` reveals extensive adult and child brain plasticity, dynamic processing systems, and bilingualism as a critical lens for examining general cognitive architecture `(Slide 17)`.
+### How common is it?
 
-### Bilingual Child Development Milestones & Exposure Dynamics
-* **Milestone Synchrony:** Bilingual children achieve major psycholinguistic milestones on identical timelines to monolinguals (first words around 12 months; multi-word combinations around 18–24 months) while managing two concurrent linguistic systems `(Slide 18; Zimmer 2025)`.
-* **Vocabulary Exposure Trade-offs:** Vocabulary size strictly tracks language exposure. A child receiving 50% English and 50% Spanish exposure displays approximately half the monolingual vocabulary size in each individual language, yet their *combined* conceptual vocabulary matches monolingual norms `(Slide 18; Zimmer 2025)`.
-* **Phonological and Perceptual Specialization:** Infants gradually tune their phonetic discrimination to meaningful acoustic contrasts in their input languages (e.g., distinguishing *bile* vs. *vile* in English versus treating $b$ and $v$ allophonically in Spanish). Bilingual infants take slightly longer to specialize across multiple phonetic spaces `(Zimmer 2025)`.
-* **Sequential Bilingualism & Critical Thresholds:** Children exposed to two languages before approximately 7 years of age typically attain native-like proficiency in both, whereas post-adolescent acquisition frequently exhibits persistent accenting or structural anomalies `(Zimmer 2025)`.
-* **Semantic vs. Morphosyntactic Transfer:** Language-specific morphosyntax (e.g., past-tense conjugation rules) does not directly transfer between structurally distinct languages, whereas abstract semantic categories (e.g., farm animal taxonomies learned in $L_1$) seamlessly transfer to $L_2$, bypassing the need to reconstruct semantic conceptual networks `(Zimmer 2025)`.
-* **Spoken Language vs. Reading Acquisition:** While spoken language acquisition is biologically prepared and implicit, reading requires explicit instruction. Oral language foundation and $L_1$ vocabulary size robustly predict $L_2$ reading comprehension `(Zimmer 2025)`.
+The world population is about 8,285,500,000 [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=3|S3]]. Estimates put the bilingual share of the world at 50-70%, and one writer notes that more than half of the world's population probably uses two or more languages (or dialects) in everyday life, though nobody knows exactly how many people are bilingual [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=5|S5]].
 
-### Core Discovery 1: Parallel Activation
-* **Core Principle:** Bilinguals are not two monolinguals in one `(Slide 19)`. Both languages remain simultaneously active and mutually competing during reading, listening, and speech planning, regardless of whether task instructions demand the use of only a single language `(Slide 20–21)`.
-* **Lexical Properties & Psycholinguistic Evidence:**
-  * *Cognates:* Words sharing similar orthographic/phonological form and identical semantic meaning across languages (e.g., English *dog* / French *chien* or English *piano* / French *piano*) `(Slide 23)`.
-  * *Interlingual Homographs:* Words sharing identical or highly similar surface forms but distinct semantic meanings across languages (e.g., English *coin* / French *coin* [corner]) `(Slide 23)`.
-* **Behavioral Signatures:** Across empirical paradigms, bilinguals recognize cognates *more quickly* (facilitation) and homographs *more slowly* (interference) than language-unique control words. Monolinguals exhibit no such cross-language effects `(Slide 24)`.
-* **Cross-Linguistic Generalizability:** Hoshino & Kroll (2008) demonstrated using picture naming paradigms that lexical information is co-activated in target and non-target languages across diverse language pairings (English-Spanish-Japanese, English-Spanish, English-Japanese) `(Slide 26)`.
-* **Time-Course of Reading & Eye-Tracking Dynamics (Libben & Titone, 2009):**
-  * *Eye-Tracking Metrics:* Eye movements are parsed into *First Fixation Duration* (length of the initial eye fixation on a target, indexing early automatic lexical access) and *Total Fixation Duration* (sum of all fixations on a target, indexing later integrative comprehension stages) `(Slide 30)`.
-  * *Sentence Constraint Manipulation:* Sentences were manipulated for high vs. low semantic constraint regarding target cognates and homographs `(Slides 31–32)`.
-  * *Empirical Findings:* In early comprehension stages (First Fixation Duration), bilinguals exhibit obligatory parallel activation (facilitation for cognates, interference for homographs) *regardless* of sentence context constraint. In later integration stages (Total Fixation Duration), top-down semantic constraint successfully resolves and modulates cross-language activation `(Slide 33)`.
+The U.S. is often imagined as English-only, but 77.6% of people aged 5+ spoke English at home in 2020 (243.3 million Americans), which leaves a substantial minority who do not [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=6|S6]]. The share of people speaking a language other than English at home rose from 1 in 10 in 1980 to 1 in 5 in 2019 [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=7|S7]]. Nearly 22% of Americans speak a language other than English at home [[Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There.pdf#page=2&selection=11,0,13,60|Zimmer-2025 PDF p. 2]] %%q: Nearly 22% of Americans speak a language other than English at home%%.
 
-### Core Discovery 2: Bi-Directional Permeability & $L_1$ Modification
-* **Core Principle:** The bilingual language system is permeable in bi-directional vectors; crucially, the native language ($L_1$) actively changes in structural organization and activation efficiency in response to learning and using an $L_2$ `(Slides 19, 42)`.
-* **Electrophysiological Evidence ($L_2$ Effects on $L_1$, Bice & Kroll, 2015):**
-  * *Methodology:* Examined behavioral and Event-Related Potential (ERP) responses in English monolinguals and early $L_2$ learners of Spanish performing lexical decisions `(Slide 36)`.
-  * *ERP Findings:* While behavioral reaction times showed no immediate cognate effect, ERP voltage waveforms time-locked to stimulus onset revealed a significantly *reduced N400 component* for cognates (e.g., *tomato* / *tomate*) compared to non-cognates in $L_2$ learners `(Slides 37–38)`. This establishes that acquiring and utilizing an $L_2$ structurally modifies neural processing pathways within the native $L_1$ `(Slide 38)`.
-* **Inhibition and Attrition ($L_1$ Suppression, Linck et al., 2009):**
-  * *Methodology:* Compared verbal fluency tasks (generating animal exemplars) between classroom-based $L_2$ learners and study-abroad immersed $L_2$ learners `(Slides 39–40)`.
-  * *Findings:* Immersed learners produced significantly *fewer* $L_1$ exemplars than classroom learners, demonstrating that prolonged immersion in an $L_2$ environment forces active suppression of the native language, leading to temporary retrieval suppression or attrition `(Slide 41)`.
+> [!figure] Area chart: languages spoken in US households, 1980-2019
+> Two stacked areas over time, in millions of people: those who spoke only English at home (the larger area, rising slowly) and those who spoke another language at home (a growing band on top). The x-axis runs 1980, 1990, 2000, 2010, 2019. Take from it that the other-language band has widened over four decades. ([[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=7|S7]])
 
-### Core Discovery 3: Sociolinguistic Diversity & Codeswitching Typologies
-* **Individual Differences:** Bilinguals diverge widely based on predominant language dominance ($L_1$ vs. $L_2$), habits of language use (monolingual compartmentalization vs. fluid code-switching), and contextual linguistic diversity `(Slides 43–45)`.
-* **Processing Consequences of Language Use Habits (Beatty-Martínez & Dussias, 2017):**
-  * *Methodology:* Measured real-time sentence processing in bilinguals categorized as non-codeswitchers (keeping languages compartmentalized) versus codeswitchers (integrating languages fluidly) when reading unilingual vs. codeswitched sentences `(Slides 46–47)`.
-  * *Findings:* Non-codeswitchers exhibited processing costs (elevated reading times and ERP deflections) for *any* codeswitch regardless of structural type ("Early switch effect"). Conversely, habitual codeswitchers only incurred processing costs for *rare, atypical* codeswitches, proving that cognitive processing dynamics are directly modulated by habitual sociolinguistic interactions `(Slides 47–48)`.
+> [!figure] Bar chart: estimated speakers of languages other than English at home, 2019
+> Horizontal bars, with the axis in millions running from 0 to 40. Spanish has by far the longest bar, followed by Chinese, Tagalog, Vietnamese and Arabic, in that order. No values are printed on the bars. ([[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=8|S8]])
 
-### Societal Challenges, Barriers, and Cognitive Resilience
-* **Immigrant Family Barriers & Misconceptions:** Parents often harbor unwarranted fears that bilingualism causes cognitive confusion or hinders English acquisition `(Zimmer 2025)`. Anti-immigrant sentiment, social discrimination, and a pervasive scarcity of institutional support drive heritage language loss (Pew Research Center surveys indicating severe Spanish proficiency drops by third-generation Latinos) `(Zimmer 2025)`.
-* **Educational and Testing Inequities:** U.S. schools frequently evaluate bilingual children exclusively through English-standardized assessments, masking their true academic and conceptual competencies. Conversely, dual-language immersion schooling eliminates achievement gaps relative to monolinguals `(Zimmer 2025)`.
-* **Clinical Significance & Neurological Resilience:** Bilingualism does not exacerbate developmental communication disorders `(Zimmer 2025)`. Furthermore, lifelong bilingualism builds substantial cognitive reserve, successfully delaying the onset of Alzheimer’s-type dementia symptoms by 4 to 5 years—an effect superior to any known pharmaceutical intervention `(Slides 51–52)`.
+> [!figure] Area chart: languages spoken in California households, 1980-2021
+> A stacked area chart of the percentage of California households speaking each language, split into Spanish, Chinese, Tagalog, Hindi, Vietnamese and Other. The total rises over 1980-2021, and Spanish is the largest band. Spanish is the most-spoken language other than English, followed by Chinese, Tagalog and Hindi. ([[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=9|S9]])
 
----
+## The old story: monolinguals as the model
 
-## 2. Key Terminology & Comparative Taxonomy
+Until very recently most research on language and cognition examined speakers of a single language, typically English. Monolinguals were the model subjects, on the assumption that only the native language could give an ideal basis for understanding the nature of the language system [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=10|S10]].
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Parallel Activation** | The obligatory, simultaneous co-activation of lexical, phonological, and semantic representations across all known languages in a bilingual's repertoire during perception, comprehension, or speech planning, irrespective of current single-language task demands `(Slides 20–21)`. |
-| **Cognates** | Words across different languages that share significant orthographic/phonological form overlap and identical semantic definitions (e.g., English *dog* / French *chien*), yielding behavioral *facilitation* (faster recognition/naming) `(Slides 23–24)`. |
-| **Interlingual Homographs** | Words across different languages that share identical surface forms but possess completely distinct semantic definitions (e.g., English *coin* / French *coin* [corner]), yielding behavioral *interference* (slower recognition) `(Slides 23–24)`. |
-| **First Fixation Duration** | The temporal length of the initial eye fixation upon landing on a target word during reading, serving as an empirical index of early, automatic stages of lexical comprehension `(Slide 30)`. |
-| **Total Fixation Duration** | The cumulative duration of all eye fixations pooled across a target word during reading, indexing later, integrative stages of semantic comprehension and contextual resolution `(Slide 30)`. |
-| **Event-Related Potentials (ERPs)** | Time-locked voltage fluctuations extracted from scalp electroencephalography (EEG) recordings that index neural processing dynamics associated with specific psycholinguistic stimuli, such as the N400 component `(Slide 37)`. |
-| **N400 Component** | A negative-going ERP deflection occurring approximately 400 ms post-stimulus onset, sensitive to semantic expectancy and lexical integration difficulty; modulated by cognate status and semantic priming `(Slide 38)`. |
-| **Incremental Processing** | The real-time cognitive mechanism whereby language comprehenders interpret incoming speech or text dynamically as acoustic or visual input unfolds, rather than waiting for clause or word boundaries `(Zimmer 2025)`. |
-| **Simultaneous Bilingualism** | Acquisition of two distinct linguistic systems from infancy (birth through early childhood), allowing children to navigate dual milestones concurrently `(Zimmer 2025)`. |
-| **Sequential Bilingualism** | Acquisition of an $L_2$ subsequent to the established foundation of an $L_1$; proficiency outcomes depend heavily on whether acquisition occurs prior to the post-7-year developmental window `(Zimmer 2025)`. |
-| **Cognitive Reserve** | The enhanced functional efficiency and neural network flexibility conferred by lifelong cognitive challenges—such as bilingualism—which successfully delays clinical symptom onset in neurodegenerative disorders like Alzheimer's disease `(Slides 51–52)`. |
+That view rested on myths about language learning, and on a finding that seemed to support it: even highly successful late L2 learners speak with an accent and appear to fail to acquire subtle aspects of L2 grammar [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=12|S12]]. Two classic studies show the pattern [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=13|S13]]:
 
----
+- Flege et al. (1995): the older people were when first exposed to the L2, the more accented their speech is perceived to be [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=12|S12]].
+- Johnson & Newport (1989): grammatical proficiency in the L2 is high for native speakers and for arrivals at ages 3-7, then falls across the groups arriving at 8-10, 11-16 and 17-22 [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=13|S13]].
 
-## 3. Structural Architecture & Systems Dynamics
+> [!figure] Scatterplot and line plot: age of arrival against L2 accent and L2 grammar
+> Left, Flege et al. (1995): each dot is a person, with age of arrival in Canada (0 to 25 years) on the x-axis and L2 accentedness rating (strong accent to no accent) on the y-axis; the dots slope downward, so later arrivals have stronger accents. Right, Johnson & Newport (1989): L2 grammatical proficiency (low to high) against age of arrival in the U.S., flat for native and 3-7, then dropping steeply through 17-22. ([[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=13|S13]])
+
+Age matters, though the cause is open. Children who learn two languages before about seven years of age can become completely native speakers of both [[Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There.pdf#page=5&selection=42,0,44,49|Zimmer-2025 PDF p. 5]] %%q: they can become completely native speakers of those two languages%%. Later learners usually fall short, which can mean an accent or unusual grammatical mistakes [[Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There.pdf#page=5&selection=51,0,51,59|Zimmer-2025 PDF p. 5]] %%q: level of proficiency; that can mean speaking with an accent%%. It is easier to learn a language before adolescence than as an adult, but why is not fully understood [[Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There.pdf#page=6&selection=1,41,2,28|Zimmer-2025 PDF p. 6]] %%q: easier to learn a language before adolescence than as an adult%%.
+
+### Misconceptions the new work corrects
+
+These are the common misconceptions [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=14|S14]] [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=15|S15]]:
+
+- Bilinguals should be monolingual in each of their languages.
+- Late bilinguals have a mixed language system, a full native L1 and a "funky" L2.
+- The L1 should transfer to the L2 but not the other way around.
+- Bilingualism is cognitively unnatural.
+
+A new attitude has taken hold: language learning occurs at all ages and language processes are dynamic, bilingualism is a lens on aspects of cognition obscured by studying monolinguals alone, and there is greater plasticity than previously understood [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=17|S17]]. Scientific publications on bilingualism, plotted from 1945 to 2025 on a PubMed count, stayed low for decades and then climbed steeply [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=16|S16]].
+
+## Bilingual children reach the same milestones
+
+Bilingual children hit major milestones on the same timeline as monolinguals: first words around 12 months, word combinations around 18-24 months [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=18|S18]]. Underneath, they are doing a harder job, learning two linguistic systems at once, so some aspects of development can look slightly more protracted, but not delayed [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=18|S18]]. Interviewed researchers describe it the same way [[Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There.pdf#page=3&selection=37,23,38,24|Zimmer-2025 PDF p. 3]] %%q: we see a slightly more protracted development of some aspects of language%%.
+
+Vocabulary tracks exposure. A child with 50% English and 50% Spanish exposure will have about half the monolingual vocabulary in each language [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=18|S18]]. Add the two vocabularies together and the child's rate of vocabulary development matches that of monolinguals [[Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There.pdf#page=5&selection=13,50,14,47|Zimmer-2025 PDF p. 5]] %%q: their rate of vocabulary development is the same as that of monolinguals%%. With enough exposure (60% of total exposure in one language) a child scores about the same as a monolingual on most tests of that language [[Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There.pdf#page=5&selection=25,0,25,73|Zimmer-2025 PDF p. 5]] %%q: they score about the same as a monolingual on most tests of that language%%.
+
+## Three discoveries
+
+> [!definition] The three discoveries
+> 1. Bilinguals are not two monolinguals in one. Both languages are active and competing. [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=19|S19]]
+> 2. The bilingual's language system is permeable in both directions. Critically, the L1 changes in response to learning and using an L2. [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=19|S19]]
+> 3. Not all bilinguals are the same. They differ by where they live and the demands placed on them to use each language. [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=19|S19]]
+
+### Discovery 1: both languages are active (parallel activation)
+
+Both languages are active regardless of any requirement to use one language alone, whether in reading, listening or planning speech [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=20|S20]]. A Dutch-English bilingual shown a bicycle activates both *bike* and *fiets* on the way to speaking [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=20|S20]]. Judith Kroll's summary: bilinguals are mental jugglers [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=21|S21]].
 
 ```mermaid
-graph TD
-    A["Bilingual Language Input"] --> B{"Lexical Access Architecture"}
-    B --> C["Target Language Lexicon"]
-    B --> D["Non-Target Language Lexicon"]
-    C & D --> E["Obligatory Parallel Activation"]
-    
-    E --> F["Early Comprehension Stage First Fixation"]
-    F --> G["Cross-Language Effects Observed Cognates=Facilitation Homographs=Interference"]
-    
-    G --> H{"Top-Down Semantic Constraint"}
-    H -->|"High Constraint"| I["Contextual Resolution Inhibitory Control Active"]
-    H -->|"Low Constraint"| J["Unfiltered Parallel Competition Persists"]
-    
-    I & J --> K["Late Comprehension Stage Total Fixation"]
+flowchart TD
+    A["Picture of a bicycle"] --> B["Dutch-English bilingual"]
+    B --> C["Mouth (speech)"]
+    C --> D["bike"]
+    C --> E["fiets"]
 ```
+[[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=20|S20]]
 
----
+**How do researchers test it?** They exploit words whose properties overlap across languages [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=22|S22]].
 
-## 4. Quantitative & Statistical Formalism
-*(Note: While lecture decks and assigned readings emphasize cognitive behavioral and eye-tracking paradigms rather than explicit mathematical derivations, experimental measurements rely on continuous latency and duration metrics modeled via linear mixed-effects regressions.)*
+| Word type | Form | Meaning | Example |
+| --- | --- | --- | --- |
+| Unique (language-specific) | | | dog / chien |
+| Cognate | = | = | piano |
+| Homograph | = | ≠ | coin |
 
-Let fixation duration $Y_{i}$ for trial $i$ be modeled as:
-$$Y_{i} = \beta_0 + \beta_1(\text{Constraint}_i) + \beta_2(\text{LexicalType}_i) + \beta_3(\text{Constraint}_i \times \text{LexicalType}_i) + u_{s} + v_{w} + \epsilon_{i}$$
+[[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=23\|S23]]
 
-Where:
-* $\beta_0$ represents the grand intercept of fixation duration (ms).
-* $\text{Constraint}_i$ codes sentence semantic context (e.g., Low vs. High constraint).
-* $\text{LexicalType}_i$ codes word category (e.g., Cognate, Homograph, Control).
-* $u_{s}$ and $v_{w}$ represent crossed random intercepts for subjects and items.
-* $\epsilon_{i}$ denotes residual error.
+Many studies show that bilinguals recognize cognates faster but homographs more slowly than language-unique words. Monolinguals do not show these effects [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=24|S24]]. That pattern is the evidence for parallel activation: the non-target language is feeding into the response. Cognates get help from it (facilitation) and homographs get interference.
 
----
+**Picture naming.** Participants name pictures out loud in English [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=25|S25]]. Hoshino & Kroll (2008) compared Spanish-English and Japanese-English bilinguals with English-Spanish-Japanese stimuli (cognate *guitar* / *guitarra* / ギター against noncognate *glasses* / *gafas* / メガネ). Their conclusion: lexical information is activated in the target and the non-target languages [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=26|S26]].
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+> [!figure] Bar charts: naming latency for cognates and noncognates
+> Two panels, Spanish-English bilinguals and Japanese-English bilinguals, with average naming latency (ms) on a 1000-1300 axis and three conditions each (Eng-Spa-Jap, Eng-Spa, Eng-Jap), with cognate and noncognate bars. No bars are drawn, so no values can be read. ([[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=26|S26]])
 
-> [!question] Drill 1: Parallel Activation and Eye-Tracking Dynamics
-> A cognitive psychology researcher measures eye movements in French-English bilinguals reading sentences containing interlingual homographs under varying degrees of contextual constraint. According to Libben & Titone (2009), what pattern of results is predicted for *First Fixation Duration* versus *Total Fixation Duration* in low- versus high-constraint sentences?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** In *First Fixation Duration* (indexing early automatic comprehension), bilinguals exhibit interference (longer fixations) for interlingual homographs *regardless* of whether the sentence constraint is high or low, demonstrating obligatory parallel activation. In *Total Fixation Duration* (indexing late integrative comprehension), top-down semantic context from high-constraint sentences successfully resolves the competition, whereas low-constraint sentences continue to show cross-language interference.
+**Reading and sentence context (Libben & Titone, 2009).** The question is whether parallel activation survives in reading. If a sentence gives a cue to language membership, no cognate or homograph effects should appear. The participants were French-English bilinguals, with *jungle* as a cognate (expected facilitation) and *chat* as a homograph (expected interference) [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=28|S28]].
 
-> [!question] Drill 2: Bi-Directional Permeability and Neural Plasticity
-> A research team compares Event-Related Potentials (ERPs) between English monolinguals and early Spanish-English $L_2$ learners during an English lexical decision task. They observe a significantly reduced N400 component for English cognates in the $L_2$ learners compared to monolinguals (Bice & Kroll, 2015). What theoretical conclusion does this empirical finding support regarding the bilingual language system?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** This finding supports the principle of **bi-directional permeability**. It proves that acquiring and utilizing a second language ($L_2$) structurally alters and restructures neural processing pathways within the native language ($L_1$), contradicting the traditional myth that bilinguals maintain two isolated, independent monolingual modules.
+Eye tracking supplies the time-course. The eye-path diagram labels the fixations (numbered dots on the text), the saccades (the lines between them) and a regression (a line back to earlier text) [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=29|S29]]. Two measures separate early from late processing, and longer fixation durations are linked to greater comprehension difficulty [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=30|S30]]:
 
-> [!question] Drill 3: Sociolinguistic Habits and Real-Time Processing Costs
-> In an experimental sentence-reading paradigm (Beatty-Martínez & Dussias, 2017), researchers compare processing costs elicited by codeswitches between habitual codeswitchers and non-codeswitchers. Why do non-codeswitchers exhibit processing costs (an "early switch effect") for *any* codeswitch, while habitual codeswitchers only show processing costs for rare, atypical codeswitches?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** Bilinguals are not a homogeneous group; their processing dynamics are shaped by their daily habits of language use. Non-codeswitchers maintain strict compartmentalization between $L_1$ and $L_2$, making any unexpected language switch disruptive. Habitual codeswitchers maintain an integrated linguistic system, allowing them to process routine codeswitches fluently without cognitive penalty, reserving processing costs (elevated N400/reading times) exclusively for structurally rare or deviant switches.
+| Measure | Definition | Stage |
+| --- | --- | --- |
+| First fixation duration | length of the 1st time the eye fixates on the target | Initial stages of comprehension [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=30\|S30]] |
+| Total fixation duration | length of all eye fixations on the target | Later stages of comprehension [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=30\|S30]] |
+
+[[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=30\|S30]]
+
+Sentences varied in constraint, low or high: [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=31|S31]]
+
+| Constraint | Cognate target (*jungle*) | Matched control |
+| --- | --- | --- |
+| Low | When they were on their trip, they saw an enormous jungle that was dark and scary. | While she waited for her friend, she blew an enormous bubble that was pink and shiny. [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=31\|S31]] |
+| High | When they were on the safari, they saw an enormous jungle that was dark and scary. | While she was chewing her gum, she blew an enormous bubble that was pink and shiny. [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=31\|S31]] |
+
+[[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=31\|S31]]
+
+| Constraint | Homograph target (*chat*) | Matched control |
+| --- | --- | --- |
+| Low | Since they really liked each other, they had an extended chat that lasted all night. | Since he was kind of bored, he made an extended tune that was very catchy. [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=32\|S32]] |
+| High | Since they really liked to gossip, they had an extended chat that lasted all night. | Since he liked to compose songs, he made an extended tune that was very catchy. [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=32\|S32]] |
+
+[[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=32\|S32]]
+
+Results: early on, there is parallel activation regardless of sentence constraint. Later, parallel activation is resolved for contexts that provide a high semantic constraint [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=33|S33]]. So a sentence cannot switch the other language off at first, but a strong enough context sorts things out by the later stage.
+
+> [!figure] Bar chart: first fixation duration for cognates and homographs
+> Bars compare target and control words, in ms (axis 250 to 330), for low-constraint sentences. For cognates the target bar sits below the control (facilitation); for homographs the target sits above the control (interference). No bar values are printed. ([[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=33|S33]])
+
+> [!warning] Common confusion
+> A cue to language membership does not prevent cross-language effects. The early measure still shows them regardless of constraint; only the later measure shows them resolved under high constraint [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=33|S33]].
+
+### Discovery 2: the L1 changes too
+
+Part 2: the native language changes in response to learning and using an L2 [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=42|S42]]. Two studies show it.
+
+**Lexical decision (Bice & Kroll, 2015).** In a lexical decision task, you clap if you see an English word (BOOK, TOMATO, HOUSE, HOTEL are shown alongside BRINT and STORS) [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=35|S35]]. The study compared monolinguals with L2 learners of Spanish, using cognates (tomato / tomate) and non-cognates (book / libro), and asked whether the newly acquired L2 would affect the L1. Behaviorally, there was no cognate effect for either group [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=36|S36]].
+
+Brain activity told a different story. An **event-related potential (ERP)** is a voltage fluctuation time-locked to an event, here the onset of a stimulus; the recording shows a pre-stimulus baseline, and the **N400** is a labelled deflection in the waveform [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=37|S37]]. Early L2 learners showed a reduced N400 for cognates, which monolinguals did not, so the native language is affected by the second language [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=38|S38]].
+
+> [!figure] ERP waveforms and scalp maps: cognates vs. noncognates
+> Two panels (Monolinguals, Early L2 Learners) plot voltage at electrode Cz for cognates (black) and noncognates (red), with scalp topographies for 300-400 ms and 400-500 ms underneath. In the early L2 learners the cognate line is reduced in the N400 window; in the monolinguals the lines overlap. ([[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=38|S38]])
+
+> [!warning] Common confusion
+> No behavioral difference does not mean no difference. Reaction-based measures showed no cognate effect; the ERP measure revealed the L2's influence on the L1 [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=36|S36]] [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=38|S38]].
+
+**Verbal fluency (Linck et al., 2009).** In the verbal fluency task you say as many items as you can in a category, such as ANIMALS [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=39|S39]]. Classroom learners were compared with immersed learners. The immersed learners produced fewer L1 exemplars, so the L1 is suppressed while living in an L2 context ("The L1 takes a hit!") [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=41|S41]]. They produced more L2 exemplars than the classroom learners [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=40|S40]].
+
+> [!figure] Bar chart: category exemplars by learner group and language
+> Bars show the number of category exemplars (axis 0 to 70) for immersed learners (black) and classroom learners (white) in L1 English and L2 Spanish. Immersed learners are lower in L1 English and higher in L2 Spanish than classroom learners. No values are printed. ([[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=41|S41]])
+
+### Discovery 3: not all bilinguals are the same
+
+Bilingual language experience varies along three dimensions, each drawn as a scale [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=43|S43]] [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=44|S44]] [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=45|S45]]:
+
+| Dimension | What differs | Scale ends |
+| --- | --- | --- |
+| Predominant language | which language is used most often, which shapes how each language develops and is accessed | L1 to L2 [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=43\|S43]] |
+| Habits of language use | some bilinguals switch fluidly, others keep the languages separate depending on the situation | - to + [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=44\|S44]] |
+| Contextual linguistic diversity | the level of linguistic diversity in the environment, which influences how often and with whom each language is used | - to + [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=45\|S45]] |
+
+[[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=45\|S45]]
+
+> [!figure] Rating scales: three dimensions of bilingual experience
+> Three colored scales from green to red, each with a marker: predominant language (L1 to L2), habits of language use (- to +) and contextual linguistic diversity (- to +). One example bilingual's position is marked on each; the markers are not explained further. ([[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=43|S43]])
+
+**Language use shapes processing.** Non-codeswitchers keep L1 and L2 compartmentalized; codeswitchers have them integrated [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=46|S46]]. Beatty-Martínez & Dussias (2017) compared unilingual sentences (*La mujer colocó el tenedor en la mesa.*) with codeswitched ones (*La mujer colocó el tenedor on the table.* and *La mujer colocó el fork on the table.*) [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=47|S47]].
+
+| Group | Result |
+| --- | --- |
+| Non-codeswitchers | Early switch effect: processing cost regardless of the type of codeswitch [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=47\|S47]] |
+| Codeswitchers | No early switch effect; larger N400 for rare codeswitches. Only rare codeswitches elicit processing costs [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=48\|S48]] |
+
+The lesson is that processing costs depend not only on the type of codeswitch but also on the nature of the bilingual [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=48|S48]]. Part 3 closes with Gigi Luk: bilingualism is not a categorical variable [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=49|S49]].
+
+## Summary and why it matters
+
+The two languages are not separate. Bilingualism has consequences for both languages. It is a complex life experience, and language experiences are multifaceted [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=50|S50]]. One payoff for health: Alladi et al. (2013) and Bialystok et al. (2007) report that bilingualism delays the onset of Alzheimer's-type dementia symptoms by 4 to 5 years [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=51|S51]]. No drug has this effect, so studying bilingualism could identify the conditions of language use that give rise to this cognitive resilience [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=52|S52]]. Amoruso et al. (2025), a study of over 86,000 people, reports that multilingualism protects against accelerated aging in cross-sectional and longitudinal analyses of 27 European countries [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=53|S53]].
+
+## Children, schools and society
+
+These ideas apply to families, especially Latino immigrant families in the U.S.
+
+**Transfer.** Many things are language-specific and do not transfer, but meaning-level knowledge does. Learning that cow, horse, pig and chicken are farm animals carries into a second language, so the child is not learning a whole new semantic system [[Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There.pdf#page=6&selection=12,61,13,67|Zimmer-2025 PDF p. 6]] %%q: Those kinds of connections between words are going to transfer to another language%%.
+
+**Processing.** Bilingual children process speech incrementally, interpreting as it unfolds, at least in their more dominant language [[Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There.pdf#page=7&selection=38,36,38,74|Zimmer-2025 PDF p. 7]] %%q: kind of doing it as the speech unfolds%% [[Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There.pdf#page=8&selection=10,54,11,48|Zimmer-2025 PDF p. 8]] %%q: bilingual children do it too, at least in their more dominant language%%.
+
+**Why heritage languages are lost.** Parents often fear that bilingualism will confuse the child or hurt their English. The biggest discouragement is that in schools their children will be evaluated only in English [[Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There.pdf#page=8&selection=28,29,29,10|Zimmer-2025 PDF p. 8]] %%q: in schools their children will be evaluated only in English%%. Other languages are treated as lower status [[Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There.pdf#page=9&selection=49,23,49,66|Zimmer-2025 PDF p. 9]] %%q: Those languages are treated as lower status%%, and children may stop using the heritage language or reject it. Among U.S. Latinos, 75% say they can hold a conversation in Spanish, but close to two-thirds (65%) of third- or later-generation Latinos report not being able to converse well [[Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There.pdf#page=10|Zimmer-2025 PDF p. 10]]. Pediatricians can also share the misconceptions, though children with disabilities are also able to learn two languages [[Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There.pdf#page=9&selection=22,0,22,63|Zimmer-2025 PDF p. 9]] %%q: children with disabilities are also able to learn two languages%%.
+
+**Academic outcomes.** English-only testing can underestimate bilingual children's knowledge and capacities [[Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There.pdf#page=10&selection=39,10,39,70|Zimmer-2025 PDF p. 10]] %%q: these tests can underestimate their knowledge and capacities%%. Children from bilingual homes in dual-language schools do not underperform their monolingual peers [[Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There.pdf#page=11&selection=10,0,10,43|Zimmer-2025 PDF p. 11]] %%q: do not underperform their monolingual peers%%. Where bilingualism is fully supported by families, schools and society, as in Quebec, children can become academically competent in both languages [[Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There.pdf#page=11&selection=25,46,26,40|Zimmer-2025 PDF p. 11]] %%q: children can become academically competent in both languages%%.
+
+**What helps.** Community-led programs that combine language, culture, art and music, shifting away from English-only testing standards [[Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There.pdf#page=12&selection=13,43,14,21|Zimmer-2025 PDF p. 12]] %%q: shift away from English-only standards for testing%%, and deep, immersive, meaningful conversations with the child [[Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There.pdf#page=13&selection=10,23,11,40|Zimmer-2025 PDF p. 13]] %%q: finding ways of having deep, immersive, meaningful conversations with your child%%.
+
+## Know for the exam
+
+- [ ] Define L1, L2 and the broad definition of bilingualism, and name the ways bilingual groups differ [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=2|S2]]
+- [ ] State the three discoveries about bilingualism [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=19|S19]]
+- [ ] Explain why the monolingual-in-each-language, funky-L2, one-way-transfer and unnatural ideas are misconceptions [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=14|S14]] [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=15|S15]]
+- [ ] Describe the age-of-arrival findings (Flege et al., 1995; Johnson & Newport, 1989) and the new attitude toward them [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=13|S13]] [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=17|S17]]
+- [ ] Describe bilingual milestones and the vocabulary pattern at 50/50 exposure [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=18|S18]]
+- [ ] Define parallel activation and explain cognate and homograph effects, with monolinguals as the contrast [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=20|S20]] [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=24|S24]]
+- [ ] Explain Libben & Titone (2009): early vs. late effects, first vs. total fixation duration, and the role of sentence constraint [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=30|S30]] [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=33|S33]]
+- [ ] Explain how Bice & Kroll (2015) and Linck et al. (2009) show the L1 changing [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=38|S38]] [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=41|S41]]
+- [ ] Describe the three dimensions of bilingual experience and how non-codeswitchers and codeswitchers differ in Beatty-Martínez & Dussias (2017) [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=43|S43]] [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=48|S48]]
+- [ ] Summarize why bilingualism matters beyond language: the dementia findings [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=51|S51]] [[COGS 1 Lecture 04 Slides - Bilingualism (Beatty-Martínez).pdf#page=52|S52]]
+- [ ] Explain why heritage languages are lost in the U.S. and what supports bilingual children [[Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There.pdf#page=8|Zimmer-2025 PDF p. 8]] [[Zimmer (2025) - How a Child Becomes Bilingual and What Can Be Done to Help Them Get There.pdf#page=12|Zimmer-2025 PDF p. 12]]
