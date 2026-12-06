@@ -1,127 +1,167 @@
-# COGS 13 — Lecture 03: Field Methods: Studying Cognition in the Wild
+# COGS 13 Lecture 03: Field Methods: Studying Cognition in the Wild
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture introduces field methods for studying human cognition and social behavior in naturalistic environments ("in the wild"). Moving beyond controlled laboratory paradigms, the material examines how to transition from anecdotal observation to systematic quantification through observational studies, ethograms, and rigorous sampling methods. Key theoretical frameworks include Hinde’s behavioral description taxonomy, Goffman’s sociology of social situations, and Hutchins' cognitive ecology and distributed cognition. Finally, the lecture highlights the severe sampling bias of WEIRD (Western, Educated, Industrialized, Rich, Democratic) populations in cognitive science and behavioral economics, demonstrating how cross-cultural field methods reveal fundamental variations in human decision-making (e.g., ultimatum game performance across societies vs. chimpanzees).
+## What this lecture is about
 
----
+Cognition is studied in the wild by watching what people actually do, not what they should do ([[COGS 13 Lecture 03 Slides.pdf#page=13|S13]]). To make that observation systematic, you describe behavior precisely ([[COGS 13 Lecture 03 Slides.pdf#page=6|S6]]), define an ethogram before collecting data ([[COGS 13 Lecture 03 Slides.pdf#page=7|S7]]), and move from anecdotal observation to systematic quantification ([[COGS 13 Lecture 03 Slides.pdf#page=4|S4]]). Assignment 1 asks for a field report with evidence of data collection ([[COGS 13 Lecture 03 Slides.pdf#page=2|S2]]). Context matters: the social situation ([[COGS 13 Lecture 03 Slides.pdf#page=14|S14]]), cognitive ecology ([[COGS 13 Lecture 03 Slides.pdf#page=15|S15]]), and the narrow range of people psychology samples ([[COGS 13 Lecture 03 Slides.pdf#page=17|S17]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Assignment 1
 
-### Introduction to Field Methods & Behavioral Observation (Slides 1–6)
-- **Context of Study:** Field methods study cognitive phenomena in real-world contexts rather than artificial laboratory environments `(Slides 1–2)`.
-- **Observational vs. Experimental Studies:** 
-  - Moving from anecdotal observation to systematic quantification `(Slides 4–5)`.
-  - Core methodological requirements: Distinguishing between experiments and observational studies, developing field notes, establishing coding schemes, ethograms, or checksheets, determining the number of observations, calculating frequencies and quantification, and recording subject metadata (gender, ethnicity, age, situational factors like hurry) `(Slides 4–5)`.
-  - Evidence of data collection must be maintained via hand-written notes, site pictures, and collection details `(Slide 5)`.
-- **Hinde's (1973) Behavioral Description Taxonomy:** To describe behavior objectively, researchers have two primary descriptive options `(Slide 6)`:
-  1. *Physical Description:* Focuses on precise muscular movements, facial expressions, and bodily posture.
-  2. *Consequence (Intentional/Broader Action Labeling):* Focuses on functional outcomes or broader labeled actions (e.g., approaching, threatening).
-  - *Core methodological directive:* Always be as precise as possible when describing observed behavior `(Slide 6)`.
+The assignment is a short report of 750 to 1000 words on one of six everyday topics ([[COGS 13 Lecture 03 Slides.pdf#page=2|S2]]):
 
-### Ethograms, Checksheets, and Interobserver Reliability (Slides 7–10)
-- **Ethogram Definition:** A comprehensive list of defined behaviors that researchers decide to track `(Slides 7–9)`:
-  - Must be defined *prior* to data collection `(Slide 7)`.
-  - Requires extreme specificity `(Slide 7)`.
-  - Frequently relies on behaviors previously identified and validated by other scholars `(Slide 7)`.
-- **Sampling & Quantification:** Once an ethogram is defined, a systematic sampling method must be chosen to calculate event frequencies and behavioral cues (referencing Martin and Bateson chapter frameworks) `(Slides 4, 7)`.
-- **Interobserver Reliability:** Must be rigorously calculated to ensure consistency and objectivity across multiple coders `(Slide 10)`.
+- who moves away when people cross on a sidewalk, where they move to, and how far from impact they start moving;
+- sitting alone versus with others in public;
+- waiting in line (bus, food, DMV);
+- crossing streets and jaywalking, including how often cars must suddenly stop;
+- when people say "Thank you!", "You are welcome!" and "My Pleasure!";
+- how people stop passers-by to get them to sign a petition, approach a stand, or answer questions.
 
-### Social Norms, Goffman, and Cognitive Ecology (Slides 11–16)
-- **The Reality of Social Norms:** There is a fundamental discrepancy between what people *ought* to do (prescriptive or economically advantageous norms) and what they *actually* do `(Slide 13)`:
-  - Prescriptive norms do not reliably predict actual behavior due to factors such as identity, risk aversion, awareness of norms versus individual preferences, and the social situation `(Slide 13)`.
-- **Goffman (1963) Principle:** "Never neglect the social situation" `(Slide 14)`.
-- **Hutchins (2010) Cognitive Ecology:** Studies cognitive phenomena in context `(Slide 15)`:
-  - Contrasts two historical approaches since the 1950s: *Cybernetics* (holistic) versus *Information Processing* (reductionist) `(Slide 15)`.
-  - *Core insight:* To understand cognition and cognitive systems, researchers must account for the physical and social environments in which organisms develop and act `(Slide 15)`.
-  - Compares reductionist biological models (e.g., brain organoids failing to replicate developing nervous systems) with ecological cognition `(Slide 15)` (referencing UCSF organoid findings).
-- **Boundaries of Investigation & Embodied Cognition:** 
-  - Bateson’s classic problem on where to draw the boundary when studying the locomotion of a blind man (inclusive of cane, haptic feedback, and environment) `(Slide 16)`.
-  - Historical precedents: *Natural History of an Interview* (McQuown, Bateson, Birdwhistell, Brosin, & Hockett, 1971), establishing the maxim that "nothing never happens" `(Slide 16)`.
-  - Theoretical alignments: Embodied mind, distributed cognition, and culture `(Slide 16)`.
+Logistics: detailed instructions on what to include will be given. Submit on Canvas via the COGS13 website by January 23rd at 11:59pm, one submission per team, alone or in a team of up to 3 ([[COGS 13 Lecture 03 Slides.pdf#page=2|S2]]).
 
-### WEIRD Populations and Cross-Cultural Behavioral Economics (Slides 17–19)
-- **The WEIRD Demographic Bias:** 
-  - 96% of psychological subjects originated from WEIRD (Western, Educated, Industrialized, Rich, Democratic) cultures in 2010 `(Slide 17)`.
-  - 91% of subjects for developmental studies originated from WEIRD cultures in 2017 `(Slide 17)`.
-- **Cross-Cultural Economic Experiments (The Ultimatum Game):**
-  - Standard economic models (and rational maximizer assumptions) predict that chimpanzees and rational actors will accept any non-zero offer in the ultimatum game `(Slide 18)`.
-  - Field research (e.g., Clark Barrett, 2020) demonstrates dramatic cross-cultural variation in mean offers and rejection thresholds, falsifying universal assumptions derived solely from WEIRD cohorts `(Slides 18–19)`.
+Evidence that you actually collected data is needed. It could be achieved via hand-written notes, pictures, details of the site and data collection, to be provided as an appendix ([[COGS 13 Lecture 03 Slides.pdf#page=5|S5]]).
 
----
+## From anecdote to quantification
 
-## 2. Key Terminology & Comparative Taxonomy
+Good field data move from anecdotal observation to systematic quantification ([[COGS 13 Lecture 03 Slides.pdf#page=4|S4]]). The ingredients are:
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Ethogram** | A pre-defined, highly specific list of behavioral categories used to track and quantify actions during observational studies, often built upon previously validated scholarly frameworks `(Slides 7–9)`. |
-| **Hinde's Physical Description** | A behavioral observation method that records raw muscular movements, facial expressions, and bodily posture without inferring intent `(Slide 6)`. |
-| **Hinde's Consequence Description** | A behavioral observation method that labels actions based on broader functional consequences or apparent intentions (e.g., approaching, threatening) `(Slide 6)`. |
-| **Interobserver Reliability** | A quantitative metric that must be calculated between independent coders to verify the objectivity and reproducibility of observational data `(Slide 10)`. |
-| **Cognitive Ecology** | The study of cognitive phenomena embedded within their natural physical and social contexts, bridging holistic cybernetics and reductionist information processing `(Slide 15)`. |
-| **WEIRD Populations** | Western, Educated, Industrialized, Rich, Democratic populations, representing over 90–96% of subjects in psychological and developmental studies despite comprising a tiny fraction of global humanity `(Slide 17)`. |
-| **Ultimatum Game (Cross-Cultural)** | An experimental economic paradigm demonstrating that human fairness norms, mean offers, and rejection thresholds vary drastically across global cultures, contrasting with rational maximizer models and chimpanzee behavior `(Slides 18–19)`. |
+- field notes;
+- a coding scheme of sorts: an ethogram or checksheet;
+- the number of observations;
+- frequencies, that is, quantification;
+- information about participants (for example gender, ethnicity, age, hurry);
+- a sampling method (see the Martin and Bateson chapter).
 
----
+Two framing points shape the design. An experiment differs from an observational study, and the questions you ask are of the form "How often does X happen? What are the signals/cues?" ([[COGS 13 Lecture 03 Slides.pdf#page=4|S4]]).
 
-## 3. Structural Architecture & Systems Dynamics
+## Describing behavior
 
-```mermaid
-graph TD
-    A["Field Research Initiation"] --> B["Select Study Paradigm"]
-    B --> C["Observational Study Design"]
-    B --> D["Cross-Cultural / Behavioral Economics"]
-    
-    C --> E["Define Ethogram Prior to Data Collection"]
-    E --> F["Select Behavioral Description Level"]
-    F -->|"Hinde Option 1"| G["Physical Description (Muscles, Posture)"]
-    F -->|"Hinde Option 2"| H["Consequence Labeling (Approaching, Threatening)"]
-    
-    G --> I["Execute Systematic Sampling & Quantification"]
-    H --> I
-    I --> J["Calculate Interobserver Reliability"]
-    J --> K["Empirical Field Report Generation"]
+Hinde (1973) offers two ways to describe behavior ([[COGS 13 Lecture 03 Slides.pdf#page=6|S6]]):
 
-    D --> L["Test Universal Assumptions (e.g., Ultimatum Game)"]
-    L --> M["Account for WEIRD Demographics vs. Global Diversity"]
-    M --> N["Integrate Cognitive Ecology & Distributed Context (Hutchins)"]
-    N --> K
-```
+1. **Physical description**: muscular movement, facial expression, posture.
+2. **Consequence**: intention, or a label for the broader action, such as approaching or threatening.
 
----
+Be as precise as you can in describing the behavior you observe ([[COGS 13 Lecture 03 Slides.pdf#page=6|S6]]).
 
-## 4. Quantitative & Statistical Formalism
-*(Note: While Lecture 3 focuses on qualitative field methods, observational coding, and cross-cultural behavioral paradigms rather than heavy mathematical derivations, quantification of behavioral frequencies, interobserver reliability coefficients, and economic offer distributions serve as the primary quantitative mechanisms `(Slides 4, 10, 18)`.)*
+> [!warning] Common confusion
+> A consequence label ("threatening") bundles in an interpretation of intention. A physical description (a muscular movement, facial expression or posture) does not. Both are allowed options, so know which one you are using. ([[COGS 13 Lecture 03 Slides.pdf#page=6|S6]])
 
----
+## Ethogram and checksheet
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+> [!definition] Ethogram
+> A list of defined behaviors that we decide to keep track of. ([[COGS 13 Lecture 03 Slides.pdf#page=7|S7]])
 
-> [!question] Drill 1: Behavioral Description Taxonomy
-> A researcher is observing sidewalk interactions and records data by noting whether pedestrians display "defensive posture," "abrupt arm retraction," or "facial grimacing." According to Hinde (1973), which type of behavioral description is the researcher utilizing, and what is its primary methodological advantage?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The researcher is utilizing **Physical Description** (Hinde Option 1), which focuses strictly on muscular movements, facial expressions, and posture. The primary methodological advantage is that it remains objective, granular, and free from premature subjective interpretations or unverified assumptions about the actor's internal intentions.
+An ethogram has three properties ([[COGS 13 Lecture 03 Slides.pdf#page=7|S7]]):
 
----
+- it is defined prior to data collection;
+- it is extremely specific;
+- it often relies on behaviors previously identified by other scholars.
 
-> [!question] Drill 2: Ethogram Construction and Timing
-> A student research team decides to study waiting-in-line behavior at a local coffee shop. They start recording observations immediately upon entering the shop and create behavioral categories dynamically as interesting actions occur. Evaluate their methodological approach based on lecture principles.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The students' approach violates core ethogram principles. An **ethogram must be defined *prior* to data collection**, must be extremely specific, and should rely on previously validated scholarly behaviors when possible. Defining categories dynamically *during* data collection introduces observer bias, inconsistency, and invalidates interobserver reliability checks.
+Once the ethogram exists, you choose a sampling method so you can calculate the frequencies of the events you track ([[COGS 13 Lecture 03 Slides.pdf#page=7|S7]]).
 
----
+Three examples show the format. The first is a standardized ethogram for the Felidae (Stanton et al., 2015). Its table has a title and a definition for every base behavior:
 
-> [!question] Drill 3: Cognitive Ecology & Scope of Investigation
-> When studying human locomotion and navigation in urban environments, an investigator debates whether to treat a blind person's white cane and auditory echolocation cues as part of the cognitive system or merely as environmental inputs. Which theoretical framework discussed in Lecture 3 addresses this boundary dilemma, and what is its core thesis?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** This dilemma is addressed by **Hutchins' Cognitive Ecology** (and Bateson's locomotion principles regarding blind individuals), which studies cognitive phenomena in context. Its core thesis is that to understand cognition and complex systems, researchers must take into account the entire physical and social environment in which organisms develop and act, viewing cognition as distributed across the organism-environment system rather than confined strictly inside the skull.
+| Title | Definition |
+| --- | --- |
+| Allogroom | Cat licks the fur of another cat's head or body. |
+| Arch back | Cat curves back upwards and stands rigidly. |
+| Approach | Cat moves toward (modifier) while looking at it. |
+| Attack | Cat launches itself at (modifier) with extended forelegs and attempts to engage in physical combat. |
+| Avoid | Cat moves, or changes direction while moving, in order to keep away from (modifier). |
+| Bare teeth | Cat opens its mouth slightly while pulling lips back to expose teeth. |
+| Bite | Cat snaps teeth at and is successful in biting (modifier). |
+| Body rub | Cat rubs any part or entire length of body against (modifier). |
+| Body shake | Cat rotates its abdomen from side to side. |
+| Carry | Cat picks (modifier) up off the ground and moves it to another location. |
+| Charge | Cat rushes toward (modifier). |
+| Chase | Cat runs rapidly in pursuit of (modifier). |
+| Chew | Cat grinds an object in its mouth using the teeth. |
+| Clawing | Cat drags front claws along an object or surface, likely leaving visual marks behind. |
+| Climb | Cat ascends and/or descends an object or structure. |
+| Copulation | Male mounts female and intromission is achieved. |
+| Crouch | Cat is alert and positions the body close to the ground, whereby all four legs are bent, and the belly is touching (or raised slightly off of) the ground. |
 
----
+([[COGS 13 Lecture 03 Slides.pdf#page=8|S8]])
 
-> [!question] Drill 4: Behavioral Economics & WEIRD Sampling Bias
-> Economic models and laboratory experiments with chimpanzees often assume that agents act as "rational maximizers" who will accept any non-zero offer in the Ultimatum Game. How do field methods and cross-cultural studies (e.g., Clark Barrett, 2020) challenge this assumption?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** Field studies across diverse global populations demonstrate that human subjects frequently reject low, unfair offers (incurring a personal financial cost to punish unfairness), sharply contradicting rational maximizer predictions. Furthermore, 96% of traditional psychological subjects belong to WEIRD (Western, Educated, Industrialized, Rich, Democratic) populations, failing to capture universal human behavior and masking massive cross-cultural variation in economic decision-making.
+The second is an elephant ethogram table, which is given only as a web address ([[COGS 13 Lecture 03 Slides.pdf#page=9|S9]]).
+
+The third is a "Working Ethogram" of stereotypy behaviors, with a title, a code and a description for each:
+
+| Stereotypy Behavior | Code | Description |
+| --- | --- | --- |
+| Regurgitation and Reingestion | R/R | Causing one's self to vomit food, with or without direct stimulation to the gag reflux, and immediately consuming that which was vomited. |
+| Autocoprophagy | AC | The consumption of one's own feces. |
+| Allocoprophagy | ALC | The consuming of another individual's feces. |
+| Self Grooming | SG | Looking through and/or picking at one's own hair, skin, or nails on any part of one's body. |
+| Self Harm | SH | Purposefully inflicting physical injury to one's self, including picking of wounds to cause reopening or further damage, hitting one's own body parts with an object, and general behaviors that seem to result in physical discomfort and/or damage. |
+| Head Shaking | HS | Moving one's own head in a horizontal or vertical motion repeatedly with no explicit reason to do so. |
+| Object Chewing | OC | Actively manipulating food or non-food items with one's mouth without consuming them. |
+| Self Scratch | SC | Using of the nails on one's hand or foot and actively moving them across one's own skin. |
+| Self Sucking | SS | Placing any part of one's own body in one's own mouth and resting the body part there, or actively creating a suction on the body part with the mouth and/or tongue. |
+| Pacing | PC | The act of locomoting in one direction of less than 10 meters, and then locomoting back in the same direction. This behavior is exhibited a minimum of one time with no explicit draw to either directions moved toward. |
+
+([[COGS 13 Lecture 03 Slides.pdf#page=10|S10]])
+
+> [!warning] Common confusion
+> Interobserver reliability must be calculated. The materials do not say how to compute it. ([[COGS 13 Lecture 03 Slides.pdf#page=10|S10]])
+
+## What do you see?
+
+> [!figure] Aerial photo: people scattered on a lawn
+> A photo taken from above shows many small groups and individuals on a green lawn, on blankets and alone. The question posed is "What do you see?", with no answer given. ([[COGS 13 Lecture 03 Slides.pdf#page=11|S11]])
+
+> [!figure] Photo: people on a bench and chairs facing a large painting
+> A row of people sit on a bench and folding chairs in a gallery in front of a large painting. The same question, "What do you see?", is posed with no answer given. ([[COGS 13 Lecture 03 Slides.pdf#page=12|S12]])
+
+No answer is given beyond the question.
+
+An earlier image, titled Change Blindness, shows a "Whodunnit?" scene with a group of people around a figure lying on the floor ([[COGS 13 Lecture 03 Slides.pdf#page=3|S3]]). No explanation is given.
+
+> [!figure] Screenshot: "Whodunnit?" title scene
+> A staged room scene with several costumed people standing around a person lying on a rug, captioned "Change Blindness". ([[COGS 13 Lecture 03 Slides.pdf#page=3|S3]])
+
+## Social norms and actual behavior
+
+What people ought to do differs from what they actually do. So you must look at actual behavior and not rely on assumptions about what it should be ([[COGS 13 Lecture 03 Slides.pdf#page=13|S13]]).
+
+- Prescriptive or economically advantageous behavior does not necessarily predict actual behavior.
+- Distinguish awareness of the norms from individual preferences.
+- Why do we follow social norms when we do? Identity and risk aversion are listed beneath it.
+
+([[COGS 13 Lecture 03 Slides.pdf#page=13|S13]])
+
+Goffman (1963) makes a parallel point: a student of speech must look at the physical setting in which gestures are performed, because you cannot describe a gesture fully without the extra-bodily environment. Someone interested in the linguistic correlates of social structure must attend to the social occasion. Both must look at the social situation, which has been neglected. The takeaway: never neglect the social situation ([[COGS 13 Lecture 03 Slides.pdf#page=14|S14]]).
+
+## Cognitive ecology
+
+Hutchins (2010) defines cognitive ecology as studies of cognitive phenomena in context. Since the 1950s, two approaches have competed: cybernetics (holistic) and information processing (reductionist) ([[COGS 13 Lecture 03 Slides.pdf#page=15|S15]]).
+
+The main insight is that to understand cognition and systems, you must take into account the environment in which organisms develop and act. Ecologies can be physical but also social ([[COGS 13 Lecture 03 Slides.pdf#page=15|S15]]). Brain organoids are offered as an issue to think about alongside this ([[COGS 13 Lecture 03 Slides.pdf#page=15|S15]]).
+
+The question of where to draw the line is illustrated by Bateson's example of studying the locomotion of a blind man: what should be part of the investigation? A related source is "Natural History of an Interview" (McQuown, Bateson, Birdwhistell, Brosin & Hockett, 1971), with the phrase "Nothing never happens". Related themes: embodied mind, distributed cognition, culture ([[COGS 13 Lecture 03 Slides.pdf#page=16|S16]]). The materials do not say how Bateson's example resolves it.
+
+## Who gets studied: WEIRD samples
+
+Research subjects are overwhelmingly from WEIRD cultures. 96% of subjects were from WEIRD cultures in 2010, and 91% of subjects in developmental studies in 2017 ([[COGS 13 Lecture 03 Slides.pdf#page=17|S17]]). These figures sit beside Henrich, Heine and Norenzayan's "The weirdest people in the world?" (2010) and Nielsen, Haun, Kärtner and Legare's 2017 call to action on the persistent sampling bias in developmental psychology. The materials do not explain the letters W, E, I, R and D.
+
+The ultimatum game shows how far groups differ.
+
+> [!figure] Bar chart: mean offers in the ultimatum game across societies
+> A bar chart of the incoming maximizing offer for fifteen groups, ordered from lowest to highest: Hadza, Tsimane, Nganasan, Yasawa, Shuar, Isanga, Samburu, Dolgan and Sanquianga sit at the same low level, then Au and Accra are higher, Gusii and Maragoli higher still, and Sursurunga and the U.S. are highest. The U.S. bar is circled. The axis runs from 0 to 55 and no values are printed on the bars. Chimpanzees accept any offer higher than 0 (rational maximizers). ([[COGS 13 Lecture 03 Slides.pdf#page=18|S18]])
+
+The U.S. is circled at the top of the range, level with the Sursurunga ([[COGS 13 Lecture 03 Slides.pdf#page=18|S18]]).
+
+Clark Barrett (2020) reaches a similar conclusion. Cognitive science has a representativeness problem, with most research from educated, industrialized populations. A review of ten years of cross-cultural research shows progress but sampling that is bimodal, split between educated city dwellers and small rural populations. Without a more inclusive cognitive science, the portrait of human cognition will remain incomplete ([[COGS 13 Lecture 03 Slides.pdf#page=19|S19]]).
+
+> [!figure] World map: number of papers (of 217) sampling each country
+> A shaded world map. The legend runs from 0 to 90. The U.S. is shaded in the darkest band; China and India are shaded in an orange range, lighter than the U.S.; many countries are white or pale. ([[COGS 13 Lecture 03 Slides.pdf#page=19|S19]])
+
+## Know for the exam
+
+- [ ] Describe what Assignment 1 requires: topic choices, evidence of data collection in an appendix, report length, deadline and team size ([[COGS 13 Lecture 03 Slides.pdf#page=2|S2]], [[COGS 13 Lecture 03 Slides.pdf#page=5|S5]]).
+- [ ] Explain the move from anecdotal observation to systematic quantification and list what field data should include ([[COGS 13 Lecture 03 Slides.pdf#page=4|S4]]).
+- [ ] State Hinde's two ways to describe behavior and give an example of each ([[COGS 13 Lecture 03 Slides.pdf#page=6|S6]]).
+- [ ] Define an ethogram and give its three properties; explain why it comes before sampling ([[COGS 13 Lecture 03 Slides.pdf#page=7|S7]]).
+- [ ] State that interobserver reliability must be calculated ([[COGS 13 Lecture 03 Slides.pdf#page=10|S10]]).
+- [ ] Explain why actual behavior, not assumed norms, must be observed ([[COGS 13 Lecture 03 Slides.pdf#page=13|S13]]).
+- [ ] Summarize Goffman's point about the social situation ([[COGS 13 Lecture 03 Slides.pdf#page=14|S14]]).
+- [ ] Define cognitive ecology and contrast the cybernetic and information-processing approaches ([[COGS 13 Lecture 03 Slides.pdf#page=15|S15]]).
+- [ ] Give the WEIRD sampling statistics and describe the ultimatum-game chart and the chimpanzee point ([[COGS 13 Lecture 03 Slides.pdf#page=17|S17]], [[COGS 13 Lecture 03 Slides.pdf#page=18|S18]]).

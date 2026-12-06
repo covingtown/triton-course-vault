@@ -1,144 +1,180 @@
-# COGS 13 — Lecture 16: Field Methods: Studying Cognition in the Wild
+# COGS 13 Lecture 16: Field Methods: Studying Cognition in the Wild
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture explores **field methods in cognitive science**, focusing on studying human cognition in naturalistic environments rather than artificial laboratory settings. It bridges two major methodological frameworks: **Charles Goodwin's framework of Professional Vision** (highlighting, graphic representations, conditional relevance, and contested vision) and **Conversation Analysis (CA)** applied to embodied interaction and institutional settings. Particular attention is paid to transcription methodologies across various researchers (Jefferson, Goodwin, Kendon, Rossano, Streeck, Mondada) and an empirical case study by Anne E.C. White examining **authority, camaraderie, deontic rights, and epistemic status** through the delivery of directives among river guides and clients on kayaking trips.
+## What this lecture is about
 
----
+Field methods means studying cognition in the wild ([[COGS 13 Lecture 16 Slides.pdf#page=1|S1]]). Transcription systems come first ([[COGS 13 Lecture 16 Slides.pdf#page=4|S4]]) and a case study. The case study is how kayak guides give directives to clients, and when those directives come with an explanation ([[COGS 13 Lecture 16 Slides.pdf#page=20|S20]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Professional vision: the display of expertise
 
-### Goodwin’s Professional Vision & Multimodal Transcription
-- **Goodwin’s Professional Vision (Slides 2–3):**
-  - **Highlighting:** The process by which specific phenomena within a complex perceptual field are foregrounded while others are backgrounded (e.g., coloring or pointing out specific features on an image).
-  - **Graphic Representation and Inscriptions:** Transforming continuous perceptual phenomena into discrete, manipulable artifacts (e.g., maps, graphs, charts, coding schemes).
-  - **Conditional Relevance:** A sequential organization principle where the occurrence of a first part makes a second part conditionally relevant (e.g., a question makes an answer relevant). This allows analysts and participants to see when someone is making a mistake by treating decision-making and interpretation as dynamic, temporally unfolding processes.
-  - **Contested Vision and Expert Testimony:** Different professional or social groups can interpret the same visual data in competing ways (demonstrated via the ethnography of seeing in coding "aggression" during the Rodney King trial).
-  - **Speaking as a Professional:** The display of expertise through specialized discursive practices, formatting, and embodied action. The core take-home message centers on training, learning, and the display of human expertise in real-world settings (Slides 2–3).
+Goodwin's "professional vision" starts from one observation: human activity happens in a complicated perceptual field, and a general class of cognitive practices highlights that field so relevant phenomena become salient ([[COGS 13 Lecture 16 Slides.pdf#page=3|S3]]). Highlighting also helps classify what is seen, for example as an archaeological feature rather than an irrelevant patch of color in the dirt, or as an aggressive movement ([[COGS 13 Lecture 16 Slides.pdf#page=3|S3]]). Practices like highlighting tie relevant features of a setting to the activity performed there ([[COGS 13 Lecture 16 Slides.pdf#page=3|S3]]).
 
-- **Transcription Systems & Evolution (Slides 4–15):**
-  - **Jefferson Transcription System (Slide 5):** Balances readability and extreme detail. Captures silences (timed pauses), laughter, intonation, sound elongation, overlaps, and emphasis. Developed primarily for telephone conversations (Schegloff, 2007; Slide 6), but adapted for visible, embodied behavior.
-  - **Historical & Methodological Trajectory of Transcripts (Slides 7–14):**
-    - **Goodwin (1979, 1980):** Early multimodal transcripts integrating gaze, body posture, and speech (Slides 7–8).
-    - **Goodwin (2000):** Advanced multimodal analysis of situated action (Slide 9).
-    - **Kendon (Slide 10):** Specialized focus on fine-grained kinetic details such as head nods and head shakes.
-    - **Rossano (2012):** Micro-analysis of gaze, eyebrow movements, and turn-taking (Slides 11–12).
-    - **Streeck (2014):** Detailed notation of hand gestures and object manipulation (Slide 13).
-    - **Mondada (2016):** Contemporary multimodal transcription embedding video stills directly into the text line to capture embodied actions synchronously with talk (Slide 14).
-  - **Critique of Poor Transcripts (Slide 15):** A bad transcript lacks a sense of timing (ignoring interactional silences/delays), compresses multiple distinct interactional moves into a single static image, and is presented horizontally rather than vertically (violating the standard temporal top-to-bottom reading convention of Conversation Analysis).
-  - **ELAN Software (Slides 16–17):** A powerful tool developed by the Max Planck Institute for Psycholinguistics for audio/video annotation and multimodal transcription. While optional for course assignments, it provides robust capabilities for tier-based coding of gesture, gaze, and speech.
+The topics under this heading are ([[COGS 13 Lecture 16 Slides.pdf#page=2|S2]]):
 
----
+- Highlighting
+- Graphic representation and inscriptions
+- Conditional relevance, which lets us see when somebody is making a mistake if we treat decision making and interpretation as a dynamic process ([[COGS 13 Lecture 16 Slides.pdf#page=2|S2]])
+- Contested vision and the role of expert testimony, with an ethnography of seeing in coding "aggression" in the Rodney King trial ([[COGS 13 Lecture 16 Slides.pdf#page=2|S2]])
+- Speaking as a professional
 
-### Fieldsite & Data Collection: Authority and Camaraderie Among Kayaking Guides
-- **Overview and Definitions (Slides 18–21):**
-  - **Directives:** Defined by Ervin-Tripp (1976) and M. Goodwin (2006) as "any utterance designed to get someone else to do something." Craven and Potter (2010) note that directives often "display no orientation to the recipient ability or willingness to comply."
-  - Studied across diverse settings: family settings (M. Goodwin, 2006; Craven & Potter, 2010), physiotherapists and patients (Parry, 2013), and caregivers and residents (Antaki & Kent, 2012).
-  - **Accounts (Slide 22):** Defined by Scott and Lyman (1968) as "statements made by a social actor to explain unanticipated or untoward behavior."
+The take-home message about training, learning and human activities is the display of expertise ([[COGS 13 Lecture 16 Slides.pdf#page=3|S3]]).
 
-- **Theoretical Dimensions of Social Action (Slides 23–25):**
-  - **Deontics:** Defined by Stevanovic and Peräkylä (2012) as "the right to determine other's future actions."
-  - **Epistemic Status & Epistemic Stance (Heritage, 2013):**
-    - *Epistemic status:* Parties' joint recognition of their comparative access, knowledgeability, and rights relative to a knowledge domain.
-    - *Epistemic stance:* The moment-by-moment expression of these relationships managed through turn design.
-  - **Guide Status (Slide 25):** Professional guides occupy a **$K^+$** (high knowledge) and **$D^+$** (high deontic authority/rights) status relative to clients.
+## Transcribing interaction
 
-- **Formulations of Directives (Slides 26–32):**
-  - Directives range along a continuum of mitigation and grammatical formatting:
-    1. **Bare Imperative:** *"Paddle faster."* (Slide 26)
-    2. **Need Statement:** *"I need you to paddle faster."* (Slide 27)
-    3. **Mitigated Project Statement:** *"It would be great if you paddled faster so you can keep up with the group."* (Slide 28)
-    4. **Interrogative / Suggestion Formulation:** *"How about trying to paddle a just little bit faster for just a little bit?"* (Slide 29)
+A 1964 Sacks transcript is the starting point for comparing transcription systems ([[COGS 13 Lecture 16 Slides.pdf#page=4|S4]]).
 
-- **Temporal Dimensions of Directives (Slides 33–36):**
-  - **Proximal Directives:** Guides expect **immediate** enactment of the directive by the recipient.
-    - *Example (Linda & Rock, Slide 34):* Guide spots a client stuck on a rock ("seesaw right now") and issues an immediate directive to find a flatter spot.
-  - **Distal Directives:** There is **lag time** between the issuance of the directive and its required enactment.
-    - *Example (Slippery Kelp, Slide 36):* Guide warns clients ahead of time about upcoming slippery vegetation ("So just really watch your footing") before they physically reach the hazard.
+### Jefferson transcription: readability versus detail
 
-- **Accounts and Standalone Directives (Slides 38–41):**
-  - **The Puzzle (Slide 38):** If accounts perform face-saving work, why aren't they always used with directives?
-  - **Reasons for Standalone Directives (Slide 39):**
-    1. Guide is already firmly established in an instructional role.
-    2. Clients position themselves as directive recipients.
-    3. Giving an account would be face-threatening to the client because:
-       - a. The account points out a client misdeed.
-       - b. The account has previously been given (Sacks, 1992).
-       - c. The account is blatantly obvious (Baranova, 2014).
-  - **Empirical Findings on Account Usage (Slides 40–41):**
-    - Based on 576 directives across 25 kayaking trips analyzed via a **Generalized Linear Mixed Model**.
-    - Guides adhere to Sacks' tenant (*Do not tell others something they already know*).
-    - Directives were **more likely to include accounts** if they were in a locally initial position (first time issued) and already mitigated (e.g., using diminutives, laugh tokens, "for me").
-    - **Environmental impetuses** (safety matters not responsive to a client misdeed) were significantly more likely to feature accounts than directives correcting a client's immediate misdeed.
+Jefferson-style transcription trades readability against detail. It captures silences, laughter, intonation, sound elongation, overlap, emphasis and similar features ([[COGS 13 Lecture 16 Slides.pdf#page=5|S5]]).
 
----
+The contrast is clearest when you put the same conversation in two forms. A 1964 transcript by Harvey Sacks renders a conversation as plain turns by speakers A, T and C ([[COGS 13 Lecture 16 Slides.pdf#page=4|S4]]). The Jefferson version of the same conversation, with timed pauses in parentheses, arrows for pitch, overlap brackets and marked laughter, is far denser ([[COGS 13 Lecture 16 Slides.pdf#page=5|S5]]). A caption calls the plain fragment concise and readable and the detailed one a nightmare ([[COGS 13 Lecture 16 Slides.pdf#page=5|S5]]).
 
-## 2. Key Terminology & Comparative Taxonomy
+> [!figure] Transcript excerpts: the same conversation in a plain and a Jefferson transcript
+> The first is a 1964 Sacks transcript with each turn as a clean line of speech (speakers A, T, C). The second is a Jefferson transcript of the same conversation, with timed pauses, pitch arrows, stretched sounds and overlap brackets. ([[COGS 13 Lecture 16 Slides.pdf#page=4|S4]], [[COGS 13 Lecture 16 Slides.pdf#page=5|S5]])
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Highlighting** | The perceptual practice within professional vision where specific phenomena in a complex visual field are foregrounded while others are backgrounded. |
-| **Conditional Relevance** | A sequential organization principle where a first action makes a second action conditionally relevant, enabling participants and analysts to dynamically detect mistakes and departures from normative paths. |
-| **Directives** | Any utterance designed to get someone else to do something (Ervin-Tripp, 1976; M. Goodwin, 2006), displaying varying degrees of orientation to recipient ability and deontic authority. |
-| **Accounts** | Statements made by a social actor to explain unanticipated or untoward behavior (Scott & Lyman, 1968), operating to perform face-saving work in interaction. |
-| **Deontics** | The social right to determine other people's future actions (Stevanovic & Peräkylä, 2012), heavily weighted toward professional guides ($D^+$) over clients. |
-| **Epistemic Status** | Parties' joint recognition of their comparative access, knowledgeability, and rights relative to a domain of knowledge (Heritage, 2013). |
-| **Epistemic Stance** | The moment-by-moment expression of epistemic access and rights, managed dynamically through the grammatical and interactional design of turns-at-talk. |
-| **Proximal Directives** | Directives issued with the expectation of immediate physical enactment by the recipient, tied to immediate situational contingencies. |
-| **Distal Directives** | Directives issued with an explicit temporal lag time between the delivery of the instruction and its future physical enactment. |
-| **ELAN** | A software tool developed by the Max Planck Institute for annotations and multimodal transcription, enabling synchronized audio, video, and tier-based coding. |
+A Jefferson transcript of a dinner conversation (from Schegloff, 2007) raises a further problem: the issue of visible behavior versus phone conversations ([[COGS 13 Lecture 16 Slides.pdf#page=6|S6]]). The words alone do not show that Shane passes butter to Michael, so that action has to be added as a bracketed note beside the lines ([[COGS 13 Lecture 16 Slides.pdf#page=6|S6]]).
 
----
+### Transcribing the body
 
-## 3. Structural Architecture & Systems Dynamics
+The following examples add more than words to the page ([[COGS 13 Lecture 16 Slides.pdf#page=7|S7]] to [[COGS 13 Lecture 16 Slides.pdf#page=14|S14]]).
 
-```mermaid
-graph TD
-    A["Directives in Field Settings"] --> B["Proximal Directives"]
-    A --> C["Distal Directives"]
-    
-    B -->|"Immediate Enactment Expected"| D["Immediate Situational Contingency<br/>(e.g., Linda stuck on a rock)"]
-    C -->|"Temporal Lag Present"| E["Anticipatory Hazard Warning<br/>(e.g., Slippery kelp ahead)"]
-    
-    A --> F["Account Deployment Decision"]
-    F -->|"Account Included"| G["Locally Initial Position & Mitigated<br/>(Safety matters / environmental impetus)"]
-    F -->|"Standalone Directive (No Account)"| H["Account is redundant, blatantly obvious,<br/>previously given, or points out client misdeed"]
-```
+| Transcription | What the example does |
+| --- | --- |
+| Goodwin 1 (1979, 1980) | The names Don, Beth and Ann are written above stretches of John's speech, with brackets marking where each starts ([[COGS 13 Lecture 16 Slides.pdf#page=7\|S7]]) |
+| Goodwin 2 (2000) | Combines a drawing of the three girls at a hopscotch grid, lines of Spanish speech with English translation, and hand icons, numbered by line ([[COGS 13 Lecture 16 Slides.pdf#page=9\|S9]]) |
+| Kendon | Marks head nods and head shakes in a line of symbols above the speech, with a note on how the shake relates to the words ([[COGS 13 Lecture 16 Slides.pdf#page=10\|S10]]) |
+| Rossano (2012) | Adds drawings of the two participants (A and B) with arrows above the line they are speaking, with timed silences in parentheses and notes for gestures and facial expression ([[COGS 13 Lecture 16 Slides.pdf#page=11\|S11]], [[COGS 13 Lecture 16 Slides.pdf#page=12\|S12]]) |
+| Streeck (2014) | Line numbers, then speaker letters (p and q), with symbols such as p/q and p\\q above the text ([[COGS 13 Lecture 16 Slides.pdf#page=13\|S13]]) |
+| Mondada (2016) | Gives each participant a tier (CUS, SAL) of timed bodily action beside the French speech with English glosses, and links a numbered still image (fig.) to the moment it shows ([[COGS 13 Lecture 16 Slides.pdf#page=14\|S14]]) |
 
----
+Kendon's example shows why a body notation matters: the head shake runs over the first phrase "Io gioco" ("I play"), so the speaker asserts "I play" while the head movement denies it. This denial anticipates the content of the second phrase, introduced by "ma" ("but"), which carries its own negative kinesic expression, an open hand held up with the palm facing away from the speaker ([[COGS 13 Lecture 16 Slides.pdf#page=10|S10]]).
 
-## 4. Quantitative & Statistical Formalism
+> [!figure] Transcript excerpts: six ways to put bodies on the page
+> Goodwin 1 (names above stretches of speech), Goodwin 2 (a hopscotch drawing with hand icons and a translation), Kendon (head-shake symbols over an Italian line), Rossano (drawings with arrows and timed silences above each line), Streeck (speaker letters with symbols above the text) and Mondada (per-person action tiers and a numbered video still). ([[COGS 13 Lecture 16 Slides.pdf#page=7|S7]] to [[COGS 13 Lecture 16 Slides.pdf#page=14|S14]])
 
-*Note: The primary statistical architecture utilized in White's kayaking study (Slides 40–41) for evaluating the multi-predictor likelihood of account inclusion across 576 directives is the **Generalized Linear Mixed Model (GLMM)**, represented conceptually as:*
+### A transcript that is not good
 
-$$\eta = g(\mu) = X\beta + Zu$$
+A figure of three drawn frames of apes (Rossano 2013, Figure 1a-c) is held up as a poor transcript ([[COGS 13 Lecture 16 Slides.pdf#page=15|S15]]). Its faults ([[COGS 13 Lecture 16 Slides.pdf#page=15|S15]]):
 
-- Where:
-  - $\eta$ is the linear predictor link function for binary/categorical outcomes (account inclusion vs. standalone directive).
-  - $X\beta$ represents the fixed effects parameters (e.g., sequential position, mitigation strategies, safety impetus vs. client misdeed).
-  - $Zu$ represents the random effects parameters accounting for unobserved variance across the 25 distinct kayaking trips and individual guide-client interactions.
+- It gives no sense of timing, so you cannot ask whether there are interactional silences or delays in response. ([[COGS 13 Lecture 16 Slides.pdf#page=15|S15]])
+- It puts multiple interactional moves in a single image (see frames b and c) ([[COGS 13 Lecture 16 Slides.pdf#page=15|S15]]).
+- It is presented horizontally rather than vertically.
 
----
+> [!figure] Drawn frames: Fimi and Yasa
+> Three side-by-side panels (a, b, c) of two apes, a larger one and a smaller one, captioned Fimi wrist bent to Yasa. The panels show a sequence of moments with no time markings between them. ([[COGS 13 Lecture 16 Slides.pdf#page=15|S15]])
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+### ELAN
 
-> [!question] Drill 1: Professional Vision and Transcription
-> According to Goodwin's framework and transcription methodologies discussed in Lectures 16, what is the primary methodological flaw of presenting interactional data horizontally rather than vertically, or omitting timing?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** Presenting transcripts horizontally or omitting timing destroys the sequential unfolding and temporal dynamics of conversation and embodied action. In Conversation Analysis (CA), vertical alignment reflects the chronological flow of time. Without precise timing (silences, pauses, overlaps) and vertical sequencing, an analyst cannot observe conditional relevance or determine when and how participants detect mistakes or coordinate interactional moves.
+ELAN is transcription and annotation software that can be downloaded from the MPI tools page ([[COGS 13 Lecture 16 Slides.pdf#page=16|S16]]). You do not have to use it for the assignment, but it might be helpful ([[COGS 13 Lecture 16 Slides.pdf#page=16|S16]]).
 
----
+> [!figure] Screenshot: ELAN with video, waveform and annotation tiers
+> The ELAN window shows two camera views of a dinner at the top, a table of annotations with begin time, end time and duration at the right, an audio waveform in the middle, and stacked tiers below (for example for speakers A and B and for orientation, questions, sequences, sequence completion and assessment), each with time-aligned annotations. ([[COGS 13 Lecture 16 Slides.pdf#page=17|S17]])
 
-> [!question] Drill 2: Deontic and Epistemic Rights
-> Why are river guides classified as having both a $K^+$ (high knowledge) and $D^+$ (high deontic) status relative to their clients?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** Guides possess superior domain-specific expertise, environmental awareness, and safety training regarding the river conditions (establishing $K^+$ epistemic status). Simultaneously, their institutional role grants them the social right and obligation to manage group safety, dictate movement, and determine participants' immediate and future actions (establishing $D^+$ deontic status).
+## Case study: authority and camaraderie in kayak directives
 
----
+The case study is "Authority and Camaraderie: The delivery of directives among the ice floes" by Anne E.C. White ([[COGS 13 Lecture 16 Slides.pdf#page=18|S18]]). The field site was kayaking trips, and the data were collected with head-mounted cameras ([[COGS 13 Lecture 16 Slides.pdf#page=19|S19]]).
 
-> [!question] Drill 3: Standalone Directives vs. Accounts
-> Under what interactional conditions are kayaking guides **least** likely to provide an account when issuing a directive?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** Guides are least likely to use accounts when the directive points out a client misdeed, when the account has already been previously given, or when the reason for the directive is blatantly obvious to the client. Providing an account in these contexts would be face-threatening to the client and violate Sacks' tenant (*Do not tell others something they already know*).
+The talk has two parts: background on deontic and epistemic status and face management, and the question of why not all directives have accounts ([[COGS 13 Lecture 16 Slides.pdf#page=20|S20]]).
+
+### Background concepts
+
+> [!definition] Directive
+> "Any utterance designed to get someone else to do something" (M. Goodwin, 2006). A directive displays no orientation to the recipient's ability or willingness to comply (Craven & Potter, 2010). ([[COGS 13 Lecture 16 Slides.pdf#page=21|S21]])
+
+Directives have been studied in family settings (M. Goodwin, 2006; Craven & Potter, 2010), between physiotherapists and patients (Parry, 2013), and between caregivers and residents (Antaki & Kent, 2012). Ervin-Tripp (1976) classified different grammatical formulations of directives ([[COGS 13 Lecture 16 Slides.pdf#page=21|S21]]).
+
+> [!definition] Account
+> "Statements made by a social actor to explain unanticipated or untoward behavior" (Scott & Lyman, 1968). ([[COGS 13 Lecture 16 Slides.pdf#page=22|S22]])
+
+> [!definition] Deontics
+> "The right to determine other's future actions" (Stevanovic & Peräkylä, 2012, p. 297). ([[COGS 13 Lecture 16 Slides.pdf#page=23|S23]])
+
+> [!definition] Epistemic status and epistemic stance (Heritage, 2013)
+> Epistemic status involves the parties' joint recognition of their comparative access, knowledgeability and rights relative to some domain of knowledge. Epistemic stance concerns the moment-by-moment expression of these relationships, as managed through the design of turns-at-talk. ([[COGS 13 Lecture 16 Slides.pdf#page=24|S24]])
+
+Putting these together, guides occupy a K+ and D+ status in relation to clients ([[COGS 13 Lecture 16 Slides.pdf#page=25|S25]]). No explanation of what "K+" and "D+" stand for is given, though the preceding definitions cover epistemic and deontic status.
+
+### Four ways to tell a client to paddle faster
+
+The same request can be built in increasingly softened forms ([[COGS 13 Lecture 16 Slides.pdf#page=30|S30]]):
+
+| Form | Example |
+| --- | --- |
+| 1 | Paddle faster. ([[COGS 13 Lecture 16 Slides.pdf#page=26\|S26]]) |
+| 2 | I need you to paddle faster. ([[COGS 13 Lecture 16 Slides.pdf#page=27\|S27]]) |
+| 3 | It would be great if you paddled faster so you can keep up with the group. ([[COGS 13 Lecture 16 Slides.pdf#page=28\|S28]]) |
+| 4 | How about trying to paddle a just little bit faster for just a little bit? ([[COGS 13 Lecture 16 Slides.pdf#page=29\|S29]]) |
+
+Form 3 includes a reason for the request (keeping up with the group), which makes it a directive with an account. Form 4 is softened with diminutive wording ("just a little bit") ([[COGS 13 Lecture 16 Slides.pdf#page=29|S29]]). No explanation is given for how these four forms were collected or how frequent each is.
+
+### The temporal dimension: proximal and distal directives
+
+Directives differ in when the guide expects the action ([[COGS 13 Lecture 16 Slides.pdf#page=33|S33]]):
+
+- **Proximal directives:** the guide expects immediate enactment ([[COGS 13 Lecture 16 Slides.pdf#page=33|S33]]).
+- **Distal directives:** there is lag time between the directive and its enactment ([[COGS 13 Lecture 16 Slides.pdf#page=33|S33]]).
+
+**Proximal example (Linda and Rock).** The guide tells Linda to wait a second because she is on a rock and so is like a seesaw, and proposes finding a flatter spot for her ([[COGS 13 Lecture 16 Slides.pdf#page=34|S34]]). Proximal directives expect immediate enactment ([[COGS 13 Lecture 16 Slides.pdf#page=33|S33]]).
+
+**Distal example (Slippery).** While approaching a landing, the guide describes what is ahead: that the landing will be on more vegetation and the kelp can be really slippery, then tells the guest to just really watch their footing ([[COGS 13 Lecture 16 Slides.pdf#page=36|S36]]). Distal directives have lag time between directive and enactment ([[COGS 13 Lecture 16 Slides.pdf#page=33|S33]]).
+
+> [!figure] Photos: rocky shore and open water from the head camera
+> Two text-free slides show a stretch of rocky shore with a yellow kayak and a blue bag beside it, and a view across open water toward mountains from the bow of a yellow kayak, both from the head-mounted camera. No explanation of the images is given. ([[COGS 13 Lecture 16 Slides.pdf#page=35|S35]], [[COGS 13 Lecture 16 Slides.pdf#page=37|S37]])
+
+## Why aren't accounts always used?
+
+If accounts seem to perform face-saving work, then why aren't they always used with directives? ([[COGS 13 Lecture 16 Slides.pdf#page=38|S38]]) Directives that come without an account are standalone directives, and they occur for three reasons ([[COGS 13 Lecture 16 Slides.pdf#page=39|S39]]):
+
+1. The guide is already firmly established in the instructional role.
+2. Clients position themselves as directive recipients.
+3. Giving an account would be face-threatening to the client, because:
+   - the account points out a client misdeed,
+   - the account has previously been given (Sacks 1992), or
+   - the account is blatantly obvious (Baranova 2014).
+
+> [!warning] Common confusion
+> An account is not always the polite choice. It saves face only when it is used in the appropriate sequential position. Giving an account can be face-threatening to the client, for example when it has previously been given ([[COGS 13 Lecture 16 Slides.pdf#page=39|S39]]). Guides adhered to Sacks's tenet (do not tell others something they already know) ([[COGS 13 Lecture 16 Slides.pdf#page=40|S40]]).
+
+### When accounts are used: the statistical model
+
+A generalized linear mixed model was fit to 576 directives from 25 kayaking trips. The outcome is coded directive with account = 1, standalone directive = 0 ([[COGS 13 Lecture 16 Slides.pdf#page=41|S41]]). Results (Table 5):
+
+| Test category | Estimate | Std. error | Z value | P value |
+| --- | --- | --- | --- | --- |
+| Intercept | 0.629 | 0.460 | 1.366 | 0.172 |
+| Declarative | -0.132 | 0.226 | -0.583 | 0.560 |
+| First position | -0.061 | 0.275 | -0.223 | 0.824 |
+| Subsequent occurrence | -1.113 | 0.219 | -5.071 | <0.001**** |
+| Client behavior impetus | -1.320 | 0.351 | -3.754 | <0.001**** |
+| Instructional talk | -0.515 | 0.349 | -1.475 | 0.140 |
+| Distal | -0.119 | 0.235 | -0.505 | 0.614 |
+| Safety theme | 0.680 | 0.249 | 2.728 | 0.006** |
+| Positive assessment | -0.440 | 0.393 | -1.120 | 0.263 |
+| Mitigated | 0.547 | 0.196 | 2.790 | 0.005*** |
+| We-framed | -0.274 | 0.300 | -0.913 | 0.361 |
+| Collective recipient | -0.092 | 0.260 | -0.356 | 0.722 |
+
+([[COGS 13 Lecture 16 Slides.pdf#page=41\|S41]]) The table's key is p<.10 *, p<.05 **, p<.01 ***, p<.001****.
+
+The four rows marked in bold (subsequent occurrence, client behavior impetus, safety theme, mitigated) are the significant predictors ([[COGS 13 Lecture 16 Slides.pdf#page=41|S41]]). Read the signs against the coding (account = 1):
+
+- A negative estimate lowers the odds of an account: **subsequent occurrence** (the directive has been issued before) and **client behavior impetus** (the directive responds to something the client did) ([[COGS 13 Lecture 16 Slides.pdf#page=41|S41]]).
+- A positive estimate raises them: **safety theme** and **mitigated** (softened with diminutives, laugh tokens, "for me") ([[COGS 13 Lecture 16 Slides.pdf#page=41|S41]], [[COGS 13 Lecture 16 Slides.pdf#page=40|S40]]).
+
+The interpretation ([[COGS 13 Lecture 16 Slides.pdf#page=40|S40]]):
+
+- Guides followed Sacks's rule: directives were more likely to include accounts if they were in a locally initial position (the first time issued) and already mitigated. Used in the appropriate sequential position, accounts do face-saving work together with the other mitigating practices guides use. ([[COGS 13 Lecture 16 Slides.pdf#page=40|S40]])
+- Guides were more likely to include an account if the directive did not respond to a client misdeed (environmental impetuses were more likely to have accounts) and pertained to a safety matter. ([[COGS 13 Lecture 16 Slides.pdf#page=40|S40]])
+
+> [!warning] Common confusion
+> "First position" is not itself significant in the table (p = 0.824). Yet the interpretation names locally initial position (the first time a directive is issued) as a predictor ([[COGS 13 Lecture 16 Slides.pdf#page=40|S40]]), while the model's significant row is subsequent occurrence ([[COGS 13 Lecture 16 Slides.pdf#page=41|S41]]). No explanation of this tension is given.
+
+## Know for the exam
+
+- [ ] Explain Goodwin's professional vision: highlighting makes relevant phenomena salient and helps classify them, and the take-home message is the display of expertise ([[COGS 13 Lecture 16 Slides.pdf#page=3|S3]]).
+- [ ] Describe the readability-versus-detail trade-off in Jefferson transcription and what it captures ([[COGS 13 Lecture 16 Slides.pdf#page=5|S5]]).
+- [ ] Say why a transcript needs more than words when visible behavior matters ([[COGS 13 Lecture 16 Slides.pdf#page=6|S6]]), and name what Goodwin, Kendon, Rossano, Streeck and Mondada each add ([[COGS 13 Lecture 16 Slides.pdf#page=7|S7]], [[COGS 13 Lecture 16 Slides.pdf#page=9|S9]], [[COGS 13 Lecture 16 Slides.pdf#page=10|S10]], [[COGS 13 Lecture 16 Slides.pdf#page=11|S11]], [[COGS 13 Lecture 16 Slides.pdf#page=13|S13]], [[COGS 13 Lecture 16 Slides.pdf#page=14|S14]]).
+- [ ] List what makes the ape-frame figure "not a good transcript" ([[COGS 13 Lecture 16 Slides.pdf#page=15|S15]]).
+- [ ] Define directive, account, deontics, epistemic status and epistemic stance ([[COGS 13 Lecture 16 Slides.pdf#page=21|S21]], [[COGS 13 Lecture 16 Slides.pdf#page=22|S22]], [[COGS 13 Lecture 16 Slides.pdf#page=23|S23]], [[COGS 13 Lecture 16 Slides.pdf#page=24|S24]]).
+- [ ] Contrast proximal and distal directives with the Linda and Rock and Slippery examples ([[COGS 13 Lecture 16 Slides.pdf#page=33|S33]], [[COGS 13 Lecture 16 Slides.pdf#page=34|S34]], [[COGS 13 Lecture 16 Slides.pdf#page=36|S36]]).
+- [ ] Give the three reasons for standalone directives ([[COGS 13 Lecture 16 Slides.pdf#page=39|S39]]).
+- [ ] State when guides include accounts and which predictors in the model were significant ([[COGS 13 Lecture 16 Slides.pdf#page=40|S40]], [[COGS 13 Lecture 16 Slides.pdf#page=41|S41]]).

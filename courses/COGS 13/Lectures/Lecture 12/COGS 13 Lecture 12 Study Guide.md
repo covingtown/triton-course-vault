@@ -1,143 +1,125 @@
-# COGS 13 — Lecture 12: Field Methods: Studying Cognition in the Wild
+# COGS 13 Lecture 12: Field Methods: Studying Cognition in the Wild
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture explores field methods in cognitive science, focusing on studying human and animal cognition "in the wild" rather than solely in controlled laboratory settings. Key methodological frameworks include Duneier’s sociological ethnography (examining Becker's principle, diagnostic ethnography, ethnographic fallacy, and the extended place method) and micro-analytic interaction analysis (Heath 1989). The lecture contrasts internalist models of emotion with social constructionist frameworks, examining cross-cultural differences in facial expression recognition (Jack et al., 2012), Paul Ekman's Facial Action Coding System (FACS), genuine versus fake expressions (such as the Duchenne smile vs. social smiles, and infant fake crying), and the institutional mediation of pain displays during medical consultations.
+## What this lecture is about
 
----
+Field methods mean studying cognition in the wild ([[COGS 13 Lecture 12 Slides.pdf#page=1|S1]]). Assignment 2 is a behavior-clustering task ([[COGS 13 Lecture 12 Slides.pdf#page=2|S2]]). Duneier's *Sidewalk* supplies a set of ethnographic ideas ([[COGS 13 Lecture 12 Slides.pdf#page=3|S3]]). Emotion is then framed as externalization of internal states versus social construction ([[COGS 13 Lecture 12 Slides.pdf#page=6|S6]]), with evidence from facial expressions, FACS, the Duchenne smile and fake crying ([[COGS 13 Lecture 12 Slides.pdf#page=7|S7]], [[COGS 13 Lecture 12 Slides.pdf#page=9|S9]], [[COGS 13 Lecture 12 Slides.pdf#page=12|S12]], [[COGS 13 Lecture 12 Slides.pdf#page=13|S13]]) and Heath (1989) on pain in doctor visits ([[COGS 13 Lecture 12 Slides.pdf#page=15|S15]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Assignment 2
 
-### Field Methods & Ethnography: Duneier's "Sidewalk" (Slides 3–5)
-> [!info] Methodological Paradigms in Naturalistic Observation
-> - **Diagnostic Ethnography**: The methodological approach of entering a field site or scene without a preconceived theoretical framework, allowing observations and patterns to emerge organically from the empirical reality of the setting `(Slides 3–4)`.
-> - **Becker's Principle**: A core sociological principle emphasizing the commitment to studying social phenomena from the perspective of the participants and actors within the setting, prioritizing their local rationality `(Slides 3–4)`.
-> - **The Ethnographic Fallacy & Steinberg's Warning**: Steinberg warns against an epistemology that relies exclusively on direct observation—defining reality strictly by what is immediately visible. The "ethnographic fallacy" occurs when observation is taken entirely at face value without accounting for broader contexts. Too often, ethnography suffers from myopia, sharply delineating behavior at close range while obscuring the less visible, macro-level structures and processes that engender and sustain that behavior `(Slides 4)`.
-> - **Extended Place Method**: A methodological imperative dictating that a researcher cannot limit observations to a single fixed location. Instead, researchers must "connect the dots" and follow actors across space—going wherever the facts, interactions, and trajectories take them `(Slides 5)`.
-> - **Additional Methodological Dimensions**: Publishing ethnography involves member-checking (checking facts and interpretations with the people being studied). Researchers must navigate social position/positionality, the potential impact of investigator intervention, and the "illusion of relationship" inherent in long-term field interactions `(Slides 5)`.
+Assignment 2 is a clustering task on short video clips of animal behavior, posted on Canvas. ([[COGS 13 Lecture 12 Slides.pdf#page=2|S2]])
 
-### Emotions: Internal States vs. Social Construction (Slides 6–7)
-> [!tip] Theoretical Framing of Affect
-> - **Dichotomy of Emotion**: Emotions can be theorized traditionally as the physiological externalization of internal neurochemical states, versus alternative frameworks viewing emotions as social constructions shaped by culture, interaction, and linguistic categorization `(Slides 6)`.
-> - **Cross-Cultural Variability**: Emotions are not encoded, expressed, or perceived identically across cultures. Different languages utilize distinct vocabularies to capture emotional nuances (e.g., the German *Schadenfreude*) `(Slides 7)`.
-> - **Cross-Cultural Facial Recognition (Jack et al., 2012)**: 
->   - Western populations represent each of the six basic emotions using a distinct, universally recognized set of facial muscle movements. Easterners, by contrast, do not share this exact uniform mapping `(Slides 7)`.
->   - Eastern populations represent emotional intensity primarily through distinctive dynamic eye activity, whereas Westerners distribute attention across the entire face (mouth and eyes) `(Slides 7)`.
+1. For each clip, describe the key sequential and behavioral features. ([[COGS 13 Lecture 12 Slides.pdf#page=2|S2]])
+2. Cluster the clips by the action the action initiator performs (for example request, offer, tease) and state how many clusters you found. ([[COGS 13 Lecture 12 Slides.pdf#page=2|S2]])
+3. For each cluster, describe the features its items share that make them instances of that action, for example what makes something a request, an offer or a tease. ([[COGS 13 Lecture 12 Slides.pdf#page=2|S2]])
+4. Submit a report of 400 to 600 words via Canvas by Friday February 13th at 11:59pm. You can work alone or with one or two colleagues, as in Assignment 1. ([[COGS 13 Lecture 12 Slides.pdf#page=2|S2]])
 
-### Facial Expression Mechanics & FACS Coding (Slides 8–12)
-> [!important] Anatomical and Behavioral Analysis of Smiles
-> - **Facial Action Coding System (FACS)**: Developed by Paul Ekman, FACS is an anatomical taxonomy of facial muscle movements that decomposes any observable facial expression into atomic components called Action Units (AUs) `(Slides 8–9)`.
-> - **The Duchenne Smile**: 
->   - Defined by the co-contraction of two primary facial muscles: the **zygomatic major muscle** (which pulls the corners of the mouth upward) and the **orbicularis oculi muscle** (which raises the cheeks and creates characteristic "crow's feet" wrinkles around the outer corners of the eyes) `(Slides 12)`.
->   - A natural, genuine Duchenne smile typically develops around **2 months of age** `(Slides 12)`.
->   - Children (preschoolers) can reliably distinguish between a genuine smile and a fabricated/social smile by **age 5** `(Slides 12)`.
+> [!warning] Common confusion
+> Group the clips by behavior, not by animal species. Do not sort them as "all gorilla clips are in one group, all orang-utans are in another." You may be a lumper or a splitter, but you must say explicitly why and how the behaviors go together. ([[COGS 13 Lecture 12 Slides.pdf#page=2|S2]])
 
-### Infant Communication & Institutional Pain Display (Slides 13–17)
-> [!info] Strategic Display and Interactional Accountability
-> - **Infant Fake Crying**: During their first year of life, human infants produce strategic "fake cries" (vocalizations without corresponding distress states) specifically designed to recruit and attract the attention of caretakers `(Slides 13)`.
-> - **Heath (1989) — Interactional Mediation of Pain**:
->   - The expression of pain during a clinical doctor-patient consultation is not a raw biological output; it is strictly mediated by the unfolding social interaction `(Slides 15)`.
->   - A doctor's reaction differs fundamentally from a friend's reaction, driven by institutional roles (balancing clinical empathy against the practical "task at hand" of medical diagnosis) `(Slides 15)`.
->   - **Absence Analysis**: When analyzing naturalistic video data, observers must look not only at what is visibly present in the interaction, but also critically notice **what is missing** `(Slides 15)`.
->   - **Accountability and Recognizability**: Patients face a core dilemma regarding how and when to display pain. While patients hold the epistemic right of knowing better than anyone else how they feel internally, they must solve the interactional problem of *conveying* and rendering that pain recognizable and accountable to the clinician `(Slides 16)`.
->   - **Transcription & Empathy**: Micro-analytic transcription reveals that institutional constraints alter empathetic displays (e.g., a physician acknowledging pain verbally without halting the physical examination or abandoning the diagnostic agenda) `(Slides 17)`.
+## Ethnography in practice: Duneier's *Sidewalk*
 
----
+*Sidewalk* by Duneier comes with a video and these ideas. ([[COGS 13 Lecture 12 Slides.pdf#page=3|S3]], [[COGS 13 Lecture 12 Slides.pdf#page=4|S4]], [[COGS 13 Lecture 12 Slides.pdf#page=5|S5]])
 
-## 2. Key Terminology & Comparative Taxonomy
+**Becker's principle.** Most social processes have a structure that nearly guarantees certain situations will arise over time. Those situations practically require people to do or say certain things, because other forces at work are more influential than the fieldworker's own presence. ([[COGS 13 Lecture 12 Slides.pdf#page=3|S3]])
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Diagnostic Ethnography** | Entering a field setting without a preconceived theoretical framework, allowing observational categories and patterns to emerge inductively from the empirical reality of the scene `(Slides 3–4)`. |
-| **Becker's Principle** | A sociological commitment to studying social phenomena and institutional settings from the direct perspective of the participants and actors embedded within them `(Slides 3–4)`. |
-| **Ethnographic Fallacy** | An epistemological error where direct observation is taken entirely at face value, creating a myopic view that captures close-range behavior while obscuring larger invisible structures `(Slides 4)`. |
-| **Extended Place Method** | A field research strategy requiring researchers to reject single-site limitations, "connecting the dots" and following actors and phenomena across multiple physical and social spaces `(Slides 5)`. |
-| **Facial Action Coding System (FACS)** | An anatomical coding system created by Paul Ekman that breaks down human facial expressions into discrete, measurable Action Units (AUs) corresponding to specific muscle contractions `(Slides 8–9)`. |
-| **Duchenne Smile** | A genuine smile defined physiologically by the simultaneous contraction of the zygomatic major (raising mouth corners) and the orbicularis oculi (raising cheeks and forming crow's feet) `(Slides 12)`. |
-| **Epistemic Right** | The privileged, first-person authority an individual possesses regarding their internal subjective states (e.g., knowing how much pain they feel better than anyone else) `(Slides 16)`. |
+**Using a tape recorder.** Recording the scene is part of the method. ([[COGS 13 Lecture 12 Slides.pdf#page=4|S4]])
 
----
+**Diagnostic ethnography.** You go into the scene without a theory. ([[COGS 13 Lecture 12 Slides.pdf#page=4|S4]])
 
-## 3. Structural Architecture & Systems Dynamics
+> [!definition] Ethnographic fallacy
+> The mistake of defining reality by what you see. Steinberg warns against an epistemology that relies exclusively on observation. It starts when observation is taken at face value. Ethnography can then sharpen the behavior at close range while obscuring the less visible structures and processes that sustain it. ([[COGS 13 Lecture 12 Slides.pdf#page=4|S4]])
 
-```mermaid
-graph TD
-    A["Ethnographic Field Research"] --> B["Diagnostic Ethnography"]
-    A --> C["Extended Place Method"]
-    B --> D["Avoid 'Ethnographic Fallacy'"]
-    D --> E["Look Beyond Direct Observation at Macro-Structures"]
-    C --> F["'Connect the Dots' Across Multiple Field Sites"]
-    
-    G["Facial Expressions of Emotion"] --> H["Western Encoding"]
-    G --> I["Eastern Encoding"]
-    H --> J["All 6 Basic Emotions Mapped via Uniform Facial Sets"]
-    I --> K["Emotional Intensity Conveyed via Dynamic Eye Activity"]
-    
-    L["Smile Typology"] --> M["Social / Fake Smile"]
-    L --> N["Duchenne Smile"]
-    N --> O["Zygomatic Major Contraction"]
-    N --> P["Orbicularis Oculi Contraction ('Crow's Feet')"]
-    N --> Q["Recognized by Preschoolers by Age 5"]
-```
+**Extended place method.** You cannot limit observation to one place. Connect the dots and go where the facts take you. ([[COGS 13 Lecture 12 Slides.pdf#page=5|S5]])
 
----
+**Checking facts when publishing.** Before publishing, you check the facts with the people you are writing about. ([[COGS 13 Lecture 12 Slides.pdf#page=5|S5]])
 
-## 4. Quantitative & Statistical Formalism
-*(No formal mathematical equations, statistical models, or quantitative proofs are introduced in Lecture 12 source materials.)*
+Also listed: social position (positionality), intervention, and the illusion of relationship, plus two video clips that can help make sense of the readings and the ethnographic approach. ([[COGS 13 Lecture 12 Slides.pdf#page=5|S5]])
 
----
+## Emotions: two views
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+Two positions compete: emotions as externalization of internal states versus emotions as social construction. ([[COGS 13 Lecture 12 Slides.pdf#page=6|S6]])
 
-> [!question] Drill 1: Ethnographic Methodology & The Ethnographic Fallacy
-> > [!question] Question
-> > A researcher conducts an ethnographic study of urban sidewalk vendors. They meticulously record every transaction and conversation that occurs within a specific 20-foot stretch of pavement over six months. According to Steinberg's warning and Duneier's methodological framework, what primary pitfall is this researcher likely committing?
-> > A) Violating Becker's principle by adopting an outsider perspective.
-> > B) Committing the ethnographic fallacy by taking close-range observation at face value while ignoring less visible structural processes.
-> > C) Failing to utilize the extended place method by refusing to conduct diagnostic ethnography.
-> > D) Relying excessively on Paul Ekman's FACS coding for linguistic analysis.
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** **B**
-> > **Explanation:** Steinberg's warning explicitly cautions against an epistemology that relies exclusively on direct observation and defines reality solely by what is seen. The "ethnographic fallacy" occurs when close-range behavior is observed without accounting for the broader, less visible macro-structures and processes that engender and sustain that behavior. Option C is incorrect because failing to follow actors across locations relates to the extended place method, not diagnostic ethnography. Option A is incorrect because Becker's principle concerns adopting participant perspectives.
+> [!figure] Book cover and quotation: Darwin (1872) versus Harre in Heath (1989)
+> On the left is the cover of Darwin's *The Expression of the Emotions in Man and Animals* (1872), with photographs of faces. On the right is a footnote quoting Harre, reproduced in Heath (1989). It argues that psychologists struggle against an illusion that there is an abstract, detachable "it", the emotion, behind the emotion word. In many cases the only "it" is some psychological state that is the basis of some felt perturbation, and what there is, in the case of emotions, is the ordering, selecting and interpreting that our acts of managing fragments of life depend on. ([[COGS 13 Lecture 12 Slides.pdf#page=6|S6]])
 
----
+The Darwin side is the externalization view. The Harre side warns against assuming there is a separate thing, the emotion, that the word merely labels. Evidence on both sides follows. ([[COGS 13 Lecture 12 Slides.pdf#page=6|S6]])
 
-> [!question] Drill 2: Cross-Cultural Emotion Recognition
-> > [!question] Question
-> > According to the empirical findings on emotional expression cited in the lecture (Jack et al., 2012), how do Westerners and Easterners fundamentally differ in their visual representation of basic emotions and emotional intensity?
-> > A) Westerners use dynamic eye activity for emotional intensity, while Easterners use the six basic facial muscle sets.
-> > B) Westerners represent each of the six basic emotions with distinct facial movements, whereas Easterners represent emotional intensity using distinctive dynamic eye activity.
-> > C) Easterners do not experience basic emotions, relying entirely on linguistic labels like Schadenfreude.
-> > D) Both groups use identical FACS Action Units, but Easterners suppress the orbicularis oculi muscle.
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** **B**
-> > **Explanation:** Lecture slides directly contrast Western and Eastern facial expressions: Westerners represent each of the six basic emotions with a distinct set of facial movements common to the group, whereas Easterners do not; instead, Easterners represent emotional intensity with distinctive dynamic eye activity. Option A reverses these dynamics, and option C is ethnocentrically false.
+### Emotions are not encoded equally across cultures
 
----
+Different languages use different vocabulary to describe emotions, for example Schadenfreude. Facial expressions also differ. Westerners represent each of the six basic emotions with a distinct set of facial movements common to the group, whereas Easterners do not. Easterners represent emotional intensity with distinctive dynamic eye activity. ([[COGS 13 Lecture 12 Slides.pdf#page=7|S7]])
 
-> [!question] Drill 3: Anatomy of the Duchenne Smile
-> > [!question] Question
-> > A developmental psychologist is testing children's ability to spot fabricated smiles. Which of the following facial muscle combinations must be active for a smile to be classified as a genuine Duchenne smile, and at what age can preschoolers reliably recognize fake smiles?
-> > A) Zygomatic major and frontalis muscles; recognized by age 2.
-> > B) Orbicularis oculi and masseter muscles; recognized by age 7.
-> > C) Zygomatic major (raising mouth corners) and orbicularis oculi (forming crow's feet around the eyes); recognized by age 5.
-> > D) Triangularis and mentalis muscles; recognized by age 1.
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** **C**
-> > **Explanation:** The Duchenne smile is defined physiologically by the contraction of the zygomatic major muscle (which raises the corners of the mouth) and the orbicularis oculi muscle (which raises cheeks and forms crow's feet around the eyes). Natural smiles develop around 2 months of age, and preschoolers can reliably recognize a fake smile by age 5.
+> [!figure] Matrix plots: facial expression models for six emotions, Western Caucasian vs. East Asian (Jack et al. 2012, PNAS)
+> Two large colored matrices, one for Western Caucasian and one for East Asian observers, each divided into blocks labeled Happy, Surprise, Fear, Disgust, Anger and Sad. The Western Caucasian matrix shows cleaner, more distinct blocks along the diagonal. The East Asian matrix is visibly more mixed and streaky, especially across Surprise, Fear and Disgust. No numeric values are printed. ([[COGS 13 Lecture 12 Slides.pdf#page=8|S8]])
 
----
+### Coding facial expressions: FACS
 
-> [!question] Drill 4: Institutional Interaction & Pain Display (Heath 1989)
-> > [!question] Question
-> > In Christian Heath's (1989) analysis of pain expression during doctor-patient visits, what is meant by the "issue of accountability and recognizability"?
-> > A) Patients lack the epistemic right to know how they feel, requiring the doctor to diagnose their pain entirely through blood tests.
-> > B) While patients possess the epistemic right of knowing how they feel best, they must successfully navigate how to convey and render that internal feeling recognizable and accountable within the constraints of a medical interaction.
-> > C) Doctors are required by institutional rules to offer unconditional empathy identical to that of a close friend.
-> > D) Patients must use Paul Ekman's FACS coding to transcribe their pain action units for insurance purposes.
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** **B**
-> > **Explanation:** Heath's analysis highlights that although patients have the epistemic right of knowing their own internal state better than anyone else, they face the interactional task of conveying this pain so it is recognized and held accountable within an institutional clinical encounter. Doctors balance empathy with the practical diagnostic task at hand, differing from friend-to-friend interactions.
+FACS coding was developed by Paul Ekman. A face is described by a list of action codes. An example face carries action codes 1, 2, 4, 5, 7, 20, 26 ([[COGS 13 Lecture 12 Slides.pdf#page=9|S9]]):
+
+| Code | Movement |
+| --- | --- |
+| 1C | Inner brow raise |
+| 2C | Outer brow raise |
+| 4B | Brow lower |
+| 5D | Upper lid raise |
+| 7B | Lower lid tighten |
+| 20B | Lip stretch |
+| 26B | Jaw drop |
+
+([[COGS 13 Lecture 12 Slides.pdf#page=9|S9]])
+
+Automatic facial action units (AU) come with a small example face each ([[COGS 13 Lecture 12 Slides.pdf#page=9|S9]]):
+
+| Unit | Label | Unit | Label | Unit | Label |
+| --- | --- | --- | --- | --- | --- |
+| AU1 | Inner brow raiser | AU2 | Outer brow raiser | AU4 | Brow Lowerer |
+| AU5 | Upper lid raiser | AU6 | Cheek raiser | AU7 | Lid tighten |
+| AU9 | Nose wrinkle | AU12 | Lip corner puller | AU15 | Lip corner depressor |
+| AU17 | Chin raiser | AU23 | Lip tighten | AU24 | Lip presser |
+| AU25 | Lips part | AU26 | Jaw drop | AU27 | Mouth stretch |
+
+([[COGS 13 Lecture 12 Slides.pdf#page=9|S9]])
+
+### The Duchenne smile
+
+A smile photo (four medalists) sets up the question of what separates a genuine smile from another kind. ([[COGS 13 Lecture 12 Slides.pdf#page=10|S10]])
+
+> [!figure] Photo: four medalists on a podium
+> Four athletes with medals and laurel wreaths pose together, three of them smiling and the leftmost with a closed, neutral mouth. ([[COGS 13 Lecture 12 Slides.pdf#page=10|S10]])
+
+> [!definition] Duchenne smile
+> A natural, genuine smile that uses two muscles: the zygomatic major (raises the corners of the mouth) and the orbicularis oculi (raises the cheeks and forms crow's feet around the eyes). ([[COGS 13 Lecture 12 Slides.pdf#page=12|S12]])
+
+A natural, genuine smile develops around 2 months of age, and preschoolers can reliably recognize a fake smile by age 5. ([[COGS 13 Lecture 12 Slides.pdf#page=12|S12]])
+
+### Fake crying
+
+Babies in their first year of life produce fake cries to attract the caretaker's attention. ([[COGS 13 Lecture 12 Slides.pdf#page=13|S13]])
+
+### Emotion is shaped by the situation
+
+Consider a puzzle: a man cries because his soccer team is promoted from the 3rd to the 2nd league, and then his wife beats him up so badly that the police have to intervene. ([[COGS 13 Lecture 12 Slides.pdf#page=14|S14]])
+
+## Heath (1989): pain in the doctor's office
+
+Heath (1989) studies how pain is expressed during a doctor visit. The expression of pain is mediated by the interaction, not simply read off the patient's inner state. ([[COGS 13 Lecture 12 Slides.pdf#page=15|S15]])
+
+- **Institutional roles.** A doctor does not react as a friend would. The doctor's reaction is shaped by the task at hand, where a friend's would be empathy. ([[COGS 13 Lecture 12 Slides.pdf#page=15|S15]])
+- **Notice what is missing.** When you look at the world you should notice not just what is there but also what is missing. ([[COGS 13 Lecture 12 Slides.pdf#page=15|S15]])
+- **Accountability and recognizability.** The question is how and when you display pain. You have the epistemic right to know better than anybody how you feel, but you still have to convey it to the doctor in a way that is accountable and recognizable. ([[COGS 13 Lecture 12 Slides.pdf#page=16|S16]])
+- **Transcription and empathy.** Transcription is an issue here. The doctor does not say "oh I am so sorry you are in pain, I am not going to examine you anymore." ([[COGS 13 Lecture 12 Slides.pdf#page=17|S17]])
+
+> [!warning] Common confusion
+> The expression of pain during a doctor visit is mediated by the interaction. ([[COGS 13 Lecture 12 Slides.pdf#page=15|S15]], [[COGS 13 Lecture 12 Slides.pdf#page=16|S16]])
+
+## Know for the exam
+
+- [ ] Describe Assignment 2: what you cluster, how (by behavior, not species) and what the report must include. ([[COGS 13 Lecture 12 Slides.pdf#page=2|S2]])
+- [ ] State Becker's principle and explain it as Duneier states it. ([[COGS 13 Lecture 12 Slides.pdf#page=3|S3]])
+- [ ] Define diagnostic ethnography and the ethnographic fallacy. ([[COGS 13 Lecture 12 Slides.pdf#page=4|S4]])
+- [ ] Explain the extended place method and checking facts with the people you are talking about. ([[COGS 13 Lecture 12 Slides.pdf#page=5|S5]])
+- [ ] Contrast emotions as externalization of internal states with emotions as social construction. ([[COGS 13 Lecture 12 Slides.pdf#page=6|S6]])
+- [ ] Give evidence that emotions are not encoded equally across cultures (vocabulary, facial movements, eye activity). ([[COGS 13 Lecture 12 Slides.pdf#page=7|S7]])
+- [ ] Explain FACS coding and read an action code such as 1C or 26B. ([[COGS 13 Lecture 12 Slides.pdf#page=9|S9]])
+- [ ] Define the Duchenne smile, name its two muscles, and give the developmental ages. ([[COGS 13 Lecture 12 Slides.pdf#page=12|S12]])
+- [ ] Explain fake crying in the first year of life. ([[COGS 13 Lecture 12 Slides.pdf#page=13|S13]])
+- [ ] Summarize Heath (1989): pain display as interaction, institutional roles, accountability and recognizability. ([[COGS 13 Lecture 12 Slides.pdf#page=15|S15]], [[COGS 13 Lecture 12 Slides.pdf#page=16|S16]])

@@ -1,159 +1,187 @@
-# COGS 13 — Lecture 20: Field Methods: Studying Cognition in the Wild
+# COGS 13 Lecture 20: Field Methods: Studying Cognition in the Wild
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture examines cognitive science "in the wild," focusing on conversation analysis (CA) and sequence organization as established by Schegloff (2007) and Levinson (2012). It contrasts the "action perspective" on communication (social actions accomplished through talk-in-interaction) with Steven Pinker’s "information transmission" perspective (language as a biological adaptation to transmit information). Key foundational concepts include **action formation and recognition**, **adjacency pairs** governed by **conditional relevance**, the categorization of **silences** (pauses, gaps, lapses), and **preference structure** (wherein agreements are structurally preferred over disagreements). Finally, the lecture highlights the puzzle of early social routine words (Terwilliger & Rossano, 2025), comparative language acquisition in dogs (Fugazza et al., 2021), and the methodological caution against treating all cognitive phenomena through a single theoretical lens (Maslow's hammer, 1966).
+## What this lecture is about
 
----
+Final project requirements come first, then how conversation analysis studies talk as social action. People do things with words (complain, request, invite, congratulate), and the structure of the turns around an utterance shows what it is doing. It also covers two word-learning studies: children's social routine words and dogs' vocabularies. ([[COGS 13 Lecture 20 Slides.pdf#page=1|S1]] [[COGS 13 Lecture 20 Slides.pdf#page=6|S6]] [[COGS 13 Lecture 20 Slides.pdf#page=7|S7]])
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Deadlines and the final project
 
-### Communication Perspectives: Action vs. Information Transmission
-- **Conversation Analysis (CA):** Examines how social actions are accomplished through talk-in-interaction, representing the "action perspective" on communication `(Slides 5–6)`.
-- **Information Transmission Perspective:** Associated with Steven Pinker, viewing language as a biological adaptation designed to communicate and transmit information `(Slide 6)`.
-- **Methodological Contrast:** These represent two fundamentally different theoretical frameworks for investigating human language and communicative behavior `(Slide 6)`.
+- Quiz 3 is worth 10 points and the final project 40 points. Extra credit through SONA is worth up to 3 points. ([[COGS 13 Lecture 20 Slides.pdf#page=2|S2]])
+- The project is a report in which you collect observational data on a specific phenomenon using one or more methods introduced in class. Length is 2000 to 3000 words, excluding figures and tables. You can work alone or in a group of at most 6 people. ([[COGS 13 Lecture 20 Slides.pdf#page=3|S3]])
+- Start from a problem and ask how people or animals solve it. The examples given: how people build things together, how a comedian creates jokes, how a street speaker gathers and keeps an audience, how skateboarders move around campus given the hills, how an animal caches food, how people tell stories, how a shop divides tasks among employees, and how long the line is when a shop opens another cash register. You are not confined to campus; look outside it and consider problems beyond a student's everyday life. ([[COGS 13 Lecture 20 Slides.pdf#page=3|S3]])
 
-### The Action Formation & Recognition Problem
-- **Core Definitions:** Defined by Schegloff (2007) and Levinson (2012) as the dual problem of how speakers fashion communicative resources into conformations designed to be recognized, and how recipients successfully ascribe those actions `(Slide 7)`.
-- **Communicative Resources:** Action formation draws upon language, bodily orientation and movement, the physical/social environment of the interaction, and sequential position `(Slide 7)`.
-- **Action Classes:** Encompasses an open class of unknown size, including requesting, inviting, granting, complaining, agreeing, telling, noticing, and rejecting `(Slide 7)`.
-- **Composition vs. Position:** Conversation analysis determines how social actions are produced and recognized via two primary dimensions `(Slide 10)`:
-  1. **Composition:** The internal design of an utterance (e.g., choice of words, prosody, intonation) `(Slide 10)`.
-  2. **Position:** The sequential placement of the utterance within the local interactional context `(Slide 10)`.
-- **Lack of Simple Mapping:** There is no simple, direct one-to-one mapping from linguistic form to communicative function. For example, the utterance *"It’s raining!"* can function as a warning, an excuse to stay indoors, or a rejection of an invitation depending on composition and sequential position `(Slide 10)`.
+### What the report has to do
 
-### Sequence Organization and Adjacency Pairs
-- **Sequence Organization:** Describes the ways in which social actions are carried out across extended sequences of turns, as actions are rarely accomplished unilaterally by a single speaker `(Slides 11–12)`.
-- **Adjacency Pairs:** The tightest form of sequence organization. Examples include question-answer, greeting-greeting, request-granting/refusing, and invitation-accepting/declining `(Slide 12)`.
-- **Strict Structural Properties of Adjacency Pairs:** `(Slide 13)`
-  1. Composed of exactly two turns.
-  2. Produced by different speakers.
-  3. Adjacently placed (one immediately following the other).
-  4. Relatively ordered into **First Pair Parts (FPP)** and **Second Pair Parts (SPP)**.
-  5. Pair-typed (a specific FPP projects a corresponding, constrained type of SPP).
-- **Conditional Relevance:** 
-  - Given the recognizable production of a First Pair Part (FPP) at its first possible completion point, the current speaker should stop, the selected next speaker should start, and that speaker must produce a Second Pair Part (SPP) of the same pair type `(Slides 18–20)`.
-  - **Noticeable Absence:** If an expected SPP is not produced upon the completion of an FPP, its omission is systematically noticeable to all participants `(Slide 19)`.
-  - **Heard-As Property:** Whatever action is produced immediately after an FPP is heard—if at all possible—as an SPP (or as an action on the way to producing an SPP) `(Slide 20)`.
-- **Deviant Case Analysis (Empirical Evidence):** Speakers actively pursue an absent SPP if it is not immediately produced by the recipient (e.g., repeating a question or prompting with *"Yes or no"* and *"Eh?"* across extended pauses) `(Slides 22–23)`.
+1. Pick a domain of investigation: a coordination problem, an efficiency problem, or a practical problem such as how one knows when to do something. ([[COGS 13 Lecture 20 Slides.pdf#page=4|S4]])
+2. Collect observational data that give the structure of the problem, quantify how often it occurs and show how people deal with it. ([[COGS 13 Lecture 20 Slides.pdf#page=4|S4]])
+3. Dig deeper with finer-grained observations of behavioral or situational cues, for example video (if the place is public) or a detailed ethogram. Then explain how the activity works and how the system deals with the problem to minimize its occurrence. ([[COGS 13 Lecture 20 Slides.pdf#page=4|S4]])
+4. Describe the phenomenon, give evidence that it exists and of the context in which it occurs, and explain how it is detectable and how it comes about. With human participants you can also interview them or use surveys about their awareness of the problem. ([[COGS 13 Lecture 20 Slides.pdf#page=4|S4]])
 
-### Temporal Structure: Silences in Interaction
-Silences in conversation are structurally distinct and assign responsibility to different participants based on their placement `(Slide 26)`:
-- **Pause:** An intra-turn silence occurring *within* a speaker's turn. The *speaker* remains responsible for the silence `(Slide 26)`.
-- **Gap:** A silence occurring *between* turns, typically situated between an FPP and an expected SPP. The *addressed recipient* is responsible for resolving the gap `(Slide 26)`.
-- **Lapse:** A silence occurring *after* a sequence has reached a possible completion point where no further turns are currently projected. *All participants* share responsibility for a lapse, which can result in the initiation of a completely new topic `(Slide 26)` (e.g., transitioning from campus coffee recommendations to watching *Wall-E* `(Slide 27)`).
+Suggestions for intervention or ideas for future investigation are allowed IN ADDITION to the above, NOT INSTEAD OF it. ([[COGS 13 Lecture 20 Slides.pdf#page=4|S4]])
 
-### Preference Structure
-- **Core Principle:** Agreement is structurally *preferred* over disagreement in human interaction `(Slide 28)`.
-- **Speaker Design:** Speakers producing First Pair Parts systematically work to design their turns to invite and facilitate agreement `(Slide 28)`.
-- **Dispreferred Markers:** Disagreements and rejections are rarely delivered unremarked; they are typically prefaced with delay markers, hesitation tokens, accounts, or partial agreements (e.g., *"Uhm. Well. I actually have plans already"* vs. *"Yes that would be great!"*) `(Slides 28–31)`.
-- **Reformulation:** First pair part speakers may actively reformulate their offers or requests upon encountering a delay or dispreferred response shape to salvage interactional harmony (e.g., offering Saturday when Friday is declined) `(Slide 32)`.
+## Conversation analysis: the action perspective
 
-### Developmental & Comparative Cognition in the Wild
-- **The Puzzle of Social Routine Words (Terwilliger & Rossano, 2025):** 
-  - Non-referential, abstract social routine words (e.g., *bye*, *hi*, *uh-oh*) are learned approximately 4 months earlier than traditional object labels predicted by standard word-learning theories `(Slide 34)`.
-  - Standard developmental datasets collected from young children interacting with caregivers are largely unrepresentative of rich everyday social life `(Slide 35)`.
-- **Comparative Canine Word Learning (Fugazza et al., 2021):** 
-  - Studies on exceptional dogs reveal vast variations in receptive vocabulary: *Fellow* (68 words/phrases), *Bailey* (117 words), *Rico* (>200 words), and *Chaser* (1,022 words) `(Slide 36)`.
-  - Rapid mapping of object names is an extremely rare skill in dogs; dogs generally demonstrate better comprehension of *action* words than names of objects or human artifacts, reflecting their evolutionary status as pack animals attuned to social partners and behavioral coordination `(Slide 36)`.
-- **Methodological Epistemology:**
-  - Cites the *Tabula Peutingeriana* (a 1st-century Roman road network map) alongside Abraham Maslow's (1966) famous maxim: *"I suppose it is tempting, if the only tool you have is a hammer, to treat everything as if it were a nail"* `(Slide 37)`.
-  - Connects to David Foster Wallace's *"This is water"* parable to emphasize awareness of immediate, omnipresent environments and avoid methodological reductionism `(Slides 38–40)`.
+Conversation analysis (CA) asks how social actions are accomplished through talk-in-interaction. This is the "action perspective" on communication. It contrasts with the "information transmission" perspective, which treats language as a biological adaptation to communicate information (the view attributed to Steven Pinker). The two are fundamentally different ways of looking at communication. ([[COGS 13 Lecture 20 Slides.pdf#page=6|S6]])
 
----
+Sequence organization is the second problem in Schegloff's (2007) framing: "WHAT?" ([[COGS 13 Lecture 20 Slides.pdf#page=5|S5]])
 
-## 2. Key Terminology & Comparative Taxonomy
+### The action formation problem
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Action Formation Problem** | The core interactional challenge of how speakers fashion the resources of language, the body, the interactional environment, and sequential position into conformations designed to be recognized by recipients as particular social actions (e.g., requesting, complaining). |
-| **Action Recognition / Ascription** | The reciprocal interpretive process by which recipients analyze an utterance's composition and sequential position to correctly identify the specific social action being performed. |
-| **Conversation Analysis (CA)** | An empirical methodology examining how social actions are systematically accomplished through talk-in-interaction, prioritizing the "action perspective" over pure information transmission. |
-| **Composition** | The internal design and structural features of an utterance, including lexical choice, morphosyntax, and prosodic contour/intonation. |
-| **Position** | The sequential placement of an utterance within the local conversational context, dictating its interactional function independently of literal semantic form. |
-| **Sequence Organization** | The structural patterning through which actions are organized across multiple turns by interacting participants (e.g., pre-expansions, base pairs, post-expansions). |
-| **Adjacency Pair** | A fundamental two-turn sequence composed of differently authored, adjacently placed, relatively ordered, and pair-typed utterances (First Pair Part followed by Second Pair Part). |
-| **First Pair Part (FPP)** | The initial utterance of an adjacency pair (e.g., question, greeting, invitation) that establishes conditional relevance for a corresponding second part. |
-| **Second Pair Part (SPP)** | The conditionally relevant response utterance required immediately following an FPP (e.g., answer, greeting, acceptance/refusal). |
-| **Conditional Relevance** | The structural rule whereby the production of an FPP makes the production of a specific SPP normatively obligatory; its omission constitutes a noticeable absence. |
-| **Pause** | An intra-turn silence occurring within a speaker's ongoing turn, for which the current speaker retains interactional responsibility. |
-| **Gap** | A silence occurring between turns (typically between an FPP and an SPP), for which the addressed recipient bears interactional responsibility for resolution. |
-| **Lapse** | A silence occurring after a sequence has reached possible completion, where no further turns are projected and all participants share responsibility. |
-| **Preference Structure** | The structural asymmetry in conversation where agreement, acceptance, and confirmation are structurally preferred, unmarked, and normative over disagreement, rejection, or disconfirmation. |
+The central puzzle is how the resources of language, the body, the environment of the interaction and position in the interaction get fashioned into forms designed to be, and to be recognized by recipients as, particular actions: requesting, inviting, granting, complaining, agreeing, telling, noticing, rejecting, and so on, in a class of unknown size (Schegloff, 2007). Producing an action is the formation problem; recognizing or ascribing it is the recognition problem. ([[COGS 13 Lecture 20 Slides.pdf#page=7|S7]])
 
----
+Practice the recognition side. What is the speaker doing with each of these? "This class sucks!", "You have not posted the readings for this week", "How are we supposed to be able to study for the midterm if Canvas is offline?" and "There is a typo in the description of assignment 3". Then ask the same of a longer email: the student cannot motivate themself to do the assigned reading and asks for a summary of it and say what could be gained from it. ([[COGS 13 Lecture 20 Slides.pdf#page=8|S8]] [[COGS 13 Lecture 20 Slides.pdf#page=9|S9]])
 
-## 3. Structural Architecture & Systems Dynamics
+### Composition and position
 
-```mermaid
-graph TD
-    A["Incoming Utterance / Turn"] --> B["Action Formation & Recognition"]
-    B --> C["Sequential Placement (Position)"]
-    B --> D["Internal Design (Composition)"]
-    
-    C --> E["Sequence Organization"]
-    E --> F["First Pair Part (FPP) Produced"]
-    
-    F --> G["Conditional Relevance Activated"]
-    G --> H["Second Pair Part (SPP) Projected"]
-    
-    H --> I{"SPP Produced Immediately?"}
-    
-    I -->|"Yes"| J["Turn Transition / Sequence Progression"]
-    I -->|"No"| K["Noticeable Absence & Gap Created"]
-    
-    K --> L["Recipient Responsible (Deviant Case Pursuit)"]
-    
-    J --> M["Preference Structure Evaluation"]
-    M --> N["Preferred Response (Agreement / Acceptance)"]
-    M --> O["Dispreferred Response (Disagreement / Refusal - Prefaced with Delays)"]
-```
+Two things determine what an utterance does. ([[COGS 13 Lecture 20 Slides.pdf#page=10|S10]])
 
----
+- **Composition**: the internal design of the utterance (words, intonation, and so on). ([[COGS 13 Lecture 20 Slides.pdf#page=10|S10]])
+- **Position**: its sequential placement, the local context. ([[COGS 13 Lecture 20 Slides.pdf#page=10|S10]])
 
-## 4. Quantitative & Statistical Formalism
+There is no simple mapping from form to function. "It's raining!" is the example: the same words can do different jobs depending on design and placement. ([[COGS 13 Lecture 20 Slides.pdf#page=10|S10]])
 
-*(Note: No mathematical or statistical formalisms are introduced in the source lecture slides for Lecture 20; the curriculum focuses entirely on qualitative conversation analysis, observational field methods, and ethnographic behavioral patterns.)*
+> [!warning] Common confusion
+> An utterance's grammatical form does not fix its action. Look at composition and position together. ([[COGS 13 Lecture 20 Slides.pdf#page=10|S10]])
 
----
+## Actions come in sequences
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+Actions are rarely accomplished by one person alone. How actions are carried out through sequences of turns is described by their sequence organization. ([[COGS 13 Lecture 20 Slides.pdf#page=11|S11]])
 
-> [!question] Drill 1: Adjacency Pairs and Conditional Relevance
-> During a casual campus interaction, student A asks student B, *"Is there any good coffee place on campus?"*, and then stops speaking. Student B remains silent for 0.5 seconds before replying, *"Well I like Art of Espresso in Mandeville."* According to Conversation Analysis and Schegloff's framework, how should the 0.5-second silence be categorized, and who is responsible for resolving it?
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** The 0.5-second silence is categorized as a **Gap**. 
-> > 
-> > **Explanation:** In conversation analysis, silences occurring between turns—specifically between a First Pair Part (FPP, such as a question) and an expected Second Pair Part (SPP, such as an answer)—are defined as gaps. The addressed recipient (Student B) bears interactional responsibility for resolving a gap. Furthermore, student A's question establishes *conditional relevance*, projecting the immediate production of an SPP upon its first possible completion.
+### Adjacency pairs
 
----
+The tightest sequence organization is the adjacency pair. Examples of pair types: question-answer, greeting-greeting, request-granting/refusing, invitation-accepting/declining. ([[COGS 13 Lecture 20 Slides.pdf#page=12|S12]])
 
-> [!question] Drill 2: Preference Structure Dynamics
-> When an invitation is issued as a First Pair Part (e.g., *"Do you want to go to movies this Friday?"*), why are rejections or declines typically accompanied by hesitation markers, delays, or accounts (e.g., *"Uhm. Well. I actually have plans already"*), whereas acceptances are produced immediately and without hesitation?
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** This empirical pattern is governed by **Preference Structure**.
-> > 
-> > **Explanation:** In human interaction, agreement, acceptance, and confirmation are structurally *preferred* over disagreement, rejection, and disconfirmation. First pair part speakers design their turns to invite agreement, and recipients signal dispreferred responses (like refusals) using structural prefaces (delays, hesitation tokens, and accounts) to mitigate interpersonal friction and display alignment with interactional norms.
+> [!definition]
+> An **adjacency pair** is composed of (1) two turns (2) by different speakers (3) adjacently placed, one after the other, (4) relatively ordered into a first pair part (FPP) and a second pair part (SPP), and (5) pair-typed, so that the SPP matches the FPP's type. ([[COGS 13 Lecture 20 Slides.pdf#page=13|S13]])
 
----
+A response of a particular kind is required: once an FPP has been produced, an SPP is conditionally relevant. ([[COGS 13 Lecture 20 Slides.pdf#page=12|S12]])
 
-> [!question] Drill 3: Composition vs. Position in Action Recognition
-> A student approaches an instructor and says, *"There is a typo in the description of assignment 3."* Why does Conversation Analysis argue against a simple, direct mapping from linguistic form to communicative function for such an utterance?
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** Because social actions are determined by the interaction of both **Composition** (internal design) and **Position** (sequential placement), and there is no simple one-to-one mapping from form to function.
-> > 
-> > **Explanation:** An utterance like *"There is a typo..."* can function as a complaint, a notification, a request for correction, or a polite prompt depending entirely on *where* it is placed in the interaction (its sequential position) and *how* it is constructed (its composition). Conversation analysis emphasizes that communication cannot be reduced solely to isolated information transmission; it depends on how recipients ascribe action based on context.
+Four examples, each a different pair type:
 
----
+| Example | FPP | SPP | Pair type |
+| --- | --- | --- | --- |
+| 1 | Bee: "Hi:," | Ava: "Hi:?" | greeting-greeting ([[COGS 13 Lecture 20 Slides.pdf#page=12\|S12]]); turns ([[COGS 13 Lecture 20 Slides.pdf#page=14\|S14]]) |
+| 2 | Stan: "How much was it?" | Jane: "Fifteen Fifty." | question-answer ([[COGS 13 Lecture 20 Slides.pdf#page=12\|S12]]); turns ([[COGS 13 Lecture 20 Slides.pdf#page=15\|S15]]) |
+| 3 | MYR: "I'm dreadfully sorry," | LES: "That's a'ri:ght," | ([[COGS 13 Lecture 20 Slides.pdf#page=16\|S16]]) |
+| 4 | BRI: "So- congratu^lations Maya." | MAY: "#U-O:#:h tha^::nks." | ([[COGS 13 Lecture 20 Slides.pdf#page=17\|S17]]) |
 
-> [!question] Drill 4: Types of Silence in Interaction
-> An instructor is lecturing to a large auditorium. Midway through a complex explanation, the instructor stops mid-sentence for 0.4 seconds to find the right terminology, then resumes speaking. Later, after finishing an entire topic, the instructor stops speaking and looks at the class for 4.0 seconds while students look down at their notes before a student finally raises a hand. How do these two silences differ in structural classification and participant responsibility?
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** The 0.4-second mid-sentence silence is a **Pause**, whereas the 4.0-second silence after topic completion is a **Lapse**.
-> > 
-> > **Explanation:** 
-> > 1. **Pause:** Occurs *intra-turn* (within a speaker's ongoing turn), and the *current speaker* (the instructor) is solely responsible for it.
-> > 2. **Lapse:** Occurs *after sequence possible completion* where no further turns are currently projected, and *all participants* share responsibility for its occurrence and resolution. (In contrast, a *gap* occurs between an FPP and SPP where the addressed recipient is responsible).
+Example 1 opens with a phone ringing and Ava's "H'llo:?" before the greeting exchange. ([[COGS 13 Lecture 20 Slides.pdf#page=14|S14]])
+
+### Conditional relevance
+
+Given the recognizable production of an FPP, at its first possible completion the speaker should stop, the selected speaker should start, and that speaker should produce an SPP of the same pair type. ([[COGS 13 Lecture 20 Slides.pdf#page=18|S18]])
+
+Conditional relevance has two consequences:
+
+- The occurrence of an FPP makes an SPP relevant. If no SPP is produced, its absence is noticeable. ([[COGS 13 Lecture 20 Slides.pdf#page=19|S19]])
+- Whatever is done after an FPP is heard, if possible, as an SPP, or as on the way to producing one. ([[COGS 13 Lecture 20 Slides.pdf#page=20|S20]])
+
+The second point explains the exchange "Where is Bill?" / "There is a yellow VW outside Sue's apartment." Whatever follows the question is heard, if possible, as an SPP or on the way to one. ([[COGS 13 Lecture 20 Slides.pdf#page=20|S20]] [[COGS 13 Lecture 20 Slides.pdf#page=21|S21]])
+
+### Evidence that the rule is real: deviant cases
+
+When an SPP is not immediately produced, the speaker pursues one. That pursuit is evidence that speakers treat the SPP as owed. ([[COGS 13 Lecture 20 Slides.pdf#page=22|S22]])
+
+In Example 7, A asks "Is there something bothering you or not?", then waits 1.0 seconds, adds "Yes or no", waits 1.5 seconds, adds "Eh?", and only then gets B's "No." Each silence is followed by a renewed pursuit. ([[COGS 13 Lecture 20 Slides.pdf#page=23|S23]])
+
+> [!example] Worked example
+> Marcia and Donny's phone call. Donny announces "Guess what.hh" and Marcia says "What." Donny then says "My ca:r is sta::lled." and a pause of (0.2) follows before he adds "('n) I'm up here in the Glen?" Donny never asks for a ride. He reports a problem and leaves a gap, and the takeaway is that offers are preferred over requests. ([[COGS 13 Lecture 20 Slides.pdf#page=24|S24]])
+
+## Expanding a sequence
+
+A base pair (an FPP such as an invitation and its SPP such as an acceptance) can have other sequences attached around it. ([[COGS 13 Lecture 20 Slides.pdf#page=25|S25]])
+
+> [!figure] Diagram: three places to expand a base pair
+> An FPP (e.g. invitation) sits above an SPP (e.g. acceptance). Three red labels, each with a black arrow pointing left: Pre-expansion seq. level with the FPP, Inserted expansion seq. between the FPP and SPP labels, and Post-expansion seq. below the SPP label. ([[COGS 13 Lecture 20 Slides.pdf#page=25|S25]])
+
+## Silence
+
+Silence is classified by where it falls and who is responsible for it. ([[COGS 13 Lecture 20 Slides.pdf#page=26|S26]])
+
+| Kind | Where | Who is responsible |
+| --- | --- | --- |
+| Pause | within a turn (intra-turn) | the speaker |
+| Gap | between turns, usually between FPP and SPP | the addressed recipient |
+| Lapse | after a sequence's possible completion | all participants |
+
+([[COGS 13 Lecture 20 Slides.pdf#page=26|S26]])
+
+In the coffee-place example, A asks whether there is any good coffee place on campus, a 0.5 second silence follows, B suggests Art of Espresso in Mandeville, A thanks B, and then a 4.0 second silence follows before B changes the topic with "Have you ever watched Wall-E?" The 4.0 seconds comes after the sequence has completed, so it is a lapse, and the participants share responsibility for it. ([[COGS 13 Lecture 20 Slides.pdf#page=27|S27]])
+
+> [!warning] Common confusion
+> The same duration of silence counts differently depending on its position. A silence between an FPP and its SPP is a gap, and the addressed recipient is responsible. A silence after a sequence's possible completion is a lapse, and all participants are responsible. ([[COGS 13 Lecture 20 Slides.pdf#page=26|S26]])
+
+## Preference structure
+
+Preference in CA is about how turns are designed. ([[COGS 13 Lecture 20 Slides.pdf#page=28|S28]])
+
+- Agreement is preferred over disagreement.
+- FPP speakers work to design their turns for agreement.
+- Disagreements are usually prefaced with "markers". ([[COGS 13 Lecture 20 Slides.pdf#page=28|S28]])
+
+One invitation is run through four versions. ([[COGS 13 Lecture 20 Slides.pdf#page=29|S29]] [[COGS 13 Lecture 20 Slides.pdf#page=30|S30]] [[COGS 13 Lecture 20 Slides.pdf#page=31|S31]] [[COGS 13 Lecture 20 Slides.pdf#page=32|S32]])
+
+| Step | Turn |
+| --- | --- |
+| FPP | A: Do you want to go to movies this Friday? ([[COGS 13 Lecture 20 Slides.pdf#page=29\|S29]]) |
+| Preferred response | B: Yes that would be great! ([[COGS 13 Lecture 20 Slides.pdf#page=30\|S30]]) |
+| Dispreferred response | (0.5) B: Uhm. Well. I actually have plans already ([[COGS 13 Lecture 20 Slides.pdf#page=31\|S31]]) |
+| Reformulation | (0.4) A: Or if Friday isn't good for you I am also free Saturday. ([[COGS 13 Lecture 20 Slides.pdf#page=32\|S32]]) |
+
+The dispreferred response arrives after a silence and begins with "Uhm. Well." before the refusal. Disagreements are usually prefaced with markers. ([[COGS 13 Lecture 20 Slides.pdf#page=28|S28]] [[COGS 13 Lecture 20 Slides.pdf#page=31|S31]]) In the reformulation, a 0.4 silence is followed by A offering Saturday instead. ([[COGS 13 Lecture 20 Slides.pdf#page=32|S32]])
+
+Heritage (1984) gives the preference format of some action types: ([[COGS 13 Lecture 20 Slides.pdf#page=33|S33]])
+
+| Action | Preferred format response | Dispreferred format response |
+| --- | --- | --- |
+| Request | Acceptance | Refusal |
+| Offer/invitation | Acceptance | Refusal |
+| Assessment | Agreement | Disagreement |
+| Self-deprecation | Disagreement | Agreement |
+| Accusation/blaming | Denial | Admission |
+
+([[COGS 13 Lecture 20 Slides.pdf#page=33|S33]])
+
+Notice that agreement is not always the preferred response. After a self-deprecation, the preferred response is disagreement, and after an accusation the preferred response is a denial. ([[COGS 13 Lecture 20 Slides.pdf#page=33|S33]])
+
+## Two word-learning studies
+
+### Social routine words
+
+Terwilliger & Rossano (2025), a replication of Braginsky et al. (2019), found a puzzle: social routine words were learned 4 months earlier than predicted. The puzzle has three parts: a gap in word learning theory; non-referential; abstract, supposedly. ([[COGS 13 Lecture 20 Slides.pdf#page=34|S34]])
+
+> [!figure] Scatterplot: predicted against actual month of production
+> The plot compares predicted with actual month of production for words. Two points, "Mama" and "Dada", are circled at the far left, produced much earlier than predicted. A list of children's first 10 words is beside it (Mama, Dada, Ball, Bye, Uh-oh, Hi, No, Dog, Baby, Woof woof), with "Ball" circled. The caveat: the datasets we have from young children interacting are mostly unrepresentative of everyday life. The circled points carry no printed values, so none are given here. ([[COGS 13 Lecture 20 Slides.pdf#page=35|S35]])
+
+### How many words does a smart dog know?
+
+| Dog | Words |
+| --- | --- |
+| Fellow | 68 words and phrases |
+| Rico | >200 words |
+| Bailey | 117 words |
+| Chaser | 1022 words |
+
+([[COGS 13 Lecture 20 Slides.pdf#page=36|S36]])
+
+Rapid learning of object names is a very rare skill for dogs (Fugazza et al., 2021). Dogs are better at words for actions than at names of objects or human artifacts. Dogs are also pack animals, so they care about social partners. ([[COGS 13 Lecture 20 Slides.pdf#page=36|S36]])
+
+## Choosing your tool
+
+A Roman map from the 1st century, the Tabula Peutingeriana, represents a road network 1 x 21 feet. It appears with Maslow's (1966) line about the tool being a hammer, which tempts you to treat everything as a nail. ([[COGS 13 Lecture 20 Slides.pdf#page=37|S37]])
+
+David Foster Wallace's "This is water" video is linked, and a William Blake poem appears under "My wish for you:". ([[COGS 13 Lecture 20 Slides.pdf#page=38|S38]] [[COGS 13 Lecture 20 Slides.pdf#page=39|S39]] [[COGS 13 Lecture 20 Slides.pdf#page=40|S40]])
+
+## Know for the exam
+
+- [ ] State the project requirements: observational data, one or more methods from class, 2000 to 3000 words, a group of at most 6. ([[COGS 13 Lecture 20 Slides.pdf#page=2|S2]] [[COGS 13 Lecture 20 Slides.pdf#page=3|S3]] [[COGS 13 Lecture 20 Slides.pdf#page=4|S4]])
+- [ ] Explain what the report must show: the structure of the problem, how often it occurs, how people deal with it, and evidence of context. ([[COGS 13 Lecture 20 Slides.pdf#page=4|S4]])
+- [ ] Contrast the action perspective with the information transmission perspective. ([[COGS 13 Lecture 20 Slides.pdf#page=6|S6]])
+- [ ] Define the action formation problem, and composition and position. ([[COGS 13 Lecture 20 Slides.pdf#page=7|S7]] [[COGS 13 Lecture 20 Slides.pdf#page=10|S10]])
+- [ ] List the five features of an adjacency pair, with examples of pair types. ([[COGS 13 Lecture 20 Slides.pdf#page=12|S12]] [[COGS 13 Lecture 20 Slides.pdf#page=13|S13]])
+- [ ] Explain conditional relevance and what a noticeable absence is. ([[COGS 13 Lecture 20 Slides.pdf#page=18|S18]] [[COGS 13 Lecture 20 Slides.pdf#page=19|S19]] [[COGS 13 Lecture 20 Slides.pdf#page=20|S20]])
+- [ ] Use pursuit of a missing SPP as evidence for conditional relevance. ([[COGS 13 Lecture 20 Slides.pdf#page=22|S22]] [[COGS 13 Lecture 20 Slides.pdf#page=23|S23]])
+- [ ] Name the three expansion positions around a base pair. ([[COGS 13 Lecture 20 Slides.pdf#page=25|S25]])
+- [ ] Distinguish pause, gap and lapse and who is responsible for each. ([[COGS 13 Lecture 20 Slides.pdf#page=26|S26]] [[COGS 13 Lecture 20 Slides.pdf#page=27|S27]])
+- [ ] Describe preferred and dispreferred responses and the markers of disagreement, using the movie invitation. ([[COGS 13 Lecture 20 Slides.pdf#page=28|S28]] [[COGS 13 Lecture 20 Slides.pdf#page=30|S30]] [[COGS 13 Lecture 20 Slides.pdf#page=31|S31]] [[COGS 13 Lecture 20 Slides.pdf#page=32|S32]])
+- [ ] Read the preference table, including that disagreement is preferred after self-deprecation. ([[COGS 13 Lecture 20 Slides.pdf#page=33|S33]])

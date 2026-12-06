@@ -1,153 +1,241 @@
-# COGS 13 — Lecture 06: Field Methods: Studying Cognition in the Wild
+# COGS 13 Lecture 06: Field Methods: Studying Cognition in the Wild
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture explores field methods in cognitive science, focusing on ethological observation, animal communication, and the ontogeny of gestural signaling in non-human primates (apes and bonobos). We examine how social interactions shape communicative repertoires in naturalistic environments. Key theoretical frameworks contrast three mechanisms of gesture acquisition: cultural learning (imitation), ontogenetic ritualization, and biological inheritance. Special empirical focus is given to bonobo infant-mother carry initiations, demonstrating how idiosyncratic gestures emerge via micro-developmental mechanisms such as *synecdoche* (part for the whole), *shifting from second to first position* (2nd $\rightarrow$ 1st), and *reduction and speeding up*. Finally, methodological challenges of studying natural behavior—such as defining conversational "firsts" and distinguishing play from real-world communication—are analyzed.
+## What this lecture is about
 
----
+Animal communication is the topic here: how researchers decide that a movement counts as a gesture, how they work out what a gesture means, and how a gesture could come into existence in the first place. The worked case is a study of carries in bonobos, where one gesture, the spin, can be followed from its origin. Assignment 1, an observation report on everyday public behavior, is also set ([[COGS 13 Lecture 06 Slides.pdf#page=2|S2]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Assignment 1: observe people in the wild
 
-### Field Methods & Assignment Parameters
-- **Scope of Fieldwork:** Studying cognition in the wild requires systematic observation of natural behavior without experimental manipulation (Slides 1–2). 
-- *Methodological note:* Practical assignments in field cognition require direct empirical observation of real-world phenomena (e.g., pedestrian crossing dynamics, public seating configurations, wait times, greeting rituals, and recruitment interactions) (Slide 2).
+The assignment is a short report of 750 to 1000 words on one topic ([[COGS 13 Lecture 06 Slides.pdf#page=2|S2]]). The topics:
 
-### Ethological Observation of Primates
-- **Historical & Naturalistic Studies:** Early field studies (e.g., Rubenstein's 1976 documentation of Olive Baboons in Kenya) provide vital ethological baselines for primate social organization, spatial positioning, and group dynamics (Slides 3–9).
-- **Defining Gestures:** Following Kendon (2004: 7), a *gesture* is defined as "a name for visible action when it is used as an utterance or as a part of an utterance," where an *utterance* is any unit of activity treated by co-present participants as a communicative "move," "turn," or "contribution" (Slide 10).
-- **Core Primate Gesture Categories:** Following Call & Tomasello (2007), primate gestures divide into three primary sensory modalities:
-  1. **Visual Gestures:** E.g., Arm Raise (Slide 10).
-  2. **Tactile Gestures:** E.g., Poke at (Slide 10).
-  3. **Auditory Gestures:** E.g., Ground Slap (Slide 10).
-- **Contextual Variations:** Hobaiter & Byrne (2011, 2014) emphasize that gesture meanings must be interpreted relative to their behavioral contexts—specifically contrasting communicative signals deployed during *play* versus *real-world non-play interactions* (Slides 11, 13–17). Primate repertoires are vast, documented at 66 gesture types across numerous Action Sequence Outcomes (ASOs) (Slide 18).
+- Who moves away when people cross each other on a sidewalk, where they move to, and how far from impact they start moving aside.
+- Sitting alone versus sitting with others in public: where people sit, how they sit, and what they do when they position themselves in certain configurations.
+- Waiting in line (for the bus, for food, at the DMV).
+- Crossing streets and jaywalking: where, how often, and how often cars have to stop suddenly.
+- When people say "Thank you!", when they say "You are welcome!", and when they say "My Pleasure!"
+- How people stop passersby to get them to sign a petition, approach a stand or answer questions.
 
-### Methodological Design Issue: Conversational "Firsts"
-- **The Goffman Dilemma:** Erving Goffman (1983) noted a foundational design problem in interaction analysis: *"An account of second utterances in terms of their contingency on a first leaves unexplained how there could be any firsts; after all, from where could they draw their design? Conversation could never begin."* (Slide 19).
-- Addressing this requires examining how communicative acts originate de novo through developmental and interactional mechanisms (Slide 19).
+You get detailed instructions on what the report must include, and you must provide evidence of data collection. Submit one report per team through the Canvas link on the COGS13 website; you can work alone or in a team of up to 3 ([[COGS 13 Lecture 06 Slides.pdf#page=2|S2]]).
 
-### Mechanisms of Gesture Acquisition in Apes
-- **Three Core Hypotheses:** Primate gesture acquisition has traditionally been attributed to three main, non-mutually exclusive mechanisms that may explain different parts of the repertoire (Slide 22):
-  1. **Imitation (Cultural Learning):** Acquiring signals through observational learning and social transmission (Slide 22).
-  2. **Ontogenetic Ritualization:** Shaping communicative signals dyadically through repeated interactions between specific social partners (Slides 22–23).
-  3. **Biological Inheritance:** Innate, species-typical signals with minimal individual innovation or group variation (Slide 22).
+> [!figure] Photos: a field site in Kenya
+> Photos titled "Olive Baboons Kenya": baboons on rocks and hillsides, other wildlife, and a pillar and a chair. A credit reads "Rubenstein, 1976". Nothing more is explained. ([[COGS 13 Lecture 06 Slides.pdf#page=3|S3]], [[COGS 13 Lecture 06 Slides.pdf#page=4|S4]], [[COGS 13 Lecture 06 Slides.pdf#page=8|S8]])
 
-### Ontogenetic Ritualization vs. Biological Inheritance
-- **Evidence for Ontogenetic Ritualization:** 
-  - Emergence of idiosyncratic gestures unique to specific dyads (Tomasello et al. 1985–1997; Halina, Rossano, & Tomasello 2013) (Slides 20, 23, 36).
-  - Gesture types are strongly affected by social roles (e.g., mother vs. infant) (Slides 23, 32–33).
-  - Individual subjects possess partly distinct gestural repertoires (Slides 23, 30).
-  - Signals retain structural similarities to parts of their original instrumental acts and undergo traceable temporal changes (Slides 23, 36, 52).
-- **Evidence for Biological Inheritance:**
-  - Gestures are species-typical with virtually no individual innovation (Slide 24).
-  - Absence of significant differences within and between groups, and a lack of idiosyncratic gestures (Genty et al. 2009 for Gorillas; Hobaiter & Byrne 2011 for Chimpanzees) (Slide 24).
+## What counts as a gesture
 
-### Case Study: Carry Initiations in Bonobos
-- **Asymmetric Mechanics:** Bonobo infant transport requires infants to grab maternal hair and hold on, while mothers typically initiate and execute movement. This establishes asymmetric roles and physical force dynamics—mothers can force infants to move, but infants cannot physically force mothers (Slide 25).
-- **Empirical Findings on Carry Initiations (Halina, Rossano, & Tomasello 2013):**
-  - **Repertoire Distribution:** Infant gestural repertoires for carries comprise up to 7 distinct signal types (e.g., Habari, Hongo, Huenda, Nayembi, Luiza, Kivu, Kesi, Kalli, Fimi, Loto) (Slide 30).
-  - **Cultural Learning Disproven:** An infant's gestural repertoire is significantly *more similar* to the repertoires of other infants than to its own mother's repertoire (and similarly for mothers), proving that **role matters** over simple vertical cultural transmission (Slide 32). Furthermore, signals shared across roles are often applied to entirely different body parts (Slide 33).
-  - **Longitudinal Changes & Effort:** Infant carry initiations increase with age while maternal initiations decrease (Slide 34). Infants who initiate more carries have mothers who initiate fewer, and high-initiating infants possess larger gestural repertoires. Active motivation and persistence ("wanting to get carried and trying hard") are required, rather than merely having a passive mother (Slide 35).
+Studying animal communication starts with a definition ([[COGS 13 Lecture 06 Slides.pdf#page=12|S12]]).
 
-### Micro-Developmental Mechanisms of Ontogenetic Ritualization
-Ontogenetic ritualization proceeds through specific interactional derivation mechanisms observed in bonobo carry initiations (Halina, Rossano, & Tomasello 2013):
-1. **Synecdoche (Part for the Whole):** 
-   - An instrumental act is abbreviated by using a constitutive fragment to stand for the full action sequence (Slides 38–39). 
-   - *Example:* A brief touch or grab directed at the mother's side initiates the full transport sequence (Slide 39). Raising arms acts similarly as a synecdochic prompt (Slides 40–41).
-2. **Shift from Second to First Position (2nd $\rightarrow$ 1st):**
-   - An action that originally functioned as a *responsive* behavior (second position in an interactional sequence) is repurposed and deployed proactively as a *first-position* initiation signal (Slides 42, 47).
-   - *Example:* Spreading legs in response to maternal positioning becomes an anticipatory communicative prompt (Slides 43–46).
-3. **Reduction and Speeding Up:**
-   - Elaborate, multi-step instrumental behaviors are compressed, streamlined, and executed with rapid temporal acceleration into standardized, highly recognizable signals (Slides 47–52).
-   - *Example (The Spin):* Infant turning behavior evolves rapidly over days (e.g., transitions observed across 25 and 11 days in a 14-month-old infant):
-     - Stage 1: Move out $\rightarrow$ turn $\rightarrow$ go back to mum (Slide 52).
-     - Stage 2: Move out $\rightarrow$ turn (Slide 52).
-     - Stage 3: Reduced moving out $\rightarrow$ faster turn (Slide 52).
-     - Stage 4: Condensed into a rapid, standalone "spin" gesture (Slides 48–52).
+> [!definition] Gesture in human research
+> A gesture is visible action used as an utterance or as part of one. An utterance is any unit of activity that the people present treat as a communicative move, turn or contribution (Kendon, 2004). ([[COGS 13 Lecture 06 Slides.pdf#page=10|S10]])
 
----
+In apes, gestures come in three types, following Call and Tomasello (2007) ([[COGS 13 Lecture 06 Slides.pdf#page=10|S10]]):
 
-## 2. Key Terminology & Comparative Taxonomy
+| Type | Example |
+| --- | --- |
+| Visual | Arm Raise |
+| Tactile | Poke at |
+| Auditory | Ground Slap |
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Gesture** | A visible action used as an utterance or part of an utterance, where an utterance is any unit of activity treated by co-present participants as a communicative move, turn, or contribution (Kendon 2004; Slide 10). |
-| **Visual Gesture** | A communicative bodily signal relying on visual modality, empirically exemplified by behaviors such as an Arm Raise (Call & Tomasello 2007; Slide 10). |
-| **Tactile Gesture** | A communicative bodily signal relying on direct physical contact, empirically exemplified by behaviors such as a Poke at a conspecific (Call & Tomasello 2007; Slide 10). |
-| **Auditory Gesture** | A communicative bodily signal relying on acoustic impact, empirically exemplified by behaviors such as a Ground Slap (Call & Tomasello 2007; Slide 10). |
-| **Ontogenetic Ritualization** | A developmental mechanism where communicative signals emerge via repeated dyadic interactions, resulting in idiosyncratic repertoires, role-dependent signal types, and structural similarities to original instrumental acts (Tomasello et al.; Slides 20, 23, 36). |
-| **Biological Inheritance** | A developmental mechanism where gestures are species-typical and genetically hardwired, characterized by a lack of individual innovation, absence of idiosyncratic variants, and no significant differences within or between groups (Genty et al. 2009; Slide 24). |
-| **Cultural Learning (Imitation)** | A proposed mechanism of signal acquisition via observational learning and horizontal/vertical social transmission within groups (Slide 22); empirically rejected for bonobo carries in favor of role-based ontogenetic ritualization (Slide 32). |
-| **Synecdoche** | An ontogenetic ritualization mechanism where a part stands for the whole, wherein an instrumental act (such as grabbing or touching a conspecific's side) is abbreviated into a communicative prompt (Slides 38–39). |
-| **2nd $\rightarrow$ 1st Shift** | An ontogenetic ritualization mechanism whereby a responsive action (originally occurring in the second position of an interactional adjacency pair) is repurposed and deployed proactively as a first-position communicative initiation (Slide 42). |
-| **Reduction and Speeding Up** | An ontogenetic ritualization mechanism wherein multi-step instrumental motor sequences (such as moving out and turning) are temporally compressed, streamlined, and accelerated into concise, standardized communicative gestures (Slides 47–52). |
+The ape studies here use the Hobaiter and Byrne (2011) definition ([[COGS 13 Lecture 06 Slides.pdf#page=11|S11]]):
 
----
+> [!definition] Gesture (Hobaiter & Byrne, 2011)
+> Gestures are discrete, mechanically ineffective physical movements of the body observed during periods of intentional communication. They include movements of the whole body, limbs and head, but not facial expressions or static body postures. ([[COGS 13 Lecture 06 Slides.pdf#page=11|S11]])
 
-## 3. Structural Architecture & Systems Dynamics
+Two phrases do the work. "Mechanically ineffective" is the phrase used in the definition above. "Intentional communication" is communication deliberately aimed at a particular recipient in order to influence their behavior in a specific way ([[COGS 13 Lecture 06 Slides.pdf#page=11|S11]]). With contact gestures it was sometimes hard to tell an action that works mechanically from a gestural request, and the researchers erred on the side of caution ([[COGS 13 Lecture 06 Slides.pdf#page=11|S11]]).
+
+You cannot see intention, so a gesture is treated as intentional when it comes with at least one of three signs ([[COGS 13 Lecture 06 Slides.pdf#page=11|S11]]):
+
+| Sign | What you observe |
+| --- | --- |
+| Audience checking | The signaller shows signs of being aware of the potential recipients and their state of attention, for example turning to look at the recipient before gesturing. |
+| Response waiting | The signaller pauses at the end of the communication and maintains some visual contact. |
+| Persistence | The signaller produces further gestures after response waiting, when no response has come that is taken as satisfactory. Where persistence is impossible (an adult carries an infant away), the case is marked as unable to persist, not as no persistence. |
+
+## Working out what a gesture means
+
+Hobaiter and Byrne (2014) ask what a gesture is for: if it is used to change a recipient's behavior toward a specific goal, what is that goal? ([[COGS 13 Lecture 06 Slides.pdf#page=13|S13]]) Meaning is treated holistically, using the behavior of both signaller and recipient. The test is whether the recipient's reaction satisfied the signaller, which indicates the intended meaning. An outcome that ended the communication and represented a plausible desire of the signaller (for example, not an aversive experience) counts as an **apparently satisfactory outcome (ASO)** ([[COGS 13 Lecture 06 Slides.pdf#page=13|S13]]).
+
+The same study compares the meaning of gestures in play with their meaning in non-play ("real-world") interaction ([[COGS 13 Lecture 06 Slides.pdf#page=13|S13]]). The play-versus-non-play examples ask "Is it play?" over stills of apes, with no explanation ([[COGS 13 Lecture 06 Slides.pdf#page=15|S15]], [[COGS 13 Lecture 06 Slides.pdf#page=16|S16]], [[COGS 13 Lecture 06 Slides.pdf#page=17|S17]]).
+
+One result shows why meaning is hard. The study identified 19 ASOs, and chimpanzees have a repertoire of at least 66 gesture types. Only 10 of the 66 gestures were used for a single ASO, and seven of those were recorded on three or fewer occasions. Most of the repertoire served several ASOs (number of ASOs per gesture type: mean = 4.6 ± 3.0, mode = 2, range 1–12), so a gesture often has more than one meaning ([[COGS 13 Lecture 06 Slides.pdf#page=18|S18]]).
+
+## Where do gestures come from?
+
+Goffman (1983) points at a design problem. If a second utterance is explained by its contingency on a first, nothing explains where firsts get their design, and conversation could never begin ([[COGS 13 Lecture 06 Slides.pdf#page=19|S19]]).
 
 ```mermaid
-graph TD
-    A["Primate Gesture Acquisition Mechanisms"] --> B["Biological Inheritance"]
-    A --> C["Cultural Learning / Imitation"]
-    A --> D["Ontogenetic Ritualization"]
-    
-    B --> B1["Species-typical signals"]
-    B --> B2["No individual innovation or idiosyncratic variants"]
-    
-    C --> C1["Horizontal and vertical social transmission"]
-    C --> C2["Shared repertoires across social groups"]
-    
-    D --> D1["Repeated dyadic interactions"]
-    D --> D2["Role-dependent gestural differentiation"]
-    D --> D3["Idiosyncratic individual repertoires"]
-    
-    D3 --> E["Micro-Developmental Derivation Mechanisms"]
-    E --> E1["Synecdoche (Part for the whole)"]
-    E --> E2["2nd to 1st Position Shift (Responsive to Proactive)"]
-    E --> E3["Reduction and Speeding Up (Temporal Compression)"]
+flowchart LR
+    A["1A"] --> C["2"]
+    B["1"] --> C
+    D["1B"] --> C
 ```
 
----
+Several different first utterances (1A, 1, 1B) can each lead to the second utterance (2) ([[COGS 13 Lecture 06 Slides.pdf#page=19|S19]]).
 
-## 4. Quantitative & Statistical Formalism
-*(Note: No formal mathematical equations or statistical formulas are presented in Lecture 06 slide texts. Empirical findings are reported qualitatively and via comparative behavioral distributions.)*
+For apes the question is how gestures develop. There are three main hypotheses about the mechanism ([[COGS 13 Lecture 06 Slides.pdf#page=22|S22]]):
 
----
+1. Imitation (cultural learning)
+2. Ontogenetic ritualization
+3. Biological inheritance
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+They are usually treated as mutually exclusive, yet each of them might explain a different part of the gestural repertoire ([[COGS 13 Lecture 06 Slides.pdf#page=22|S22]]).
 
-> [!question] Drill 1: Gesture Modalities in Primates
-> According to Call and Tomasello (2007) and slide classifications, what are the three primary sensory modalities of primate gestures, and which of the following best exemplifies an *auditory* gesture?
-> A) Arm Raise
-> B) Poke at
-> C) Ground Slap
-> D) Spreading legs
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **C) Ground Slap**
-> > **Explanation:** Call and Tomasello (2007) categorize primate gestures into Visual (e.g., Arm Raise), Tactile (e.g., Poke at), and Auditory (e.g., Ground Slap) modalities (Slide 10). Spreading legs represents an ontogenetic ritualization mechanism (Slides 43–46), making C the correct selection.
+| Hypothesis | Core claim | Evidence pointed to |
+| --- | --- | --- |
+| Ontogenetic ritualization | Presumes repeated dyadic interactions, so individuals can end up with partly different repertoires (Tomasello 1996). ([[COGS 13 Lecture 06 Slides.pdf#page=23\|S23]]) | Idiosyncratic gestures might emerge this way; different gesture types are affected by role; individuals have partly different repertoires; the signal keeps similarities with parts of the original act; the signal changes through time (Tomasello et al., chimpanzees). ([[COGS 13 Lecture 06 Slides.pdf#page=23\|S23]]) |
+| Biological inheritance | Gestures are species-typical, with practically no individual innovation. ([[COGS 13 Lecture 06 Slides.pdf#page=24\|S24]]) | No significant differences within and between groups; no idiosyncratic gestures (Genty et al. 2009 for gorillas; Hobaiter and Byrne 2011 for chimpanzees). ([[COGS 13 Lecture 06 Slides.pdf#page=24\|S24]]) |
 
----
+Imitation gets no evidence list of its own. The bonobo study below tests it against ontogenetic ritualization.
 
-> [!question] Drill 2: Evidence for Cultural Learning vs. Ontogenetic Ritualization
-> In the study of bonobo carry initiations by Halina, Rossano, and Tomasello (2013), what empirical finding disproved pure cultural learning (imitation) as the primary driver of infant gestural repertoires?
-> A) Infants had identical repertoires to their own mothers.
-> B) An infant's gestural repertoire was significantly more similar to other infants than to its own mother.
-> C) Mothers initiated all carries without infant participation.
-> D) Repertoires showed zero individual variation across all bonobos.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **B) An infant's gestural repertoire was significantly more similar to other infants than to its own mother.**
-> > **Explanation:** Slide 32 explicitly states that cultural learning is disproven because an infant's gestural repertoire is more similar to the repertoire of other infants than to that of its own mother (and similarly for mothers), demonstrating that *role* matters far more than vertical transmission from one's mother.
+## The bonobo carries study
 
----
+The study is "Ontogenetic ritualization in bonobos" ([[COGS 13 Lecture 06 Slides.pdf#page=20|S20]]): Halina, Rossano and Tomasello (2013, *Animal Cognition*) and Rossano (2013, *Interaction Studies*).
 
-> [!question] Drill 3: Mechanisms of Ontogenetic Ritualization
-> A young bonobo infant repeatedly performs a multi-step motor sequence to initiate maternal transport: first moving out a significant distance, turning around, and returning. Over the course of 11 to 25 days, this sequence becomes temporally compressed and streamlined into a rapid, standalone "spin." Which specific ontogenetic ritualization mechanism best describes this developmental trajectory?
-> A) Synecdoche (part for the whole)
-> B) Shift from second to first position (2nd $\rightarrow$ 1st)
-> C) Reduction and speeding up
-> D) Biological inheritance
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **C) Reduction and speeding up**
-> > **Explanation:** As detailed in Slides 47–52 ("The Spin"), the temporal and spatial compression of an extended motor sequence (moving out and turning) into a rapid, streamlined action is the textbook definition of the *reduction and speeding up* mechanism of ontogenetic ritualization.
+### Why carries
+
+A carry is a clean test case because the roles are asymmetric. The infant has to grab the mother's hair and hold onto her body, and most of the time the mother grabs the infant and starts moving. The mother can force the infant to move; the infant cannot force the mother to move ([[COGS 13 Lecture 06 Slides.pdf#page=25|S25]]).
+
+### Gesture versus action
+
+Each carry initiated by an agent was coded as started by an action or by a communicative gesture ([[COGS 13 Lecture 06 Slides.pdf#page=26|S26]]).
+
+- An **action** is any behavior that succeeded in starting a carry through direct physical force: manipulating another's body, or moving one's own body into a carry position.
+- A **gesture** is any mechanically ineffective behavior that succeeded in bringing about a carry by giving the recipient visual or tactile information about one's intention to start a carry.
+
+The signaller also had to show signs of intending to initiate a carry, by (1) appearing satisfied when the recipient responded in line with this goal, and (2) waiting for a response if the goal was not reached immediately. To count as a gesture, a behavior meeting these criteria had to be observed at least three times in one or more individuals. In a sequence of gestures, only the final one (the one that succeeded) counted. Audible gestures were not documented unless they also had a salient visual component, because the researchers did not have auditory access to all subjects ([[COGS 13 Lecture 06 Slides.pdf#page=26|S26]]). The criteria for intentional communication come from the Hobaiter and Byrne definition ([[COGS 13 Lecture 06 Slides.pdf#page=27|S27]]).
+
+### The data
+
+Ten infants from several groups were observed ([[COGS 13 Lecture 06 Slides.pdf#page=28|S28]]):
+
+| Group | Infant | Mother | Infant sex | Infant age (months) | Hours observed | Carries per hour^a |
+| --- | --- | --- | --- | --- | --- | --- |
+| Leipzig | Luiza | Ulindi | Female | 10–17 | 35.8 | 3.4 |
+| Leipzig | Loto | Ulindi | Male | 14–24 | 132.8 | 3.9 |
+| Leipzig | Fimi | Yasa | Female | 15–21 | 102.0 | 5.6 |
+| Planckendael | Habari | Djanoa | Male | 10–17 | 16.2 | 6.0 |
+| Planckendael | Hongo | Hortense | Male | 10–17 | 18.3 | 4.5 |
+| Planckendael | Huenda | Hermein | Female | 10–14 | 10.2 | 4.8 |
+| Apenheul | Nayembi | Liboso | Female | 10–17 | 13.8 | 6.2 |
+| Berlin | Kivu | Yala | Male | 10–18 | 19.1 | 5.1 |
+| San Diego park | Kalli | Loretta | Female | 10–20 | 33.5 | 8.6 |
+| San Diego zoo | Kesi | Lana | Female | 10–19 | 28.6 | 4.8 |
+
+([[COGS 13 Lecture 06 Slides.pdf#page=28|S28]]) The carries-per-hour column carries a footnote (a) whose text is not given.
+
+### Which gestures infants share
+
+> [!figure] Bar chart: gesture types by number of infants who use it
+> Seven carry gesture types sit on the horizontal axis (Touch side/arm, Spread legs, Step foot, Spin, Raise Arm(s)/foot, Grab side/arm, Pucker Lips) and the vertical axis counts infants who use each one. Raise Arm(s)/foot is used by the most infants and Spin, circled, by only one. Bar heights are not printed. ([[COGS 13 Lecture 06 Slides.pdf#page=29|S29]])
+
+Practices are therefore only partly shared: some gestures are widely used and one (the spin) belongs to a single infant ([[COGS 13 Lecture 06 Slides.pdf#page=29|S29]]).
+
+> [!figure] Bar chart: infant gestural repertoire for carries (out of 7 signals)
+> Each of the ten infants has a bar for how many of the 7 carry signals they use. Hongo, circled in red, has the smallest repertoire and Kesi, circled in blue, the largest. Bar heights are not printed. ([[COGS 13 Lecture 06 Slides.pdf#page=30|S30]])
+
+Repertoires differ from infant to infant, which is what ontogenetic ritualization predicts and biological inheritance does not ([[COGS 13 Lecture 06 Slides.pdf#page=30|S30]], [[COGS 13 Lecture 06 Slides.pdf#page=23|S23]], [[COGS 13 Lecture 06 Slides.pdf#page=24|S24]]).
+
+> [!figure] Scatterplot: repertoire size against observation time
+> Repertoire size (vertical axis) is plotted against observation time in hours (horizontal axis, 0 to 120), with one marker set for Ulindi and Loto (+) and another for Yasa and Fimi (o). Repertoire size rises as observation time grows. Nothing more is explained. ([[COGS 13 Lecture 06 Slides.pdf#page=31|S31]])
+
+### Is it cultural learning? No
+
+If infants copied their mothers, an infant's repertoire would resemble their mother's. It does not: an infant's gestural repertoire is more similar to other infants' repertoires than to the repertoire of their own mother, and the same goes for mothers. So role matters ([[COGS 13 Lecture 06 Slides.pdf#page=32|S32]]). That rules out imitation (cultural learning) for carries.
+
+Table 4 lists the carry gestures of mothers and infants (N = 10 of each) ([[COGS 13 Lecture 06 Slides.pdf#page=33|S33]]):
+
+| Gesture modality | Gesture | Mothers (N = 10) | Infants (N = 10) |
+| --- | --- | --- | --- |
+| Tactile | Grab | ✔ | ✔ |
+| Tactile | Touch | ✔ | ✔ |
+| Visual | Raise limb(s) | ✔ | ✔ |
+| Visual | Silent pout | | ✔ |
+| Visual | Spin body | | ✔ |
+| Visual | Spread legs | | ✔ |
+| Visual | Step foot | | ✔ |
+| Visual | Present back | ✔ | |
+| Visual | Present venter | ✔ | |
+
+([[COGS 13 Lecture 06 Slides.pdf#page=33|S33]])
+
+> [!warning] Common confusion
+> Three gestures appear in both columns (grab, touch, raise limb(s)), but they are not really shared. The ones mothers and infants seem to share are actually different gestures or actions, because they are applied to different body parts ([[COGS 13 Lecture 06 Slides.pdf#page=33|S33]]).
+
+### How roles change with age
+
+> [!figure] Scatterplots: carry initiations by mothers and by infants across infant age
+> Two stacked plots share the horizontal axis, infant age in months (10 to 25). The top plot shows the number of mother carry initiations, with a trend line that falls slightly; the bottom shows the number of infant carry initiations, with a trend line that slopes up. ([[COGS 13 Lecture 06 Slides.pdf#page=34|S34]])
+
+The infant's number of carry initiations increases with age while the mother's decreases ([[COGS 13 Lecture 06 Slides.pdf#page=34|S34]]).
+
+Initiation and repertoire are linked ([[COGS 13 Lecture 06 Slides.pdf#page=35|S35]]):
+
+- Infants who initiated a large number of carries in a dyad had mothers who initiated fewer carries per hour on average.
+- Infants who were more likely to initiate carries had a larger gestural repertoire.
+- A lazy mother is not enough: the infant has to want to be carried and try hard.
+
+### Evidence for ontogenetic ritualization
+
+The bonobo data line up with the five pieces of evidence for ontogenetic ritualization ([[COGS 13 Lecture 06 Slides.pdf#page=36|S36]]):
+
+- Idiosyncratic gestures might emerge this way.
+- Different gesture types are affected by role.
+- Different individuals have partly different gestural repertoires.
+- The signal retains similarities with parts of the original act.
+- The signal changes through time.
+
+The last two points are shown by how particular gestures form, covered next.
+
+## How a gesture takes shape: three mechanisms
+
+> [!figure] Photos: mother and infant bonobos during carries
+> Photos of a bonobo infant being held by its mother and riding on her back. ([[COGS 13 Lecture 06 Slides.pdf#page=37|S37]])
+
+Three mechanisms are listed by which an action becomes a signal ([[COGS 13 Lecture 06 Slides.pdf#page=47|S47]]).
+
+### 1. Synecdoche (part for the whole)
+
+A part of the original act stands in for the whole act ([[COGS 13 Lecture 06 Slides.pdf#page=38|S38]]). The example is Touch/Grab Side ([[COGS 13 Lecture 06 Slides.pdf#page=39|S39]]).
+
+> [!figure] Drawing sequence: touch/grab side
+> Five drawn panels (a to e) of an infant and a mother bonobo. Five drawn panels (a to e) of a hunched adult and a small figure; in e an adult walks with a small figure on its front, beside a separate hunched adult. The sequence is labeled "Touch/Grab Side". ([[COGS 13 Lecture 06 Slides.pdf#page=39|S39]])
+
+Raising arms is posed as both synecdoche and a move "from 2nd to 1st" ([[COGS 13 Lecture 06 Slides.pdf#page=40|S40]], [[COGS 13 Lecture 06 Slides.pdf#page=41|S41]]).
+
+> [!figure] Photo and drawings: raising arms
+> A photo of an infant facing a seated adult, then four drawn panels (a to d) of an infant approaching an adult with a raised arm, with arrows marking movement, ending with the adult moving into a carry. It is titled "Raising Arms: Synecdoche and From 2nd to 1st?" and marks the second label with a question mark. ([[COGS 13 Lecture 06 Slides.pdf#page=40|S40]], [[COGS 13 Lecture 06 Slides.pdf#page=41|S41]])
+
+### 2. Responsive action used in first position (2nd → 1st)
+
+An action that was first a response (second position in an exchange) comes to be used as the opening move (first position) ([[COGS 13 Lecture 06 Slides.pdf#page=42|S42]]). The examples are the "Spread legs" slides ([[COGS 13 Lecture 06 Slides.pdf#page=43|S43]] to [[COGS 13 Lecture 06 Slides.pdf#page=46|S46]]); two are video placeholders, one is a photo and one is a panel of drawings (a to g); none carries an explanation.
+
+### 3. Reduction and speeding up
+
+The third mechanism is reduction and speeding up ([[COGS 13 Lecture 06 Slides.pdf#page=47|S47]]). The example is the spin ([[COGS 13 Lecture 06 Slides.pdf#page=48|S48]] to [[COGS 13 Lecture 06 Slides.pdf#page=52|S52]]; S48, S49 and S51 are still photos and S50 is a video placeholder, none with text).
+
+The spin develops in four steps ([[COGS 13 Lecture 06 Slides.pdf#page=52|S52]]):
+
+```mermaid
+flowchart TD
+    E1["ex. 1: 1 move out, 2 turn, 3 go back to mum"] --> E2["ex. 2: 1 move out, 2 turn"]
+    E2 --> E3["ex. 3: 1 less moving out, 2 turn faster"]
+    E3 --> E4["ex. 4: spin"]
+```
+
+The spin developed through reduction and speeding up of the turning movement, in an infant 14 months old. Going from example 1 to example 4 took 25 days, and from example 2 to example 4 took 11 days ([[COGS 13 Lecture 06 Slides.pdf#page=52|S52]]).
+
+This is the "signal changes through time" evidence made visible: a signal can be followed from a longer act (move out, turn, go back to mum) down to a quick spin ([[COGS 13 Lecture 06 Slides.pdf#page=52|S52]], [[COGS 13 Lecture 06 Slides.pdf#page=36|S36]]). It also fits the sharedness result, where the spin is used by only one infant ([[COGS 13 Lecture 06 Slides.pdf#page=29|S29]]).
+
+## Know for the exam
+
+- [ ] State the three hypotheses for how ape gestures develop and why they need not be mutually exclusive. ([[COGS 13 Lecture 06 Slides.pdf#page=22|S22]])
+- [ ] Give the evidence for ontogenetic ritualization and for biological inheritance. ([[COGS 13 Lecture 06 Slides.pdf#page=23|S23]], [[COGS 13 Lecture 06 Slides.pdf#page=24|S24]])
+- [ ] Define a gesture (Hobaiter & Byrne, 2011) and name the three signs of intentional communication: audience checking, response waiting, persistence. ([[COGS 13 Lecture 06 Slides.pdf#page=11|S11]])
+- [ ] Define an apparently satisfactory outcome and explain how it is used to infer a gesture's meaning. ([[COGS 13 Lecture 06 Slides.pdf#page=13|S13]])
+- [ ] Explain why a gesture can have more than one meaning, using the numbers of gesture types and ASOs. ([[COGS 13 Lecture 06 Slides.pdf#page=18|S18]])
+- [ ] Distinguish an action from a gesture in the carries coding and say what a behavior needed to count as a gesture. ([[COGS 13 Lecture 06 Slides.pdf#page=26|S26]])
+- [ ] Explain why carries make a good test case (asymmetric roles and force). ([[COGS 13 Lecture 06 Slides.pdf#page=25|S25]])
+- [ ] Argue that carry gestures are not cultural learning: infant repertoires resemble other infants', not their own mothers', so role matters. ([[COGS 13 Lecture 06 Slides.pdf#page=32|S32]])
+- [ ] Explain why gestures that mothers and infants seem to share are actually different. ([[COGS 13 Lecture 06 Slides.pdf#page=33|S33]])
+- [ ] Describe how carry initiations change with infant age, and the link between infant initiation and repertoire size. ([[COGS 13 Lecture 06 Slides.pdf#page=34|S34]], [[COGS 13 Lecture 06 Slides.pdf#page=35|S35]])
+- [ ] Name the three mechanisms of gesture formation (synecdoche, 2nd to 1st, reduction and speeding up) and describe the spin's development. ([[COGS 13 Lecture 06 Slides.pdf#page=47|S47]], [[COGS 13 Lecture 06 Slides.pdf#page=52|S52]])
+- [ ] Choose a topic for Assignment 1 and know its length and team limits. ([[COGS 13 Lecture 06 Slides.pdf#page=2|S2]])

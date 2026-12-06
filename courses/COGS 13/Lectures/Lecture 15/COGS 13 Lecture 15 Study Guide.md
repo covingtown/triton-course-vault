@@ -1,153 +1,145 @@
-# COGS 13 — Lecture 15: Field Methods: Studying Cognition in the Wild
+# COGS 13 Lecture 15: Field Methods: Studying Cognition in the Wild
 
-> [!abstract] Executive Summary & Scope
-> This lecture explores **Field Methods and the Study of Cognition in the Wild**, moving away from sterile laboratory settings to examine how human cognitive and communicative practices are organized in real-world social interactions. Key frameworks include **Christian Heath’s (1989)** medical interaction analysis, **Erving Goffman’s (1978)** theory of response cries, and **Charles Goodwin’s** framework of **Professional Vision**. The material highlights how social accountability, institutional roles, multimodal transcription, and professional enculturation shape human behavior, challenging internalist, individualistic models of cognition by demonstrating that cognition is distributed, publicly displayed, and socially situated.
+## What this lecture is about
 
----
+Heath (1989) looks at how and when a patient displays pain to a doctor ([[COGS 13 Lecture 15 Slides.pdf#page=2|S2]], [[COGS 13 Lecture 15 Slides.pdf#page=3|S3]]). The Sacks passage asks why a psychotherapist would not produce a second story in response to a first story ([[COGS 13 Lecture 15 Slides.pdf#page=5|S5]]). Goffman (1978) looks at response cries ([[COGS 13 Lecture 15 Slides.pdf#page=7|S7]], [[COGS 13 Lecture 15 Slides.pdf#page=9|S9]]). Goodwin's professional vision asks how people are trained into seeing things according to their profession ([[COGS 13 Lecture 15 Slides.pdf#page=12|S12]]). The title is Field Methods: Studying Cognition in the Wild ([[COGS 13 Lecture 15 Slides.pdf#page=1|S1]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Heath (1989): displaying pain to a doctor
 
-### Heath (1989): Medical Interaction and Pain Displays
-* **Interactional Mediation of Pain:**
-  * The expression of pain during a doctor's visit is not a raw, unmediated biological output; it is actively mediated by the ongoing social interaction `(Slides 2–3)`.
-  * Doctors react to pain displays differently than friends do. A friend's primary orientation is empathic, whereas a doctor's orientation is task-oriented, focusing on diagnosis and clinical assessment `(Slide 2)`.
-* **Epistemic Rights vs. Accountability:**
-  * Patients possess the primary epistemic right of knowing better than anyone else how they feel internally `(Slide 3)`.
-  * However, patients face the acute interactional problem of **accountability and recognizability**: how does one convey subjective internal states so they are publicly recognizable to a clinician in an institutional setting `(Slide 3)`?
-* **Transcription and Empathy Limits:**
-  * Micro-analysis of video recordings reveals that doctors do not respond with totalizing emotional immersion (e.g., saying, *"Oh, I am so sorry you are in pain, I am not going to examine you anymore"*) because doing so would violate institutional task constraints `(Slide 4)`.
+Pain expressed during a doctor visit is shaped by the interaction it happens in. The doctor's reaction also differs from what a friend would give: a friend responds with empathy, while the doctor is focused on the task at hand. ([[COGS 13 Lecture 15 Slides.pdf#page=2|S2]])
 
-### On Second Stories in Psychotherapy
-* **Definition and Function:**
-  * "Second stories" are narrative devices used in conversation to show that a speaker understands the emotional experience of what a story-teller has gone through `(Slides 5–6)`.
-* **Therapeutic Constraint:**
-  * Psychotherapists must listen without producing second stories `(Slide 6)`.
-  * Standard conversation relies on second stories to build alignment via shared personal experiences; in contrast, listening in psychotherapy requires hearing the patient *without* being reminded of or projecting one's own autobiographical experiences `(Slide 6)`.
-  * This specialized listening posture is reported to be exceptionally difficult to teach and learn `(Slide 6)`.
+When you look at the world you should notice what is there and also what is missing, such as what a friend's reaction would include. ([[COGS 13 Lecture 15 Slides.pdf#page=2|S2]])
 
-### Goffman (1978): Response Cries
-* **Turn-at-Talk Structure:**
-  * Utterances are not isolated units housed in abstract paragraphs, but are dynamically embedded in sequential **turns at talk** `(Slide 7)`.
-* **The Taboo of Self-Talk:**
-  * The general social rule in public life is that individuals do not talk to themselves `(Slides 7–8)`. Violating this rule risks signaling a mental problem, prompting defensive accounts such as, *"I am sorry, I can’t come right now. I am busy talking to myself"* `(Slide 7)`.
-* **Legitimate Exceptions to Public Self-Talk:**
-  * Adults are permitted to break the no-self-talk rule under specific, bounded conditions `(Slide 8)`:
-    * Experiencing overwhelming emotions (e.g., when grieving a loss).
-    * Encountering technical trouble during a public presentation (podium speakers).
-    * Operating vehicles (bus drivers, taxi drivers, or normal motorists).
-    * Performing mundane physical adjustments (e.g., picking things up from the floor).
-* **Ontological Status of Response Cries:**
-  * Response cries are exclamatory interjections that are not full-fledged grammatical words (e.g., *"Oops!"*) `(Slide 9)`.
-  * Folk psychology treats response cries as subjective internal bursting of normal restraints—a "flooding up of previously contained feelings" `(Slide 9)`. However, ethnomethodology warns against blindly trusting subjects' subjective beliefs about why they perform actions `(Slide 9)`.
-* **Taxonomy of Response Cries:**
-  * **Transition Display:** Expressing somatic shifts (e.g., moving from a hot room to a cold one: *"Ahh! Phew!"*) `(Slide 10)`.
-  * **Spill Cry:** Uttered after losing physical control of an object (e.g., *"Oops! Woops!"*) `(Slide 10)`.
-  * **Threat Startle:** Rapid reaction to a sudden startling stimulus (e.g., *"Eek! Yipe!"*) `(Slide 10)`.
-  * **Revulsion Sounds:** Expressions of disgust (e.g., *"Eeuw!"*) `(Slide 10)`.
-  * **Strain Grunt:** Emitted while lifting or pushing heavy loads `(Slide 10)`.
-  * **Pain Cry:** Spontaneous vocalizations of somatic pain (e.g., *"Ouch! Oww!"* or Dr. Rossano’s Italian *"Ahia!"*) `(Slide 10)`.
-  * **Sexual Moan:** Vocalizations tied to intimate physiological arousal `(Slide 10)`.
-  * **Floor Cues:** Swearing or exclaiming in response to breaking news `(Slide 10)`.
-* **Social Elicitation:**
-  * Response cries are not merely private physiological reflex arcs; they are **ritualized expressions** actively elicited by being in a social situation and being observed by others, expanding the scope of linguistic investigation `(Slide 10)`.
+### The patient's problem
 
-### Goodwin: Professional Vision
-* **Core Empirical Settings:**
-  * Charles Goodwin investigates professional vision across two distinct professional environments: **archaeological field excavations** and **legal argumentation during the Rodney King police brutality trial** `(Slides 11–12)`.
-* **Mechanisms of Professional Vision:**
-  * Professional vision refers to socially organized ways of seeing and interpreting phenomena that are embedded in the local practices of a profession `(Slide 12)`. It is built through three foundational discursive practices `(Slide 12)`:
-    1. **Coding:** Applying classificatory schemes to transform perceptual phenomena into institutional categories.
-    2. **Highlighting:** Visually marking specific features of a perceptual field while backgrounding others.
-    3. **Producing Material (Graphic) Representations:** Constructing inscriptions, maps, charts, and diagrams that translate raw environments into manipulable artifacts.
-* **Methodological Necessity:**
-  * Video recordings and detailed multimodal transcriptions of talk and bodily activity are required to unpack the fine-grained details of professional social interaction `(Slide 13)`.
-* **Coding Mechanics:**
-  * Coding schemes act as conceptual lenses that render continuous, messy behavioral streams into discrete **tokens of particular types** `(Slide 16)`.
-  * Codification enables large-scale comparisons and quantitative aggregation `(Slide 16)`.
-  * *Example:* The **Munsell Chart** reduces the rich, continuous spectrum of soil colors into an orderly set of standardized color types against which dirt samples are matched and categorized `(Slide 16)`.
-* **Epistemological Paradoxes of Western Science:**
-  * Codification is vital for Western science, yet it introduces structural trade-offs `(Slides 17–18)`:
-    * It focuses analytical attention on static **outcomes** rather than dynamic **processes** (how the world *gets* to be the way it is) `(Slides 17–18)`.
-    * It fosters a false belief in discrete, immutable ontological structures that are often continuous or historically contingent rather than absolute (e.g., sociological categories like "Middle Class") `(Slides 17–18)`.
-* **Advanced Practices and Dynamic Reasoning:**
-  * **Highlighting** and **Graphic Representations/Inscriptions** structure professional attention `(Slide 19)`.
-  * **Conditional Relevance** allows analysts to determine when an actor is making a mistake by evaluating decision-making and interpretation as a strictly sequential, dynamic process `(Slide 19)`.
-  * **Contested Vision** emerges in settings such as expert legal testimony, where competing professional visions clash over how to code ambiguous video data (e.g., coding police "aggression" in the Rodney King trial) `(Slide 19)`.
-* **Core Takeaway:**
-  * Training, learning, and human cognition are fundamentally displayed as embodied, publicly accountable competencies rather than hidden internal mental states `(Slide 20)`.
+The patient has the epistemic right to know better than anybody else how they feel. The difficulty is how to convey that to the doctor. The question to ask is how and when you display pain, and the answer involves two issues: accountability and recognizability. ([[COGS 13 Lecture 15 Slides.pdf#page=3|S3]])
 
----
+Heath's proposed solution is that expressing pain within turns at talk lets the patient stay a competent participant who describes the complaint analytically. At the same time the patient can reveal the subjective experience of the disability. For a moment, the description of the complaint and the expression of suffering collapse into one. ([[COGS 13 Lecture 15 Slides.pdf#page=3|S3]])
 
-## 2. Key Terminology & Comparative Taxonomy
+### Transcription and empathy
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Epistemic Right** | The socially sanctioned presumption that an individual has privileged access to and authority over their own internal states (e.g., subjective pain), which they must nevertheless render accountable in social interaction `(Slide 3)`. |
-| **Second Story** | A conversational narrative device provided by a listener that mirrors the structural or emotional predicament of a teller's prior story to demonstrate empathetic understanding; notably suppressed in professional psychotherapy `(Slides 5–6)`. |
-| **Response Cry** | Exclamatory interjections (e.g., *Oops!*, *Ouch!*) that are not full-fledged grammatical words; treated as ritualized expressions elicited by social copresence and monitoring rather than pure internal physiological bursts `(Slides 9–10)`. |
-| **Professional Vision** | Socially organized ways of seeing, interpreting, and categorizing perceptual phenomena that are particular to a specific occupational group, maintained through coding, highlighting, and graphic representations `(Slides 11–12)`. |
-| **Coding** | A professional practice that uses classificatory schemes as lenses to transform continuous perceptual phenomena into discrete tokens of standardized types, enabling quantification and comparison (e.g., Munsell Chart) `(Slide 16)`. |
-| **Highlighting** | A perceptual practice of marking specific features of a complex visual or sensory field to make them salient while receding background noise `(Slides 12, 19)`. |
-| **Conditional Relevance** | An interactional property where the production of a first action makes a specific second action conditionally relevant next, enabling analysts to detect errors and deviations in real-time sequential processing `(Slide 19)`. |
+Studying this requires careful transcription of talk. Fragment 1 shows a doctor examining a patient's varicose veins; the numbers in brackets mark pauses, and the arrow marks the patient's pain display. ([[COGS 13 Lecture 15 Slides.pdf#page=4|S4]])
 
----
+| Speaker | Transcribed turn |
+| --- | --- |
+| Dr | You've got some varicose veins haven't you |
+|  | (.) |
+| Dr | eh bit |
+|  | (2.3) |
+| > P | arghhh\*hhh(\*hm) |
+| Dr | is that sore when I do that? |
+| P | mhm hhum |
+|  | (.5) |
+| Dr | where do you feel: it? |
+|  | (.5) |
+| P | he:ragh: |
+|  | (.4) |
+| Dr | \*um |
+|  | (2.5) |
+| Dr | \*hhh (.) just stand up (.) Missus Delft (.) will you |
 
-## 3. Structural Architecture & Systems Dynamics
+Table copied from ([[COGS 13 Lecture 15 Slides.pdf#page=4|S4]]).
 
-```mermaid
-graph TD
-    A["Field Methods & Distributed Cognition"] --> B["Institutional Interaction Heath 1989"]
-    A --> C["Expressive Public Behavior Goffman 1978"]
-    A --> D["Professional Vision Goodwin"]
+The doctor never responds with sympathy such as "I am so sorry you are in pain, I am not going to examine you anymore". ([[COGS 13 Lecture 15 Slides.pdf#page=4|S4]])
 
-    B --> B1["Medical Consultations & Pain Displays"]
-    B --> B2["Accountability & Recognizability"]
-    B --> B3["Psychotherapeutic Listening & Second Story Suppression"]
+## Sacks: why a therapist doesn't tell a second story
 
-    C --> C1["Turns at Talk Structure"]
-    C --> C2["Taboo of Public Self-Talk"]
-    C --> C3["Ritualized Response Cries E.g. Spill Cry, Pain Cry"]
+In settings like AA, people tell a series of similar stories and come to see that they are all in the same boat. The therapist does not respond to a patient's story by saying they had the same experience. The question is why a psychotherapist would not produce a second story in response to a first story. ([[COGS 13 Lecture 15 Slides.pdf#page=5|S5]])
 
-    D --> D1["Coding Munsell Chart Token vs Type"]
-    D --> D2["Highlighting & Graphic Representations"]
-    D --> D3["Contested Vision Expert Testimony Rodney King Trial"]
-```
+A second story is how you show that you understand the emotional experience of the storyteller. A psychotherapist, though, has to listen, and in therapy listening means hearing without being reminded of one's own experiences. This is very hard to teach and learn. ([[COGS 13 Lecture 15 Slides.pdf#page=6|S6]])
 
----
+## Goffman (1978): response cries
 
-## 4. Quantitative & Statistical Formalism
-*(Note: No formal mathematical equations or statistical algorithms are presented in the source slide deck for Lecture 15. The analysis relies entirely on qualitative ethnomethodological, conversational-analytic, and discursive frameworks.)*
+### Talk is housed in turns
 
----
+Utterances are not housed in paragraphs but in turns at talk. This makes talking to yourself look odd, and possibly like a sign of a mental problem. Children do talk to themselves, or to imaginary friends. ([[COGS 13 Lecture 15 Slides.pdf#page=7|S7]])
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+The general rule is not to talk to yourself in public. Adults sometimes do, though: when they lose somebody and emotions are overwhelming, when podium speakers go through technical trouble, when driving a bus or taxi or a normal car, and while picking things up from the floor. ([[COGS 13 Lecture 15 Slides.pdf#page=8|S8]])
 
-> [!question] Drill 1: Medical Interactions and Pain Displays
-> According to Heath (1989), why does a patient's expression of pain during a doctor's visit differ fundamentally from expressing pain to a friend?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The patient's expression of pain is mediated by the institutional interaction and the specific roles of the participants. While a friend offers an empathic reaction, a doctor operates under task-oriented constraints focused on clinical diagnosis. Furthermore, patients must navigate the structural problem of *accountability and recognizability*—translating subjective internal feelings into publicly accountable displays suited for an institutional medical encounter.
+### What a response cry is
 
----
+> [!definition] Response cry
+> An exclamatory interjection that is not a full-fledged word, such as "Oops!" ([[COGS 13 Lecture 15 Slides.pdf#page=9|S9]])
 
-> [!question] Drill 2: Therapeutic Listening
-> Why must a psychotherapist avoid producing "second stories" in response to a patient's narrative, unlike speakers in ordinary everyday conversation?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** In ordinary conversation, second stories are used to show emotional understanding by linking the teller's experience to one's own. However, psychotherapeutic listening requires hearing the patient *without* being reminded of or projecting one's own personal experiences. Therapists must maintain an uncompromised focus on the patient's internal world without co-opting the narrative arc with personal autobiographical anecdotes.
+Asked why they produce them, people answer that it is a bursting of normal restraints, a flooding up of previously contained feelings. The open question is whether people's subjective beliefs about how and why they do what they do should be trusted. ([[COGS 13 Lecture 15 Slides.pdf#page=9|S9]])
 
----
+### Kinds of response cry
 
-> [!question] Drill 3: Goffman's Response Cries
-> Are Goffman’s "response cries" (such as *Oops!* or *Ouch!*) best understood as unmediated internal physiological reflexes, and what evidence supports this conclusion?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** No. While folk psychology treats response cries as pure "bursts of normal restraints" or internal feelings flooding up, Goffman argues they are *ritualized expressions* actively elicited by being in a social situation and being observed. They are communicative, socially organized displays deployed in public view rather than isolated internal events.
+| Kind | Example and trigger |
+| --- | --- |
+| Transition display | Moving from a hot room to a cold one: Ahh! Phew! |
+| Spill cry | Oops, woops! Usually after we lose control of something |
+| Threat startle | Eek! Yipe! In response to something that startles us |
+| Revulsion sounds | Eeuw! |
+| Strain grunt | Lifting or pushing something heavy |
+| Pain cry | Ouch! Oww! Or Dr. Rossano's Ahia! |
+| Sexual moan | No example given |
+| Floor cues | Swearing in response to news |
 
----
+Table copied from ([[COGS 13 Lecture 15 Slides.pdf#page=10|S10]]).
 
-> [!question] Drill 4: Goodwin’s Professional Vision
-> What are the three primary discursive practices through which Goodwin defines "professional vision," and what is the primary function of "coding"?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The three practices are **Coding**, **Highlighting**, and **Producing Material (Graphic) Representations**. The primary function of *coding* is to apply classificatory schemes (such as the Munsell color chart for soil) that act as conceptual lenses, transforming continuous, messy real-world phenomena into discrete *tokens of particular types*, thereby enabling systematic comparison, quantification, and institutional analysis.
+> [!warning] Common confusion
+> Response cries are to be seen as ritualized expressions, and they are elicited by being in a social situation, by being observed, even though people describe them as a bursting of normal restraints. ([[COGS 13 Lecture 15 Slides.pdf#page=9|S9]], [[COGS 13 Lecture 15 Slides.pdf#page=10|S10]])
+
+Goffman's invitation to linguists is to broaden their net of investigation to these kinds of linguistic objects. ([[COGS 13 Lecture 15 Slides.pdf#page=10|S10]])
+
+## Goodwin: professional vision
+
+A YouTube link for the Goodwin professional vision video is provided. ([[COGS 13 Lecture 15 Slides.pdf#page=11|S11]])
+
+Goodwin examines two professional contexts: archaeological field excavations and legal argumentation in the Rodney King trial. The guiding question is how people get professional vision, that is, how they are trained into seeing things according to their profession. There are three main practices: coding, highlighting, and producing material (graphic) representations. ([[COGS 13 Lecture 15 Slides.pdf#page=12|S12]])
+
+Video recordings matter because they let you look back at the details of social interaction. Transcription of talk and of body activity is an issue here too. ([[COGS 13 Lecture 15 Slides.pdf#page=13|S13]])
+
+### Two slides on dogs: productivity and displacement
+
+"Productivity?" is followed by equivalences: bone water = ice, eye help = medicine, candy stranger = experimenter, etc. ([[COGS 13 Lecture 15 Slides.pdf#page=14|S14]])
+
+> [!figure] Screenshot: ambulance caption over a living room with floor buttons
+> A video frame of a living room with a cluster of buttons on the floor and an ambulance graphic captioned with a note that an ambulance has stopped outside the house ([[COGS 13 Lecture 15 Slides.pdf#page=14|S14]])
+
+> [!figure] Photo and video frame: a dog beside the floor buttons
+> A photo of a dog standing next to the same kind of button mat, and a frame from a video with a caption beginning with the words We'll go walk a. ([[COGS 13 Lecture 15 Slides.pdf#page=15|S15]])
+
+No explanation is given of what productivity and displacement mean here or how the examples demonstrate them. ([[COGS 13 Lecture 15 Slides.pdf#page=15|S15]])
+
+### Coding
+
+A coding scheme creates a series of lenses through which we see the world. By creating TYPES, it renders behaviors and actions TOKENS of particular types. It also allows comparison and quantification. ([[COGS 13 Lecture 15 Slides.pdf#page=16|S16]])
+
+> [!example] Worked example: the Munsell Chart
+> The Munsell Chart reduces the dynamics of the decision process to an orderly set of color types. A specific color of dirt is compared against it and categorized. ([[COGS 13 Lecture 15 Slides.pdf#page=16|S16]])
+
+> [!figure] Chart: Munsell soil color chart
+> A grid of color swatches arranged by chroma and value, from light tans down to near-black browns, with dark green swatches in the lower rows. ([[COGS 13 Lecture 15 Slides.pdf#page=16|S16]])
+
+Codification is key for Western science, but it has a cost. It focuses attention on outcomes rather than dynamic processes: how the world is rather than how it gets there. It also fosters a belief in discrete structures and categories that are often not discrete but sit on a continuum, or have no reason to be the way they are (no ontological necessity). Middle Class is the example. ([[COGS 13 Lecture 15 Slides.pdf#page=17|S17]], [[COGS 13 Lecture 15 Slides.pdf#page=18|S18]])
+
+### Highlighting and the rest of Goodwin's agenda
+
+Human activity occurs in a very complicated perceptual field. Highlighting makes relevant phenomena salient and at the same time helps classify them: as an archaeological feature rather than an irrelevant patch of color in the dirt, or as an aggressive movement. Highlighting links relevant features of a setting to the activity performed there. ([[COGS 13 Lecture 15 Slides.pdf#page=20|S20]])
+
+Further topics in Goodwin's agenda:
+
+- Graphic representation and inscriptions.
+- Conditional relevance, which lets us see when somebody is making a mistake if we treat decision making and interpretation as a dynamic process. ([[COGS 13 Lecture 15 Slides.pdf#page=19|S19]])
+- Contested vision and the role of expert testimony.
+- An ethnography of seeing in coding "aggression" in the Rodney King trial. ([[COGS 13 Lecture 15 Slides.pdf#page=19|S19]])
+- Speaking as a professional.
+
+([[COGS 13 Lecture 15 Slides.pdf#page=19|S19]])
+
+The take-home message about training, learning and human activities is the display of expertise. ([[COGS 13 Lecture 15 Slides.pdf#page=20|S20]])
+
+## Know for the exam
+
+- [ ] Explain why a doctor's reaction to a pain display differs from a friend's, and what "institutional roles" adds. ([[COGS 13 Lecture 15 Slides.pdf#page=2|S2]])
+- [ ] Explain the patient's problem of displaying pain: epistemic right, accountability and recognizability. ([[COGS 13 Lecture 15 Slides.pdf#page=3|S3]])
+- [ ] Give the point about noticing what is missing, using the doctor's lack of empathy in Fragment 1. ([[COGS 13 Lecture 15 Slides.pdf#page=4|S4]])
+- [ ] Explain why a psychotherapist does not tell a second story. ([[COGS 13 Lecture 15 Slides.pdf#page=6|S6]])
+- [ ] Define response cries and name the types with examples. ([[COGS 13 Lecture 15 Slides.pdf#page=10|S10]])
+- [ ] Say why response cries are not simply a bursting of restraints. ([[COGS 13 Lecture 15 Slides.pdf#page=9|S9]], [[COGS 13 Lecture 15 Slides.pdf#page=10|S10]])
+- [ ] Name Goodwin's three practices for professional vision. ([[COGS 13 Lecture 15 Slides.pdf#page=12|S12]])
+- [ ] Explain types and tokens, and give the Munsell Chart example. ([[COGS 13 Lecture 15 Slides.pdf#page=16|S16]])
+- [ ] State the two problems with codification. ([[COGS 13 Lecture 15 Slides.pdf#page=17|S17]])
+- [ ] Describe highlighting and the take-home message of display of expertise. ([[COGS 13 Lecture 15 Slides.pdf#page=20|S20]])

@@ -1,114 +1,87 @@
-# COGS 13 — Lecture 01: Field Methods: Studying Cognition in the Wild
+# COGS 13 Lecture 01: Field Methods: Studying Cognition in the Wild
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture introduces the foundational epistemological and methodological frameworks for studying human and animal cognition in naturalistic settings ("in the wild"). It contrasts traditional reductionist scientific paradigms with naturalistic field methods, emphasizing systematic observation, measurement, and experimental intervention. Key topics include the integration of diverse behavioral sciences (ethology, developmental psychology, ethnography, and conversation analysis), the Unique Adequacy Requirement of methods, the tension between emic (insider) and etic (outsider) perspectives, the Etcetera Problem in description, and the epistemological value of topological versus topographical modeling in cognitive science.
+## What this lecture is about
 
----
+This opening lecture sets up the course. It defines science and the scientific method ([[COGS 13 Lecture 01 Slides.pdf#page=2|S2]], [[COGS 13 Lecture 01 Slides.pdf#page=4|S4]]), places cognitive science among its parent disciplines ([[COGS 13 Lecture 01 Slides.pdf#page=5|S5]]), and lists the methods the class will cover ([[COGS 13 Lecture 01 Slides.pdf#page=6|S6]]). It then states the course goal: learning to investigate problems in their natural settings ([[COGS 13 Lecture 01 Slides.pdf#page=7|S7]]). The last part introduces methodological issues and uses maps as a metaphor for theories ([[COGS 13 Lecture 01 Slides.pdf#page=9|S9]], [[COGS 13 Lecture 01 Slides.pdf#page=10|S10]], [[COGS 13 Lecture 01 Slides.pdf#page=11|S11]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Science and the scientific method
 
-### 1.1 Epistemology of Science and the Scientific Method
-- **Definition of Science:** Grounded in the Oxford English Dictionary as the systematic study of the structure and behavior of the physical and natural world through observation and experiment `(Slides 2–4)`.
-- **Philosophical Interpretations of Science:**
-  - Richard Feynman: Science is framed as "the belief in the ignorance of experts," highlighting an epistemological stance of perpetual skepticism and falsifiability `(Slide 3)`.
-  - Robert Pirsig: The core purpose of the scientific method is operationalized as a safeguard—"to make sure Nature hasn't misled you into thinking you know something you don't actually know" `(Slide 3)`.
-- **Methodological Core:** Characterized since the 17th century by systematic observation, measurement, experimentation, and the continuous formulation, testing, and modification of hypotheses `(Slide 4)`.
+Science is the intellectual and practical activity that systematically studies the structure and behavior of the physical and natural world through observation and experiment ([[COGS 13 Lecture 01 Slides.pdf#page=2|S2]]).
 
-### 1.2 Scope and Multidisciplinary Integration of Cognitive Science
-- **Historical Anchor:** Draws upon George A. Miller's 2003 perspective on cognitive science as a collaborative, interdisciplinary matrix `(Slide 5)`.
-- **Methodological Arsenal of the Course:** The study of cognition in the wild integrates `(Slide 6)`:
-  - Ethology and Primatology (animal behavior)
-  - Developmental Psychology
-  - Ethnography
-  - Conversation Analysis
-  - Interviews and Surveys
-  - Observational Methods
+> [!definition] Scientific method
+> A method or procedure that has characterized natural science since the 17th century, consisting in systematic observation, measurement, and experiment, and the formulation, testing, and modification of hypotheses ([[COGS 13 Lecture 01 Slides.pdf#page=4|S4]]).
 
-### 1.3 Core Goals of Field Methods
-- **Investigative Aim:** To learn how to investigate complex cognitive problems directly within their natural, ecological settings `(Slide 7)`.
-- **Analytical Pipeline:** 
-  1. Document, quantify, and summarize naturalistic observations `(Slide 7)`.
-  2. Identify actionable interventions and practical solutions `(Slide 7)`.
-  3. Cultivate a paradigm shift: teaching researchers how to look at the world in a novel, more sophisticated, and fine-grained manner `(Slide 7)`.
+The definition names systematic observation, measurement, and experiment, and the formulation, testing, and modification of hypotheses ([[COGS 13 Lecture 01 Slides.pdf#page=4|S4]]).
 
-### 1.4 Analytical Lenses: Compositional vs. Holistic
-- **Comparative Framework:** Illustrated via artistic contrasts (e.g., Keith Haring's dynamic composition vs. Ursus Wehrli's meticulous, deconstructive sorting/tidying art) `(Slide 8)`. 
-- **Cognitive Implication:** Demonstrates the tension between reductionist decomposition (breaking phenomena down into constituent parts) and holistic preservation of context (analyzing behavior as it naturally unfolds within a system).
+Two quotations frame the attitude behind this. Feynman: science is the belief in the ignorance of experts. Pirsig: the scientific method exists so that Nature doesn't mislead you into thinking you know something you don't ([[COGS 13 Lecture 01 Slides.pdf#page=3|S3]]). Not explained in lecture beyond the quotations themselves.
 
-### 1.5 Methodological Challenges in Fieldwork
-- **Unique Adequacy Requirement:** Formulated by Garfinkel and Wieder (1992), dictating that methods used to study a setting must be adequate to the unique organizational and practical realities of the phenomenon being studied `(Slide 9)`.
-- **Emic vs. Etic Perspectives:** The fundamental methodological dichotomy between the *emic* (subject/insider perspective, focusing on local meaning) and the *etic* (observer/outsider perspective, applying universal or external analytical categories) `(Slide 9)`.
-- **Participant Observation Challenge:** The epistemological and social complexities of "becoming a member" of the studied community `(Slide 9)`.
-- **The Etcetera Problem:** The infinite regress and inherent incompleteness of social and behavioral description; every description leaves open an endless "and so on" (*etcetera*) that can never be fully exhausted by an observer `(Slide 9)`.
+## Where cognitive science sits
 
-### 1.6 Modeling Cognition: Maps and Theories
-- **Historical Artifact Example:** The *Tabula Peutingeriana* (a 1st-century Roman road network map, 1 x 21 feet) serves as an epistemological heuristic: **"A tool can be helpful, even if it is flawed in many respects"** `(Slide 10)`.
-- **Topological vs. Topographical Distinction:** The lecture closes by questioning whether current theories of the evolution or development of cognitive abilities operate more like topological maps (focusing on spatial/relational connectivity and invariant properties) or topographical maps (focusing on precise physical contours, elevations, and absolute features) `(Slide 11)`.
+> [!figure] Diagram: cognitive science in 1978 (from Miller, 2003)
+> A hexagon with six disciplines at its corners: Philosophy, Linguistics, Anthropology, Neuroscience, Computer science and Psychology. Each line joining two disciplines represents interdisciplinary inquiry that already existed in 1978. A teal triangle is shaded over the Psychology, Computer science and Neuroscience corners. What the shading marks is not explained in lecture. ([[COGS 13 Lecture 01 Slides.pdf#page=5|S5]])
 
----
+The point to take is that cognitive science is built from several disciplines and the links between them ([[COGS 13 Lecture 01 Slides.pdf#page=5|S5]]).
 
-## 2. Key Terminology & Comparative Taxonomy
+## What this class covers
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Science** | The intellectual and practical activity encompassing the systematic study of the structure and behavior of the physical and natural world through observation and experiment `(Slide 2)`. |
-| **Scientific Method** | A procedure consisting of systematic observation, measurement, experiment, and the iterative formulation, testing, and modification of hypotheses `(Slide 4)`. |
-| **Unique Adequacy Requirement** | A methodological principle established by Garfinkel and Wieder (1992) stating that observer methods must be adequate to the unique, locally produced order of the phenomenon under investigation `(Slide 9)`. |
-| **Emic Perspective** | The insider or subject-oriented perspective, focusing on how local actors understand, categorize, and experience their own social and cognitive world `(Slide 9)`. |
-| **Etic Perspective** | The outsider or observer-oriented perspective, applying external, cross-cultural, or theoretical analytical categories to examine behavior `(Slide 9)`. |
-| **The Etcetera Problem** | The philosophical and methodological problem inherent in description, whereby accounts are perpetually incomplete because social actions rely on an unstated, infinite background of shared understandings (*etcetera*) `(Slide 9)`. |
-| **Topological Mapping** | A structural representation focusing on connectivity, spatial relationships, and relational invariants rather than metric precision or physical scale `(Slide 11)`. |
-| **Topographical Mapping** | A detailed structural representation focusing on exact physical contours, absolute elevations, and surface features of a terrain `(Slide 11)`. |
+The methods and fields the class draws on ([[COGS 13 Lecture 01 Slides.pdf#page=6|S6]]):
 
----
+- Study of animal behavior (ethology and primatology)
+- Developmental psychology
+- Ethnography
+- Conversation analysis
+- Interviews
+- Surveys
+- Observational methods
 
-## 3. Structural Architecture & Systems Dynamics
+None of these is defined here.
 
-```mermaid
-graph TD
-    A["Scientific Inquiry in Cognition"] --> B["Traditional Laboratory Methods"]
-    A --> C["Field Methods in the Wild"]
-    
-    C --> D["Observational & Ethnographic Tools"]
-    C --> E["Analytical Challenges"]
-    
-    D --> D1["Ethology & Primatology"]
-    D --> D2["Conversation Analysis"]
-    D --> D3["Interviews & Surveys"]
-    D --> D4["Developmental Psychology"]
-    
-    E --> E1["Emic vs Etic Perspectives"]
-    E --> E2["Unique Adequacy Requirement"]
-    E --> E3["The Etcetera Problem"]
-    
-    E1 --> F["Goal: Fine-Grained Ecological Understanding & Intervention"]
-    E2 --> F
-    E3 --> F
-```
+## The goal
 
----
+The course aims to teach you ([[COGS 13 Lecture 01 Slides.pdf#page=7|S7]]):
 
-## 4. Quantitative & Statistical Formalism
-*(Note: No formal mathematical, statistical, or quantitative equations are introduced in Lecture 01 source slides. Epistemological and qualitative frameworks take precedence.)*
+1. to investigate problems in their natural settings;
+2. to document, quantify and summarize observations;
+3. to identify possible interventions or solutions;
+4. ultimately, to look at the world in a novel, more sophisticated and fine-grained manner ([[COGS 13 Lecture 01 Slides.pdf#page=7|S7]]).
 
----
+## Ways of looking: compositional vs. holistic
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+> [!figure] Artwork: Keith Haring and Ursus Wehrli
+> Two artworks under the heading "Compositional vs. Holistic". The upper one, by Keith Haring, is a dense, colorful tangle of shapes and faces. The lower one, by Ursus Wehrli, shows items sorted into columns by color. Which one illustrates which term is not explained in lecture. ([[COGS 13 Lecture 01 Slides.pdf#page=8|S8]])
 
-> [!question] Drill 1: Epistemology and Scientific Intent
-> According to Robert Pirsig's characterization cited in the lecture, what is the fundamental, underlying purpose of the scientific method?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The real purpose of the scientific method is to **make sure Nature hasn't misled you into thinking you know something you don't actually know** `(Slide 3)`. This underscores science as an active corrective against cognitive biases and false certainties.
+## Methodological issues
 
-> [!question] Drill 2: Methodological Challenges in Ethnography
-> A researcher studying a remote linguistic community attempts to record everyday interactions. However, they realize that every descriptive transcript they produce leaves out endless background assumptions and unspoken contextual rules that participants take for granted. Which specific theoretical problem from Lecture 1 does this illustrate?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** This illustrates **The Etcetera Problem** `(Slide 9)`. The Etcetera Problem highlights the intrinsic incompleteness of description, noting that social actions rely on an unstated, infinite background of shared understandings that an observer can never fully exhaust.
+Four issues to keep in mind ([[COGS 13 Lecture 01 Slides.pdf#page=9|S9]]):
 
-> [!question] Drill 3: Comparative Methodological Frameworks
-> Define the "Unique Adequacy Requirement" in the context of studying cognition in the wild, and identify its original authors.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** Formulated by **Garfinkel and Wieder (1992)**, the Unique Adequacy Requirement dictates that the methods used by a researcher must be uniquely adequate to the organizational, practical, and local realities of the phenomenon being studied, rather than imposing external, ill-fitting frameworks onto the data `(Slide 9)`.
+| Issue | Detail |
+| --- | --- |
+| Unique adequacy requirement for methods | Attributed to Garfinkel and Wieder, 1992 ([[COGS 13 Lecture 01 Slides.pdf#page=9\|S9]]) |
+| Emic vs. etic perspective | Subject perspective vs. observer perspective ([[COGS 13 Lecture 01 Slides.pdf#page=9\|S9]]) |
+| Becoming a member | Listed with no explanation ([[COGS 13 Lecture 01 Slides.pdf#page=9\|S9]]) |
+| Problem with description | Called the "Etcetera Problem" ([[COGS 13 Lecture 01 Slides.pdf#page=9\|S9]]) |
+
+> [!warning] Common confusion
+> Emic is the subject's perspective; etic is the observer's perspective ([[COGS 13 Lecture 01 Slides.pdf#page=9|S9]]). Keep the two from swapping.
+
+## Theories as maps
+
+> [!figure] Image: Tabula Peutingeriana
+> A very long, narrow Roman map from the 1st century representing the road network, 1 x 21 feet, shown whole and in close-up with a modern overlay of the routes. ([[COGS 13 Lecture 01 Slides.pdf#page=10|S10]])
+
+The lesson drawn from this map: a tool can be helpful, even if it is flawed in many respects ([[COGS 13 Lecture 01 Slides.pdf#page=10|S10]]).
+
+> [!figure] Image: a transit-style schematic map beside a shaded-relief terrain map
+> A transit-style schematic map on the left and a shaded-relief terrain map on the right, under the single title "Topological vs. Topographical". The question posed: are our current theories of evolution or development of cognitive abilities more like topological or topographical maps? No answer is given. ([[COGS 13 Lecture 01 Slides.pdf#page=11|S11]])
+
+Borges's story on exactitude in science imagines cartographers who make a map of the Empire the size of the Empire, coinciding point for point with it. Later generations judge that map useless and abandon it to the weather ([[COGS 13 Lecture 01 Slides.pdf#page=12|S12]]). Its link to the rest of the material is not explained in lecture.
+
+## Know for the exam
+
+- [ ] Define science and the scientific method, including the hypothesis cycle ([[COGS 13 Lecture 01 Slides.pdf#page=2|S2]], [[COGS 13 Lecture 01 Slides.pdf#page=4|S4]]).
+- [ ] Name the six disciplines in the 1978 picture of cognitive science ([[COGS 13 Lecture 01 Slides.pdf#page=5|S5]]).
+- [ ] List the methods and fields the class covers ([[COGS 13 Lecture 01 Slides.pdf#page=6|S6]]).
+- [ ] State the course goals ([[COGS 13 Lecture 01 Slides.pdf#page=7|S7]]).
+- [ ] Distinguish emic from etic perspectives, and name the other issues on the list ([[COGS 13 Lecture 01 Slides.pdf#page=9|S9]]).
+- [ ] Explain the point of the Tabula Peutingeriana example ([[COGS 13 Lecture 01 Slides.pdf#page=10|S10]]).
+- [ ] State the topological vs. topographical question about theories ([[COGS 13 Lecture 01 Slides.pdf#page=11|S11]]).
