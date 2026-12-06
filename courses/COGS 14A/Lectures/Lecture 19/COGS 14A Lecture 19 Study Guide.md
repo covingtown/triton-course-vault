@@ -1,112 +1,154 @@
-# COGS 14A — Lecture 19: Within-Groups Designs
+# COGS 14A Lecture 19: Within-groups designs
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture explores **within-groups (within-subjects / dependent measures) experimental designs**, comparing them against traditional between-groups paradigms. In within-groups designs, every participant experiences all levels of the independent variable, effectively serving as their own control. This architectural choice eliminates subject-variable error variance and boosts statistical power, reducing the risk of Type II errors. However, within-groups designs introduce unique methodological challenges, specifically **demand characteristics** and **carryover (order) effects** (such as practice and fatigue effects). The lecture lays the groundwork for pretest-posttest designs, repeated-measures designs, and mixed designs, while foreshadowing quasi-experimental and pre-experimental methodologies.
+## What this lecture is about
 
----
+A controlled experiment can compare conditions by giving each condition its own group of people (between-groups) or by having every participant experience every condition (within-groups, also called within-subjects or dependent measures). Within-groups designs make each participant their own control, which cuts error variability and the number of participants needed ([[COGS 14A Lecture 19 Slides.pdf#page=8|S8]]). They come in two key forms, pretest-posttest and repeated measures ([[COGS 14A Lecture 19 Slides.pdf#page=11|S11]]), and they bring their own problems: demand characteristics and carryover effects ([[COGS 14A Lecture 19 Slides.pdf#page=21|S21]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Starting point: between-groups designs
 
-### Foundations of Experimental Designs: Between-Groups vs. Within-Groups (Slides 5–8)
-- **Between-Groups Requirements**: Controlled between-groups (between-subjects or independent-groups) experiments require two strict conditions (Slides 5, 7):
-  1. The groups (e.g., control vs. experimental) must be **equivalent** before manipulating the independent variable.
-  2. The experimental design must be **free of confounds** to allow valid causal inferences between the independent and dependent variables.
-- **Between-Groups Trade-offs**: While simple and straightforward with no carryover effects, they require separate groups of participants for each level, increase attrition vulnerability, and suffer from **subject variables** (sex, age, motivation) creating nuisance variance and inflating error terms (Slide 6).
-- **Within-Groups Architecture**: In within-subjects (dependent measures) designs, **all participants experience all levels of the independent variable**, meaning each participant acts as their own control (Slide 8). This eliminates inherent differences in subject variables, greatly reduces error variability, and requires fewer total participants—making it critical for specialized populations or expensive protocols (Slide 8).
+A controlled between-groups experiment (also called between-subjects or independent-groups) has two requirements ([[COGS 14A Lecture 19 Slides.pdf#page=5|S5]]):
 
-### Statistical Mechanics & Error Variance Reduction (Slides 9–10)
-- **General Group Comparison Formula**: The foundational ratio comparing experimental variability to error variability is expressed as (Slide 9):
-  $$\frac{\text{Difference between groups}}{\text{Within-group difference}} = \frac{\text{Effect of independent variable} + \text{Error}}{\text{Error}}$$
-- **Variance Subtraction**: Statistical tests for within-subjects experiments actively subtract common individual variability (Slide 10). By driving error variance down, the researcher increases the likelihood of detecting a true effect (if one exists), directly **decreasing the probability of a Type II error (a "miss")** while holding Type I error at alpha ($\alpha = 5\%$) (Slide 10).
+1. The groups being compared must be equivalent before the independent variable is manipulated ([[COGS 14A Lecture 19 Slides.pdf#page=5|S5]]).
+2. The design must be free of confounds, as far as practical, because confounds can influence the dependent variable and interfere with interpreting the result ([[COGS 14A Lecture 19 Slides.pdf#page=5|S5]]).
 
-### Core Taxonomies of Within-Subjects Designs (Slides 11–14)
-- **1. Pretest-Posttest Design**: Participants are measured once before the independent variable is manipulated and once after (one order, one measure) (Slide 11). Common in therapeutic, training, and clinical studies where treatments (e.g., drug administration, reading programs) yield lasting effects (Slides 12–13).
-- **2. Repeated-Measures Design**: Multiple measures are collected from each participant across various conditions or blocks of stimuli in any order (Slides 11, 14, 15). This is the standard paradigm in cognitive science, allowing thousands of trials (e.g., EEG/ERP recordings, Stroop interference tasks) per subject across multiple independent variable levels (Slides 15–17).
-- **3. Mixed Designs (Cross-Over Repeated Measures)**: Combines within-subjects repeated measures with between-groups random assignment (e.g., half the participants experience Level 1 then Level 2 of a drug condition, while the other half experience Level 2 then Level 1) (Slide 18).
+If either requirement fails, you cannot make a valid causal inference between the independent and dependent variables ([[COGS 14A Lecture 19 Slides.pdf#page=5|S5]]). In the example, two samples of 30 students are drawn from a population of 33,792 UCSD undergraduates; each sample gets different levels of the independent variable and no one gets both ([[COGS 14A Lecture 19 Slides.pdf#page=7|S7]]).
 
-### Methodological Vulnerabilities in Within-Subjects Studies (Slides 21–24)
-- **Demand Characteristics**: Because participants are repeatedly exposed to experimental stimuli over extended periods, they have increased opportunities to deduce the underlying experimental hypothesis and alter their behavior accordingly (Slide 22). **Mitigation strategies** include utilizing filler trials ("standards") to distract participants or designing complex primary tasks while isolating the core dependent measure of interest (Slide 22).
-- **Carryover Effects (Order Effects)** (Slide 23):
-  - **Practice Effects**: Participants improve as they gain familiarity with a task. Early blocks/trials may show degraded performance compared to later trials, especially in difficult paradigms like flanker tasks.
-  - **Fatigue Effects**: As participants progress through long or monotonous tasks, loss of attention and cognitive exhaustion cause performance to degrade progressively.
+| Advantages | Disadvantages |
+| --- | --- |
+| Each group is exposed to only one level of the independent variable, so causal effects and comparisons are straightforward ([[COGS 14A Lecture 19 Slides.pdf#page=6\|S6]]). | Each condition needs an additional group of participants ([[COGS 14A Lecture 19 Slides.pdf#page=6\|S6]]). |
+| Participating in only one condition lessens the chance of attrition ([[COGS 14A Lecture 19 Slides.pdf#page=6\|S6]]). | Demand characteristics may differ for each group ([[COGS 14A Lecture 19 Slides.pdf#page=6\|S6]]). |
+| It may be the only option when running participants in several conditions is impractical, such as taking different drugs for a curable disease or a training program with lasting effects ([[COGS 14A Lecture 19 Slides.pdf#page=6\|S6]]). | Keeping the groups independent may lead to different treatment ([[COGS 14A Lecture 19 Slides.pdf#page=6\|S6]]). |
+| | The people in the groups may be very different; subject variables (sex, age, motivation level and so on) can vary widely between groups, become nuisance variables and add error variance ([[COGS 14A Lecture 19 Slides.pdf#page=6\|S6]]). |
 
----
+## Within-groups designs and error variance
 
-## 2. Key Terminology & Comparative Taxonomy
+In a within-groups design all participants experience all levels of the independent variable, so each participant is their own control. This greatly reduces error variability by removing inherent differences in subject variables (sex, culture, background, age and so on), and it needs fewer participants than a between-groups design, which matters for work with patients or expensive studies ([[COGS 14A Lecture 19 Slides.pdf#page=8|S8]]).
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Between-Groups Design** | An experimental architecture where separate groups of participants are exposed to only one level of the independent variable each; requires rigorous random assignment to ensure baseline equivalence and control nuisance subject variables. |
-| **Within-Groups Design** | An experimental design where every participant experiences all levels of the independent variable, functioning as their own control to eliminate subject-variable error variance and maximize statistical power. |
-| **Pretest-Posttest Design** | A within-groups design utilizing a single baseline measure taken before treatment administration, followed by a single post-treatment measure to evaluate lasting intervention effects. |
-| **Repeated-Measures Design** | A within-subjects paradigm where multiple measurements are collected from each participant across various conditions, blocks, or stimuli, extensively utilized in cognitive and neuroimaging research. |
-| **Mixed Design** | A hybrid experimental matrix combining within-subjects repeated measures with between-groups factors (e.g., cross-over drug administration studies). |
-| **Demand Characteristics** | Cues within an experimental setting that allow participants to figure out the hypothesis, risking artificial behavioral modifications; mitigated via filler trials and complex task structures. |
-| **Carryover (Order) Effects** | Methodological confounds where participation in an earlier experimental condition alters performance in subsequent conditions, encompassing both practice and fatigue effects. |
+Why this helps comes from how groups are compared. The general question is whether the variability between the groups is larger than the variability within the groups, and sampling error means the groups will almost always differ ([[COGS 14A Lecture 19 Slides.pdf#page=9|S9]]):
 
----
+$$\frac{Difference\ between\ groups}{Difference\ within\ groups} = \frac{Effect\ of\ independent\ variable + Error}{Error}$$
+([[COGS 14A Lecture 19 Slides.pdf#page=9|S9]])
 
-## 3. Structural Architecture & Systems Dynamics
+- *Difference between groups*: the gap between the group means, $\bar{X}_1$ and $\bar{X}_2$ ([[COGS 14A Lecture 19 Slides.pdf#page=9|S9]]).
+- *Difference within groups*: the variability inside each group ([[COGS 14A Lecture 19 Slides.pdf#page=9|S9]]).
+- *Effect of independent variable*: the part of the between-groups difference caused by the manipulation ([[COGS 14A Lecture 19 Slides.pdf#page=9|S9]]).
+- *Error*: the remaining variability, also called error variance ([[COGS 14A Lecture 19 Slides.pdf#page=9|S9]]).
+
+Controlled experiments keep the error term as low as possible ([[COGS 14A Lecture 19 Slides.pdf#page=9|S9]]).
+
+As error variance goes down, your chance of detecting a real effect (if one exists) goes up. In a between-groups study, group variances differ simply because of different individuals (sampling error and subject variables). The statistical tests for within-subjects experiments subtract the common variability, even when the distributions do not look very different. Reducing this variability decreases the chance of a Type II error (a "miss"), while the probability of a Type I error due to chance remains at alpha (5%). This makes within-subjects designs very desirable ([[COGS 14A Lecture 19 Slides.pdf#page=10|S10]]).
+
+> [!warning] Common confusion
+> Different designs use different statistical tests ([[COGS 14A Lecture 19 Slides.pdf#page=10|S10]]). Lower error in a within-subjects design reduces Type II errors; the Type I error rate stays at alpha ([[COGS 14A Lecture 19 Slides.pdf#page=10|S10]]).
+
+## Two key types of within-groups design
+
+1. **Pretest-posttest design:** participants are tested once before and once after the independent variable is manipulated (one order, one measure) ([[COGS 14A Lecture 19 Slides.pdf#page=11|S11]]).
+2. **Repeated-measures design:** more measures are taken from each participant (perhaps even with different recording methods), in any order ([[COGS 14A Lecture 19 Slides.pdf#page=11|S11]]). Most typically it means collecting a measure many times during a single experimental period. It can also include longitudinal designs, which track and measure participants over months or years ([[COGS 14A Lecture 19 Slides.pdf#page=11|S11]]).
+
+### Simple pretest-posttest designs
+
+The participant performs a task (for example an anxiety test) and the dependent measure is collected. A treatment is then applied, which manipulates the independent variable; it is usually something whose effects are lasting, such as training, drug administration or therapy. The participant performs the task again and the second measure is compared with the first. Usually only two measures are taken ([[COGS 14A Lecture 19 Slides.pdf#page=12|S12]]).
 
 ```mermaid
-graph TD
-    A["Experimental Research Design"] --> B["Between-Groups / Independent Measures"]
-    A --> C["Within-Groups / Dependent Measures"]
-    A --> D["Mixed Designs / Cross-Over"]
-    
-    C --> E["Pretest-Posttest Design"]
-    C --> F["Repeated-Measures Design"]
-    
-    E --> G["Measure 1 (Baseline)"]
-    G --> H["Treatment / Intervention"]
-    H --> I["Measure 2 (Post-Treatment)"]
-    
-    F --> J["Block 1 / Condition A"]
-    F --> K["Block 2 / Condition B"]
-    
-    C --> L["Vulnerabilities & Confounds"]
-    L --> M["Demand Characteristics"]
-    L --> N["Carryover / Order Effects"]
-    N --> O["Practice Effects"]
-    N --> P["Fatigue Effects"]
+flowchart LR
+    P["Population: μ = ?, σ = ?"] --> M1["Measure 1"]
+    M1 --> T["Treatment"]
+    T --> M2["Measure 2"]
 ```
+([[COGS 14A Lecture 19 Slides.pdf#page=12|S12]])
 
----
+Sample statistics are listed for each measure ([[COGS 14A Lecture 19 Slides.pdf#page=12|S12]]):
 
-## 4. Quantitative & Statistical Formalism
+| | Measure 1 | Measure 2 |
+| --- | --- | --- |
+| X1 | 102 | 92 |
+| X2 | 109 | 104 |
+| X3 | 118 | 98 |
+| Xn | 125 | 103 |
 
-- **Group Variance Ratio**:
-  $$\frac{\text{Difference between groups}}{\text{Within-group difference}} = \frac{\text{Effect of independent variable} + \text{Error}}{\text{Error}}$$
-- **Statistical Error Reduction**:
-  $$\text{Var}_{\text{within-subjects}} = \text{Var}_{\text{total}} - \text{Var}_{\text{between-subjects}}$$
-  *(Subtracting common individual variability decreases the error term, reducing Type II error probability ($\beta$) while maintaining Type I error at $\alpha = 0.05$)* (Slide 10).
 
----
+This is a common design for therapeutic studies. Each person can be studied in isolation but analyzed with the group. The example tests a reading program on a specific group of people, measuring reading performance with a test before and after treatment ([[COGS 14A Lecture 19 Slides.pdf#page=13|S13]]).
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+> [!figure] Line graph: standard test scores before and after a 9-week reading program
+> Standard test scores are plotted, with a normal-range-of-performance band near the top. Scores are flat in a "Special Ed" period before a shaded 9-week intensive program, then rise steeply to the pretest-to-posttest comparison points circled in red (Pre-Treatment Test, Post-Treatment Test). The point of the figure is a before/after comparison on the same people. ([[COGS 14A Lecture 19 Slides.pdf#page=13|S13]])
 
-> [!question] Drill 1: Statistical Power & Error Variance
-> Why does shifting from a between-groups design to a within-groups design reduce the probability of a Type II error (a "miss"), and how does this impact Type I error?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** In a within-groups design, each participant experiences all levels of the independent variable, serving as their own control. This eliminates baseline differences caused by subject variables (e.g., age, sex, motivation). Mathematically, statistical tests for within-subjects designs subtract this common individual variability from the error term. Because the error variance ($\text{Error}$) in the denominator of the test statistic is reduced, the sensitivity of the test increases, making it easier to detect a true experimental effect and lowering Type II error ($\beta$). The probability of a Type I error ($\alpha$) remains fixed at the designated alpha level (e.g., 5%) (Slide 10).
+### Repeated measures
 
----
+Participants undergo all conditions (levels) of the independent variable, and this can be done in any order. This is extremely common in Cognitive Science studies. Different stimuli may have different levels of the independent variable, and you collect a measure (for example reaction time) to each stimulus ([[COGS 14A Lecture 19 Slides.pdf#page=14|S14]]).
 
-> [!question] Drill 2: Methodological Choice in Clinical Trials
-> A pharmaceutical company is conducting clinical trials to test a new antibiotic for strep throat compared against an older existing drug (Slides 19–20). Explain why a within-groups repeated-measures design is inappropriate for this specific scenario, and identify the correct design.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** A repeated-measures within-group design is inappropriate because administering the first drug (either the new or old antibiotic) successfully cures the strep throat infection. Once cured, the participant no longer has the condition, making it impossible to subsequently administer the second drug to the same individual. Therefore, a **between-groups design** must be used, where different groups of participants receive only one drug each (Slide 20).
+```mermaid
+flowchart LR
+    P["Population: μ = ?, σ = ?"] --> PS["Pre-screen"]
+    PS --> B1["Block 1: Stimulus 1, Stimulus 2, Stimulus 3 ... Stimulus n"]
+    B1 --> MB1["Measure 1, Measure 2, Measure 3 ... Measure n"]
+    MB1 --> B2["Block 2: Stimulus 1, Stimulus 2, Stimulus 3 ... Stimulus n"]
+    B2 --> MB2["Measure 1, Measure 2, Measure 3 ... Measure n"]
+```
+([[COGS 14A Lecture 19 Slides.pdf#page=14|S14]])
 
----
+**Example: the Stroop experiment (1929).** Potential responses to a task often conflict. When this happens you must inhibit one response, which takes time and cognitive resources ([[COGS 14A Lecture 19 Slides.pdf#page=15|S15]]).
 
-> [!question] Drill 3: Identifying Confounds in Repeated Measures
-> A cognitive scientist designs a repeated-measures experiment where participants complete 50 consecutive blocks of a demanding flanker task. By block 45, participants' reaction times are significantly faster, but their error rates spike drastically. What two distinct carryover effects are operating here, and what methodological risks do they pose?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The two operating carryover (order) effects are:
-> > 1. **Practice effects**: Participants grew progressively faster as they gained familiarity and motor skill with the flanker task over the blocks.
-> > 2. **Fatigue effects**: By block 45, the prolonged, repetitive nature of the task induced cognitive exhaustion and loss of attention, driving up error rates.
-> > 
-> > These order effects confound the independent variable by making task position (early vs. late blocks) an uncontrolled extraneous variable that systematically alters dependent measures (Slides 23–24).
+- Independent variable: some displayed colors match the text (the word blue in blue); others do not match ([[COGS 14A Lecture 19 Slides.pdf#page=15|S15]]).
+- Dependent variable: the time it takes to state the color of the display, not the word ([[COGS 14A Lecture 19 Slides.pdf#page=15|S15]]).
+- Hypothesis: mismatching items take longer than matching items ([[COGS 14A Lecture 19 Slides.pdf#page=15|S15]]).
+- Confounds listed: the participant is color-blind, has practiced, or English is not their primary language ([[COGS 14A Lecture 19 Slides.pdf#page=15|S15]]).
+
+**Many measures, many conditions.** You can test different levels of (perhaps several) independent variables in the same individual, and take many measures at each level. This allows many comparisons of stimuli in each condition; for example, you could take hundreds of EEG/ERP recordings from the same people experiencing many different conditions (levels) ([[COGS 14A Lecture 19 Slides.pdf#page=16|S16]], [[COGS 14A Lecture 19 Slides.pdf#page=17|S17]]).
+
+> [!figure] Stimulus grid: congruent and incongruent word displays (Kanske & Kotz, 2011)
+> A grid with columns for word type (neutral, then positive) and rows for congruent versus incongruent. Neutral words appear as PHASE and positive words as FREEDOM, each shown as three lines of colored text; in congruent cells the lines share a color and in incongruent cells they differ. ([[COGS 14A Lecture 19 Slides.pdf#page=16|S16]], [[COGS 14A Lecture 19 Slides.pdf#page=17|S17]])
+
+> [!figure] Waveform plot: EEG/ERP responses by condition (Kanske & Kotz, 2011)
+> Overlaid ERP waveforms for four conditions (congruent positive, congruent neutral, incongruent positive, incongruent neutral), with a shaded window labeled "conflict N200." ([[COGS 14A Lecture 19 Slides.pdf#page=17|S17]])
+
+### Mixed (cross-over) designs
+
+Repeated measures can be combined with between-groups designs. A cross-over repeated measures design, or **mixed design**, includes a between-groups comparison ([[COGS 14A Lecture 19 Slides.pdf#page=18|S18]]). In the caffeine example, participants are randomly assigned to one of two orders, one group getting decaf (Level 1) then caffeine (Level 2) and the other getting caffeine (Level 2) then decaf (Level 1), with a measure after each level ([[COGS 14A Lecture 19 Slides.pdf#page=18|S18]]).
+
+```mermaid
+flowchart LR
+    P["Population: μ = ?, σ = ?"] --> R["Random assignment"]
+    R --> A1["Level 1 (decaf)"]
+    A1 --> AM1["Measure 1"]
+    AM1 --> A2["Level 2 (caffeine)"]
+    A2 --> AM2["Measure 2"]
+    R --> B2["Level 2 (caffeine)"]
+    B2 --> BM2["Measure 2"]
+    BM2 --> B1["Level 1 (decaf)"]
+    B1 --> BM1["Measure 1"]
+```
+([[COGS 14A Lecture 19 Slides.pdf#page=18|S18]])
+
+Why you might do this is left unanswered; red crossing arrows join the two rows ([[COGS 14A Lecture 19 Slides.pdf#page=18|S18]]).
+
+## Choosing a design: the strep throat check
+
+A pharmaceutical company wants to run clinical trials of a new antibiotic for strep throat, compared with an older drug currently in use. Which design is likely good: between-groups, within-group pretest/posttest, or within-group repeated measures? ([[COGS 14A Lecture 19 Slides.pdf#page=19|S19]])
+
+If the person is cured by the new drug, can you administer the older drug? ([[COGS 14A Lecture 19 Slides.pdf#page=19|S19]]) The answer is A, between-groups: you would probably need different groups that each take only one drug ([[COGS 14A Lecture 19 Slides.pdf#page=20|S20]]). This matches the between-groups advantage that it may be the only option when a treatment cures or has lasting effects ([[COGS 14A Lecture 19 Slides.pdf#page=6|S6]]).
+
+## Problems with within-groups designs
+
+Participants go through all values of the independent variable, so they are exposed to more information over a longer period than in a between-groups design. This can lead to several problems ([[COGS 14A Lecture 19 Slides.pdf#page=21|S21]]).
+
+**Demand characteristics.** Repeated exposure to the stimuli gives participants more opportunities to "figure out" the experiment, which may lead them to change their behavior to please (or thwart) the experimenter. To limit this, use filler trials (or "standards") to distract participants and keep them from working out what is happening, or give a complicated task and measure only the data of interest ([[COGS 14A Lecture 19 Slides.pdf#page=22|S22]]).
+
+**Carryover effects (also called order effects)** ([[COGS 14A Lecture 19 Slides.pdf#page=23|S23]]):
+
+- *Practice effects:* the more you perform a task, the better you get at it, so early trials (or blocks) may be worse than later ones, especially on hard tasks. Example: the flanker task gets easier over time ([[COGS 14A Lecture 19 Slides.pdf#page=23|S23]]).
+- *Fatigue effects:* on a boring task, participants may lose attention and get progressively worse ([[COGS 14A Lecture 19 Slides.pdf#page=23|S23]]).
+
+The agenda also lists counterbalancing, pre-experiments and quasi-experiments ([[COGS 14A Lecture 19 Slides.pdf#page=4|S4]]).
+
+## Know for the exam
+
+- [ ] Name the two requirements of a controlled between-groups experiment and say what happens to causal inference if they are not met ([[COGS 14A Lecture 19 Slides.pdf#page=5|S5]]).
+- [ ] List the advantages and disadvantages of between-groups designs ([[COGS 14A Lecture 19 Slides.pdf#page=6|S6]]).
+- [ ] Define a within-groups design and explain why each participant acts as their own control, why error variability falls and why fewer participants are needed ([[COGS 14A Lecture 19 Slides.pdf#page=8|S8]]).
+- [ ] Explain why lower error variance raises the chance of detecting a real effect, lowers Type II errors and leaves Type I at alpha ([[COGS 14A Lecture 19 Slides.pdf#page=10|S10]]).
+- [ ] Distinguish pretest-posttest from repeated-measures designs, with an example of each ([[COGS 14A Lecture 19 Slides.pdf#page=11|S11]], [[COGS 14A Lecture 19 Slides.pdf#page=12|S12]], [[COGS 14A Lecture 19 Slides.pdf#page=14|S14]]).
+- [ ] Describe a mixed (cross-over) design ([[COGS 14A Lecture 19 Slides.pdf#page=18|S18]]).
+- [ ] Pick a design for a scenario such as the strep throat trial and justify it ([[COGS 14A Lecture 19 Slides.pdf#page=20|S20]]).
+- [ ] Describe demand characteristics and two ways to limit them ([[COGS 14A Lecture 19 Slides.pdf#page=22|S22]]).
+- [ ] Distinguish practice effects from fatigue effects ([[COGS 14A Lecture 19 Slides.pdf#page=23|S23]]).

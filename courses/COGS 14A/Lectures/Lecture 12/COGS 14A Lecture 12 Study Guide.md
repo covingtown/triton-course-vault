@@ -1,169 +1,200 @@
-# COGS 14A — Lecture 12: Research Ethics
+# COGS 14A Lecture 12: Research Ethics
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture establishes the historical, theoretical, and regulatory foundations of research ethics in human and non-human subject experimentation, along with standards for scientific integrity and funding structures. Tracing from post-WWII atrocities to foundational documents like the Nuremberg Code (1947), the Declaration of Helsinki (1964/2024), and the Belmont Report (1979), the curriculum delineates the three core pillars of human research ethics: **Respect for Persons**, **Beneficence**, and **Justice**. It examines landmark historical failures—including the Tuskegee Syphilis Study, Henrietta Lacks' immortalized HeLa cells, Project MKUltra, the Milgram obedience experiments, and the Stanford Prison Experiment—and details institutional review structures (IRB and IACUC). Finally, the lecture analyzes scientific misconduct (fabrication, falsification, plagiarism, and undeclared conflicts of interest) via prominent cases (Marc Hauser, Diederik Stapel, Andrew Wakefield) and outlines public and private research funding mechanisms.
+## What this lecture is about
 
----
+Research ethics covers how participants are treated, how scientists keep their work honest, and who funds research. The story runs through the past failures, the guidelines (Nuremberg, Helsinki, the Belmont Report) and the committees that enforce them, the ways scientists break the rules of honest research, and the role funding plays. [[COGS 14A Lecture 12 Slides.pdf#page=2|S2]]
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Why ethics guidelines exist: past failures
 
-### Historical Catalyst Failures & The Need for Ethics Guidelines (Slides 3–6)
-* **Tuskegee Syphilis Experiment (1932–1972) (Slides 3, 6):**
-  * **Empirical Scope:** Longitudinal study conducted by the U.S. Public Health Service and the Tuskegee Institute involving approximately 600 poor African American sharecroppers (399 with latent syphilis, 201 healthy controls) who were never informed of their diagnosis.
-  * **Ethical Failure:** Penicillin became the standardized, highly effective cure for syphilis between 1945–1947, yet treatment was intentionally withheld to observe the natural disease progression and terminal pathology ("The longer the study, the better the ultimate information we would derive" — Dr. John Heller).
-  * **Systemic Impact:** Terminated only in 1972 after whistleblower exposure. Caused profound, generational distrust of medical research and public health initiatives among African Americans, resulting in reduced healthcare utilization and research volunteerism (Slides 3, 6).
-* **Henrietta Lacks & HeLa Cells (1951) (Slide 4):**
-  * **Empirical Scope:** Cervical tumor tissue was biopsied without the patient's knowledge or informed consent at Johns Hopkins Hospital. Researcher George Otto Gey discovered that her cells could multiply continuously and indefinitely in vitro.
-  * **Scientific Impact:** The resulting HeLa cell line became foundational for biomedical breakthroughs, including the polio vaccine and cancer research, cited in over 75,000 scientific articles.
-  * **Ethical Failure:** Complete lack of informed consent, bodily autonomy, and compensation for the patient or her family until an agreement was reached in August 2013 regarding genetic data and cell line utilization.
-* **Project MKUltra (1950s–1973) (Slides 5–6):**
-  * **Empirical Scope:** Clandestine CIA-sponsored research program investigating human behavior modification through surreptitious administration of psychoactive drugs (e.g., LSD) and behavioral control techniques.
-  * **Ethical Failure:** Conducted across 44 universities, 3 prisons, and 12 hospitals without subjects' knowledge or consent. Most records were destroyed in 1973.
-  * **Systemic Impact:** Fostered widespread public skepticism toward government-sponsored public health initiatives (e.g., resistance to water fluoridation beginning in the 1950s, modern anti-vaccine sentiments, and conspiracy theories) (Slide 6).
+Each case is a study that harmed participants ([[COGS 14A Lecture 12 Slides.pdf#page=3|S3]]). Know the main facts of each and what it teaches.
 
-### Early Ethical Guidelines & Landmark Historical Experiments (Slides 7–11)
-* **Nuremberg Code (1947) (Slide 7):**
-  * Established in response to Nazi human experimentation during the Holocaust.
-  * Comprises 10 foundational principles focusing on voluntary informed consent, the absolute absence of coercion, and demonstrable societal benefit.
-* **Declaration of Helsinki (1964; 2024) (Slide 7):**
-  * Developed by the World Medical Association to refine Nuremberg principles for medical research involving human subjects; serves as the baseline framework for European and U.S. research protocols.
-* **Milgram Obedience Experiments (1963) (Slides 8–9):**
-  * **Experimental Protocol:** Investigated obedience to authority. "Teachers" (real participants) were instructed to administer escalating electric shocks (up to 450 volts) to "learners" (confederates) for errors on a memory task, under explicit experimenter prompts to continue despite protests.
-  * **Quantitative Outcome:** 25 of 40 participants fully complied up to the maximum 450-volt shock level.
-  * **Ethical Concerns:** Relied heavily on psychological deception and intense psychological distress, straining the boundaries of psychological well-being and informed consent.
-* **Stanford Prison Experiment (1971) (Slides 10–11):**
-  * **Experimental Protocol:** Simulated prison environment directed by Prof. Philip Zimbardo (Principal Investigator / Superintendent) to test situational determinants of role-based behavior. 21 healthy male college students were randomly assigned as guards ($n=11$) or prisoners ($n=10$).
-  * **Outcome:** Planned for 14 days, the experiment collapsed in 6 days because "guards" engaged in severe psychological abuse, humiliation, and coercion, while 5 "prisoners" suffered acute emotional breakdowns, depression, crying, and severe anxiety, necessitating premature termination.
+### Tuskegee syphilis experiment
 
-### The Belmont Report & Three Core Ethical Principles (Slides 12–17)
-* **Legislative Origin:** The National Research Act of 1974 established the National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research, which published **The Belmont Report in 1979** (Slide 12).
-* **Principle 1: Respect for Persons (Slides 13–14):**
-  * Mandates voluntary, uncoerced participation (**free consent**). In academic environments, equivalent non-research alternatives must be provided. Excessive financial compensation that clouds judgment is prohibited.
-  * Requires comprehensive disclosure via **informed consent** and rigorous protection of privacy and confidentiality.
-  * Vulnerable populations (children, psychiatric patients) require legally authorized surrogate protection. Participants retain the unconditional right to withdraw at any time.
-  * **Deception Protocols:** Deception conflicts directly with informed consent and is prohibited for inducing initial enrollment. When scientifically necessary (e.g., to prevent **demand characteristics** where participants alter behavior upon guessing the hypothesis), deception must be fully justified and disclosed during post-experiment **debriefing** (Slide 14).
-* **Principle 2: Beneficence (Slide 15):**
-  * Actual and potential risks must be minimized. Any residual risk must be decisively outweighed by anticipated societal benefits.
-  * **Minimal Risk Standard:** Risk or discomfort must not exceed that encountered in daily life or during routine physical/psychological examinations.
-  * Requires active mitigation strategies and objective evaluation of risk-benefit ratios.
-* **Principle 3: Justice (Slide 16):**
-  * Mandates fair, equitable participant recruitment and unbiased distribution of research burdens and benefits (preventing exploitative targeting of specific vulnerable groups for the benefit of others).
+- A longitudinal study of approximately 600 poor African American sharecroppers, 399 of whom had syphilis but did not know it. [[COGS 14A Lecture 12 Slides.pdf#page=3|S3]]
+- It began in 1932, and participants received basic medical care, food and burial insurance while researchers studied how the disease progressed. [[COGS 14A Lecture 12 Slides.pdf#page=3|S3]]
+- Penicillin became a standardized cure in 1945-1947, yet treatment was withheld so the full effects of the disease could be studied. [[COGS 14A Lecture 12 Slides.pdf#page=3|S3]]
+- It ended in 1972, when a whistleblower leaked information to the press. [[COGS 14A Lecture 12 Slides.pdf#page=3|S3]]
+- The study began as a collaboration between the U.S. Public Health Service and the Tuskegee Institute. [[COGS 14A Lecture 12 Slides.pdf#page=3|S3]]
+- The director of the Public Health Service defended it with the reasoning that a longer study yields better information. [[COGS 14A Lecture 12 Slides.pdf#page=3|S3]]
 
-### Institutional Oversight: IRB and IACUC (Slides 24–25)
-* **Institutional Review Board (IRB) (Slide 24):**
-  * Independent committee required for all institutions receiving federal research funding.
-  * Must consist of at least **5 members** representing mixed gender, including at least one scientist, one non-scientist, and one external community member.
-  * Evaluates protocols for physical and psychological safety. Operates under the Human Research Protections Program (HRPP) at institutions like UCSD to ensure adherence to federal, state, and university regulations.
-* **Institutional Animal Care and Use Committee (IACUC) (Slide 25):**
-  * Oversees non-human animal research protocols, focusing on minimizing pain, distress, and implementing replacement/alternative methods where feasible. Remains controversial because classic Belmont principles (consent, justice) cannot be applied to non-human subjects.
+### Henrietta Lacks and the HeLa cell line
 
-### Scientific Misconduct & High-Profile Retraction Cases (Slides 26–31)
-* **Definition of Scientific Misconduct (Slide 26):** Violations of scholarly codes of ethical behavior, encompassing:
-  * **Falsifying data:** Fabricating or manipulating data to reflect inaccurate experimental results.
-  * **Suppressing data:** Omitting non-supporting data that contradict research hypotheses.
-  * **Plagiarism:** Appropriating another person's intellectual work without proper attribution.
-  * **Authorship violations:** Including or excluding authors inconsistently with their actual intellectual contribution.
-* **Systemic Impact:** Damages public trust and fuels the **replication crisis** in the sciences, often driven by ego, academic esteem, and financial or career rewards (Slide 27).
-* **Landmark Misconduct Cases:**
-  * **Marc Hauser (Harvard University) (Slide 28):** Evolutionary biologist in a cognitive monkey lab who fabricated data and falsely coded videos (finding non-existent behaviors). Led to the retraction of papers claiming cotton-top tamarin monkeys passed the mirror self-recognition test.
-  * **Diederik Stapel (Tilburg University) (Slide 29):** Social psychologist who fabricated entire datasets, handing graduate students "raw" data from unperformed experiments to generate sensational media-friendly findings (e.g., "White people display more racist behavior in messy environments"). Resulted in 58 retracted papers and 19 impacted doctoral dissertations.
-  * **Andrew Wakefield (1998) (Slide 30):** Published a fraudulent paper in *The Lancet* claiming a causal link between the MMR vaccine, autism, and bowel disease. Investigations revealed falsified data (altering symptom onset dates to precede vaccinations) and an undeclared conflict of interest funded by lawyers suing vaccine manufacturers. Resulted in paper retraction, revocation of his medical license, and persistent resurgence of measles outbreaks.
-* **Investigative Bodies:** The **Office of Research Integrity (ORI)** under the U.S. Department of Health & Human Services, alongside institutional Office of the Director of Investigations and local Research Integrity Officers (Slide 31).
+- Henrietta Lacks was treated for cervical cancer at Johns Hopkins Hospital in 1951 and died that year. [[COGS 14A Lecture 12 Slides.pdf#page=4|S4]]
+- Tumor cells were biopsied without her knowledge or permission. [[COGS 14A Lecture 12 Slides.pdf#page=4|S4]]
+- A medical researcher, George Otto Gey, noted that her cells could be induced to multiply continuously and indefinitely. [[COGS 14A Lecture 12 Slides.pdf#page=4|S4]]
+- The cell line was used for the polio vaccine and cancer research, and is cited in more than 75,000 scientific articles. [[COGS 14A Lecture 12 Slides.pdf#page=4|S4]]
+- Her family did not know until 1975. An agreement about use of the cells and related genetic data was reached in August 2013. [[COGS 14A Lecture 12 Slides.pdf#page=4|S4]]
 
-### Research Funding Mechanics & Regulatory Frameworks (Slides 36–38)
-* **Public Funding Agencies (Slide 36):**
-  * **National Institutes of Health (NIH):** Allocates ~$47.7 billion in medical research via ~58,900 grants across 2,743 institutions (FY2023 figures).
-  * **National Science Foundation (NSF):** Allocates ~$8.42 billion via ~10,590 grants (FY2024 figures).
-  * Peer-reviewed by scientific **study groups** evaluating merit and funding guidelines.
-* **Private & Corporate Funding (Slide 37):**
-  * Industry and charitable foundations often pursue specific ideological or commercial outcomes (e.g., historical tobacco industry funding of sham research to suppress smoking-cancer links).
-  * Managed via mandatory **conflict of interest statements** and non-profit think-tank disclosures.
-* **Regulatory Codification (Slide 38):**
-  * Federal oversight for IRBs is codified under **Title 45 of the Code of Federal Regulations, Part 46 (The Common Rule)**, incorporating the Belmont Report and Declaration of Helsinki. The American Psychological Association (APA) issues parallel ethical principles for psychologists.
+### Project MKUltra
 
----
+- CIA-sponsored research on human behavior modification through clandestine means. [[COGS 14A Lecture 12 Slides.pdf#page=5|S5]]
+- It began in the 1950s and was halted in 1973. A formal investigation in 1975 found most files destroyed. [[COGS 14A Lecture 12 Slides.pdf#page=5|S5]]
+- Drugs (such as LSD) and behavioral control techniques were given surreptitiously to individuals at 44 universities, 3 prisons and 12 hospitals. [[COGS 14A Lecture 12 Slides.pdf#page=5|S5]]
+- Subjects often "participated" without consent or knowledge. [[COGS 14A Lecture 12 Slides.pdf#page=5|S5]]
 
-## 2. Key Terminology & Comparative Taxonomy
+### Milgram obedience experiments (1963)
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Nuremberg Code (1947)** | The first international code of research ethics established in response to Nazi war crimes, comprising 10 principles mandating voluntary informed consent, absence of coercion, and positive societal benefit. |
-| **Declaration of Helsinki (1964/2024)** | An international ethical framework developed by the World Medical Association that refines and expands the Nuremberg Code's provisions for medical research involving human subjects. |
-| **Belmont Report (1979)** | The foundational U.S. ethical document resulting from the National Research Act of 1974 that articulates three core ethical principles: Respect for Persons, Beneficence, and Justice. |
-| **Respect for Persons** | A Belmont principle requiring voluntary, uncoerced participation, comprehensive informed consent, protection of privacy/confidentiality, and specialized safeguards for vulnerable populations. |
-| **Beneficence** | A Belmont principle mandating that research risks be minimized to the greatest extent possible and that any remaining risks be decisively outweighed by anticipated societal benefits. |
-| **Justice** | A Belmont principle requiring fair, equitable recruitment of participants and an unbiased, non-exploitative distribution of research burdens and benefits across populations. |
-| **Minimal Risk** | An ethical threshold defined as risk or discomfort where the probability and magnitude of harm are not greater than those ordinarily encountered in daily life or routine physical/psychological tests. |
-| **Deception** | The intentional withholding of true experimental aims or provision of false information; permissible only when scientifically necessary (to prevent demand characteristics) and when followed by mandatory debriefing. |
-| **Demand Characteristics** | Experimental cues or artifacts that allow participants to deduce the research hypothesis and artificially alter their behavioral responses, necessitating methodological controls such as deception. |
-| **Institutional Review Board (IRB)** | An independent local committee of at least 5 mixed-gender members (including scientists, non-scientists, and community representatives) mandated to review and approve research protocols involving human subjects. |
-| **IACUC** | The Institutional Animal Care and Use Committee responsible for reviewing and overseeing research protocols involving non-human animals to minimize pain, distress, and promote alternative methods. |
-| **Scientific Misconduct** | Violations of scholarly codes of ethical conduct, including data falsification/fabrication, data suppression, plagiarism, and unauthorized authorship manipulation. |
-| **The Common Rule** | Federal regulations codified under Title 45 of the Code of Federal Regulations, Part 46, providing the primary legal oversight framework for IRBs in the United States. |
-| **Office of Research Integrity (ORI)** | A federal office under the U.S. Department of Health & Human Services responsible for developing integrity guidelines and investigating allegations of scientific misconduct. |
+- A series of experiments on willingness to obey authority figures. [[COGS 14A Lecture 12 Slides.pdf#page=8|S8]]
+- Participants were "teachers" told to give increasing levels of electric shock to "learners" when they made mistakes on a memory task. The learners were confederates, part of the experiment. [[COGS 14A Lecture 12 Slides.pdf#page=8|S8]]
+- Deception was critical to the experiment. If a teacher protested, they were told they needed to continue. [[COGS 14A Lecture 12 Slides.pdf#page=8|S8]]
+- 25 of 40 participants complied all the way to the final 450 volt shock. [[COGS 14A Lecture 12 Slides.pdf#page=8|S8]]
 
----
+### Stanford prison experiment (1971)
 
-## 3. Structural Architecture & Systems Dynamics
+- It asked how people act in a simulated prison when randomly assigned to different roles: do roles and situational factors drive behavior? [[COGS 14A Lecture 12 Slides.pdf#page=10|S10]]
+- 11 participants were randomly assigned as guards and 10 as prisoners. The principal investigator served as superintendent. It was planned to last 14 days. [[COGS 14A Lecture 12 Slides.pdf#page=10|S10]]
+- Guards began mistreating prisoners with humiliation, threats and isolation. [[COGS 14A Lecture 12 Slides.pdf#page=10|S10]]
+- 5 participants had to be released early because of extreme emotional depression, crying, rage and acute anxiety. The whole experiment ended within 6 days. [[COGS 14A Lecture 12 Slides.pdf#page=10|S10]]
 
-```mermaid
-graph TD
-    A["Historical Atrocities & Policy Failures"] -->|"Prompted Ethical Reform"| B["Foundational Ethical Codes & Reports"]
-    B --> C["1. Nuremberg Code (1947)"]
-    B --> D["2. Declaration of Helsinki (1964)"]
-    B --> E["3. The Belmont Report (1979)"]
-    
-    E --> F["Respect for Persons"]
-    E --> G["Beneficence"]
-    E --> H["Justice"]
-    
-    F -->|"Operationalized By"| I["Voluntary Informed Consent & Debriefing"]
-    G -->|"Operationalized By"| J["Risk Minimization & Minimal Risk Standard"]
-    H -->|"Operationalized By"| K["Equitable Subject Selection & Recruitment"]
-    
-    I --> L["Institutional Review Board (IRB) & Title 45 CFR 46 (Common Rule)"]
-    J --> L
-    K --> L
-    
-    L -->|"Ensures Compliance & Prevents"| M["Scientific Misconduct (Fabrication, Falsification, Plagiarism)"]
-```
+### Long-term effects of ethics violations
 
----
+Violations do damage beyond the participants themselves:
 
-## 4. Quantitative & Statistical Formalism
-*(Note: No mathematical equations, statistical formulas, or quantitative formalisms are present in the source slide text for Lecture 12. Domain coverage is purely conceptual, historical, and regulatory.)*
+- Government projects like MKUltra were used as examples of potential "mind control," which fed resistance to public health initiatives such as water fluoridation, begun in the 1950s. [[COGS 14A Lecture 12 Slides.pdf#page=6|S6]]
+- Some vaccine concerns mention worries about experimentation on the public. [[COGS 14A Lecture 12 Slides.pdf#page=6|S6]]
+- Citing Tuskegee, African Americans in the U.S. are today less likely to seek medical care or volunteer for medical research. [[COGS 14A Lecture 12 Slides.pdf#page=6|S6]]
+- In general, violations hurt people, damage trust in science and hinder its ability to serve the public. This is why participants' interests must be protected. [[COGS 14A Lecture 12 Slides.pdf#page=6|S6]]
 
----
+## Early guidelines
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+> [!definition] Nuremberg Code (1947)
+> The first protocols for working with human subjects, established after World War II in response to the Nazi tests in concentration camps. It has 10 principles, centered on informed consent, absence of coercion and benefit to society. [[COGS 14A Lecture 12 Slides.pdf#page=7|S7]]
 
-> [!question] Drill 1: Belmont Principles & Historical Violations
-> Of the three core ethical principles established by the Belmont Report, which principle was most severely violated by the Tuskegee Syphilis Experiment, and why?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **Justice** (alongside Respect for Persons and Beneficence). 
-> > **Explanation:** The Tuskegee Syphilis Experiment violated **Justice** because poor African American sharecroppers were unfairly targeted and recruited without equitable distribution of benefits, while the knowledge gained was intended to benefit a broader population at their direct expense. It also violated **Respect for Persons** (lack of informed consent regarding their diagnosis) and **Beneficence** (withholding known penicillin cures, causing severe physical harm).
+The Declaration of Helsinki (1964; 2024) refined the Nuremberg Code and is the basis for the treatment of human subjects in European countries and the US. [[COGS 14A Lecture 12 Slides.pdf#page=7|S7]]
 
-> [!question] Drill 2: Deception & Methodological Necessity
-> Under what specific conditions does the Belmont principle of "Respect for Persons" permit the use of deception in psychological research?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** Deception is permitted **only** when it is justified by the scientific necessity of the experiment—specifically to prevent **demand characteristics** where participants might alter their behavior if they knew the true hypothesis—and it **never** may be used to induce a participant to volunteer. Furthermore, it requires complete clarification and transparency during the post-experiment **debriefing**.
+## The Belmont Report
 
-> [!question] Drill 3: IRB Composition Standards
-> According to federal regulations governing human research protections, what is the mandatory minimum structural composition of an Institutional Review Board (IRB)?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** An IRB must consist of **at least 5 members** of mixed gender, and must include:
-> > 1. At least one scientist.
-> > 2. At least one non-scientist.
-> > 3. At least one external community member.
-> > 
-> > **Explanation:** This diverse composition ensures independent, multi-perspective evaluation of research protocols to balance scientific inquiry against participant protection from physical and psychological harm.
+The National Research Act of 1974 created a National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research. The commission produced the Belmont Report in 1979, which gave ethical principles and guidelines for research involving humans. [[COGS 14A Lecture 12 Slides.pdf#page=12|S12]]
 
-> [!question] Drill 4: Applied Ethics Scenario Analysis
-> You are designing an experiment investigating the effect of graphic, frightening imagery on memory performance. One group views neutral pictures, while the experimental group views disturbing images of war and animal attacks. Which Belmont principle represents the greatest ethical concern for this study?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **Beneficence**.
-> > **Explanation:** Exposing participants to frightening or disturbing imagery poses a psychological risk to sensitive individuals. Under **Beneficence**, actual or potential risks must be minimized (e.g., screening out vulnerable participants) and justified by a compelling societal benefit, keeping risks comparable to ordinary life (**minimal risk**).
+| Principle | Core idea |
+| --- | --- |
+| Respect for persons | Informed, voluntary consent and protection for those needing protection [[COGS 14A Lecture 12 Slides.pdf#page=12\|S12]] |
+| Beneficence | Humans should not be harmed; maximize benefit and minimize potential harm [[COGS 14A Lecture 12 Slides.pdf#page=12\|S12]] |
+| Justice | Participant selection should be fair, and benefits should accrue to everyone [[COGS 14A Lecture 12 Slides.pdf#page=12\|S12]] |
+
+[[COGS 14A Lecture 12 Slides.pdf#page=12|S12]]
+
+### 1. Respect for persons
+
+- Participation must be voluntary and free from coercion (also called free consent). In an academic setting, alternatives must be provided. You also cannot pay so much that the participant's judgment is clouded. [[COGS 14A Lecture 12 Slides.pdf#page=13|S13]]
+- Adequate information must be provided so the participant can give informed consent. [[COGS 14A Lecture 12 Slides.pdf#page=13|S13]]
+- Privacy and confidentiality must be maintained, and any potential violation must be made clear. [[COGS 14A Lecture 12 Slides.pdf#page=13|S13]]
+- Participants who cannot decide for themselves (for example children or psychiatric patients) must be protected by a responsible party. [[COGS 14A Lecture 12 Slides.pdf#page=13|S13]]
+- A participant can stop the experiment at any time. [[COGS 14A Lecture 12 Slides.pdf#page=13|S13]]
+
+Deception gets special treatment because it conflicts with informed consent:
+
+- Deception is to be avoided. It may never be used to induce a participant to volunteer or act in ways they would otherwise have avoided. [[COGS 14A Lecture 12 Slides.pdf#page=14|S14]]
+- If used, it must be justified by the nature of the experiment and explained clearly during the debriefing. [[COGS 14A Lecture 12 Slides.pdf#page=14|S14]]
+- Deception is sometimes used to avoid demand characteristics, which would let participants "figure out" the experiment and change their behavior. [[COGS 14A Lecture 12 Slides.pdf#page=14|S14]]
+
+### 2. Beneficence
+
+- Risks must be kept to a minimum. If any risk is present, the benefit to society must greatly outweigh it. [[COGS 14A Lecture 12 Slides.pdf#page=15|S15]]
+- Appropriate steps must be taken to reduce risks as much as possible. [[COGS 14A Lecture 12 Slides.pdf#page=15|S15]]
+- The principle is subjective and often open to interpretation: who must benefit, and how much? [[COGS 14A Lecture 12 Slides.pdf#page=15|S15]]
+
+> [!definition] Minimal risk
+> Risk or discomfort comparable to what would be experienced in ordinary life. [[COGS 14A Lecture 12 Slides.pdf#page=15|S15]]
+
+### 3. Justice
+
+- Participants should be recruited fairly and equally. [[COGS 14A Lecture 12 Slides.pdf#page=16|S16]]
+- Risks and benefits should apply equally to all participants or potential participants. You cannot experiment on one group for the benefit of a different group. [[COGS 14A Lecture 12 Slides.pdf#page=16|S16]]
+- It mainly applies to the selection of participants. [[COGS 14A Lecture 12 Slides.pdf#page=16|S16]]
+
+## Applying the principles
+
+Apply the principles one at a time: respect for persons (informed, voluntary consent), beneficence (minimizing harm) and justice (fair selection). [[COGS 14A Lecture 12 Slides.pdf#page=12|S12]] The worked examples:
+
+- **Milgram.** The principle violated most is respect for persons: deception and coercion were both used to keep teachers performing. On beneficence, there was a risk to psychological well-being, though you might argue it was worth the benefit to society. On justice, there is no reason to think the subjects were specifically selected. [[COGS 14A Lecture 12 Slides.pdf#page=17|S17]] [[COGS 14A Lecture 12 Slides.pdf#page=18|S18]]
+- **Tuskegee.** The principle violated most is justice: people were chosen unfairly and the benefit was for a different group. Harm was done, so beneficence is possible, and people were not informed, so respect for persons is possible. [[COGS 14A Lecture 12 Slides.pdf#page=19|S19]] [[COGS 14A Lecture 12 Slides.pdf#page=20|S20]]
+- **COVID-19 challenge trials.** Giving an unproven vaccine to volunteers and then exposing them to the virus was considered to speed up validation, and was done in the UK in 2021. No answer is given for this question. [[COGS 14A Lecture 12 Slides.pdf#page=21|S21]]
+- **Simons & Levin (1999) change blindness study.** A confederate spoke with participants who were recorded. The likely answer is "none of these": deception was necessarily part of the experiment, it happened in a public place so the expectation of privacy is low, the risk to psychological well-being is low, and there is potential benefit to everyone. On justice, there is no reason to think the subjects were specifically selected. [[COGS 14A Lecture 12 Slides.pdf#page=22|S22]] [[COGS 14A Lecture 12 Slides.pdf#page=23|S23]]
+- **Fear and memory study.** Two groups view pictures for a memory test, one with frightening or disturbing images (animals attacking, war images) and one with neutral images. The principle of greatest concern is beneficence: people especially sensitive to graphic images may be at risk, so they would need to be screened out. Informed consent is also a concern, but based on the potential risk. [[COGS 14A Lecture 12 Slides.pdf#page=34|S34]] [[COGS 14A Lecture 12 Slides.pdf#page=35|S35]]
+
+> [!warning] Common confusion
+> Informed consent belongs under respect for persons. Questions asking which principle is most relevant to informed consent have that answer. [[COGS 14A Lecture 12 Slides.pdf#page=32|S32]] [[COGS 14A Lecture 12 Slides.pdf#page=33|S33]] Beneficence can still raise consent concerns, as the fear and memory example shows, so decide which principle is of greatest concern rather than which is the only one involved.
+
+## Oversight: IRB and IACUC
+
+> [!definition] Institutional Review Board (IRB)
+> An independent committee whose goal is to protect human participants from physical or psychological harm. [[COGS 14A Lecture 12 Slides.pdf#page=24|S24]]
+
+- All facilities receiving federal research funding must have an IRB or its equivalent. [[COGS 14A Lecture 12 Slides.pdf#page=24|S24]]
+- Each IRB has at least 5 members, of mixed gender, including at least one scientist, one non-scientist and one community member. [[COGS 14A Lecture 12 Slides.pdf#page=24|S24]]
+- It reviews all proposed research protocols at the institution and approves, approves with changes, or rejects each submission. [[COGS 14A Lecture 12 Slides.pdf#page=24|S24]]
+- At UCSD, the IRB operates under the Human Research Protections Program (HRPP), which ensures it follows all federal, state and University policies. [[COGS 14A Lecture 12 Slides.pdf#page=24|S24]]
+
+> [!definition] Institutional Animal Care and Use Committee (IACUC)
+> The group that oversees all proposed animal research protocols on campus. [[COGS 14A Lecture 12 Slides.pdf#page=25|S25]]
+
+- Its goal is to minimize animal pain and distress, or propose alternative methods when possible. [[COGS 14A Lecture 12 Slides.pdf#page=25|S25]]
+- It ensures compliance with federally mandated regulations through reviews of procedures and on-site inspections. [[COGS 14A Lecture 12 Slides.pdf#page=25|S25]]
+- Because the Belmont principles (consent, beneficence and justice) cannot be applied to animals, this remains controversial. [[COGS 14A Lecture 12 Slides.pdf#page=25|S25]]
+
+## Scientific misconduct
+
+> [!definition] Scientific misconduct
+> A violation of the regulatory or scholarly codes of ethical behavior in scientific research. [[COGS 14A Lecture 12 Slides.pdf#page=26|S26]]
+
+It may involve any of the following: [[COGS 14A Lecture 12 Slides.pdf#page=26|S26]]
+
+- falsifying data;
+- reporting or manipulating data to inaccurately reflect the results of an experiment [[COGS 14A Lecture 12 Slides.pdf#page=26|S26]];
+- excluding or suppressing data that do not support the research hypothesis;
+- plagiarizing another person's work without appropriate credit;
+- including or excluding authors on a paper in a way inconsistent with their contribution [[COGS 14A Lecture 12 Slides.pdf#page=26|S26]].
+
+Why it matters and why it happens:
+
+- It damages the reputation of all science, making the public less likely to trust scientific results, and has contributed to the replication crisis. [[COGS 14A Lecture 12 Slides.pdf#page=27|S27]]
+- Motivation is often ego, the desire to keep publishing results that attract attention and esteem. Financial rewards also play a part: grants, institutional funding and promotions. [[COGS 14A Lecture 12 Slides.pdf#page=27|S27]]
+- Perpetrators are often caught by a whistle-blower. Undergraduate RAs, graduate RAs, post-docs and peers can all report suspected violations. [[COGS 14A Lecture 12 Slides.pdf#page=27|S27]]
+
+### Cases
+
+| Researcher | Field and institution | What happened |
+| --- | --- | --- |
+| Marc Hauser | Evolutionary biologist, Harvard University | Resigned in 2011 after it was determined he fabricated data and misrepresented results. Accused of falsely coding videos, "finding" behavior that was not present. Retracted studies showing cotton-top tamarin monkeys could pass the mirror test for self-awareness and learn simple rules. [[COGS 14A Lecture 12 Slides.pdf#page=28\|S28]] |
+| Diederik Stapel | Dutch social psychologist, Tilburg University | Suspended in 2011. Known for shocking findings that played to the popular press. Falsified data, giving graduate students "raw" data to analyze without having run the experiments. 58 published papers retracted; 19 doctoral dissertations affected. [[COGS 14A Lecture 12 Slides.pdf#page=29\|S29]] |
+| Andrew Wakefield | British physician | Published a 1998 paper in the Lancet purporting to link the MMR vaccine to autism and bowel disease. A tribunal found he falsified data, including onset dates, with autism documented before the vaccine. He also had an undeclared conflict of interest, funded by a lawyer suing MMR manufacturers. Paper retracted; lost his medical license. [[COGS 14A Lecture 12 Slides.pdf#page=30\|S30]] |
+
+[[COGS 14A Lecture 12 Slides.pdf#page=28|S28]] [[COGS 14A Lecture 12 Slides.pdf#page=29|S29]] [[COGS 14A Lecture 12 Slides.pdf#page=30|S30]]
+
+Measles outbreaks have kept recurring in the US since vaccinations became routine in 1996. [[COGS 14A Lecture 12 Slides.pdf#page=30|S30]]
+
+### Investigation and punishment
+
+- The Office of Research Integrity, under the U.S. Department of Health & Human Services, develops guidelines and works with institutions to investigate allegations. [[COGS 14A Lecture 12 Slides.pdf#page=31|S31]]
+- The University of California has an Office of the Director of Investigations to review allegations, and each university has a local Research Integrity Officer. [[COGS 14A Lecture 12 Slides.pdf#page=31|S31]]
+- Specific punishments may be negotiated with the individual or imposed by the institution. [[COGS 14A Lecture 12 Slides.pdf#page=31|S31]]
+
+## Who pays for research
+
+- Research is funded by the federal government, private industry, charitable foundations and private citizens. [[COGS 14A Lecture 12 Slides.pdf#page=36|S36]]
+- The National Institutes of Health (NIH) provides about $47.7 billion in medical research through approximately 58,900 grants, to more than 300,000 researchers in 2,743 institutions (FY2023). [[COGS 14A Lecture 12 Slides.pdf#page=36|S36]]
+- The National Science Foundation (NSF) budgets $8.42 billion through approximately 10,590 grants (FY2024). Both figures exclude emergency Coronavirus funding. [[COGS 14A Lecture 12 Slides.pdf#page=36|S36]]
+- All grant applications are reviewed by study groups of scientists who evaluate proposals for scientific merit and current funding guidelines. [[COGS 14A Lecture 12 Slides.pdf#page=36|S36]]
+
+Private and charitable funding is driven by specific interests in a topic, and funders sometimes pursue particular outcomes: [[COGS 14A Lecture 12 Slides.pdf#page=37|S37]]
+
+- Tobacco companies funded sham research and suppressed studies showing the relationship between smoking and cancer (Cummings et al., 2007; Tong & Glantz, 2007). [[COGS 14A Lecture 12 Slides.pdf#page=37|S37]]
+- Think-tanks are non-profits that can fund research and advocacy without disclosing donors. [[COGS 14A Lecture 12 Slides.pdf#page=37|S37]]
+- Most published research now includes a conflict of interest statement citing funding sources and any "relevant" affiliations. [[COGS 14A Lecture 12 Slides.pdf#page=37|S37]]
+
+## Research guidelines today
+
+The Belmont Report supplies the ethical principles federally funded research should follow. The regulations the U.S. Department of Health and Human Services uses to oversee IRBs are codified in Title 45 of the Code of Federal Regulations, Part 46 (recently revised), sometimes called the Common Rule. They encapsulate earlier guidelines, including the Declaration of Helsinki. The APA also issues its Ethical Principles of Psychologists and Code of Conduct to help identify ethical concerns in research. [[COGS 14A Lecture 12 Slides.pdf#page=38|S38]]
+
+## Know for the exam
+
+- [ ] Describe Tuskegee, Henrietta Lacks, MKUltra, Milgram and the Stanford prison experiment, and the long-term effects of such violations. [[COGS 14A Lecture 12 Slides.pdf#page=3|S3]] [[COGS 14A Lecture 12 Slides.pdf#page=4|S4]] [[COGS 14A Lecture 12 Slides.pdf#page=5|S5]] [[COGS 14A Lecture 12 Slides.pdf#page=6|S6]] [[COGS 14A Lecture 12 Slides.pdf#page=8|S8]] [[COGS 14A Lecture 12 Slides.pdf#page=10|S10]]
+- [ ] State the Nuremberg Code's main components and the Declaration of Helsinki's role. [[COGS 14A Lecture 12 Slides.pdf#page=7|S7]]
+- [ ] Name and explain the three Belmont principles and what each requires. [[COGS 14A Lecture 12 Slides.pdf#page=12|S12]] [[COGS 14A Lecture 12 Slides.pdf#page=13|S13]] [[COGS 14A Lecture 12 Slides.pdf#page=14|S14]] [[COGS 14A Lecture 12 Slides.pdf#page=15|S15]] [[COGS 14A Lecture 12 Slides.pdf#page=16|S16]]
+- [ ] Apply the principles to an example and say which is of greatest concern. [[COGS 14A Lecture 12 Slides.pdf#page=18|S18]] [[COGS 14A Lecture 12 Slides.pdf#page=20|S20]] [[COGS 14A Lecture 12 Slides.pdf#page=23|S23]] [[COGS 14A Lecture 12 Slides.pdf#page=35|S35]]
+- [ ] Explain how deception is handled and why it conflicts with informed consent. [[COGS 14A Lecture 12 Slides.pdf#page=14|S14]]
+- [ ] Describe the IRB (membership, role, review outcomes) and the IACUC. [[COGS 14A Lecture 12 Slides.pdf#page=24|S24]] [[COGS 14A Lecture 12 Slides.pdf#page=25|S25]]
+- [ ] List forms of scientific misconduct and summarize the Hauser, Stapel and Wakefield cases. [[COGS 14A Lecture 12 Slides.pdf#page=26|S26]] [[COGS 14A Lecture 12 Slides.pdf#page=28|S28]] [[COGS 14A Lecture 12 Slides.pdf#page=29|S29]] [[COGS 14A Lecture 12 Slides.pdf#page=30|S30]]
+- [ ] Explain how misconduct is investigated and what the Common Rule is. [[COGS 14A Lecture 12 Slides.pdf#page=31|S31]] [[COGS 14A Lecture 12 Slides.pdf#page=38|S38]]
+- [ ] Explain how funding sources can bias research and what conflict of interest statements are for. [[COGS 14A Lecture 12 Slides.pdf#page=36|S36]] [[COGS 14A Lecture 12 Slides.pdf#page=37|S37]]

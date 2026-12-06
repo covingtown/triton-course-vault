@@ -1,108 +1,186 @@
-# COGS 14A — Lecture 08: The Research Process: The Practice of Cognitive Science
+# COGS 14A Lecture 08: The Research Process: The Practice of Cognitive Science
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture establishes the methodological framework of cognitive science by detailing the iterative pipeline of scientific research, statistical decision theory, and experimental design controls. We examine the mechanics of statistical hypothesis testing, formalizing Type I ($\alpha$) and Type II ($\beta$) errors, the file-drawer problem, and publication bias. Furthermore, we trace the multi-step research lifecycle—from topic identification and literature searches to pilot studies, Institutional Review Board (IRB) ethical oversight, and the critical distinction between ecological validity and external validity.
+## What this lecture is about
 
----
+Decision errors (Type I and Type II), the steps of the research process, and one running example (noticing or failing to notice things while driving): identifying a topic, learning about it, forming a hypothesis, designing the study (ethics review, pilot study, ecological versus external validity), and collecting data ([[COGS 14A Lecture 08 Slides.pdf#page=3|S3]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Decisions and decision errors
 
-### Statistical Decision Theory & Hypothesis Testing (Slides 4–11)
-* **Mutually Exclusive States of the World (Slide 4):** In any given experiment, exactly two states of the world exist: $H_0$ (the null hypothesis is true; no effect exists in the population) or $H_1$ (the alternative hypothesis is true; a real effect exists). These states are mutually exclusive and collectively exhaustive, meaning their theoretical probabilities sum to 1.
-* **Experimental Decisions (Slide 4):** Based on sample measurements, an experimenter makes one of two decisions:
-  1. *Retain $H_0$:* The sample value is not extreme; conclude there is probably no effect.
-  2. *Reject $H_0$:* The sample value is extreme; conclude the result is probably due to a real experimental effect.
-* **The Decision Matrix (Slides 5–7, 10):** Crossing experimental decisions with the true state of the world yields four possible outcomes:
-  * *True Negative:* Retain $H_0$ when $H_0$ is true (Correct decision).
-  * *True Positive:* Reject $H_0$ when $H_1$ is true (Correct decision; primary objective in most empirical research).
-  * *Type I Error ($\alpha$, Slide 6):* Rejecting $H_0$ when $H_0$ is actually true in the population. Known as a "false alarm" or "false positive." The experimenter sets this critical threshold beforehand ($p = \alpha$, e.g., 0.05 or 0.01), representing the probability of incorrectly claiming an effect purely due to chance when the null is true.
-  * *Type II Error ($\beta$, Slide 7):* Retaining $H_0$ when $H_0$ is false and $H_1$ is true. Known as a "miss" or "false negative," where the experiment fails to detect a genuinely present effect ($p = \beta$).
-* **Consequences for Scientific Progress (Slide 11):**
-  * *Type II Errors:* Harmful for the individual researcher (unlikely to be published, contributing to the "file-drawer problem" where null results remain unpublished), but mitigated if subsequent researchers successfully detect the effect.
-  * *Type I Errors:* Damaging to science as a whole because false alarms mislead theoretical development. Because false alarms claim significant effects, they are preferentially published, driving **publication bias**.
+In any experiment there are two possible states of the world, H0 is true or H1 is true, and two possible decisions, retain H0 or reject H0. The two states are mutually exclusive and together exhaustive, so their probabilities sum to 1 ([[COGS 14A Lecture 08 Slides.pdf#page=4|S4]]).
 
-### The 8-Step Scientific Research Process (Slides 12–13)
-Science proceeds through an iterative, cyclical framework where all steps can point backward to earlier phases (especially steps 1–3):
-1. *Identify a Topic (Slides 14–21):* Formulated from broad theoretical interests (e.g., team problem-solving, neural language acquisition) or applied real-world problems (e.g., driverless car preferences, interface design, distracted driving). Distracted driving serves as a prime cognitive science case study: texting takes ~5 seconds (~100 yards at 55 mph), contributing to thousands of fatalities and high adolescent accident rates (Slides 16–17).
-2. *Learn About the Topic (Slides 22–25):* Conducting a literature search using keywords across multiple search engines to identify key authors, existing theories, and unresolved questions (e.g., reviewing papers on *change blindness*).
-3. *Form a Hypothesis (Slide 26):* Translating background theories into testable predictions. General questions (e.g., "How do we fail to notice things while driving?") are refined into operationalized alternative hypotheses (e.g., "Transient changes in a 3D visual environment make normally aware individuals blind to changes that would otherwise be obvious").
-4. *Design the Study (Slides 27–33):* Establishing experimental tasks, operationalizing independent and dependent variables, and accounting for practical constraints (funding, equipment, participant availability, and ethics).
-   * *Naturalistic Field Experiments:* Observing phenomena outside the lab (e.g., tracking whether a participant notices an identity swap when distracted by visual disruption during a conversation with confederates, Slide 28).
-   * *Ethical Oversight (Slide 31):* Mandatory review by an **Institutional Review Board (IRB)** to evaluate participant safety, rights, videotaping consent, and voluntary participation before data collection begins.
-   * *Pilot Studies (Slide 32):* Conducting a preliminary trial run with a small sample to test procedures, stimuli, and software, allowing researchers to resolve design flaws and evaluate feasibility before launching the full-scale experiment.
-   * *Validity Taxonomies (Slide 33):*
-     * **Ecological Validity:** The degree to which findings are relevant to real-world settings where the behavior naturally occurs (contrasted with artificial laboratory tasks).
-     * **External Validity:** The degree to which experimental findings generalize outside the specific study (across different participant samples or modified tasks). Note that ecological validity and external validity are independent dimensions; an experiment can possess high external validity while maintaining low ecological validity, and vice versa.
-5. *Collect Data (Slide 34):* Executing the experimental protocol across the sampled population.
-6. *Analyze Data (Slide 12):* Utilizing descriptive and inferential statistics to evaluate sample measurements against statistical hypotheses.
-7. *Interpret Results (Slide 13):* Evaluating whether findings support, refute, or require modifications to the theoretical framework.
-8. *Communicate Results (Slide 13):* Disseminating findings through reports, conference presentations, and peer-reviewed publications.
+- Retain H0 means the sample value is not extreme, so there is probably no effect. ([[COGS 14A Lecture 08 Slides.pdf#page=4|S4]])
+- Reject H0 means the sample value is extreme, so it is probably due to an effect. ([[COGS 14A Lecture 08 Slides.pdf#page=4|S4]])
 
----
+Both decisions rest on the probability of the measurements (and other factors), so errors are always possible ([[COGS 14A Lecture 08 Slides.pdf#page=4|S4]]). Crossing the two states with the two decisions gives four cells:
 
-## 2. Key Terminology & Comparative Taxonomy
+| Decisions \ Truth | There is no effect (H0 is true) | There is an effect (H1 is true) |
+| --- | --- | --- |
+| Retain H0 (probably no effect) | Correct! | Incorrect, Type II Error, p = $\beta$ ([[COGS 14A Lecture 08 Slides.pdf#page=5\|S5]]) |
+| Reject H0 (probably some effect) | Incorrect, Type I Error, p = $\alpha$ ([[COGS 14A Lecture 08 Slides.pdf#page=5\|S5]]) | Correct! |
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Type I Error ($\alpha$)** | Rejecting the null hypothesis ($H_0$) when $H_0$ is actually true in the population. Empirical mechanics: Represents a "false alarm" where random chance or sampling noise produces an extreme measurement, leading the experimenter to claim a non-existent effect. The false alarm rate is set a priori by the experimenter ($p = \alpha$, e.g., 0.05). |
-| **Type II Error ($\beta$)** | Retaining the null hypothesis ($H_0$) when $H_0$ is false and the alternative hypothesis ($H_1$) is true in the population. Empirical mechanics: Represents a "miss" or "false negative" where a genuine experimental manipulation effect fails to reach statistical significance, yielding $p = \beta$. |
-| **File-Drawer Problem** | The systemic bias where studies failing to find statistically significant effects (null results) are relegated to researchers' file drawers rather than published. Empirical mechanics: Driven by the difficulty of publishing null findings, leading to an overrepresentation of positive results in the literature. |
-| **Publication Bias** | The distortion in published scientific literature favoring statistically significant positive effects over null results. Empirical mechanics: Occurs because Type I errors and true positive findings are much more likely to be accepted for publication, skewing meta-analytic estimates. |
-| **Change Blindness** | A psychological phenomenon in which a large visual change in an environment is unnoticed by an observer if accompanied by a transient visual disruption that prevents attention from shifting directly to the change. Empirical mechanics: Typically studied via laboratory 2D images or naturalistic field paradigms (e.g., identity-swap direction-giving tasks). |
-| **Institutional Review Board (IRB)** | An administrative committee that reviews the design of every proposed research study to ensure it poses no unacceptable risks to the safety, rights, and welfare of human participants. Empirical mechanics: Must grant formal approval before any recruitment or data collection can begin. |
-| **Pilot Study** | A small-scale preliminary trial run of an experiment conducted with a limited number of participants prior to launching the full-scale study. Empirical mechanics: Used to test procedures, stimuli, and software programs, detect flaws, and verify experimental viability. |
-| **Ecological Validity** | The extent to which experimental findings and settings are relevant and applicable to real-world environments where the behavior naturally occurs. Empirical mechanics: Evaluated by comparing artificial laboratory constraints against naturalistic behavioral contexts. |
-| **External Validity** | The degree to which empirical findings can be generalized beyond the specific parameters of the current experiment to other participant samples, settings, or variations in task design. Empirical mechanics: Tested via replication across diverse laboratories and demographic groups. |
+([[COGS 14A Lecture 08 Slides.pdf#page=5|S5]])
 
----
+### Type I Error: the false alarm
 
-## 3. Structural Architecture & Systems Dynamics
+A Type I Error is the decision to reject the null hypothesis when it is actually true in the population. No effect is really present, but the decision says one exists. This is why it is called a "false alarm" or "false positive" ([[COGS 14A Lecture 08 Slides.pdf#page=6|S6]]).
+
+The false alarm rate is chosen by the experimenter: $p = \alpha$ (critical value), and $\alpha$ is the probability of a Type I Error, and choosing it means deciding how rare an event or measurement has to be before you call it an effect (5% of the time? 1%?). If the null is true, you will be wrong with probability $\alpha$ from chance alone ([[COGS 14A Lecture 08 Slides.pdf#page=6|S6]]).
+
+### Type II Error: the miss
+
+A Type II Error is the decision to retain the null when the null is false in the population and the alternative is true. An effect is present, but the decision does not detect it, so it is called a "miss" or "false negative". The probability of a miss is $p = \beta$ ([[COGS 14A Lecture 08 Slides.pdf#page=7|S7]]). Here $\beta$ is the probability of a Type II Error ([[COGS 14A Lecture 08 Slides.pdf#page=7|S7]]).
+
+> [!definition] Type I vs. Type II
+> Type I: reject H0 when H0 is true ($p = \alpha$, false alarm). Type II: retain H0 when H1 is true ($p = \beta$, miss). ([[COGS 14A Lecture 08 Slides.pdf#page=5|S5]], [[COGS 14A Lecture 08 Slides.pdf#page=6|S6]], [[COGS 14A Lecture 08 Slides.pdf#page=7|S7]])
+
+> [!warning] Common confusion
+> Only one error is possible for any given decision. If you retained the null, you can only have made a Type II Error: if the null is true you are correct, and if it is false you missed a real effect. Retaining the null cannot produce a Type I Error. ([[COGS 14A Lecture 08 Slides.pdf#page=9|S9]])
+
+### Why the errors matter for real studies
+
+The primary objective in most experiments is to find a real effect from the manipulation of the independent variable ([[COGS 14A Lecture 08 Slides.pdf#page=10|S10]], [[COGS 14A Lecture 08 Slides.pdf#page=11|S11]]).
+
+- **Misses (Type II):** From one experimenter's point of view a miss is a bad outcome, though someone else might find the effect. A null result is also hard to publish, which leads to the **file-drawer problem** ([[COGS 14A Lecture 08 Slides.pdf#page=11|S11]]).
+- **False alarms (Type I):** These will likely be discovered in replication experiments or in other studies of the same relationships. For science as a whole they are bad because they lead us in the wrong direction, which makes this the stronger decision. Because they claim significant effects, they are much more likely to be published, which is called **publication bias** ([[COGS 14A Lecture 08 Slides.pdf#page=11|S11]]).
+
+## The research process
+
+The scientific method is a cycle: Theory/Descriptions lead to a Hypothesis, then Research Design, Data Collection, Descriptive Statistics, Inferential Statistics, and Report/Publish, which feeds back into Theory/Descriptions ([[COGS 14A Lecture 08 Slides.pdf#page=12|S12]]).
 
 ```mermaid
-graph TD
-    A["1. Identify a Topic"] --> B["2. Learn About Topic / Literature Search"]
-    B --> C["3. Form Hypothesis"]
-    C --> D["4. Design Study & Operationalize Variables"]
-    D --> E["IRB Ethical Review & Approval"]
-    E --> F["Pilot Study (Trial Run & Diagnostics)"]
-    F --> G["5. Collect Data"]
-    G --> H["6. Analyze Data (Descriptive & Inferential Stats)"]
-    H --> I["7. Interpret Results"]
-    I --> J["8. Communicate Results (Report / Publish)"]
-    I -.->|"Iterative Feedback Loop"| A
-    I -.->|"Refine Theory"| C
+flowchart TD
+    A["Theory/Descriptions"] --> B["Hypothesis"]
+    B --> C["Research Design"]
+    C -.-> B
+    C --> D["Data Collection"]
+    D --> E["Descriptive Statistics"]
+    E --> F["Inferential Statistics"]
+    F --> G["Report/Publish"]
+    G --> B
+    G --> A
 ```
 
----
+([[COGS 14A Lecture 08 Slides.pdf#page=12|S12]])
 
-## 4. Quantitative & Statistical Formalism
+The practice of research breaks into eight steps, and in reality every step may point back to steps 1 to 3 ([[COGS 14A Lecture 08 Slides.pdf#page=13|S13]]). The final step feeds back to Theory.
 
-*No complex mathematical or statistical equation derivations are presented in this lecture slide deck beyond the foundational probability definitions of Type I ($\alpha$) and Type II ($\beta$) error rates.*
+```mermaid
+flowchart TD
+    S1["1. Identify a topic"] --> S2["2. Learn about the topic"]
+    S2 --> S3["3. Form a hypothesis"]
+    S3 --> S4["4. Design the study"]
+    S4 --> S5["5. Collect Data"]
+    S5 --> S6["6. Analyze Data"]
+    S6 --> S7["7. Interpret results"]
+    S7 --> S8["8. Communicate results"]
+    S8 --> S1
+    S8 --> T["Theory"]
+    T --> S1
+```
 
----
+([[COGS 14A Lecture 08 Slides.pdf#page=13|S13]])
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+The steps below use a single example topic.
 
-> [!question] Drill 1: Statistical Decision Errors
-> An experiment is conducted to test whether a new mnemonic training technique improves memory retention. The researcher analyzes the data, sets $\alpha = 0.05$, and decides to **retain the null hypothesis ($H_0$)**, concluding there is no effect. Later, it is discovered through exhaustive replication that the mnemonic training technique *does* genuinely improve memory retention in the broader population. What specific statistical error did the researcher commit?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **Type II Error ($\beta$)** (often called a "miss" or "false negative").
-> > *Explanation:* The researcher decided to retain $H_0$ (stating no effect exists). However, the null hypothesis was actually false in the population because a real effect existed ($H_1$ was true). Failing to detect a real effect is defined as a Type II error ($p = \beta$). A Type I error only occurs if an experimenter *rejects* a true null hypothesis (a false alarm).
+## Step 1: Identify a topic
 
----
+The research process can be used to study anything that interests you. Examples include how teams of people solve complex math problems, brain processes involved in language acquisition, and how a specific neurotransmitter helps form emotional attachments ([[COGS 14A Lecture 08 Slides.pdf#page=14|S14]]). A topic can also come from a real-world problem, even one outside the traditional realm of science: how consumer preferences affect driverless car sales, how users interact with a new software interface, how memes can be manipulated for more effective marketing, or how we notice (or fail to notice) things while driving ([[COGS 14A Lecture 08 Slides.pdf#page=15|S15]]).
 
-> [!question] Drill 2: Publication Bias & The File-Drawer Problem
-> Why do Type I errors pose a more dangerous threat to science as a whole compared to Type II errors, and how does publication bias amplify this danger?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** Type I errors represent false alarms where an experimenter concludes a non-existent effect is real. Because these decisions claim significant positive effects, they are much more likely to be published (publication bias). In contrast, Type II errors lead to unpublished null results (the file-drawer problem). When false alarms enter the published literature unchecked, they actively mislead researchers by pointing them in false theoretical directions, whereas missed effects are eventually uncovered by subsequent independent replications.
+### The running example: distracted driving
 
----
+Distracted driving has been identified as an issue equal to or worse than driving while intoxicated. Sending or reading a text can take about 5 seconds, long enough to go about 100 yards at 55 mph ([[COGS 14A Lecture 08 Slides.pdf#page=17|S17]]). The statistics given are:
 
-> [!question] Drill 3: Validity Taxonomies
-> A cognitive psychologist designs a highly controlled laboratory experiment using specialized eye-tracking hardware and artificial geometric stimuli to study visual search mechanics. The experiment is replicated successfully across multiple university labs, but cognitive scientists question whether the results apply to pilots scanning instrument panels during turbulent flights. How do ecological validity and external validity characterize this scenario?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The experiment possesses **high external validity** but **low ecological validity**.
-> > *Explanation:* External validity is high because the findings replicate consistently across different laboratory settings and researcher samples. However, ecological validity is low because the artificial laboratory task (geometric stimuli on a computer screen) fails to resemble the real-world environment and dynamic perceptual pressures experienced by pilots in flight.
+- 58% of car accidents involving teenagers result from distracted driving (CDC).
+- In 2022, 3,308 people were killed due to distracted driving; in 2016 approximately 391,000 injuries were related to distracted driving (NHTSA). ([[COGS 14A Lecture 08 Slides.pdf#page=17|S17]])
+- Accidents (unintentional injuries, including car accidents) are one of the leading causes of death for adolescents and young adults (CDC). ([[COGS 14A Lecture 08 Slides.pdf#page=17|S17]])
+
+([[COGS 14A Lecture 08 Slides.pdf#page=17|S17]])
+
+To study how easily distracted people become in real life (ecologically valid), focusing on how visual distractions affect detection time, reaction time and accuracy, these open questions are posed: What are some ways to do this without putting anyone at risk? How could you study the phenomenon underlying distracted driving so the results apply to other situations (and who would pay for it)? What hypotheses could you test? What kinds of experiments could you design? ([[COGS 14A Lecture 08 Slides.pdf#page=18|S18]]) No answers are printed.
+
+### Change blindness
+
+> [!definition] Change blindness
+> A psychological phenomenon in which a large visual change (for example a stop light changing or a car appearing) is not noticed by the observer if it is accompanied by a visual disruption that prevents attention from shifting to the change. ([[COGS 14A Lecture 08 Slides.pdf#page=21|S21]])
+
+It is usually studied in laboratory settings using two-dimensional images. The open question is whether it could also occur in real-life settings outside the lab, such as when you glance quickly down to check a text message ([[COGS 14A Lecture 08 Slides.pdf#page=21|S21]]).
+
+## Step 2: Learn about the topic
+
+Background information usually begins with a literature search, typically a keyword search. Use more than one search engine, identify the main authors working on the issue, find the existing theories, and check whether your issue has already been answered. One example searches for review papers on "change blindness" ([[COGS 14A Lecture 08 Slides.pdf#page=22|S22]]).
+
+> [!figure] Screenshots: a review-paper search for "change blindness"
+> One search-tool screenshot lists review results for a change blindness search, including a paper titled Change blindness: past, present, and future. A Google Scholar screenshot shows a similar search with a review-articles filter, again pointing to that paper. A third image shows the first page of that paper, with its reference list. Red arrows point to the title, the authors, the introduction and the reference list. ([[COGS 14A Lecture 08 Slides.pdf#page=23|S23]], [[COGS 14A Lecture 08 Slides.pdf#page=24|S24]], [[COGS 14A Lecture 08 Slides.pdf#page=25|S25]])
+
+## Step 3: Form a hypothesis
+
+Use background theories to form a general research question or hypothesis, which becomes the prediction of your alternative hypothesis. The more specific statistical hypotheses come later, while designing the experiment. Your hypothesis may end up different from the original question of interest ([[COGS 14A Lecture 08 Slides.pdf#page=26|S26]]).
+
+> [!example] Worked example
+> The question "How do we notice (or fail to notice) things while driving?" may become the hypothesis "Transient changes in a 3-dimensional visual environment make normally aware individuals 'blind' to changes that would otherwise be obvious." ([[COGS 14A Lecture 08 Slides.pdf#page=26|S26]])
+
+## Step 4: Design the study
+
+Designing the study means coming up with an experimental task and operationalizing the independent and dependent variables. Practical limits may prevent you from addressing your question, and you may need to alter the hypothesis. Ask: ([[COGS 14A Lecture 08 Slides.pdf#page=27|S27]])
+
+- Do you have the resources you need (funding, equipment, personnel)?
+- How much time would it take to prepare and run the study? ([[COGS 14A Lecture 08 Slides.pdf#page=27|S27]])
+- Who are your participants, how many do you need, and are they hard to find? ([[COGS 14A Lecture 08 Slides.pdf#page=27|S27]])
+- Is the study ethical in its current form?
+
+([[COGS 14A Lecture 08 Slides.pdf#page=27|S27]])
+
+### The naturalistic design
+
+If a driving task is not feasible, the design becomes an experiment in a naturalistic setting in which a change occurs and you record whether participants noticed it. You pick a spot on campus and create a situation in which two strangers are talking. They are visually disrupted and the identity of one person changes. Does the other person notice? ([[COGS 14A Lecture 08 Slides.pdf#page=28|S28]])
+
+- One stranger is an experimenter (a confederate); the other is a "participant" who is asked for directions. ([[COGS 14A Lecture 08 Slides.pdf#page=28|S28]])
+- All exchanges are videotaped from a discreet location.
+- The participant also answers survey questions at the end.
+
+If change blindness happens outside the laboratory, you would predict the participant would not notice the change in identity a significant percentage of the time ([[COGS 14A Lecture 08 Slides.pdf#page=28|S28]]).
+
+> [!warning] Common confusion
+> The prediction that the participant will not notice the change a significant percentage of the time is the alternative hypothesis. It is the opposite of the null, which says there is no effect and people will notice the change. ([[COGS 14A Lecture 08 Slides.pdf#page=30|S30]])
+
+### Ethics review
+
+How you treat participants is an important part of the design. An Institutional Review Board (IRB) examines the design of every experiment, and if it finds an unacceptable risk to participants' safety or rights, the experiment is rejected. You need approval before you collect data. The example raises two ethical questions: is it acceptable to videotape someone without prior consent, and are people really volunteering if they take part without prior informed consent? ([[COGS 14A Lecture 08 Slides.pdf#page=31|S31]])
+
+### Pilot study
+
+> [!definition] Pilot study
+> A "trial run" of your study, done with a small number of participants, that lets you test procedures, stimuli, programs and your basic design. ([[COGS 14A Lecture 08 Slides.pdf#page=32|S32]])
+
+Once you have a basic design and approval, you typically run a pilot first. It lets you find and correct problems before the full experiment, and you can analyze the pilot data to see whether the experiment is likely to work as designed. Pilots save time and resources in the long run, so they almost always precede the full experiment ([[COGS 14A Lecture 08 Slides.pdf#page=32|S32]]).
+
+### Ecological validity vs. external validity
+
+| | Ecological validity | External validity |
+| --- | --- | --- |
+| Question | Are the findings relevant to real-world settings where the behavior occurs? ([[COGS 14A Lecture 08 Slides.pdf#page=33\|S33]]) | How well do the findings generalize outside the current experiment? ([[COGS 14A Lecture 08 Slides.pdf#page=33\|S33]]) |
+| Example | Laboratory experiments are criticized for low ecological validity because of the artificial setting. ([[COGS 14A Lecture 08 Slides.pdf#page=33\|S33]]) | Will you get the same results with a different sample of participants or a change in the task? ([[COGS 14A Lecture 08 Slides.pdf#page=33\|S33]]) |
+
+([[COGS 14A Lecture 08 Slides.pdf#page=33|S33]])
+
+A study may replicate well in other laboratories yet not apply well in the real world. You can have high external validity but low ecological validity, and vice versa: they are similar but independent ([[COGS 14A Lecture 08 Slides.pdf#page=33|S33]]).
+
+## Step 5: Collect data
+
+Depending on the design, data collection can take a long time ([[COGS 14A Lecture 08 Slides.pdf#page=34|S34]]).
+
+> [!figure] Video title card: The "Door" Study from Simons & Levin (1998)
+> A black card that reads The "Door" Study from Simons & Levin (1998). ([[COGS 14A Lecture 08 Slides.pdf#page=34|S34]])
+
+## Know for the exam
+
+- [ ] Fill in the four-cell table of decisions (retain or reject H0) against truth (H0 or H1) and label the Type I and Type II errors with $\alpha$ and $\beta$ ([[COGS 14A Lecture 08 Slides.pdf#page=5|S5]]).
+- [ ] Define Type I Error (false alarm) and Type II Error (miss), and say which error is possible after retaining the null ([[COGS 14A Lecture 08 Slides.pdf#page=9|S9]]).
+- [ ] Explain the file-drawer problem and publication bias and which error each relates to ([[COGS 14A Lecture 08 Slides.pdf#page=11|S11]]).
+- [ ] List the eight steps of the research process and note that any step may point back to steps 1 to 3 ([[COGS 14A Lecture 08 Slides.pdf#page=13|S13]]).
+- [ ] Define change blindness ([[COGS 14A Lecture 08 Slides.pdf#page=21|S21]]).
+- [ ] Describe how to do a literature search ([[COGS 14A Lecture 08 Slides.pdf#page=22|S22]]).
+- [ ] Turn a general research question into a hypothesis, and identify the alternative-hypothesis prediction in the example ([[COGS 14A Lecture 08 Slides.pdf#page=30|S30]]).
+- [ ] State the practical and ethical questions to ask when designing a study, and the role of an IRB ([[COGS 14A Lecture 08 Slides.pdf#page=31|S31]]).
+- [ ] Explain what a pilot study is and why it comes first ([[COGS 14A Lecture 08 Slides.pdf#page=32|S32]]).
+- [ ] Distinguish ecological validity from external validity ([[COGS 14A Lecture 08 Slides.pdf#page=33|S33]]).

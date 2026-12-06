@@ -1,171 +1,311 @@
-# COGS 14A — Lecture 26: Wrap-up & Review
+# COGS 14A Lecture 26: Wrap-up & review
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture provides a comprehensive synthesis and methodological review of the empirical research designs, statistical frameworks, and observational protocols covered across weeks 7 through 10 of COGS 14A (Slides 1–53). The curriculum emphasizes the historical transition toward probabilistic, systematic, controlled, and transparent nomothetic research pioneered by Gosset, Fisher, and Pearson `(Slides 3–4)`. Key methodological categories include controlled between-groups, within-subjects, mixed, factorial, quasi-experimental, cross-sectional, longitudinal, naturalistic/participant observational, and single-subject designs `(Slide 5)`. The guide establishes rigorous criteria for evaluating causal inference, managing experimental confounds (e.g., sampling bias, selection bias, history, maturation, regression toward the mean, and order effects), interpreting multi-factor ANOVA interactions, and understanding the epistemological boundaries between laboratory control and ecological validity.
+## What this lecture is about
 
----
+This is a course-wide review. Modern research replaced certainty with probability and made methods systematic, controlled and transparent, which lets researchers test hypotheses rigorously ([[COGS 14A Lecture 26 Slides.pdf#page=4|S4]]). This review revisits the research designs from the second half of the course ([[COGS 14A Lecture 26 Slides.pdf#page=5|S5]]): between-groups, within-subjects, quasi-experimental, factorial, cross-sectional and longitudinal, observational and single-subject designs. It closes by placing those designs inside the full research cycle and the broader point of doing research ([[COGS 14A Lecture 26 Slides.pdf#page=49|S49]], [[COGS 14A Lecture 26 Slides.pdf#page=51|S51]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## The big picture
 
-### Historical Foundations & Research Frameworks `(Slides 3–5)`
-* **Transformation of Scientific Practice**: Early 20th-century research shifted from certainty-based inquiry to probabilistic methods, establishing systematic, controlled, and transparent experimental protocols `(Slide 4)`.
-* **Key Historical Figures**: Contributions from Gosset, Fisher, and Pearson laid the mathematical and statistical groundwork primarily utilized in **nomothetic research** (aimed at establishing general laws and behavioral principles) `(Slide 4)` vs. **idiographic research** (focused on single individuals) `(Slide 44)`.
-* **Core Methodological Menu**: The course examines a spectrum of designs—correlational data, between-group, within-subjects, mixed designs, pre-experiments, quasi-experiments, factorial designs, cross-sectional/longitudinal studies, naturalistic/participant observations, field experiments, and case studies/single-subject designs `(Slide 5)`. Each design requires strict adherence to ethical, measurement, and validity controls `(Slide 5)`.
+Early in the 20th century, new experimental and statistical methods focused on what is probable rather than certain. Science became more systematic, controlled and transparent, so methods and results were available to everyone ([[COGS 14A Lecture 26 Slides.pdf#page=4|S4]]). Gosset, Fisher, Pearson and others helped establish these methods ([[COGS 14A Lecture 26 Slides.pdf#page=4|S4]]). They were built primarily for nomothetic research, and they allow much more complicated questions to be asked and hypotheses to be tested rigorously ([[COGS 14A Lecture 26 Slides.pdf#page=4|S4]]).
 
-### Controlled Between-Groups Experiments `(Slides 6–8)`
-* **Two Basic Requirements for Causal Inference**:
-  1. *Equivalence*: The groups (e.g., control vs. experimental) must be equivalent before independent variable manipulation `(Slide 6)`.
-  2. *Confraund-Free*: The experimental design must be free of extraneous confounds that influence the dependent variable and distort interpretation `(Slide 6)`.
-* **Critical Vocabulary Distinctions**:
-  * **Sampling Error**: The mismatch between sample statistics and population parameters due to inherent population variability, ensuring sample statistics never match exactly except by chance `(Slide 7)`.
-  * **Sampling Bias**: Recruitment practices that cause a sample to be unrepresentative of the target population `(Slide 7)`.
-  * **Selection Bias**: Errors during participant assignment to experimental conditions where the experimenter or participant creates a confound `(Slide 7)`.
-  * **Nuisance Variables**: Extraneous variables that increase within-group variability, elevating the probability of **Type II errors** `(Slide 7)`.
-  * **Confounds**: Extraneous variables providing alternative explanations for observed effects, primarily associated with **Type I errors** `(Slide 7)`.
-* **Trade-Offs**: Between-groups designs expose participants to only one independent variable level (simplifying causal comparisons and reducing attrition), but require larger participant pools, risk differential demand characteristics and differential treatment, and introduce subject variable error variance `(Slide 8)`.
+The designs covered in the second half of the course are listed here ([[COGS 14A Lecture 26 Slides.pdf#page=5|S5]]):
 
-### Within-Subjects & Mixed Designs `(Slides 9–15)`
-* **Within-Subjects (Repeated Measures)**: All participants experience all levels of the independent variable, making each participant their own control `(Slide 9)`. This eliminates inherent subject variable differences, drastically reduces error variability, and requires fewer participants `(Slide 9)`.
-* **Mixed Designs**: Combines within-subject comparisons (for repeated manipulations) with between-group comparisons (for subject variables such as sex or age) `(Slides 9, 11)`.
-* **Carryover & Order Effects**:
-  * **Practice Effects**: Performance improves with task repetition; early trials may show worse performance than later trials, especially on difficult tasks `(Slide 12)`. Controlled via counterbalancing and practice trials `(Slide 12)`.
-  * **Fatigue Effects**: Loss of attention and progressive performance decrements on boring tasks `(Slide 12)`.
-* **Confounds Due to Time**:
-  * **History Effects**: Life events outside the experiment occurring between testing sessions (e.g., midterms, sleep loss) `(Slide 13)`.
-  * **Maturation Effects**: Behavioral changes over time due to physical growth, learning, or hunger `(Slide 13)`.
-  * **Testing Effects**: Performance score changes resulting from habituation and familiarity with the testing task rather than true skill enhancement `(Slide 13)`.
+- Correlational data
+- Between-group designs
+- Within-subjects designs
+- Mixed designs
+- Pre-experiments and quasi-experiments
+- Factorial designs
+- Cross-sectional and longitudinal designs
+- Naturalistic and participant observations
+- Field experiments
+- Case studies and single-subject designs
 
-### Quasi-Experimental & Factorial Designs `(Slides 16–31)`
-* **Quasi-Experiments**: Gather important data without full randomization (though possessing control groups or multiple measures); yield weaker causal explanations than true experiments `(Slide 16)`. Vulnerable to **regression toward the mean** when extreme initial scores naturally pull subsequent measures toward the population average `(Slides 19–20)`.
-* **Factorial Designs**: Simultaneously examine the effects of two or more independent variables (factors) on a dependent variable `(Slide 23)`. Denoted as $A \times B$ or $A \times B \times C$, where the numerical values indicate the number of levels per factor `(Slide 23)`.
-  * *Statistical Analysis*: Evaluated via multi-way ANOVAs (e.g., Two-Way ANOVA for a $2 \times 3$ design) examining row marginal means (Main Effect A), column marginal means (Main Effect B), and cell interactions `(Slides 21, 25, 28)`.
+Each design has its own strengths and weaknesses. The trick is to determine which will work best for your specific research question, and all of them must follow proper ethical, measurement and validity procedures ([[COGS 14A Lecture 26 Slides.pdf#page=5|S5]]).
 
-### Developmental, Observational, & Single-Subject Methodologies `(Slides 32–47)`
-* **Cross-Sectional vs. Longitudinal Studies**:
-  * *Cross-Sectional*: Collects data at one point in time across different age groups (between-group design); cost-efficient, but confounded by **cohort effects** (differences due to separate generational development rather than aging) `(Slide 32)`.
-  * *Longitudinal*: Collects data at multiple points in time to observe developmental change (within-group design, e.g., trend studies vs. cohort studies); superior for causal processes, but resource-intensive and vulnerable to attrition `(Slides 33–34)`.
-* **Research Settings & Observational Methods**:
-  * *Laboratory*: High precision and experimental control, but low ecological validity `(Slide 36)`.
-  * *Natural Settings*: High ecological validity, utilizing naturalistic observation (covert/overt via desensitization and habituation) or participant observation (undisguised/disguised ethnographies, e.g., Ed Hutchins' Trobriand Island study) `(Slides 36–39)`.
-  * *Data Collection Tools*: Narrative records, static/action checklists, and technology-mediated devices, employing event, time, or situation sampling `(Slides 40, 43)`.
-* **Single-Subject Designs**: Idiographic research focusing on specific individuals via qualitative case studies (e.g., Phineas Gage) or systematic experimental single-subject designs (withdrawal $ABAB$, placebo $ABCb$, reversal, alternating-treatments, and multiple-baselines) `(Slides 44–45)`.
+## Between-groups designs
 
----
+A controlled between-groups experiment (also called between-subjects or independent-groups) has two basic requirements ([[COGS 14A Lecture 26 Slides.pdf#page=6|S6]]):
 
-## 2. Key Terminology & Comparative Taxonomy
+1. The groups being compared (for example control vs. experimental) must be equivalent before the independent variable is manipulated. ([[COGS 14A Lecture 26 Slides.pdf#page=6|S6]])
+2. The design must be free of confounds, as far as practical, because confounds can influence the dependent variable and muddy the interpretation. ([[COGS 14A Lecture 26 Slides.pdf#page=6|S6]])
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Sampling Error** | The statistical mismatch between sample statistics and population parameters caused by inherent population variability, guaranteeing that sample statistics will diverge by chance. |
-| **Sampling Bias** | Systematic distortion in participant recruitment that yields an unrepresentative sample relative to the target population of interest. |
-| **Selection Bias** | Methodological flaw occurring during participant assignment to experimental conditions where experimenters or participants selectively determine their condition, creating a confound. |
-| **Nuisance Variables** | Extraneous variables that inflate within-group error variability, directly increasing the probability of committing a Type II error. |
-| **Confounds** | Extraneous variables that offer plausible alternative explanations for an observed experimental effect, primarily driving Type I errors. |
-| **Practice Effects** | A within-subjects carryover effect where task performance improves across successive trials due to skill acquisition rather than the independent variable. |
-| **History Effects** | Time-based confounding events occurring outside the laboratory between repeated testing sessions (e.g., acute stress, sleep deprivation) that distort dependent variable scores. |
-| **Regression Toward the Mean** | Statistical phenomenon where extreme initial measurement scores naturally drift closer to the population mean upon subsequent testing, often mistaken for experimental treatment effects. |
-| **Factorial Design** | An experimental design that simultaneously manipulates two or more independent variables (factors) to evaluate main effects and interaction effects on a dependent variable. |
-| **Cohort Effects** | Confounding variance in cross-sectional developmental studies caused by unique historical, social, or cultural experiences shared by an age cohort rather than true biological aging. |
-| **Alternating-Treatments Design** | A single-subject experimental design that rapidly alternates between two or more distinct treatment conditions to compare their relative effects on the same dependent variable. |
+If both requirements are not met, you cannot make a valid causal inference between the independent and dependent variables ([[COGS 14A Lecture 26 Slides.pdf#page=6|S6]]).
 
----
+### Vocabulary for creating equivalent groups
 
-## 3. Structural Architecture & Systems Dynamics
+> [!warning] Common confusion
+> Keep **nuisance variables** and **confounds** apart ([[COGS 14A Lecture 26 Slides.pdf#page=7|S7]]). A nuisance variable inflates variability within groups; a confound offers a rival explanation for the effect.
+
+| Term | Meaning |
+| --- | --- |
+| Sampling error | The mismatch between sample statistics and the population parameters they estimate. It comes from inherent variability in the population, and it ensures sample statistics will not match each other exactly except by chance. ([[COGS 14A Lecture 26 Slides.pdf#page=7\|S7]]) |
+| Sampling bias | How far your recruitment of participants makes the sample unrepresentative of the population of interest. ([[COGS 14A Lecture 26 Slides.pdf#page=7\|S7]]) |
+| Selection bias | Arises when participants are assigned to conditions: the experimenter or the participant selects the condition in a way that creates a confound. ([[COGS 14A Lecture 26 Slides.pdf#page=7\|S7]]) |
+| Nuisance variable | Any extraneous variable that increases variability within your groups, raising the chance of type II errors. ([[COGS 14A Lecture 26 Slides.pdf#page=7\|S7]]) |
+| Confound | Any extraneous variable that gives an alternative explanation for the observed effect. It is most associated with type I errors. ([[COGS 14A Lecture 26 Slides.pdf#page=7\|S7]]) |
+
+### Advantages and disadvantages
+
+| Advantages | Disadvantages |
+| --- | --- |
+| Each group is exposed to only one level of the independent variable, so causal effects and comparisons are straightforward. ([[COGS 14A Lecture 26 Slides.pdf#page=8\|S8]]) | Every condition needs an additional group of participants. ([[COGS 14A Lecture 26 Slides.pdf#page=8\|S8]]) |
+| Participating in only one condition lessens the chance of attrition. ([[COGS 14A Lecture 26 Slides.pdf#page=8\|S8]]) | Demand characteristics may differ for each group. ([[COGS 14A Lecture 26 Slides.pdf#page=8\|S8]]) |
+| May be the only option when running participants in several conditions is impractical (for example taking different drugs for a curable disease, or a training program with lasting effects). ([[COGS 14A Lecture 26 Slides.pdf#page=8\|S8]]) | Keeping the groups independent may lead to different treatment. ([[COGS 14A Lecture 26 Slides.pdf#page=8\|S8]]) |
+| | People in the groups may be very different; subject variables such as sex, age and motivation can vary widely, become nuisance variables and add error variance. ([[COGS 14A Lecture 26 Slides.pdf#page=8\|S8]]) |
+
+## Within-groups designs
+
+In a within-groups (within-subjects) design, all participants experience all levels of the independent variable, so each participant is their own control ([[COGS 14A Lecture 26 Slides.pdf#page=9|S9]]). This greatly reduces error variability by eliminating inherent differences in subject variables such as sex, age and background, and it requires fewer participants than a between-subjects design, which matters for patients or expensive studies ([[COGS 14A Lecture 26 Slides.pdf#page=9|S9]]).
+
+A between-groups study compares different people. A mixed design makes comparisons both within subjects and between groups ([[COGS 14A Lecture 26 Slides.pdf#page=9|S9]]).
+
+### Practice: which design?
+
+A campus-wide wellness program is introduced. Students take a 20-question survey at the start of the year before the program begins, and take the same survey in the middle and at the end of the year ([[COGS 14A Lecture 26 Slides.pdf#page=10|S10]]).
+
+- Described by itself, this is a within-subjects repeated-measures design: multiple measures, with each student as their own control ([[COGS 14A Lecture 26 Slides.pdf#page=10|S10]]).
+- If a follow-up analysis compares the program's effects on men and women, it becomes a mixed design: each student is their own control for the program, but a subject variable is also compared between groups ([[COGS 14A Lecture 26 Slides.pdf#page=11|S11]]).
+
+### Problems with within-subjects designs
+
+**Carryover (order) effects** ([[COGS 14A Lecture 26 Slides.pdf#page=12|S12]]):
+
+- Practice effects: the more you perform a task, the better you get, so early trials may be worse than later ones, especially on hard tasks. Practice trials and counterbalancing are the controls shown for practice effects, with practice trials paired to a nonlinear practice effect and counterbalancing to a linear one. ([[COGS 14A Lecture 26 Slides.pdf#page=12|S12]])
+- Fatigue effects: on a boring task, participants lose attention and get progressively worse. ([[COGS 14A Lecture 26 Slides.pdf#page=12|S12]])
+
+**Confounds due to time** ([[COGS 14A Lecture 26 Slides.pdf#page=13|S13]]):
+
+- History effects: experiments lasting several days can be interrupted by outside life events. These are coincidental but a real problem if the repeated measures come in a specific order. Example: a midterm exam and lost sleep between testing sessions may cause poor performance in the second meeting. ([[COGS 14A Lecture 26 Slides.pdf#page=13|S13]])
+- Maturation effects: people change their behavior over time because of physical changes such as growth, learning or getting hungry. ([[COGS 14A Lecture 26 Slides.pdf#page=13|S13]])
+- Testing effect: participants score better because habituation has made them used to the experiment and task, even though they are not necessarily better at the skill (which would be a practice effect). ([[COGS 14A Lecture 26 Slides.pdf#page=13|S13]])
+
+> [!warning] Common confusion
+> A testing effect is habituation to the experiment and task, not improved skill; improved skill is a practice effect ([[COGS 14A Lecture 26 Slides.pdf#page=13|S13]]).
+
+### Practice: which confound?
+
+In the wellness-program study, people report better health and well-being over the year. The potential confounds are rated like this ([[COGS 14A Lecture 26 Slides.pdf#page=15|S15]]):
+
+| Confound | Rating |
+| --- | --- |
+| Practice effects | less likely |
+| Fatigue effects | less likely |
+| History effects | very possible: big events on campus? |
+| Maturation effects | very possible: change over a year |
+| Testing effects | very possible: used to taking the survey and may have a better idea of how they want to respond ([[COGS 14A Lecture 26 Slides.pdf#page=15\|S15]]) |
+
+Demand characteristics could also play a role if the survey covers something discussed on campus a lot ([[COGS 14A Lecture 26 Slides.pdf#page=15|S15]]).
+
+## Quasi-experimental designs
+
+Quasi-experimental designs let you gather important data without the randomization that true experiments require. They have a control group or multiple measures (or both). They are stronger than pre-experimental designs but give weaker causal explanations than true experiments ([[COGS 14A Lecture 26 Slides.pdf#page=16|S16]]).
+
+Three quasi-experimental designs ([[COGS 14A Lecture 26 Slides.pdf#page=17|S17]]):
+
+| Type of quasi-experimental design | Characteristics |
+| --- | --- |
+| Nonequivalent-control-group design | Compares two comparable but not randomly assigned groups of participants before and after treatment ([[COGS 14A Lecture 26 Slides.pdf#page=17\|S17]]) |
+| Time-series design | Observes one group several times before and several times after treatment ([[COGS 14A Lecture 26 Slides.pdf#page=17\|S17]]) |
+| Multiple time-series design | Observes two nonequivalent groups several times before and several times after treatment ([[COGS 14A Lecture 26 Slides.pdf#page=17\|S17]]) |
+
+([[COGS 14A Lecture 26 Slides.pdf#page=17\|S17]], Table 8.1)
+
+Which design can control which threat to internal validity ([[COGS 14A Lecture 26 Slides.pdf#page=19|S19]], Table 8.2):
+
+| Threat to internal validity | Quasi-experimental design that may control it |
+| --- | --- |
+| History effects | Time-series design, multiple time-series design |
+| Maturation effects | Nonequivalent-control-group design, multiple time-series design |
+| Testing effects | Nonequivalent-control-group design, multiple time-series design |
+| Subject mortality | No control; researcher must watch for this confound |
+| Selection bias | Time-series design |
+| Interaction of selection with other threats to internal validity | Time-series design ([[COGS 14A Lecture 26 Slides.pdf#page=19\|S19]]) |
+| Regression toward the mean | Nonequivalent control group design (weaker), multiple time-series design, single time-series design ([[COGS 14A Lecture 26 Slides.pdf#page=19\|S19]]) |
+
+
+### Practice: spotting the design and the confound
+
+- Apple surveys users once before and once after an operating-system update. With one measure before, one after, no control group and no multiple measures, this is a pre-experiment ([[COGS 14A Lecture 26 Slides.pdf#page=18|S18]]).
+- If ratings were very high right before the release and drop in the survey right after, regression toward the mean is a likely explanation: the first scores were very high, so the next ones are likely to be lower ([[COGS 14A Lecture 26 Slides.pdf#page=20|S20]]).
+- A time-series design controls for this, because it shows whether the lower measure was regression toward the mean or the beginning of a new trend ([[COGS 14A Lecture 26 Slides.pdf#page=20|S20]]).
+
+## One independent variable with several levels
+
+When one independent variable (a **factor**) has more than two levels, you compare more than two sample values, typically looking for a difference in at least one of the means ([[COGS 14A Lecture 26 Slides.pdf#page=21|S21]]). The treatment effect is merely the existence of at least one difference between the population means, for example across dosages ([[COGS 14A Lecture 26 Slides.pdf#page=21|S21]]).
+
+For four dosage levels of a drug ([[COGS 14A Lecture 26 Slides.pdf#page=21|S21]]):
+
+$$H_0: \mu_1 = \mu_2 = \mu_3 = \mu_4$$ ([[COGS 14A Lecture 26 Slides.pdf#page=21|S21]])
+Here $H_0$ is the null hypothesis and $\mu_1$ to $\mu_4$ are the population means for the four dosage levels ([[COGS 14A Lecture 26 Slides.pdf#page=21|S21]]). The null says no dosage has an effect. $H_1$ is that the null is false: some dosage has an effect ([[COGS 14A Lecture 26 Slides.pdf#page=21|S21]]).
+
+ANOVA (analysis of variance) compares the variability between groups to the variability within groups. If the between-group variability is greater than the within-group variability, $H_0$ is suspect ([[COGS 14A Lecture 26 Slides.pdf#page=21|S21]]). With one independent variable you run a one-factor ANOVA ([[COGS 14A Lecture 26 Slides.pdf#page=21|S21]]).
+
+## Factorial designs
+
+A factorial design simultaneously examines the effects of two or more independent variables (factors) on a dependent variable such as reaction time, and it lets you test multiple hypotheses at the same time ([[COGS 14A Lecture 26 Slides.pdf#page=23|S23]]). An A x B design has two independent variables; an A x B x C design has three. The values of A, B and C give the number of levels of each independent variable ([[COGS 14A Lecture 26 Slides.pdf#page=23|S23]]).
+
+Examples ([[COGS 14A Lecture 26 Slides.pdf#page=24|S24]]):
+
+- 2 x 2: 2 sexes (M, F) x 2 drug conditions (placebo, 25 mg).
+- 2 x 3: 2 sexes (M, F) x 3 drug conditions (placebo, 25 mg, 50 mg).
+
+### Practice: naming the design and the test
+
+A recording of neurons presents serotonin at low, medium and high concentrations, with each concentration recorded at both 37 degrees C and 38 degrees C ([[COGS 14A Lecture 26 Slides.pdf#page=22|S22]]).
+
+- Every neuron sees all levels of both independent variables, with 2 levels of temperature and 3 of serotonin, so this is a 2 x 3 within-subjects factorial design ([[COGS 14A Lecture 26 Slides.pdf#page=22|S22]]).
+- Two independent variables call for a two-way ANOVA ([[COGS 14A Lecture 26 Slides.pdf#page=25|S25]]).
+
+### The 2 x 2 example: study practice and course type
+
+Test two study practices (flash cards vs. quizzes) on test scores, in two types of course (math and neuroscience). Four kinds of result are possible ([[COGS 14A Lecture 26 Slides.pdf#page=26|S26]]):
+
+1. A significant difference between flash cards and quizzes.
+2. A significant difference between math and neuroscience.
+3. Study practice affects test scores differently in one class compared to the other. ([[COGS 14A Lecture 26 Slides.pdf#page=26|S26]])
+4. No differences between any conditions (a null result).
+
+Results (1) and (2) are **main effects** of the independent variables; (3) is an **interaction effect** between study practice and type of course ([[COGS 14A Lecture 26 Slides.pdf#page=26|S26]]).
+
+The statistical hypotheses, in terms of test scores ([[COGS 14A Lecture 26 Slides.pdf#page=27|S27]]):
+
+1. $H_0: \mu_{math} = \mu_{neuroscience}$ (no main effect of class type: rows). ([[COGS 14A Lecture 26 Slides.pdf#page=27|S27]])
+2. $H_0: \mu_{flash\ cards} = \mu_{Quizzes}$ (no main effect of study practice: columns). ([[COGS 14A Lecture 26 Slides.pdf#page=27|S27]])
+3. $H_0$: There is no interaction (of class and study practice). ([[COGS 14A Lecture 26 Slides.pdf#page=27|S27]])
+4. $H_1$: The null is false (this applies to all null hypotheses). ([[COGS 14A Lecture 26 Slides.pdf#page=27|S27]])
+
+Here $\mu$ is a population mean ([[COGS 14A Lecture 26 Slides.pdf#page=21|S21]]) for the subscripted group ([[COGS 14A Lecture 26 Slides.pdf#page=27|S27]]).
+
+> [!definition]
+> To read a 2 x 2 table, look for differences among the column marginal means (main effect of study practice), between the row marginal means (main effect of class type), and in the cell means (interactions) ([[COGS 14A Lecture 26 Slides.pdf#page=28|S28]]).
+
+Test scores on a midterm (out of 100 points) ([[COGS 14A Lecture 26 Slides.pdf#page=28|S28]]):
+
+| | Flash cards | Quizzes | Marginal Means |
+| --- | --- | --- | --- |
+| Math | 83 | 85 | 84 |
+| Neuroscience | 93 | 75 | 84 |
+| Marginal Means | 88 | 80 | |
+
+The row marginal means are both 84, and the column marginal means are 88 and 80 ([[COGS 14A Lecture 26 Slides.pdf#page=30|S30]]). Whether study practice has a main effect ([[COGS 14A Lecture 26 Slides.pdf#page=29|S29]]), and how to interpret the table and graph it ([[COGS 14A Lecture 26 Slides.pdf#page=30|S30]]), are left for you to work out from these means.
+
+Plotted with the two study practices on the horizontal axis and one line per course, these results show one main effect (study practice) plus one interaction: no main effect of class type, and flash cards make a big difference in the neuroscience class ([[COGS 14A Lecture 26 Slides.pdf#page=31|S31]]).
+
+> [!figure] Line graph: test scores for math and neuroscience under flash cards and quizzes
+> Two lines (math and neuroscience) run across the two study practices on a 0 to 100 axis, and the lines cross. The pattern fits a main effect of study practice plus an interaction, with no main effect of class type. ([[COGS 14A Lecture 26 Slides.pdf#page=31|S31]])
+
+## Cross-sectional and longitudinal studies
+
+| | Cross-sectional ([[COGS 14A Lecture 26 Slides.pdf#page=32\|S32]]) | Longitudinal ([[COGS 14A Lecture 26 Slides.pdf#page=33\|S33]]) |
+| --- | --- | --- |
+| What it does | Collects data at one point in time, often from many age groups (a between-group design). Age is an independent variable. Studies differences. | Collects data at multiple points in time to observe patterns of change over a long period of development. Time is an independent variable. Studies change. ([[COGS 14A Lecture 26 Slides.pdf#page=32\|S32]]; [[COGS 14A Lecture 26 Slides.pdf#page=33\|S33]]) |
+| Best for | Exploratory and descriptive studies | Understanding causal processes and gaining a more in-depth understanding of complex behaviors and processes ([[COGS 14A Lecture 26 Slides.pdf#page=32\|S32]]; [[COGS 14A Lecture 26 Slides.pdf#page=33\|S33]]) |
+| Advantages | Very cost-efficient (one sample period gives a lot of data); fewer logistics problems | Better for understanding causal processes; in-depth understanding ([[COGS 14A Lecture 26 Slides.pdf#page=32\|S32]]; [[COGS 14A Lecture 26 Slides.pdf#page=33\|S33]]) |
+| Disadvantages | Can only find differences in groups and gives no causal evidence; cohort effects may emerge (differences due to how age groups developed separately, not how they aged) | Resource intensive (very expensive); logistically very difficult; problem of attrition ([[COGS 14A Lecture 26 Slides.pdf#page=32\|S32]]; [[COGS 14A Lecture 26 Slides.pdf#page=33\|S33]]) |
+
+Longitudinal studies can be run in different ways ([[COGS 14A Lecture 26 Slides.pdf#page=34|S34]]):
+
+- **Trend studies** examine changes within the general population over time. Census studies and polls are major examples; different people may be involved at each time point. ([[COGS 14A Lecture 26 Slides.pdf#page=34|S34]])
+- **Cohort studies** examine a more specific population as those individuals change over time, for example tracking people born in 1997 and giving them memory tests every 7 years for 28 years. These are within-group designs. ([[COGS 14A Lecture 26 Slides.pdf#page=34|S34]])
+
+A cohort study is a particular kind of longitudinal study used to identify changes in the same people thought to be due to age. Tracking a specific cohort forward over time is prospective research and tracks changes due to time ([[COGS 14A Lecture 26 Slides.pdf#page=35|S35]]).
+
+## Studying behavior in natural settings
+
+| Laboratory settings | Natural settings |
+| --- | --- |
+| Precise control over variables using the experimental method | Lack of control often requires the descriptive method (field experiments are the exception) ([[COGS 14A Lecture 26 Slides.pdf#page=36\|S36]]) |
+| Groups can be compared on the same task | Researchers observe subjects in their natural environment using many methods ([[COGS 14A Lecture 26 Slides.pdf#page=36\|S36]]) |
+| Artificial tasks can probe specific causal relationships | Surprising results may help generate new hypotheses ([[COGS 14A Lecture 26 Slides.pdf#page=36\|S36]]) |
+| Low ecological validity | Very high ecological validity; can confirm results from the lab ([[COGS 14A Lecture 26 Slides.pdf#page=36\|S36]]) |
+
+([[COGS 14A Lecture 26 Slides.pdf#page=36\|S36]])
+
+Approaches vary with the degree of intervention during observation ([[COGS 14A Lecture 26 Slides.pdf#page=37|S37]]):
+
+1. **Naturalistic observation**: the researcher remains unobtrusive, and can be covert or overt. ([[COGS 14A Lecture 26 Slides.pdf#page=37|S37]])
+2. **Participant observation**: the researcher becomes part of the group being observed, and can be disguised or undisguised. ([[COGS 14A Lecture 26 Slides.pdf#page=37|S37]])
+
+### Naturalistic observation
+
+This approach minimizes interference with the group and its behaviors. Covert observation allows the least disruption but may not always be possible or ethical (no prior consent). Overt observation needs great care not to change the monitored behavior ([[COGS 14A Lecture 26 Slides.pdf#page=38|S38]]):
+
+- Desensitization: the researcher gets progressively closer to participants. It is used in animal studies to decrease the fight-or-flight response, so the animals don't run. ([[COGS 14A Lecture 26 Slides.pdf#page=38|S38]])
+- Habituation: repeated exposure continues until your presence no longer affects behavior at all, so they ignore you. ([[COGS 14A Lecture 26 Slides.pdf#page=38|S38]])
+
+### Participant observation
+
+The researcher becomes an active participant, interacting with the subjects. In an undisguised participant study, the researcher joins the group but is recognized as an outsider. In 1975, Ed Hutchins did an ethnography of legal dispute resolution in the Trobriand Islands and found that they used abstract reasoning (syllogisms), previously thought to require formal education ([[COGS 14A Lecture 26 Slides.pdf#page=39|S39]]).
+
+### Techniques for data collection
+
+The research question determines what will be observed (the dependent variable) and how it can be recorded ([[COGS 14A Lecture 26 Slides.pdf#page=40|S40]]):
+
+- Narrative records: more qualitative, with a broader scope.
+- Checklists: focus on more specific, operationally defined behaviors (static and action).
+- Technology-mediated advanced methods: specific devices or techniques developed for the research issue. ([[COGS 14A Lecture 26 Slides.pdf#page=40|S40]])
+
+### Practice: choosing an approach
+
+- To generate hypotheses about why people buy certain items together (frozen pizza and beer) in a supermarket without interfering, the best choice is naturalistic, covert observation, because people might behave differently if they know they are observed. Disguised participant observation is the second-best choice but involves more potential interference ([[COGS 14A Lecture 26 Slides.pdf#page=41|S41]]).
+- To watch whether people in a food-court line talk to each other or use their phones, with no budget, use an action checklist: list specific behaviors and count how often they occur. Static items such as time and place may also be added ([[COGS 14A Lecture 26 Slides.pdf#page=42|S42]]).
+- To extend the same question to several places, use situation sampling: operationally define the behaviors of interest and observe the situation in a number of places ([[COGS 14A Lecture 26 Slides.pdf#page=43|S43]]).
+
+## Single-subject designs
+
+Sample size can serve particular goals ([[COGS 14A Lecture 26 Slides.pdf#page=44|S44]]):
+
+| Nomothetic research | Idiographic research |
+| --- | --- |
+| Compares groups of participants | Studies a single individual |
+| Used to identify general laws and behavioral principles | Focuses on the behavior and processes of a specific individual ([[COGS 14A Lecture 26 Slides.pdf#page=44\|S44]]) |
+| Typically estimates a population parameter; many statistical tests compare groups | Sometimes relies on visual analysis of data and is harder to generalize from one participant to a group ([[COGS 14A Lecture 26 Slides.pdf#page=44\|S44]]) |
+| | Sometimes a precursor to nomothetic research |
+
+Single subjects can be studied in two ways ([[COGS 14A Lecture 26 Slides.pdf#page=45|S45]]):
+
+- **Case studies** are qualitative, descriptive accounts of specific individuals that illuminate specific disorders or conditions. They are not as systematic or experimental as single-subject designs, and are great for clinical studies (for example Phineas Gage: brain basis of personality). ([[COGS 14A Lecture 26 Slides.pdf#page=45|S45]])
+- **Single-subject research designs** are experimental studies in which an independent variable is manipulated in a specific participant. The basic design is a quasi-experiment, the single time series. Variants include withdrawal (ABAB), placebo (ABCB), reversal, alternating-treatments and multiple-baseline designs. ([[COGS 14A Lecture 26 Slides.pdf#page=45|S45]])
+
+> [!example] Worked example
+> To compare two methods for inducing sleep at night (meditation vs. listening to a podcast), an alternating-treatments design is likely best, because it specifically compares two different treatments with the same dependent variable ([[COGS 14A Lecture 26 Slides.pdf#page=47|S47]]).
+
+## The research cycle and why it matters
+
+The first half of the course covered how to understand the scientific method, formulate competing hypotheses, identify confounds and plan to minimize them, compare experimental and observational studies, decide when between- vs. within-subject comparisons suit, and match designs to situations ([[COGS 14A Lecture 26 Slides.pdf#page=48|S48]]).
+
+The research cycle has eight steps ([[COGS 14A Lecture 26 Slides.pdf#page=49|S49]]):
 
 ```mermaid
-graph TD
-    A["Research Question / Hypothesis"] --> B{"Research Approach"}
-    
-    B -->|"Nomothetic (Group-Level)"| C{"Experimental Control Level"}
-    B -->|"Idiographic (Single-Subject)"| D["Single-Subject Designs"]
-    
-    C -->|"True Experiment"| E["Randomized Between-Groups or Within-Subjects"]
-    C -->|"Quasi-Experiment"| F["Non-Randomized Control / Time-Series"]
-    C -->|"Observational / Descriptive"| G["Naturalistic or Field Settings"]
-    
-    D --> D1["Case Studies (Qualitative)"]
-    D --> D2["Single-Subject Experiments (ABAB, Alternating Treatments)"]
-    
-    E --> E1["Factorial Designs (Multi-Factor ANOVAs)"]
-    F --> F1["Threats: History, Maturation, Regression to Mean"]
-    G --> G1["Naturalistic (Covert/Overt) & Participant Observations"]
+flowchart LR
+    A["1. Identify a topic"] --> B["2. Learn about the topic"]
+    B --> C["3. Form a hypothesis"]
+    C --> D["4. Design the study"]
+    D --> E["5. Collect Data"]
+    E --> F["6. Analyze Data"]
+    F --> G["7. Interpret results"]
+    G --> H["8. Communicate results"]
+    H --> A
 ```
 
----
+([[COGS 14A Lecture 26 Slides.pdf#page=49|S49]]) Steps 3 to 5 (form a hypothesis, design the study, collect data) are circled ([[COGS 14A Lecture 26 Slides.pdf#page=49|S49]]).
 
-## 4. Quantitative & Statistical Formalism
+The statistics half of the course covered tools that make sense of variability in different types of data, descriptive statistics for summarizing and displaying data, inferential statistics for generalizing from small samples to unknown population parameters, and choosing among analyses such as t-tests and ANOVAs ([[COGS 14A Lecture 26 Slides.pdf#page=50|S50]]). Statistics can't help you if the experiment is poorly designed ([[COGS 14A Lecture 26 Slides.pdf#page=50|S50]]).
 
-*(Note: While Lecture 26 serves as a qualitative review and wrap-up referencing overarching ANOVA hypothesis structures `(Slides 21, 27)` and sampling parameters `(Slide 7)`, core statistical mechanics rely on partitioning variance between groups versus within groups:)*
+Good, reliable research applies in any domain: agriculture, economics, medicine, marketing, product design, sports, politics, cognitive science, life-hacking, the quantified self and more ([[COGS 14A Lecture 26 Slides.pdf#page=51|S51]]). Effective research begins with good observations (field observations and the descriptive method) and clear, testable hypotheses, and continues with controlled experimentation and analysis, reporting both successes and failures ([[COGS 14A Lecture 26 Slides.pdf#page=51|S51]]).
 
-$$\text{Total Variance} = \text{Variance}_{\text{Between Groups}} + \text{Variance}_{\text{Within Groups}}$$
+## Know for the exam
 
-For a single-factor ANOVA testing multiple dosage levels `(Slide 21)`:
-$$H_0: \mu_1 = \mu_2 = \mu_3 = \mu_4$$
-$$H_1: \text{The null hypothesis is false (at least one population mean differs)}$$
-
----
-
-## 5. Exam-Ready Active Recall & Scenario Drills
-
-> [!question] Drill 1: Research Design Identification
-> UCSD introduces a campus-wide wellness program. Students complete a 20-question well-being survey at the beginning of the academic year (pretest), in the middle, and at the end of the year (posttests). In a follow-up analysis, researchers compare program effectiveness across male and female student cohorts. How should this final study design be classified?
-> A. Between-group design
-> B. Within-subjects pretest/posttest design
-> C. Within-subjects repeated measures design
-> D. Mixed factorial design
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** D. Mixed factorial design
-> > **Explanation:** The study employs a within-subjects structure for tracking the same students across multiple time points (pretest, middle, end) relative to the wellness program, but incorporates a between-groups subject variable (sex: male vs. female) in the follow-up analysis. This combination of within-subject and between-group comparisons defines a mixed design `(Slides 10–11)`.
-
----
-
-> [!question] Drill 2: Time-Based Confounds
-> A university wellness program tracked student survey scores across the academic year and observed significant improvements in reported health and well-being. Which of the following represents a plausible history effect confound?
-> A. Students became habituated to taking the survey and learned how they wanted to respond.
-> B. Major campus-wide events or localized stress factors occurring between testing intervals influenced student responses.
-> C. Natural physical maturation and aging occurred over the twelve-month period.
-> D. Extreme initial survey scores naturally pulled subsequent measurements toward the population average.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** B. Major campus-wide events or localized stress factors occurring between testing intervals influenced student responses.
-> > **Explanation:** History effects refer to coincidental life events or external occurrences outside the experiment (such as campus events or midterms) that happen over time and influence repeated measures. Option A describes testing effects, Option C describes maturation, and Option D describes regression toward the mean `(Slides 13, 15)`.
-
----
-
-> [!question] Drill 3: Factorial Design Interpretation
-> A researcher tests the effect of two study methods (flash cards vs. quizzes) across two distinct academic disciplines (math vs. neuroscience) on midterm exam scores. The data reveals no overall difference between math and neuroscience test scores, but flash cards yield significantly higher scores than quizzes, specifically driving a massive performance spike in neuroscience classes. What type of effects are present in this scenario?
-> A. Two main effects
-> B. One main effect (study practice) and one interaction effect
-> C. Two main effects and two interaction effects
-> D. Only an interaction effect with zero main effects
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** B. One main effect (study practice) and one interaction effect
-> > **Explanation:** There is a main effect of study practice because flash cards overall outperform quizzes across the board (marginal means: 88 vs. 80). However, there is no main effect of course type because overall math and neuroscience marginal means are identical (84 vs. 84). The differential impact of flash cards specifically in neuroscience compared to math demonstrates an interaction effect `(Slides 28, 31)`.
-
----
-
-> [!question] Drill 4: Observational Methodology
-> A market researcher wants to study supermarket purchasing behaviors (specifically why certain items like frozen pizza and beer are purchased together) without altering shopper behavior or interfering in any way. What observational methodology is optimal?
-> A. Naturalistic, covert observation
-> B. Naturalistic, overt observation with desensitization
-> C. Undisguised participant observation
-> D. Field experiment with active manipulation
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** A. Naturalistic, covert observation
-> > **Explanation:** Covert naturalistic observation minimizes interference and ensures shoppers do not alter their buying habits in response to being watched. Overt observation or participant observation risks introducing demand characteristics and altering natural behavior `(Slides 37–38, 41)`.
-
----
-
-> [!question] Drill 5: Single-Subject Methodology
-> A researcher wishes to compare the relative efficacy of two different methods for inducing sleep at night (meditation versus listening to the COGS 14A lecture podcast) on a single participant across several weeks. Which single-subject design is best suited for comparing these two treatments?
-> A. ABAB withdrawal design
-> B. ABCB placebo design
-> C. Reversal design
-> D. Alternating-treatments design
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** D. Alternating-treatments design
-> > **Explanation:** An alternating-treatments single-subject design rapidly alternates between two or more distinct treatment conditions (meditation vs. podcast) with the same dependent variable, allowing direct comparative evaluation within a single participant `(Slides 45–47)`.
+- [ ] State the two requirements for a valid between-groups experiment and what happens if either fails ([[COGS 14A Lecture 26 Slides.pdf#page=6|S6]]).
+- [ ] Define sampling error, sampling bias, selection bias, nuisance variable and confound, and keep nuisance variables and confounds apart ([[COGS 14A Lecture 26 Slides.pdf#page=7|S7]]).
+- [ ] Compare the advantages and disadvantages of between-groups and within-groups designs, and recognize repeated-measures vs. mixed designs ([[COGS 14A Lecture 26 Slides.pdf#page=8|S8]], [[COGS 14A Lecture 26 Slides.pdf#page=9|S9]], [[COGS 14A Lecture 26 Slides.pdf#page=11|S11]]).
+- [ ] Distinguish practice, fatigue, history, maturation and testing effects, and say how each might explain a change over time ([[COGS 14A Lecture 26 Slides.pdf#page=12|S12]], [[COGS 14A Lecture 26 Slides.pdf#page=13|S13]], [[COGS 14A Lecture 26 Slides.pdf#page=15|S15]]).
+- [ ] Identify the three quasi-experimental designs, tell them from a pre-experiment, and match each threat to the design that may control it, including regression toward the mean ([[COGS 14A Lecture 26 Slides.pdf#page=17|S17]], [[COGS 14A Lecture 26 Slides.pdf#page=18|S18]], [[COGS 14A Lecture 26 Slides.pdf#page=19|S19]], [[COGS 14A Lecture 26 Slides.pdf#page=20|S20]]).
+- [ ] Write $H_0$ and $H_1$ for several levels of one factor and explain what a one-factor ANOVA compares ([[COGS 14A Lecture 26 Slides.pdf#page=21|S21]]).
+- [ ] Read an A x B factorial notation, and name the matching test (two-way ANOVA for two independent variables) ([[COGS 14A Lecture 26 Slides.pdf#page=22|S22]], [[COGS 14A Lecture 26 Slides.pdf#page=24|S24]], [[COGS 14A Lecture 26 Slides.pdf#page=25|S25]]).
+- [ ] Define main effects and interactions, and read them from marginal means, cell means and a line graph in a 2 x 2 design ([[COGS 14A Lecture 26 Slides.pdf#page=26|S26]], [[COGS 14A Lecture 26 Slides.pdf#page=27|S27]], [[COGS 14A Lecture 26 Slides.pdf#page=28|S28]], [[COGS 14A Lecture 26 Slides.pdf#page=31|S31]]).
+- [ ] Contrast cross-sectional and longitudinal studies, and trend and cohort studies ([[COGS 14A Lecture 26 Slides.pdf#page=32|S32]], [[COGS 14A Lecture 26 Slides.pdf#page=33|S33]], [[COGS 14A Lecture 26 Slides.pdf#page=34|S34]], [[COGS 14A Lecture 26 Slides.pdf#page=35|S35]]).
+- [ ] Contrast laboratory and natural settings; distinguish naturalistic from participant observation, covert from overt, desensitization from habituation; choose a data-collection technique and sampling approach ([[COGS 14A Lecture 26 Slides.pdf#page=36|S36]], [[COGS 14A Lecture 26 Slides.pdf#page=37|S37]], [[COGS 14A Lecture 26 Slides.pdf#page=38|S38]], [[COGS 14A Lecture 26 Slides.pdf#page=40|S40]], [[COGS 14A Lecture 26 Slides.pdf#page=41|S41]], [[COGS 14A Lecture 26 Slides.pdf#page=42|S42]], [[COGS 14A Lecture 26 Slides.pdf#page=43|S43]]).
+- [ ] Contrast nomothetic and idiographic research, case studies and single-subject designs, and choose a single-subject design to compare two treatments ([[COGS 14A Lecture 26 Slides.pdf#page=44|S44]], [[COGS 14A Lecture 26 Slides.pdf#page=45|S45]], [[COGS 14A Lecture 26 Slides.pdf#page=47|S47]]).
+- [ ] Place the designs in the eight-step research cycle ([[COGS 14A Lecture 26 Slides.pdf#page=49|S49]]).

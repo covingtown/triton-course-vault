@@ -1,162 +1,149 @@
-# COGS 14A — Lecture 18: Between-groups Designs & Experimental Control
+# COGS 14A Lecture 18: Between-groups designs
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture establishes the methodological foundations of **between-groups (between-subjects / independent-groups) experimental designs**. To establish valid causal inferences, researchers must satisfy two core requirements: (1) creating equivalent groups prior to independent variable manipulation, and (2) eliminating extraneous variables and confounds. The guide details probabilistic equivalence techniques (**random selection**, **random assignment**, and **matching assignment**) and contrasts them against fundamental statistical artifacts (**sampling error**, **sampling bias**, and **selection bias**). Furthermore, it deconstructs internal validity threats—specifically **experimenter bias**, **demand characteristics**, **instrumentation effects**, **participant treatment discrepancies**, and **attrition** (distinguishing systematic vs. non-systematic dropout). Finally, it addresses measurement sensitivity parameters, analyzing how **ceiling effects**, **floor effects**, and error variance directly impact Type I and Type II statistical errors `(Slides 1–30)`.
+## What this lecture is about
 
----
+A between-groups experiment puts different people in different conditions, so the comparison is only valid if two things hold: the groups are equivalent before the independent variable is manipulated, and the design is free of confounds ([[COGS 14A Lecture 18 Slides.pdf#page=5|S5]]). The running caffeine and typing example runs through both requirements. First comes how to recruit and assign participants to get equivalent groups. Then come the extraneous variables that can still confound the result: experimenter bias, demand characteristics, unequal treatment, instrumentation effects, attrition and an insensitive dependent measure. If both of these requirements are not met, you cannot make a valid causal inference ([[COGS 14A Lecture 18 Slides.pdf#page=5|S5]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## The running example
 
-### Foundations of Between-Groups Experimental Designs `(Slides 1–5)`
-* **Definition & Core Paradigm**: A between-groups design (also known as a between-subjects or independent-groups design) requires that distinct, mutually exclusive groups of participants receive different levels or treatments of the independent variable `(Slides 4–5)`. No participant experiences more than one condition.
-* **Running Example**: Investigating the effect of caffeine on typing performance. 
-  * *Independent Variable (IV)*: Caffeine vs. No Caffeine `(Slide 4)`.
-  * *Dependent Variables (DVs)*: Response time in words per minute (wpm) and accuracy measured by number of errors `(Slide 4)`.
-  * *Population of Interest*: Young, working-age adults `(Slide 4)`.
-* **Two Core Requirements for Causal Inference**:
-  1. **Group Equivalence**: The experimental and control groups must be equivalent prior to the manipulation of the independent variable `(Slide 5)`.
-  2. **Confound Elimination**: The design must be free of extraneous variables that could systematically influence the dependent variable and mask or distort the true effect `(Slide 5)`.
-* **Consequence of Failure**: If either requirement is violated, making a valid causal inference between the IV and DV becomes logically and statistically impossible `(Slide 5)`.
+Participants are split into two groups with different treatments, and no one can be in both. The independent variable is caffeine or no caffeine. The dependent measures are response time (words per minute) and accuracy (number of errors). The population of interest is young, working-age people ([[COGS 14A Lecture 18 Slides.pdf#page=4|S4]]). The first design question is how to recruit participants and form the control and treatment groups ([[COGS 14A Lecture 18 Slides.pdf#page=4|S4]]).
 
-### Creating Equivalent Groups: Sampling vs. Assignment `(Slides 6–17)`
-* **Random Selection vs. Random Assignment**:
-  * **Random Selection**: Drawing a sample from the target population such that every member has an equal probability of inclusion `(Slide 6)`. Maximizes external validity by ensuring population variability is represented in the sample `(Slide 6)`.
-  * **Sampling Bias**: Occurs when recruitment procedures systematically exclude certain segments of the population (e.g., recruiting computer programmers who type faster than the general public), damaging external validity `(Slide 6)`.
-  * **Sampling Error**: The inevitable mathematical mismatch between sample statistics and true population parameters due to natural random variability `(Slides 6, 14, 17)`.
-* **Prescreening**: Restricting recruitment to individuals meeting specific parametric criteria (e.g., pre-screening undergrads to ensure typing speeds between 25–60 wpm and excluding those on motor-skill-affecting medications) `(Slide 9)`. *Trade-off*: Increases internal uniformity and reduces nuisance variables, but decreases ecological and external validity `(Slide 9)`.
-* **Methods of Group Assignment**:
-  1. **Random Assignment**: Randomly allocating sampled participants to experimental conditions `(Slides 10–11)`. Ensures population variability is equivalently distributed across groups (barring sampling error) `(Slide 11)`.
-  2. **Matching Assignment**: Pre-testing participants on a critical variable (e.g., typing speed) and pairing individuals with identical scores, then assigning paired members to opposite conditions `(Slide 12)`. Crucial for small sample sizes to guarantee baseline equivalence on key covariates `(Slide 12)`.
-  3. **Subject Variable Sorting (Observational Studies)**: Dividing groups based on pre-existing subject variables (e.g., sex, age) where random assignment is impossible `(Slide 10)`. These groups are *not* initially equivalent `(Slide 10)`.
-* **Selection Bias**: Non-random assignment of participants to conditions by either the researcher or the participant (e.g., allowing individuals to choose whether they receive a drug or placebo), creating systematic pre-existing group differences `(Slides 11, 16, 17)`. Large sample sizes help mitigate the disruptive effects of imperfect random assignment `(Slide 11)`.
-* **Nuisance Variables vs. Confounds**:
-  * **Nuisance Variables**: Extraneous variables that increase random within-group variability, inflating error variance and increasing the probability of a **Type II error** (false negative) `(Slide 17)`.
-  * **Confound**: Extraneous variables that covary with the independent variable, providing an alternative systematic explanation for the observed effect and driving **Type I errors** (false positives) `(Slide 17)`.
+## Creating equivalent groups
 
-### Statistical Comparison Ratio & Internal Validity Threats `(Slides 18–28)`
-* **General Variance Formulation**: Group differences are evaluated by comparing between-group variance to within-group variance `(Slide 18)`:
-  $$\frac{\text{Difference between groups}}{\text{Difference within groups}} = \frac{\text{Effect of independent variable} + \text{Error}}{\text{Error}}$$
-  * *Error term* encompasses sampling error, measurement error, nuisance variables, and environmental fluctuations `(Slide 18)`.
-* **Internal Validity**: The degree to which an experiment successfully tests the specific causal hypothesis it claims to test, free from methodological artifacts `(Slide 19)`.
-* **Experimenter Bias**: Conscious or unconscious expectations and interests of the researcher that skew the *interpretation* or recording of behavioral responses on the dependent variable (e.g., overlooking errors in the caffeine condition to match expectations) `(Slides 20–21)`. Extreme intentional suppression constitutes scientific misconduct `(Slide 21)`. Differs from *experimenter effects*, which directly alter participant behavior `(Slide 20)`.
-* **Demand Characteristics**: Cues embedded within the experimental setting or protocol that allow participants to deduce the hypothesis, prompting them to alter their behavior (acting as "good participants" trying to confirm the hypothesis or "negative participants" trying to sabotage it) `(Slide 22)`.
-* **Control of Bias & Demand**: 
-  * **Single-Blind Procedure**: Either the participant or the experimenter remains blind to condition assignment, controlling for one source of bias `(Slides 24–25)`.
-  * **Double-Blind Procedure**: Both participants and experimenters are blind to condition allocation, providing maximum control against systematic behavioral and observational biases `(Slide 25)`.
-* **Procedural Standardization**: All groups must undergo identical experimental protocols `(Slide 26)`. Covarying procedural differences (e.g., placing the caffeine group in a quiet room with superior computer hardware) introduce severe confounds `(Slide 26)`.
-* **Instrumentation Effects**: Shifts in the accuracy, calibration, or sensitivity of measurement hardware or software over time (e.g., reaction-time tracking software updates, monitors changing sensitivity as they warm up, or mechanical wear) `(Slide 27)`.
-* **Participant Attrition (Dropout)**:
-  * **Non-Systematic Attrition**: Participants leave due to external, random life events (illness, scheduling conflicts). Equally distributed across groups `(Slide 28)`.
-  * **Systematic Attrition**: Participants drop out due to conditions specific to an experimental arm (e.g., dropping out because the non-caffeine task is too boring, or leaving to use the restroom due to caffeine diuresis). Results in biased, non-equivalent surviving samples `(Slide 28)`.
+Forming equivalent groups takes two steps: sampling people from the population, then assigning them to conditions ([[COGS 14A Lecture 18 Slides.pdf#page=4|S4]], [[COGS 14A Lecture 18 Slides.pdf#page=10|S10]]).
 
-### Measurement Sensitivity, Ceiling, and Floor Effects `(Slides 29–30)`
-* **Sensitivity of the Dependent Measure**: Because error variance is ever-present, DVs must possess sufficient resolution to capture subtle manipulations `(Slide 29)`. Insufficient sensitivity causes **Type II errors** (failing to detect a real treatment effect) `(Slide 29)`.
-* **Ceiling Effects**: Occurs when measurement scales lack upward range, causing scores to cluster near the maximum limit (e.g., accuracy tasks where nearly all participants score 100%), masking true performance differences `(Slide 30)`.
-* **Floor Effects**: Occurs when measurement scales lack downward range, causing scores to cluster near the minimum limit, making it impossible to detect performance decrements or group divergence `(Slide 30)`.
+### Step 1: sampling from the population
 
----
+**Random selection.** Ideally you draw a random sample from the population, so every member is equally likely to end up in each condition or sample and any variability in the population is equally represented in both groups ([[COGS 14A Lecture 18 Slides.pdf#page=6|S6]]).
 
-## 2. Key Terminology & Comparative Taxonomy
+> [!definition] Sampling bias
+> Sampling bias is the degree to which your recruitment of participants causes your sample to be unrepresentative of the population of interest ([[COGS 14A Lecture 18 Slides.pdf#page=17|S17]]). For example, computer programmers may be faster typists, so recruiting them would not represent the population as a whole. This can affect the experiment's external validity ([[COGS 14A Lecture 18 Slides.pdf#page=6|S6]]).
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Between-Groups Design** | An experimental architecture where distinct, mutually exclusive groups of participants receive separate levels of the independent variable, requiring equivalence checks and confound control to enable valid causal inference `(Slides 4–5)`. |
-| **Random Selection** | A recruitment method where every member of the target population possesses an identical mathematical probability of being sampled, maximizing the external validity of the study `(Slide 6)`. |
-| **Random Assignment** | The procedural allocation of sampled participants to experimental conditions via chance mechanisms, ensuring population variability is equivalently distributed across groups to prevent selection bias `(Slides 10–11)`. |
-| **Matching Assignment** | A control technique where participants are pre-tested on a vital covariate (e.g., typing speed), paired by equivalent scores, and split into opposite conditions to guarantee baseline equivalence, especially vital in small samples `(Slide 12)`. |
-| **Sampling Error** | The unavoidable statistical divergence between sample statistics and population parameters driven by natural population variability, ensuring sample statistics rarely match perfectly `(Slides 6, 14, 17)`. |
-| **Sampling Bias** | A systematic distortion in participant recruitment that yields an unrepresentative sample relative to the target population, impairing external validity `(Slides 6, 17)`. |
-| **Selection Bias** | A methodological artifact occurring during condition assignment when researchers or participants non-randomly select groups, generating systematic pre-manipulation differences and confounds `(Slides 11, 16, 17)`. |
-| **Nuisance Variable** | An extraneous factor that inflates within-group random error variance, reducing statistical power and increasing the probability of a Type II error `(Slide 17)`. |
-| **Confound** | An extraneous variable that systematically covaries with the independent variable, offering an alternative causal explanation for observed effects and driving Type I errors `(Slide 17)`. |
-| **Experimenter Bias** | Distortions in data recording or behavioral interpretation caused by the researcher's conscious or unconscious expectations, distinct from direct behavioral experimenter effects `(Slides 20–21)`. |
-| **Demand Characteristics** | Experimental cues that allow participants to infer the research hypothesis, prompting conscious or unconscious alterations in their task performance (`Slide 22)`. |
-| **Instrumentation Effect** | Measurement artifacts caused by hardware, software, or sensor degradation, calibration drift, or updates altering recording accuracy over chronological time `(Slide 27)`. |
-| **Systematic Attrition** | Participant dropout driven by conditions specific to an experimental arm, violating group equivalence and biasing post-manipulation comparisons `(Slide 28)`. |
-| **Ceiling Effect** | A measurement failure where test items are too easy, causing scores to pile up near the maximum scale limit and obscuring true treatment differences `(Slide 30)`. |
-| **Floor Effect** | A measurement failure where test items are too difficult, causing scores to cluster near the minimum scale limit and preventing the detection of treatment effects `(Slide 30)`. |
+> [!definition] Sampling error
+> Sampling error is the mismatch between sample statistics and the population parameters they estimate. It arises from the inherent variability in the population, and it also ensures that sample statistics will not match each other exactly except by chance ([[COGS 14A Lecture 18 Slides.pdf#page=17|S17]]). Sampling error is always present, no matter how random or representative the sampling ([[COGS 14A Lecture 18 Slides.pdf#page=6|S6]], [[COGS 14A Lecture 18 Slides.pdf#page=14|S14]]).
 
----
+**Pre-screening.** Sometimes participants are screened on an important characteristic. In the example, everyone must type between 25 and 60 wpm, and people on medication that may affect motor skills (epilepsy, ADHD, anxiety or depression medications, etc.) are excluded. The goal is a more uniform sample with fewer extraneous variables. The cost is that you limit ecological validity as you exclude more people or characteristics ([[COGS 14A Lecture 18 Slides.pdf#page=9|S9]]). The example population is 35,442 undergrads at UCSD ([[COGS 14A Lecture 18 Slides.pdf#page=9|S9]]).
 
-## 3. Structural Architecture & Systems Dynamics
+### Choosing a measure of center for the typing data
 
-```mermaid
-graph TD
-    A["Target Population"] -->|"Random Selection"| B["Sampled Participants"]
-    B -->|"Baseline Equivalence Procedure"| C{"Assignment Method"}
-    
-    C -->|"Random Assignment"| D["Experimental Group A"]
-    C -->|"Random Assignment"| E["Control Group B"]
-    
-    C -->|"Pre-Test & Matching"| F["Matched Pair 1"]
-    C -->|"Pre-Test & Matching"| G["Matched Pair 2"]
-    F --> D
-    G --> E
-    
-    D -->|"Independent Variable Manipulation"| H["Caffeine Treatment Administered"]
-    E -->|"Independent Variable Manipulation"| I["Placebo / No Caffeine Administered"]
-    
-    H --> J["Dependent Measure Recording (WPM / Accuracy)"]
-    I --> J
-    
-    J --> K{"Internal Validity & Control Audit"}
-    
-    K -->|"Single / Double Blind"| L["Control: Experimenter Bias & Demand Characteristics"]
-    K -->|"Protocol Standardization"| M["Control: Differential Treatment & Confounds"]
-    K -->|"Hardware Calibration"| N["Control: Instrumentation Effects"]
-    K -->|"Attrition Tracking"| O["Control: Systematic vs Non-Systematic Dropout"]
-    
-    L --> P["Statistical Evaluation: Between-Group vs Within-Group Variance"]
-    M --> P
-    N --> P
-    O --> P
-    
-    P --> Q{"Scale Sensitivity Check"}
-    Q -->|"Valid Range"| R["Causal Inference Established"]
-    Q -->|"Scale Maxed Out"| S["Ceiling Effect (Type II Error Risk)"]
-    Q -->|"Scale Bottomed Out"| T["Floor Effect (Type II Error Risk)"]
-```
+> [!figure] Histogram: distribution of all typing speed scores
+> A histogram of typing speed (words per minute in a 5 minute timed writing) against the number of people. Its printed header reads n = 3475, Mean = 40, Median = 38, Mode = 31. A tail of fewer people stretches out to the right. ([[COGS 14A Lecture 18 Slides.pdf#page=7|S7]])
 
----
+The best measure of central tendency for this distribution is the median. The distribution has a positive skew, so the mean is pulled to the right by extreme values ([[COGS 14A Lecture 18 Slides.pdf#page=8|S8]]). The printed mean (40) sits above the median (38) in the figure ([[COGS 14A Lecture 18 Slides.pdf#page=7|S7]]).
 
-## 4. Quantitative & Statistical Formalism
+### Step 2: assigning participants to groups
 
-### Between-Groups Variance Ratio Model
-The relative magnitude of experimental effects is evaluated via the ratio of between-group differences to within-group differences `(Slide 18)`:
+Once participants are sampled, they have to be assigned to the experimental and control groups. There are two main ways, and a third that applies to observational studies ([[COGS 14A Lecture 18 Slides.pdf#page=10|S10]]).
 
-$$\frac{\text{Difference between groups}}{\text{Difference within groups}} = \frac{\text{Effect of independent variable} + \text{Error}}{\text{Error}}$$
+1. **Random assignment.**
+2. **Matching on some important characteristic**, for example making sure groups are matched for typing speed and caffeine intake ([[COGS 14A Lecture 18 Slides.pdf#page=10|S10]]).
+3. **Sorting by a subject variable.** This is done in an observational study when the subject variable is an additional between-group (predictor) variable that can't be assigned as above. By definition these groups are not equivalent, but they would be similar aside from the subject variable. Examples are dividing groups by sex or age ([[COGS 14A Lecture 18 Slides.pdf#page=10|S10]]).
 
-* **Numerator Components**: Comprises the true causal impact of the independent variable plus total experimental error.
-* **Denominator (Error) Components**: Incorporates sampling error, measurement error, nuisance variables, and random environmental fluctuations `(Slide 18)`. As error variance increases due to unmanaged nuisance variables, the ratio shrinks, elevating the risk of a Type II error `(Slide 17, 29)`.
+**Random assignment.** If assignment is random, the population's variability is equivalently represented in all experimental groups, except for variability due to sampling error ([[COGS 14A Lecture 18 Slides.pdf#page=11|S11]]).
 
----
+> [!definition] Selection bias
+> Selection bias occurs during assignment of participants to conditions, when either the experimenter or the participant selects the condition in a way that creates a confound ([[COGS 14A Lecture 18 Slides.pdf#page=17|S17]]). A researcher's non-random assignment can create systematic differences between groups, such as one group being more or less variable than another. It also happens if a participant picks their own group, as in drug vs. placebo. Large sample sizes help smooth out the effects of some non-random assignment ([[COGS 14A Lecture 18 Slides.pdf#page=11|S11]]).
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+**Matching assignment.** If you need to be certain that two groups are equivalent on some variable (for example wpm), you pre-test participants and then assign matching pairs, such as those with near-equal typing speeds, to different groups. This can ensure that your groups are equivalent on the variable most important to the experiment, and it is especially useful with small samples ([[COGS 14A Lecture 18 Slides.pdf#page=12|S12]]).
 
-> [!question] Drill 1: Experimental Requirements & Causal Inference
-> A researcher conducts a study testing whether a new mnemonic training program improves memory recall. The researcher advertises on campus flyers, and the first 40 students who sign up are placed into the training program (Experimental Group). The next 40 students who sign up are placed into the waiting list (Control Group). After 4 weeks, the experimental group demonstrates significantly superior recall. What primary methodological flaw invalidates a causal conclusion?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The study violates the core requirement of **group equivalence** through **selection bias** `(Slides 5, 11, 16)`. Because participants self-selected into recruitment order and were non-randomly assigned based on sign-up timing rather than random assignment or matching, systematic pre-existing differences likely exist between the groups (e.g., highly motivated students signed up first). This acts as a confound, preventing valid causal attribution `(Slide 5)`.
+> [!warning] Common confusion
+> Sampling bias, selection bias and sampling error are three different things. Sampling bias concerns the original sampling from the target population. Selection bias concerns non-random assignment that creates systematic group differences before the manipulation ([[COGS 14A Lecture 18 Slides.pdf#page=16|S16]]). Sampling error is just the natural variability in the population, and it is always present ([[COGS 14A Lecture 18 Slides.pdf#page=14|S14]]). Random assignment is what avoids selection bias ([[COGS 14A Lecture 18 Slides.pdf#page=16|S16]]). Do not confuse sampling bias with selection bias ([[COGS 14A Lecture 18 Slides.pdf#page=17|S17]]).
 
----
+### Vocabulary for review
 
-> [!question] Drill 2: Error Taxonomies & Statistical Risks
-> During a reaction-time experiment, an uncalibrated monitor experiences temporal drift, introducing minor, unsystematic millisecond delays across all trials. Simultaneously, several participants in the treatment condition drop out because the computerized task is excessively tedious. Classify the methodological threats operating in this scenario and state their primary statistical consequences.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > 1. **Instrumentation Effect**: The monitor drift represents an instrumentation artifact `(Slide 27)`, which reduces measurement precision and increases error variance, raising the risk of a **Type II error** `(Slide 29)`.
-> > 2. **Systematic Attrition**: Participants quitting specifically because the task is tedious in a particular condition represents systematic attrition `(Slide 28)`. This destroys group equivalence and creates a **confound** (driving **Type I errors**) `(Slide 17)`, because surviving participants in that condition differ systematically from those who dropped out.
+| Term | Meaning |
+| --- | --- |
+| Sampling error | The mismatch between sample statistics and the population parameters they estimate, due to inherent variability in the population ([[COGS 14A Lecture 18 Slides.pdf#page=17\|S17]]). |
+| Sampling bias | The degree to which recruitment makes the sample unrepresentative of the population of interest ([[COGS 14A Lecture 18 Slides.pdf#page=17\|S17]]). |
+| Selection bias | Arises when assignment to conditions, by the experimenter or the participant, creates a confound ([[COGS 14A Lecture 18 Slides.pdf#page=17\|S17]]). |
+| Nuisance variables | Any extraneous variable that increases variability within your groups, increasing the chance of Type II errors ([[COGS 14A Lecture 18 Slides.pdf#page=17\|S17]]). |
+| Confound | Any extraneous variable that provides an alternative explanation for the observed effect, most associated with Type I errors ([[COGS 14A Lecture 18 Slides.pdf#page=17\|S17]]). |
 
----
+## Comparing groups: between versus within variability
 
-> [!question] Drill 3: Bias Controls & Measurement Boundaries
-> A cognitive psychologist measures visual search efficiency. In Condition A, participants search for a target among 2 distractors (resulting in 98% average accuracy across all participants). In Condition B, participants search among 40 distractors (resulting in 12% average accuracy). Furthermore, the experimenter expects Condition A to be faster and unconsciously records response initiation earlier for Condition A. 
-> 
-> Identify the measurement failures and the experimental control mechanism required to fix the researcher bias.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:**
-> > 1. **Measurement Failures**: Condition A exhibits a **ceiling effect** (scores cluster near the 100% maximum, masking variance) `(Slide 30)`, while Condition B exhibits a **floor effect** (scores cluster near the bottom limit) `(Slide 30)`. Both limit scale sensitivity and cause **Type II errors** `(Slide 29, 30)`.
-> > 2. **Experimenter Bias Control**: To neutralize the experimenter's conscious or unconscious recording expectations, the researcher must implement a **double-blind procedure** (where neither the participant nor the recording experimenter knows the condition allocation), supplemented by automated, computerized response recording to eliminate human observational bias `(Slides 24–25)`.
+The general question is whether the variability between the groups is larger than the variability within the groups. Sampling error ensures the groups will almost always differ ([[COGS 14A Lecture 18 Slides.pdf#page=18|S18]]). The ratio is written as ([[COGS 14A Lecture 18 Slides.pdf#page=18|S18]]):
+
+$$\frac{Difference\ between\ groups}{Difference\ within\ groups} = \frac{Effect\ of\ independent\ variable + Error}{Error}$$ ([[COGS 14A Lecture 18 Slides.pdf#page=18|S18]])
+
+Here the numerator is the difference between groups, which is the effect of the independent variable plus error. The denominator is the difference within groups, which is error alone. Error includes sampling error, measurement error, nuisance variables and other factors ([[COGS 14A Lecture 18 Slides.pdf#page=18|S18]]).
+
+> [!figure] Distribution curves: two groups with wide versus narrow spread
+> Two pairs of overlapping bell curves, each marked with the group means $\bar{X}_2$ and $\bar{X}_1$. In the left pair the curves are wide and overlap heavily. In the right pair the curves are narrow and overlap much less, with the means in similar positions. ([[COGS 14A Lecture 18 Slides.pdf#page=18|S18]])
+
+This is why nuisance variables matter: they inflate within-group variability and increase the chance of Type II errors ([[COGS 14A Lecture 18 Slides.pdf#page=17|S17]]).
+
+## Controlling extraneous variables
+
+With roughly equivalent groups in hand, the remaining job is to ensure no other extraneous variable confounds the results. Two questions guide this: is the design internally valid, meaning it tests the hypothesis you think it tests, and is the measurement technique valid, meaning it measures what you think it measures ([[COGS 14A Lecture 18 Slides.pdf#page=19|S19]]).
+
+### Experimenter bias
+
+> [!definition] Experimenter bias
+> The researcher's expectations or interests may affect how the experimenter interprets behavior, which influences measurement of the dependent variable ([[COGS 14A Lecture 18 Slides.pdf#page=20|S20]]).
+
+In the caffeine study, the experimenter might unconsciously interpret people in the caffeine condition as more accurate and ignore some types of errors to fit performance expectations. This is slightly different from an experimenter effect, which changes the behavior of the participant ([[COGS 14A Lecture 18 Slides.pdf#page=20|S20]]). In extreme cases it can lead to suppression of data, which is scientific misconduct. That is intentional and not merely a bias ([[COGS 14A Lecture 18 Slides.pdf#page=21|S21]]).
+
+### Demand characteristics
+
+> [!definition] Demand characteristics
+> The participant picks up a cue that leads them to perform differently, changing the outcome of the dependent variable ([[COGS 14A Lecture 18 Slides.pdf#page=22|S22]]).
+
+Participants may figure out how they are supposed to behave. The decaffeinated group may move slower if they get a clue about which condition they are in. A participant may choose to be a good-participant or a negative-participant ([[COGS 14A Lecture 18 Slides.pdf#page=22|S22]]).
+
+### Controlling both: blinding
+
+Blinded designs address both problems. A single-blind procedure addresses one of them, and a double-blind procedure helps control both ([[COGS 14A Lecture 18 Slides.pdf#page=24|S24]]).
+
+- **Single-blind:** either the participant or the experimenter does not know which condition they are in ([[COGS 14A Lecture 18 Slides.pdf#page=25|S25]]).
+- **Double-blind:** neither the participant nor the experimenter knows the experimental conditions. This limits any systematic bias in behavior or treatment ([[COGS 14A Lecture 18 Slides.pdf#page=25|S25]]).
+
+No control measure is perfect ([[COGS 14A Lecture 18 Slides.pdf#page=25|S25]]).
+
+### Different treatment of groups
+
+The two groups must go through the same experimental procedure (protocol) for a valid comparison. Instructions, setting, task and other factors must match. If some different treatment covaries with the independent variable, it can introduce a confound ([[COGS 14A Lecture 18 Slides.pdf#page=26|S26]]). For example, if the caffeine group goes to a quiet room with better computers, they may get a systematic advantage. Different experimenters working with different groups might also affect performance differentially ([[COGS 14A Lecture 18 Slides.pdf#page=26|S26]]).
+
+### Instrumentation effects
+
+> [!definition] Instrumentation effect
+> The instrument used to record the dependent variable changes in accuracy or sensitivity over time ([[COGS 14A Lecture 18 Slides.pdf#page=27|S27]]).
+
+Examples:
+
+- Reaction time software may introduce slight variations in how time is recorded, or an update may change measurements ([[COGS 14A Lecture 18 Slides.pdf#page=27|S27]]).
+- Monitor performance may change as it warms up over time or as it ages ([[COGS 14A Lecture 18 Slides.pdf#page=27|S27]]).
+- Some instruments need re-calibration or they become inaccurate ([[COGS 14A Lecture 18 Slides.pdf#page=27|S27]]).
+- Machines break down ([[COGS 14A Lecture 18 Slides.pdf#page=27|S27]]).
+
+In all cases the dependent variable measurements may be affected ([[COGS 14A Lecture 18 Slides.pdf#page=27|S27]]).
+
+### Participant attrition
+
+People can leave experiments in progress for a variety of reasons ([[COGS 14A Lecture 18 Slides.pdf#page=28|S28]]). The kind of attrition determines whether it matters:
+
+| Type | Why people leave | Example |
+| --- | --- | --- |
+| Non-systematic | Reasons unrelated to the study (sick, exam, etc.); equally likely in each group | Illness, an exam ([[COGS 14A Lecture 18 Slides.pdf#page=28\|S28]]) |
+| Systematic | Reasons related to a specific condition | The task is difficult or boring without caffeine, or people need to leave to use the restroom after caffeine; perhaps only strongly motivated people finish one condition ([[COGS 14A Lecture 18 Slides.pdf#page=28\|S28]]) |
+
+([[COGS 14A Lecture 18 Slides.pdf#page=28|S28]])
+
+### Sensitivity of the dependent variable
+
+Error variance, the sum of all random fluctuations in values, is always present. The dependent variable must therefore be sensitive enough to changes in the independent variable. Wpm may not detect small performance improvements, so keystrokes per second might be better. Less sensitivity leads to Type II errors ([[COGS 14A Lecture 18 Slides.pdf#page=29|S29]]).
+
+> [!definition] Ceiling and floor effects
+> If a measure's sensitivity can't capture the range of your values, you may be unable to determine the effect of your independent variable. If all scores are near the top of the measurement scale, it is a **ceiling effect**. For example, accuracy as percentage correct with nearly everyone at 100% hides any difference your manipulation may cause. If all scores are near the bottom of the scale, it is a **floor effect** ([[COGS 14A Lecture 18 Slides.pdf#page=30|S30]]).
+
+## Know for the exam
+
+- [ ] State the two requirements of a controlled between-groups experiment and what happens if they are not met ([[COGS 14A Lecture 18 Slides.pdf#page=5|S5]]).
+- [ ] Distinguish sampling error, sampling bias, selection bias, nuisance variables and confounds ([[COGS 14A Lecture 18 Slides.pdf#page=17|S17]]).
+- [ ] Explain why random assignment avoids selection bias and why sampling error is always present ([[COGS 14A Lecture 18 Slides.pdf#page=16|S16]], [[COGS 14A Lecture 18 Slides.pdf#page=14|S14]]).
+- [ ] Compare random assignment with matching, and say when matching helps most ([[COGS 14A Lecture 18 Slides.pdf#page=12|S12]]).
+- [ ] Explain what pre-screening buys and what it costs ([[COGS 14A Lecture 18 Slides.pdf#page=9|S9]]).
+- [ ] Choose the median for a positively skewed distribution and say why ([[COGS 14A Lecture 18 Slides.pdf#page=8|S8]]).
+- [ ] Describe the between versus within variability ratio and what counts as error ([[COGS 14A Lecture 18 Slides.pdf#page=18|S18]]).
+- [ ] Define experimenter bias and demand characteristics, and explain single-blind versus double-blind designs ([[COGS 14A Lecture 18 Slides.pdf#page=25|S25]]).
+- [ ] Recognize different treatment of groups, instrumentation effects, and systematic versus non-systematic attrition ([[COGS 14A Lecture 18 Slides.pdf#page=26|S26]], [[COGS 14A Lecture 18 Slides.pdf#page=27|S27]], [[COGS 14A Lecture 18 Slides.pdf#page=28|S28]]).
+- [ ] Explain why a measure's sensitivity matters and define ceiling and floor effects ([[COGS 14A Lecture 18 Slides.pdf#page=29|S29]], [[COGS 14A Lecture 18 Slides.pdf#page=30|S30]]).

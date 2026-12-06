@@ -1,149 +1,180 @@
-# COGS 14A — Lecture 14: Measurements and the role of statistics in research
+# COGS 14A Lecture 14: Measurements and the role of statistics in research
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This study guide establishes the foundational principles of measurement, sampling theory, and statistical data types within cognitive science research. It bridges the gap between unobservable theoretical constructs and empirical observations through operational definitions. The material details the distinction between populations and samples, quantifies sampling error, outlines the properties of the idealized normal distribution, and categorizes measurement scales into nominal, ordinal, interval, and ratio levels. Furthermore, it addresses discrete versus continuous data types and reviews academic integrity and search strategies (Boolean operators) for literature reviews.
+## What this lecture is about
 
----
+Before you can test a hypothesis you have to measure something, and the kind of measurement you make decides which statistical comparisons are valid. The topics are guarding against plagiarism, populations versus samples, and the scales of measurement. ([[COGS 14A Lecture 14 Slides.pdf#page=4|S4]]) Along the way come literature searches and citations, sampling error, the normal curve and discrete versus continuous data.
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Where funding, ethics and writing fit in
 
-### Funding, Research Ethics, and Literature Reviews (Slides 5–21)
-* **Private Funding and Conflicts of Interest:** Private and charitable funding bodies often possess specific agendas or desired outcomes. Historical examples include tobacco companies funding sham research to obscure links between smoking and cancer `(Slides 5–5)`. Modern research mandates conflict-of-interest disclosures `(Slides 5–5)`.
-* **Regulatory Frameworks:** Federal oversight of human subjects is governed by Title 45 of the Code of Federal Regulations, Part 46 (the **Common Rule**), building upon the Belmont Report and the Declaration of Helsinki `(Slides 6–6)`.
-* **APA Research Reporting Format:** Scientific communication follows American Psychological Association (APA) guidelines, structured into Abstract, Introduction, Methods, Results, and Discussion sections `(Slides 7–7)`.
-* **Literature Search Strategies:** Efficient retrieval of background literature utilizes keyword searches and Boolean operators `(Slides 8–15)`:
-    * **AND:** Narrows the search space by returning articles containing all connected terms (e.g., feature conjunctions AND ERP) `(Slides 14–14)`.
-    * **OR:** Expands the search space by returning articles containing either term (e.g., scientific misconduct OR fabrication of data) `(Slides 14–14)`.
-    * **NOT:** Excludes specific terms to narrow the search space `(Slides 14–14)`.
+Research funding shapes research. Private and charitable funders are driven by specific interests in a topic and sometimes pursue particular outcomes: tobacco companies funded sham research and suppressed studies linking smoking and cancer, and think-tanks can fund research and advocacy without disclosing donors. Most published research now carries a conflict of interest statement naming funding sources and any relevant affiliations. ([[COGS 14A Lecture 14 Slides.pdf#page=5|S5]])
 
-### Measurement Theory and Operationalization (Slides 22–26)
-* **The Role of Measurement:** Scientific experiments evaluate research questions by collecting measurements of dependent variables across conditions manipulated by independent variables `(Slides 23–23)`.
-* **Theoretical Constructs vs. Sensory Qualia:** Unobservable internal experiences are **sensory qualia**. Scientists construct **theoretical constructs** (hypothetical constructs) such as "color experience" or "mental representations" to explain these qualia `(Slides 24–24)`.
-* **Operational Definitions:** An **operational definition** translates an unobservable theoretical construct into observable behaviors or operations, permitting empirical quantification `(Slides 24–24)`.
-* **Standards of Measurement Quality:** Measurements must satisfy `(Slides 25–25)`:
-    * **Objectivity:** Inter-observer reproducibility.
-    * **Reliability:** Consistency of results across repeated measurements.
-    * **Validity:** Internal and external accuracy in measuring the intended construct.
-    * **Sensitivity:** Resolution capacity to detect variations in the target phenomenon.
+The ethical principles for federally funded research come from the Belmont report. The federal regulations that guide oversight of Institutional Review Boards sit in Title 45 of the Code of Federal Regulations, Part 46, sometimes called the Common Rule, and they build on earlier guidelines such as the Declaration of Helsinki. The APA also issues its Ethical Principles of Psychologists and Code of Conduct. ([[COGS 14A Lecture 14 Slides.pdf#page=6|S6]])
 
-### Populations, Samples, and Sampling Error (Slides 27–38)
-* **Population vs. Sample:** 
-    * **Population:** The complete collection of observations or potential units of interest defined by the investigator `(Slides 27–27)`.
-    * **Sample:** A subset of observations drawn from the population, often a convenience sample `(Slides 27–27)`.
-* **Parameters vs. Statistics:**
-    * **Parameter:** A numerical value describing an entire population (e.g., average height in San Diego) `(Slides 29–29)`.
-    * **Statistic:** A numerical value calculated from a sample used to estimate a population parameter (e.g., average height of 100 UCSD students) `(Slides 29–29)`.
-* **Sampling Error:** The discrepancy between a population parameter and a sample statistic resulting from random selection and natural population variability `(Slides 33–34)`. It does not represent a methodological mistake `(Slides 33–34)`.
-* **The Normal Distribution:** Many biological and psychological measurement distributions approximate an idealized **normal curve**, characterized by symmetry where the mean, median, and mode converge at a single central value `(Slides 35–36)`. For a standard normal IQ distribution, the mean is 100, and approximately 95% of scores fall between 70 and 130 `(Slides 34–34)`.
+A scientific paper reflects every step of scientific practice, in APA format with references at the end. Each section maps onto steps of the research cycle: ([[COGS 14A Lecture 14 Slides.pdf#page=7|S7]])
 
-### Scales of Measurement (Slides 39–53)
-* **Nominal Scale:** Categorical data representing qualitative differences in kind (e.g., eye color, political affiliation, blood type) `(Slides 40–40, 44–44)`.
-* **Ordinal Scale:** Ordered categories reflecting qualitative differences in degree or magnitude, where intervals between ranks are not necessarily equal or directly comparable (e.g., letter grades, clothing sizes, competition rankings) `(Slides 41–41, 44–44)`.
-* **Interval Scale:** Ordered categories separated by equal-sized numerical intervals, permitting quantitative comparisons of amount. However, the zero point is arbitrary and does not signify the complete absence of the measured attribute (e.g., temperature in Fahrenheit or Celsius, time of day on a 12-hour clock) `(Slides 42–42, 44–44)`.
-* **Ratio Scale:** Ordered categories with equal intervals and an absolute (true) zero point, enabling statements about absolute ratios and total amounts (e.g., reaction time, weight, distance, temperature in Kelvin) `(Slides 43–43, 44–44)`.
+| Paper section | Content | Steps |
+| --- | --- | --- |
+| Abstract | Overview of entire study | 1-7 |
+| Introduction | Topic, theoretical background, and hypotheses | 1-3 |
+| Methods | Research design and data collection | 4-5 |
+| Results | Data analysis, graphs, and tables ("Just the facts") | 6 |
+| Discussion | Statement of findings and their theoretical importance | 7 |
 
-### Data Types: Discrete vs. Continuous (Slides 54–55)
-* **Discrete Data:** Consists of isolated numerical values or distinct categories with no intermediate values between neighboring points (e.g., number of children, vocabulary size, political party) `(Slides 54–54)`.
-* **Continuous Data:** Possesses potentially infinite intermediate values between any two observed points, where increased measurement precision yields finer values (e.g., reaction time, height, weight, temperature) `(Slides 54–54)`.
+## Finding and citing background literature
 
----
+Learning about a topic usually starts with a literature review built on key-word searches. Use more than one search engine, identify the main authors on the issue, find the existing theories, and check whether your issue has already been answered. ([[COGS 14A Lecture 14 Slides.pdf#page=8|S8]])
 
-## 2. Key Terminology & Comparative Taxonomy
+- If you are new to a topic, the search box's autocomplete suggestions can point you to specific keywords before you dig into articles. ([[COGS 14A Lecture 14 Slides.pdf#page=9|S9]])
+- Search from the campus internet (or log in to the VPN) so that institutional journal subscriptions give you access to the papers. ([[COGS 14A Lecture 14 Slides.pdf#page=10|S10]])
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Common Rule** | Federal regulations (Title 45 CFR Part 46) used by the US Department of Health and Human Services to oversee Institutional Review Boards, codifying foundational research ethics `(Slides 6–6)`. |
-| **Boolean Search** | Information retrieval strategy using logical operators (**AND**, **OR**, **NOT**) to constrain, expand, or filter literature search spaces `(Slides 14–14)`. |
-| **Sensory Qualia** | Private, subjective conscious experiences occurring within the participant's head that cannot be directly observed by scientists `(Slides 24–24)`. |
-| **Theoretical Construct** | Unobservable hypothetical entity (e.g., mental representation, decision process) proposed by psychological theories to explain sensory qualia `(Slides 24–24)`. |
-| **Operational Definition** | Methodological procedure that assigns observable behaviors as proxies for unobservable theoretical constructs, allowing empirical inference `(Slides 24–24)`. |
-| **Population** | The complete, investigator-defined collection of all individual units or potential observations of interest `(Slides 27–27)`. |
-| **Sample** | A partial, typically smaller subset of observations drawn from a population to estimate population characteristics `(Slides 27–27)`. |
-| **Parameter** | A numerical summary value that characterizes an entire population of interest `(Slides 29–29)`. |
-| **Statistic** | A numerical summary value calculated from a sample used to estimate an unknown population parameter `(Slides 29–29)`. |
-| **Sampling Error** | The inherent numerical discrepancy between a population parameter and a sample statistic driven exclusively by random sampling variability `(Slides 33–34)`. |
-| **Nominal Scale** | Qualitative measurement scale where categories represent non-ordered differences in kind `(Slides 40–40, 44–44)`. |
-| **Ordinal Scale** | Qualitative measurement scale where categories possess a ranked, ordered sequence reflecting differences in magnitude without equal intervals `(Slides 41–41, 44–44)`. |
-| **Interval Scale** | Quantitative measurement scale featuring equal-sized intervals between numerical values but lacking an absolute, non-arbitrary zero point `(Slides 42–42, 44–44)`. |
-| **Ratio Scale** | Quantitative measurement scale featuring equal intervals and an absolute, non-arbitrary true zero point that indicates the complete absence of the measured attribute `(Slides 43–43, 44–44)`. |
-| **Discrete Data** | Quantitative or qualitative data restricted to isolated numerical values or distinct categories with no intermediate values `(Slides 54–54)`. |
-| **Continuous Data** | Quantitative data characterized by potentially infinite intermediate numerical values between any two adjacent measurements `(Slides 54–54)`. |
+When a search returns hundreds of thousands of results, a boolean search is the efficient way to limit them. Limiting to recent papers or to the highest impact factor can help once the boolean search is done. Asking ChatGPT for references is never a solution, because it makes up references. ([[COGS 14A Lecture 14 Slides.pdf#page=13|S13]])
 
----
+Boolean operators combine keywords: ([[COGS 14A Lecture 14 Slides.pdf#page=14|S14]])
 
-## 3. Structural Architecture & Systems Dynamics
+| Operator | Effect on the search | Example |
+| --- | --- | --- |
+| AND | Narrows (filters) the search space | articles with both feature conjunctions AND ERP |
+| OR | Expands the search space | scientific misconduct OR fabrication of data |
+| NOT | Excludes, and narrows the search space | (no example given) |
+
+In Google Scholar's Advanced search, the boxes map onto these ideas: all-of-the-words (AND), at-least-one-of-the-words (OR) and without-the-words (NOT). You can also limit by author, publication, and a range of dates. ([[COGS 14A Lecture 14 Slides.pdf#page=16|S16]])
+
+> [!figure] Screenshot: Google Scholar Advanced search form
+> The form is filled in with "visual search" under all of the words, "feature conjunction" under at least one of the words, "brain" under without the words, and a date range of 2000 to 2024. Red, green and arrows mark the NOT and OR fields. ([[COGS 14A Lecture 14 Slides.pdf#page=16|S16]])
+
+Google Scholar results often link a PDF of the article and offer a formatted citation. Use the cite button to copy the formatted citation into your paper; use APA format for most cognitive science papers (MLA is for humanities papers). ([[COGS 14A Lecture 14 Slides.pdf#page=17|S17]]) ([[COGS 14A Lecture 14 Slides.pdf#page=18|S18]])
+
+PubMed works similarly: a selected paper may link to the journal home page, which hopefully has a free PDF. ([[COGS 14A Lecture 14 Slides.pdf#page=19|S19]])
+
+Citations, in the text and in the references, show ties to other research and guard against charges of plagiarism. ([[COGS 14A Lecture 14 Slides.pdf#page=20|S20]])
+
+## Why measurement matters for the research cycle
+
+The research cycle has eight steps: identify a topic, learn about the topic, form a hypothesis, design the study, collect data, analyze data, interpret results, communicate results. Ethics is relevant at all steps, but especially 4 to 8. Measurement concerns steps 4 to 6. ([[COGS 14A Lecture 14 Slides.pdf#page=21|S21]]) ([[COGS 14A Lecture 14 Slides.pdf#page=22|S22]])
 
 ```mermaid
-graph TD
-    A["Unobservable Phenomenon"] -->|"Sensory Qualia"| B["Theoretical Construct"]
-    B -->|"Operational Definition"| C["Observable Dependent Variable"]
-    C -->|"Assigned via Measurement Scale"| D{"Data Classification"}
-    
-    D -->|"Qualitative Categories"| E["Nominal Scale\n(Differences in kind)"]
-    D -->|"Qualitative Ordered Ranks"| F["Ordinal Scale\n(Differences in degree, unequal intervals)"]
-    D -->|"Quantitative Equal Intervals"| G["Interval Scale\n(Arbitrary zero point)"]
-    D -->|"Quantitative Equal Intervals + True Zero"| H["Ratio Scale\n(Absolute zero point)"]
-
-    style A fill:#f9f,stroke:#333,stroke-width:2px
-    style D fill:#bbf,stroke:#333,stroke-width:2px
-    style H fill:#bfb,stroke:#333,stroke-width:2px
+flowchart LR
+    A["1. Identify a topic"] --> B["2. Learn about the topic"]
+    B --> C["3. Form a hypothesis"]
+    C --> D["4. Design the study"]
+    D --> E["5. Collect Data"]
+    E --> F["6. Analyze Data"]
+    F --> G["7. Interpret results"]
+    G --> H["8. Communicate results"]
+    H --> A
 ```
+([[COGS 14A Lecture 14 Slides.pdf#page=22|S22]])
 
----
+An experiment evaluates a research question with empirical evidence, aiming at an understanding of causal relationships. The question is operationalized into competing statistical hypotheses (null and alternative). You measure the dependent variable in different conditions (manipulations of the independent variable) and run a statistical test to reach a decision about the null hypothesis. The test is often determined by the scale of the data, and some tests are more powerful than others, meaning they are more likely to find a real effect and avoid a type II error. So think carefully about operationalization and measurement before running the experiment. ([[COGS 14A Lecture 14 Slides.pdf#page=23|S23]])
 
-## 4. Quantitative & Statistical Formalism
-*(Note: Formal statistical equation models for hypothesis testing, variance estimation, and inferential tests are introduced in subsequent curriculum modules; foundational measurement distributions rely on central tendency and dispersion metrics outlined in Slides 36–37).*
+> [!definition] Measurement
+> Assigning values (numbers or categories) to observable events. A participant's experiences are sensory qualia, which scientists cannot observe directly. Theoretical (hypothetical) constructs, such as "color experience" or "decision process", describe these qualia but also cannot be observed. An operational definition assigns observable behavior as a proxy for the construct, so you can infer its presence; the behavior you measure is your dependent variable. ([[COGS 14A Lecture 14 Slides.pdf#page=24|S24]])
 
----
+Measurements must meet four standards: ([[COGS 14A Lecture 14 Slides.pdf#page=25|S25]])
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+| Standard | Question |
+| --- | --- |
+| Objectivity | could anyone get the same result? |
+| Reliability | do you get the same result consistently using that tool/technique? |
+| Validity (internal and external) | are you measuring what you intend and would other experiments get similar results? |
+| Sensitivity | does the tool/technique have sufficient resolution to measure the thing of interest? |
 
-> [!question] Drill 1: Literature Search Optimization
-> You execute a keyword search on Google Scholar for an emerging cognitive science topic and retrieve 450,000 results. Which operational strategy should you employ first to efficiently narrow this search space?
-> A. Select only the top 5 articles listed on the first results page.
-> B. Implement a Boolean search string using operators such as `AND`, `OR`, and `NOT`.
-> C. Restrict the search results exclusively to papers published within the last calendar year.
-> D. Utilize an artificial intelligence chatbot to generate simulated citation entries.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **B. Implement a Boolean search string using operators such as `AND`, `OR`, and `NOT`.**
-> > **Explanation:** Boolean operators provide systematic control over the search query architecture. `AND` narrows the search space by requiring feature conjunctions, `OR` expands it, and `NOT` excludes irrelevant entries `(Slides 14–14)`. Relying on top results (A) introduces bias, arbitrary time restrictions (C) may discard seminal historical literature prematurely, and generating hallucinated citations via AI (D) constitutes academic misconduct and fabrication `(Slides 12–13)`.
+## Populations, samples and sampling error
 
----
+You will eventually compare measurements from different groups (for example drug versus placebo) with a statistical test. Different types of data require different tests, so first ask where the values come from, what kind of values they are, and what form they take. This is the basis for deciding whether experimental manipulation created a rare or a common event. ([[COGS 14A Lecture 14 Slides.pdf#page=26|S26]])
 
-> [!question] Drill 2: Sampling Generalizability and External Validity
-> A researcher wants to investigate general human intelligence and draws a convenience sample of 100 undergraduate students enrolled at UC San Diego. They calculate the sample mean IQ and attempt to generalize these findings to the entire adult population of San Diego (2.4 million individuals). Evaluate the validity of this inference.
-> A. Valid, because any sample of 100 individuals accurately reflects population parameters.
-> B. Invalid, because university undergraduate samples represent a WEIRD demographic that may compromise external validity regarding the broader San Diego population.
-> C. Valid, provided that sampling error is zero.
-> D. Invalid, because sample statistics can never estimate population parameters under any circumstance.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **B. Invalid, because university undergraduate samples represent a WEIRD demographic that may compromise external validity regarding the broader San Diego population.**
-> > **Explanation:** A sample drawn exclusively from university students is a convenience sample that does not represent the broader population of all San Diego adults, threatening external validity `(Slides 27–31)`. Furthermore, sampling error guarantees that sample statistics will diverge from population parameters due to random variability, even in random samples `(Slides 32–33)`.
+> [!definition] Population and sample
+> A **population** is the complete collection of observations (or potential observations) for all individuals or units of interest. The investigator defines it, and it can be very targeted (language ability in a single stroke patient) or very broad (language ability in all young children). A **sample** is a partial set of observations from the population: who is actually in your study, typically much smaller (10 stroke patients, 20 toddlers). A sample drawn from a population you have access to is sometimes called a convenience sample. It should be representative of the population, and many samples from a single population are possible. ([[COGS 14A Lecture 14 Slides.pdf#page=27|S27]])
 
----
+Measured values vary across a population (resting heart rate, for example), and this is simply the nature of measurement. Values can also vary within one individual. ([[COGS 14A Lecture 14 Slides.pdf#page=28|S28]])
 
-> [!question] Drill 3: Classification of Measurement Scales
-> An experiment measures participants' reaction times in milliseconds across three distinct stress conditions (low, medium, high). What are the respective levels of measurement for the independent variable (stress condition) and the dependent variable (reaction time)?
-> A. Independent variable: Nominal; Dependent variable: Interval.
-> B. Independent variable: Ordinal; Dependent variable: Ratio.
-> C. Independent variable: Interval; Dependent variable: Nominal.
-> D. Independent variable: Ratio; Dependent variable: Ordinal.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **B. Independent variable: Ordinal; Dependent variable: Ratio.**
-> > **Explanation:** The stress conditions (low, medium, high) form ordered categorical ranks without guaranteed equal numerical intervals between stress levels, classifying them as **ordinal** `(Slides 46–49)`. Reaction times are measured in units of time (milliseconds), which possess equal intervals and an absolute true zero point (zero seconds elapsed), classifying them as **ratio** data `(Slides 45–47)`.
+> [!definition] Parameter and statistic
+> A **parameter** is a value that reflects something in the entire population of interest (average height of people in San Diego). A **statistic** is a value that reflects something from a sample (average height of 100 UCSD students); it estimates the population parameter. ([[COGS 14A Lecture 14 Slides.pdf#page=29|S29]])
 
----
+Randomly sampling 100 UCSD students does not give a valid measure of the intelligence of all San Diegans. It estimates something about UCSD students. It is a WEIRD sample that may not represent San Diego, so external validity is in question if San Diego is the population of interest. ([[COGS 14A Lecture 14 Slides.pdf#page=31|S31]])
 
-> [!question] Drill 4: Continuous vs. Discrete Data
-> Which of the following experimental datasets represents continuous data rather than discrete data?
-> A. The political party affiliation of survey respondents (Democrat, Republican, Independent, Other).
-> B. The exact household size (number of children) for families participating in a study.
-> C. The body temperature in degrees Kelvin recorded during a physiological experiment.
-> D. The academic class standing of university students (Freshman, Sophomore, Junior, Senior).
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **C. The body temperature in degrees Kelvin recorded during a physiological experiment.**
-> > **Explanation:** Continuous data allow for potentially infinite intermediate numerical values between any two observed points, which applies to physical measurements like temperature (measured on a ratio scale in Kelvin), weight, height, and reaction time `(Slides 43–44, 54–54)`. Political party, family size counts, and class standing are discrete data categories or isolated numerical counts with no intermediate values `(Slides 52–54)`.
+The population-versus-sample picture uses these values: ([[COGS 14A Lecture 14 Slides.pdf#page=32|S32]])
+
+| | Size | Average IQ | Male / Female |
+| --- | --- | --- | --- |
+| Population parameters (adults in San Diego) | 2.4 million | 100 | 48% / 52% |
+| Sample 1 statistics | 100 people | 103 | 43% / 57% |
+| Sample 2 statistics | 100 people | 105 | 48% / 52% |
+
+Because of random sampling error, sample statistics will almost never exactly match the population parameters, and they will almost never match each other. ([[COGS 14A Lecture 14 Slides.pdf#page=32|S32]])
+
+> [!definition] Sampling error
+> A difference between the population parameter and the sample statistic due to random chance. It is not an error in the sense of a mistake; it comes from random selection of individuals and the variability inherent in the population. Unless the population is extremely small and very uniform, the sample statistic will almost always differ from the parameter, and different samples will differ from each other. ([[COGS 14A Lecture 14 Slides.pdf#page=33|S33]])
+
+## The normal distribution
+
+In the entire population the average IQ score is 100 (by definition), and about 95% of the population falls between 70 and 130. This is a normal distribution. The idealized curve is made from many individual observations. ([[COGS 14A Lecture 14 Slides.pdf#page=34|S34]])
+
+> [!figure] Normal curve and histogram of IQ scores
+> A smooth bell curve is labeled with percentages of the population in each band between the tick marks 55, 70, 85, 100, 115, 130 and 145, next to a green histogram of IQ scores whose bars follow the same bell shape. The point is that the idealized curve summarizes many individual observations. ([[COGS 14A Lecture 14 Slides.pdf#page=34|S34]])
+
+Many natural measurement distributions share properties: they are symmetric with mean, median and mode of roughly equal value, and they resemble bell-shaped curves. Examples are heights and weights of people, physical characteristics of plants and animals, operationalized psychological constructs, and errors in measurement. These approximate an idealized normal curve. ([[COGS 14A Lecture 14 Slides.pdf#page=35|S35]])
+
+The idealized normal curve is a mathematical model specifying the relative frequency of a set of scores in a population. One equation yields infinitely many normal curves. The bell shape and symmetry stay the same, and mean, median and mode are equal within a single curve. Only the location of the mean and the dispersion (standard deviation) change. The curve helps determine how likely or unlikely values are. ([[COGS 14A Lecture 14 Slides.pdf#page=36|S36]])
+
+## Comparing two samples
+
+In many experiments two samples receive different levels of an independent variable (a smart drug or a placebo) to see the effect on a dependent variable (IQ score). With a placebo sample at an average IQ of 103 (44% male, 56% female) and a drug sample at 110 (49% male, 51% female), each of 100 students, an observed difference could be due to (1) the independent variable, (2) random sampling error, or (3) a confounding variable. ([[COGS 14A Lecture 14 Slides.pdf#page=37|S37]])
+
+Deciding whether the observed difference is statistically significant requires a valid statistical test. Significant effects (real or false alarm) exceed the alpha limit. The curve in the figure is only an illustration, since the actual comparison would use a different distribution. ([[COGS 14A Lecture 14 Slides.pdf#page=38|S38]])
+
+## Scales of measurement
+
+The comparisons that are valid depend on the experimental design and on the scale (level) of the measurements: nominal, ordinal, interval or ratio. Nominal and ordinal are qualitative (categorical); interval and ratio have values representing numerical counts. ([[COGS 14A Lecture 14 Slides.pdf#page=39|S39]])
+
+- **Nominal**: labels or categories that classify qualitative data, often names expressing a difference in kind. Examples: place of birth, favorite food, political affiliation, blood type, eye color. ([[COGS 14A Lecture 14 Slides.pdf#page=40|S40]])
+- **Ordinal**: qualitative categories in an ordered (ranked) sequence. Differences of magnitude or degree separate the values, but the differences between values may not be directly comparable. Examples: clothing sizes, competition results, letter grades. ([[COGS 14A Lecture 14 Slides.pdf#page=41|S41]])
+- **Interval**: ordered categories forming intervals of equal size, so amounts are comparable. The zero point is arbitrary and does not mean absence of the thing measured. Examples: time of day on a 12 hour clock, GPA (marked with a question mark), some standardized tests, temperature in Fahrenheit or Celsius. ([[COGS 14A Lecture 14 Slides.pdf#page=42|S42]])
+- **Ratio**: like interval, but with a true zero, which lets you measure the total amount of something present. Examples: distance, weight, income, temperature in Kelvin. ([[COGS 14A Lecture 14 Slides.pdf#page=43|S43]])
+
+| Level | Properties | Observations reflect | Example | Type of data |
+| --- | --- | --- | --- | --- |
+| Nominal | Classification | Differences in kind | Favorite food | Qualitative |
+| Ordinal | Ordered classification | Differences in degree or magnitude | Letter grade | Ranked, qualitative |
+| Interval | Ordered classification; Equal intervals | Differences in amount | Temperature in Fahrenheit | Quantitative |
+| Ratio | Interval, but with a true zero | Differences in total amount | Distance | Quantitative |
+
+([[COGS 14A Lecture 14 Slides.pdf#page=44|S44]])
+
+### Rating scales, interval versus ratio
+
+A rating scale is generally treated as ordinal. Preferences, depression indices and other ability measures are often rankings compared to an average, and the extremes may not have the same interval value as ratings in the middle. On a 1 to 10 happiness scale there may be a larger difference between 9 and 10 than between 5 and 6. Some standardized tests (IQ, for example) may be treated as interval. Check the relevant literature to see what researchers in the area use. ([[COGS 14A Lecture 14 Slides.pdf#page=51|S51]])
+
+> [!warning] Common confusion
+> Is the difference in happiness between 9 and 10 the same as between 5 and 6? Ordinal is the safest answer for a 1 to 10 mood rating; most cognitive science researchers would likely say ordinal unless it was a standardized scale. ([[COGS 14A Lecture 14 Slides.pdf#page=50|S50]])
+
+A true zero is more useful for physical quantities than for psychological constructs (can someone have zero intelligence?). Most statistical tests do not need to distinguish between interval and ratio. ([[COGS 14A Lecture 14 Slides.pdf#page=51|S51]])
+
+> [!example] Worked example: reaction times under three stress conditions
+> The dependent variable, reaction time, is ratio.  The independent variable, stress condition (high, medium, low), is ordinal: the categories are ordered, but there is no way to know whether each covers the same range of stress. This matters when comparing with another experiment that also uses "high, medium, and low" stress levels, since the levels may not be equivalent. ([[COGS 14A Lecture 14 Slides.pdf#page=46|S46]]) ([[COGS 14A Lecture 14 Slides.pdf#page=48|S48]])
+
+### Sorting practice
+
+Fifteen items are sorted into the four scales, and each scale is marked with a text style (bold for nominal, underline for ordinal, plain for interval, italic for ratio). ([[COGS 14A Lecture 14 Slides.pdf#page=53|S53]])
+
+| Scale | Items |
+| --- | --- |
+| Nominal | Cultural Group; Academic Major; Political Preference; Favorite Sport; Gender |
+| Ordinal | Olympic medals; Freshman, Sophomore, Junior, Senior; Position in line at a cashier |
+| Interval | Temperature in Fahrenheit; Time of day on analog clock; Calendar date |
+| Ratio | Age; Cooking Time for Pasta; Reaction time; Car speed |
+
+## Discrete versus continuous data
+
+Discrete data are isolated numbers or categories with no values between neighboring categories (number of siblings, children, vocabulary size, political party). Continuous data have potentially infinite values between any two observed values, and finer measurement could give more precise values (height, weight, reaction time, temperature, interest rates, batting averages). ([[COGS 14A Lecture 14 Slides.pdf#page=54|S54]])
+
+## Know for the exam
+
+- [ ] Use a boolean search (AND, OR, NOT) to narrow a large literature search, and say which operators narrow and which expand. ([[COGS 14A Lecture 14 Slides.pdf#page=14|S14]])
+- [ ] Define population, sample, parameter, statistic and sampling error, and explain why sampling error is not a mistake. ([[COGS 14A Lecture 14 Slides.pdf#page=33|S33]])
+- [ ] Explain why a random sample of UCSD students does not validly measure all of San Diego (external validity, WEIRD sample). ([[COGS 14A Lecture 14 Slides.pdf#page=31|S31]])
+- [ ] Describe the normal curve: symmetric, mean, median and mode equal, and only the mean and standard deviation change. ([[COGS 14A Lecture 14 Slides.pdf#page=36|S36]])
+- [ ] Name three possible explanations for an observed difference between two samples. ([[COGS 14A Lecture 14 Slides.pdf#page=37|S37]])
+- [ ] Define the four scales of measurement and classify a variable, including the dependent and independent variable in an experiment. ([[COGS 14A Lecture 14 Slides.pdf#page=44|S44]]) ([[COGS 14A Lecture 14 Slides.pdf#page=46|S46]]) ([[COGS 14A Lecture 14 Slides.pdf#page=48|S48]])
+- [ ] Explain why rating scales are generally treated as ordinal. ([[COGS 14A Lecture 14 Slides.pdf#page=51|S51]])
+- [ ] Distinguish discrete from continuous data. ([[COGS 14A Lecture 14 Slides.pdf#page=54|S54]])

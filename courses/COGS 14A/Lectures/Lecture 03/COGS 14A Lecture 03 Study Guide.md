@@ -1,136 +1,184 @@
-# COGS 14A — Lecture 03: Ways of Knowing (cont.) & Theories in Science
+# COGS 14A Lecture 03: Ways of Knowing (cont.) & Theories in Science
 
-> [!abstract] Executive Summary & Scope
-> This lecture explores the foundational epistemological frameworks and methodological protocols used to acquire empirical knowledge in cognitive science. It contrasts pre-scientific ways of knowing (tenacity, intuition, authority) with formal scientific approaches, specifically analyzing the descriptive and experimental methods. Key experimental design constructs—including independent variables, dependent variables, hypotheses, and confounding variables—are illustrated using historical and classic experimental paradigms such as Santiago Ramón y Cajal's neuro-anatomical descriptions and the Stroop effect (1929). Finally, the module formalizes the cyclical architecture of the scientific method, defining the primary objectives of science (description, explanation/prediction, and control) and delineating the epistemological status of scientific theories (which are supported or not supported, never definitively proven).
+## What this lecture is about
 
----
+Knowledge can be acquired in several ways ([[COGS 14A Lecture 03 Slides.pdf#page=4|S4]]). Beyond the ways of knowing, the experimental method and its building blocks (independent variable, dependent variable, hypothesis, confound) come next, followed by the scientific method as a whole, which uses the empirical methods (description and experimentation) as the final arbiters of scientific knowledge ([[COGS 14A Lecture 03 Slides.pdf#page=21|S21]]), and to what a scientific theory is ([[COGS 14A Lecture 03 Slides.pdf#page=25|S25]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Ways of knowing: a recap
 
-### Epistemological Frameworks: Ways of Knowing (Slides 1–4, 21)
-*   **Tenacity / Obstinacy**: Relying on information because it is accepted, familiar, and safe. In the scientific method, this is generally treated as a potential source of bias or error `(Slides 4, 21)`.
-*   **Intuition**: Believing what "feels" right without formal deliberation or analytical reasoning. Like tenacity, intuition is viewed as a source of potential bias rather than a valid arbiter of scientific knowledge `(Slides 4, 21)`.
-*   **Authority**: Accepting and believing information simply because an authoritative source or figure states it to be true `(Slides 4, 21)`.
-*   **Rational-Inductive Method**: Using explicit assumptions, premises, and rules of logic to reach logical conclusions and derive testable predictions `(Slides 4, 9)`. 
-    *   *Utility*: Highly useful for generating new hypotheses. For example, knowing that Americans consume high levels of salt and have a high incidence of heart disease leads to the logical hypothesis that excessive salt intake causes heart disease `(Slide 9)`.
-*   **Scientific Method Synthesis**: While everyday knowledge acquisition utilizes tenacity, intuition, and authority, the scientific method treats empirical methods (description and experimentation) as the final arbiters to validate information and eliminate bias `(Slide 21)`.
+Five ways of knowing have been introduced ([[COGS 14A Lecture 03 Slides.pdf#page=4|S4]]):
 
-### The Descriptive Method (Slides 5–7)
-*   **Definition**: Categorizing nature through direct observation and collection of specimens and important natural features `(Slide 5)`.
-*   **Advantages**:
-    *   *High Ecological Validity*: Phenomena are observed in their natural, real-world environments rather than artificial laboratory settings `(Slide 5)`.
-    *   *Idea Generation*: Essential for collecting initial descriptive data and formulating foundational scientific ideas `(Slide 5)`.
-*   **Disadvantages**:
-    *   *No Causal Inference*: Does not attempt to understand direct cause-and-effect relationships, though it frequently uncovers descriptive correlations `(Slide 5)`.
-    *   *Observational Limitations*: Researchers cannot observe everything simultaneously `(Slide 5)`.
-*   **Historical & Empirical Paradigms**:
-    *   *Neuron Doctrine*: Santiago Ramón y Cajal made meticulous observations and drawings of chick brain cells, later supported by Camillo Golgi and Franz Nissl. This descriptive evidence overcame the competing *reticular theory* (which claimed continuous nervous tissue), establishing that the nervous system consists of discrete cellular units `(Slide 6)`.
-    *   *Connectomics*: NIH-supported researchers published a complete connectome of the common fruit fly (October 2024), mapping 50 million synaptic connections across approximately 139,000 neurons using electron microscope images. This detailed structural map allows researchers to hypothesize brain circuitry function using a projectome `(Slide 7)`.
+| Way of knowing | What it means |
+| --- | --- |
+| Tenacity/Obstinacy | Reliance on what is accepted and safe ([[COGS 14A Lecture 03 Slides.pdf#page=4\|S4]]) |
+| Intuition | Believing what "feels" right, without deliberation ([[COGS 14A Lecture 03 Slides.pdf#page=4\|S4]]) |
+| Authority | Believing what you are told ([[COGS 14A Lecture 03 Slides.pdf#page=4\|S4]]) |
+| Rational-inductive | Using assumptions and rules of logic to reach conclusions ([[COGS 14A Lecture 03 Slides.pdf#page=4\|S4]]) |
+| Descriptive | Making observations and categorizing what is in nature ([[COGS 14A Lecture 03 Slides.pdf#page=4\|S4]]) |
 
-### The Experimental Method (Slides 10–19)
-*   **Definition**: Understanding nature through the controlled manipulation of events, focusing on prediction, explanation, and the establishment of cause-and-effect relationships using objective measures `(Slide 10)`.
-*   **Basic Components of an Experiment**:
-    *   *Independent Variable (IV)*: The aspect of the environment manipulated by the experimenter; its values are known in advance and varied across levels or conditions `(Slide 11)`.
-    *   *Dependent Variable (DV)*: What the experimenter measures; its exact values are not known in advance of the experiment `(Slide 11)`.
-    *   *Hypothesis*: A prediction stated prior to running the experiment regarding the measurements of the DV across different IV conditions `(Slide 11)`.
-    *   *Confound*: A hidden, uncontrolled variable that may alter experimental outcomes or provide alternative explanations for the observed effects `(Slide 11)`.
-*   **Classic Paradigm: The Stroop Experiment (1929)** `(Slide 16)`:
-    *   *Theoretical Background*: Conflicting potential responses require response inhibition, a process consuming time and cognitive resources.
-    *   *Independent Variable*: Congruency of display color and text (congruent items where text color matches word meaning vs. incongruent items where text color differs from word meaning).
-    *   *Dependent Variable*: Reaction time (latency in seconds) required to state the color of the display ink, rather than reading the word itself.
-    *   *Hypothesis*: Responses to incongruent items will take significantly more time than responses to congruent items.
-    *   *Potential Confounds*: Participant color-blindness, prior task practice, or primary language differences (e.g., non-native English speakers) `(Slide 16)`.
-*   **Advantages & Disadvantages of Experimentation**:
-    *   *Advantages*: Establishes causal understanding; control and objectivity reduce subjective bias `(Slide 19)`.
-    *   *Disadvantages*: Vulnerable to confounds; strict experimental control reduces ecological validity; highly resource-intensive `(Slide 19)`.
+The experimental method is introduced next ([[COGS 14A Lecture 03 Slides.pdf#page=10|S10]]).
 
-### The Scientific Method: Objectives & Architecture (Slides 20–25)
-*   **Core Objectives of Science**:
-    1.  *Describe and Identify*: Catalog and identify phenomena in the physical world `(Slide 23)`.
-    2.  *Explain and Predict*: Determine the causal relationships between identified phenomena `(Slide 23)`.
-    3.  *Control and Apply*: Utilize established relationships productively in applied sciences `(Slide 23)`.
-*   **The Scientific Cycle**:
-    *   Proceeds from *Theory/Observations* $\rightarrow$ *Research Design* $\rightarrow$ *Data Collection* $\rightarrow$ *Descriptive Statistics* $\rightarrow$ *Inferential Statistics* $\rightarrow$ *Report/Publish*, which feeds back into modifying theories and generating new hypotheses `(Slide 24)`.
-*   **Nature of Scientific Theories**:
-    *   *Definition*: A set of related statements that both explain and predict natural phenomena, possessing broader scope than any specific hypothesis `(Slide 25)`.
-    *   *Falsifiability & Evaluation*: Theories cannot be refuted by a single isolated observation or experiment, nor are they ever definitively proven to be true `(Slide 25)`.
-    *   *Epistemological Status*: Hypotheses are *supported or rejected*, while theories are *supported or not supported* based on cumulative explanatory and predictive power `(Slide 25)`.
+## The descriptive method
 
----
+> [!definition] Descriptive method
+> Categorizing nature: collecting specimens and directly observing important features of nature ([[COGS 14A Lecture 03 Slides.pdf#page=5|S5]]).
 
-## 2. Key Terminology & Comparative Taxonomy
+**Advantages.** It has high ecological validity, because phenomena are observed carefully in their natural environment, the real world, and not only in a laboratory. It is also essential for generating ideas and collecting data in science ([[COGS 14A Lecture 03 Slides.pdf#page=5|S5]]).
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Tenacity / Obstinacy** | An epistemological way of knowing relying on information because it is accepted, familiar, and safe; treated in science as a primary source of bias or error `(Slides 4, 21)`. |
-| **Intuition** | Acquiring beliefs based on what "feels" right without formal deliberation or logical analysis; serves as a potential source of cognitive bias in scientific inquiry `(Slides 4, 21)`. |
-| **Method of Authority** | Accepting propositions and factual claims as true purely because an authoritative source asserts them `(Slides 4, 21)`. |
-| **Rational-Inductive Method** | Deriving conclusions and testable predictions by applying explicit rules of logic and initial assumptions; highly effective for generating initial scientific hypotheses `(Slides 4, 9)`. |
-| **Descriptive Method** | An empirical approach focused on categorizing nature through direct observation and specimen collection; characterized by high ecological validity but an inability to establish direct causal relationships `(Slides 5, 6, 7)`. |
-| **Connectome** | A complete, comprehensive map of neural connections within a nervous system, constructed from electron microscopy data (e.g., 50 million synapses across 139,000 neurons in the adult fruit fly brain) `(Slide 7)`. |
-| **Experimental Method** | A controlled empirical procedure involving the active manipulation of environmental events to establish precise cause-and-effect relationships using objective measurement instruments `(Slides 10, 11, 19)`. |
-| **Independent Variable (IV)** | The specific environmental factor or condition manipulated by the experimenter, whose values are predetermined and administered across distinct levels or conditions `(Slide 11)`. |
-| **Dependent Variable (DV)** | The measured behavioral or physiological outcome of an experiment whose exact values are entirely unknown before data collection begins `(Slide 11)`. |
-| **Confound** | A hidden, uncontrolled extraneous variable that threatens internal validity by influencing experimental outcomes or introducing alternative explanations `(Slide 11)`. |
-| **Stroop Effect** | An experimental paradigm demonstrating cognitive interference where naming the ink color of incongruent color-words (e.g., the word "BLUE" printed in red ink) takes significantly more time and cognitive inhibition than congruent items `(Slide 16)`. |
-| **Scientific Theory** | A broad set of interrelated statements that explain and predict natural phenomena; cannot be proven true or refuted by a single observation, but is evaluated based on cumulative empirical support and explanatory power `(Slide 25)`. |
+**Disadvantages.** It makes no immediate attempt to understand cause and effect, although it may often uncover correlations. And you cannot observe everything ([[COGS 14A Lecture 03 Slides.pdf#page=5|S5]]).
 
----
+Two examples show what description can accomplish:
 
-## 3. Structural Architecture & Systems Dynamics
+- **Cajal and the neuron doctrine.** Santiago Ramon y Cajal made many observations and drawings of cells in the brains of chicks before proposing the neuron doctrine, the idea that the nervous system is composed of discrete cellular units. Further observations by Camillo Golgi, Franz Nissl and others supported it, and it was used as evidence to overcome the reticular theory, which held that nervous tissue was continuous ([[COGS 14A Lecture 03 Slides.pdf#page=6|S6]]).
+- **The fruit fly connectome.** A group supported by the National Institutes of Health (NIH) published the first complete map of neurons and their connections (a connectome) of the common fruit fly in October 2024. Electron microscope images were used to build a connectivity model of 50 million connections between approximately 139,000 neurons. A detailed map like this lets researchers hypothesize the function of specific brain circuitry ([[COGS 14A Lecture 03 Slides.pdf#page=7|S7]]).
+
+### Intuition check: which way of knowing best generates hypotheses?
+
+The question asks which of obstinacy, intuition, authority, rational-inductive or descriptive reasoning is generally most useful for generating new hypotheses ([[COGS 14A Lecture 03 Slides.pdf#page=8|S8]]). The marked answer is "probably" the rational-inductive method: with correct assumptions, it is very good at making predictions that can be turned into testable hypotheses ([[COGS 14A Lecture 03 Slides.pdf#page=9|S9]]).
+
+> [!example] Worked example: from observation to hypothesis
+> Suppose it is known that Americans consume a lot of salt, and that Americans also have a high incidence of heart disease. Reasoning from these two facts, maybe too much salt causes heart disease? That guess is a hypothesis. The descriptive method may have supplied the initial beliefs ([[COGS 14A Lecture 03 Slides.pdf#page=9|S9]]).
+
+## The experimental method
+
+> [!definition] Experimental method
+> Understanding nature through controlled manipulation of events ([[COGS 14A Lecture 03 Slides.pdf#page=10|S10]]).
+
+It focuses on predicting and explaining observed phenomena and tries to establish cause-and-effect relationships ([[COGS 14A Lecture 03 Slides.pdf#page=10|S10]]). It also depends on objective measures: you cannot just feel or intuit the answer. You need a measure that anyone could use and get the same result. If you are timing a task, you cannot just say the person was "fast"; you need a chronometer ([[COGS 14A Lecture 03 Slides.pdf#page=10|S10]]).
+
+### The components of an experiment
+
+In an experiment you manipulate one aspect of an environment and observe (measure) the effect, if any ([[COGS 14A Lecture 03 Slides.pdf#page=11|S11]]).
+
+| Term | Meaning |
+| --- | --- |
+| Independent variable | What the experimenter manipulates. Its values are known in advance of the experiment. It can be manipulated at different levels or conditions, such as different dosages or treatment types ([[COGS 14A Lecture 03 Slides.pdf#page=11\|S11]]) |
+| Dependent variable | What the experimenter measures. Its values are not known in advance ([[COGS 14A Lecture 03 Slides.pdf#page=11\|S11]]) |
+| Hypothesis | Stated before the experiment is run. It predicts what the measurements of the dependent variable will be for different conditions ([[COGS 14A Lecture 03 Slides.pdf#page=11\|S11]]) |
+| Confound | A hidden (uncontrolled) variable that may affect the outcome of the experiment or allow alternative explanations ([[COGS 14A Lecture 03 Slides.pdf#page=11\|S11]]) |
+
+A quick way to keep the variables straight: the independent variable is set by you before the experiment starts, and the dependent variable is what you find out afterwards ([[COGS 14A Lecture 03 Slides.pdf#page=11|S11]]).
+
+### Example: the Stroop experiment (1929)
+
+In the demonstration, you name the color of the letters, not the word. Early items such as "car" and "room" print each word in a color ([[COGS 14A Lecture 03 Slides.pdf#page=12|S12]], [[COGS 14A Lecture 03 Slides.pdf#page=13|S13]]). Then comes a grid of color words, and then a second grid ([[COGS 14A Lecture 03 Slides.pdf#page=14|S14]], [[COGS 14A Lecture 03 Slides.pdf#page=15|S15]]).
+
+> [!figure] Color-word grids: matching versus mismatching ink
+> Each of the two slides shows two rows of four color words (red, blue, orange, purple and so on) printed in colored ink. In the first grid the ink color matches the word it spells. In the second grid the ink color differs from the word, so the word says one color while the letters show another. ([[COGS 14A Lecture 03 Slides.pdf#page=14|S14]], [[COGS 14A Lecture 03 Slides.pdf#page=15|S15]])
+
+The lesson: potential responses to a task often conflict. When this happens, you need to inhibit one response, and this process often takes time and cognitive resources ([[COGS 14A Lecture 03 Slides.pdf#page=16|S16]]).
+
+The experiment ([[COGS 14A Lecture 03 Slides.pdf#page=16|S16]]):
+
+| Component | In the Stroop experiment |
+| --- | --- |
+| Independent variable | Some displayed colors match the text (blue); other colors do not match the text (blue). This is congruent versus incongruent ([[COGS 14A Lecture 03 Slides.pdf#page=16\|S16]]) |
+| Dependent variable | The time it takes to state the color of the display (not the word) ([[COGS 14A Lecture 03 Slides.pdf#page=16\|S16]]) |
+| Hypothesis | Responses to incongruent items will take more time than responses to congruent items ([[COGS 14A Lecture 03 Slides.pdf#page=16\|S16]]) |
+| Confounds | The participant is color-blind; they have practiced; English is not their primary language ([[COGS 14A Lecture 03 Slides.pdf#page=16\|S16]]) |
+
+Each confound is something other than congruence that could change response time, which would let you explain a slow response some other way ([[COGS 14A Lecture 03 Slides.pdf#page=16|S16]]).
+
+> [!figure] Histogram: naming colors with and without interference
+> A reproduced figure from the original study plots two overlapping distributions of reaction times, one for naming colors with no interference and one with interference. No explanation of its values is given, so no numbers are reproduced here. ([[COGS 14A Lecture 03 Slides.pdf#page=16|S16]])
+
+### Progress check: find the independent variable
+
+The scenario is a reading comprehension experiment. Participants read 200 sentences, some grammatically correct and some with errors. After each sentence they answer a comprehension question, and response times and brainwaves are recorded ([[COGS 14A Lecture 03 Slides.pdf#page=17|S17]]). The independent variable is whether the sentence was grammatical or ungrammatical (option D). That is what the experimenter manipulated, and its values are known before the experiment is run ([[COGS 14A Lecture 03 Slides.pdf#page=18|S18]]). The comprehension answers, brainwaves and response times are measured, so their values are not known in advance, which makes them dependent variables ([[COGS 14A Lecture 03 Slides.pdf#page=11|S11]]).
+
+> [!warning] Common confusion
+> The number of sentences (200) is not the independent variable: it is not the condition the experimenter manipulates. Brainwaves and response times are measured, so they are on the dependent side ([[COGS 14A Lecture 03 Slides.pdf#page=11|S11]]).
+
+### Strengths and weaknesses of the experimental method
+
+**Advantages.** It may give a causal understanding of the phenomenon, and control and objectivity attempt to reduce bias and subjective factors ([[COGS 14A Lecture 03 Slides.pdf#page=19|S19]]).
+
+**Disadvantages.** Confounds may affect results. Controlling events reduces ecological validity, since the effect may not occur in the real world. And it is resource intensive ([[COGS 14A Lecture 03 Slides.pdf#page=19|S19]]).
+
+Compare the two empirical methods:
+
+| | Descriptive | Experimental |
+| --- | --- | --- |
+| Ecological validity | High ([[COGS 14A Lecture 03 Slides.pdf#page=5\|S5]]) | Reduced by control ([[COGS 14A Lecture 03 Slides.pdf#page=19\|S19]]) |
+| Cause and effect | No immediate attempt to understand it ([[COGS 14A Lecture 03 Slides.pdf#page=5\|S5]]) | May get a causal understanding ([[COGS 14A Lecture 03 Slides.pdf#page=19\|S19]]) |
+| Main limitation | Can't observe everything ([[COGS 14A Lecture 03 Slides.pdf#page=5\|S5]]) | Confounds; resource intensive ([[COGS 14A Lecture 03 Slides.pdf#page=19\|S19]]) |
+
+## The scientific method
+
+An intuition-check question asks whether the scientific method is essentially the same as the experimental method ([[COGS 14A Lecture 03 Slides.pdf#page=20|S20]]). The scientific method includes more than just experimentation ([[COGS 14A Lecture 03 Slides.pdf#page=21|S21]]).
+
+- The scientific method is a set of procedures and standards for acquiring and reporting empirical knowledge ([[COGS 14A Lecture 03 Slides.pdf#page=21|S21]]).
+- It uses many sources of knowledge, including the rational-inductive method, but treats the empirical methods (description and experimentation) as the final arbiters of scientific knowledge. This is how information is validated ([[COGS 14A Lecture 03 Slides.pdf#page=21|S21]]).
+- Many phenomena cannot be directly experimented on, for example black hole formation, brain damage, developmental disorders and societal change. Careful description may be the best we can do ([[COGS 14A Lecture 03 Slides.pdf#page=21|S21]]).
+- Tenacity/obstinacy, intuition and authority are also involved, but are often viewed as potential sources of bias or error ([[COGS 14A Lecture 03 Slides.pdf#page=21|S21]]).
+
+### The "box" view
+
+In practice, the scientific method is a family of rigorous procedures that helps us understand, predict and communicate regularities found in the physical world. In its most basic form it treats a natural phenomenon as a "box" and asks, "What's inside and how does it work?" ([[COGS 14A Lecture 03 Slides.pdf#page=22|S22]])
 
 ```mermaid
-graph TD
-    A["Natural Phenomenon / Black Box"] -->|"Input (Independent Variables)"| B["System / Process (Brain, Learning, Metabolic, Decision-Making)"]
-    B -->|"Output (Dependent Variables)"| C["Objective Measurement (Chronometers, EEG, Response Latency)"]
-    
-    subgraph "The Scientific Method Iterative Cycle"
-    D["Theory & Observations"] -->|"Generate"| E["Research Design & Hypothesis"]
-    E -->|"Data Collection"| F["Descriptive Statistics"]
-    F -->|"Hypothesis Testing"| G["Inferential Statistics"]
-    G -->|"Report & Publish"| H["Model Evaluation & Revision"]
-    H -->|"Feedback Loop"| D
-    end
+flowchart LR
+    A["Input<br/>(independent variables)"] --> B["Brain, metabolic process, learning system, team decision making, etc."]
+    B --> C["Output<br/>(dependent variable)"]
 ```
 
----
+([[COGS 14A Lecture 03 Slides.pdf#page=22|S22]])
 
-## 4. Quantitative & Statistical Formalism
+The independent variables go in, the dependent variable comes out, and the job of the scientist is to work out what the box does in between ([[COGS 14A Lecture 03 Slides.pdf#page=22|S22]]).
 
-*(Note: While Lecture 03 focuses primarily on epistemological frameworks, research design terminology, and the qualitative architecture of the scientific method rather than explicit mathematical formulas, the procedural flow of quantitative evaluation is represented in the scientific cycle from descriptive metrics to inferential statistical analysis as outlined in Slide 24).*
+### Objectives
 
----
+The primary goals of the scientific method ([[COGS 14A Lecture 03 Slides.pdf#page=23|S23]]):
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+1. Describe and identify phenomena in the physical world.
+2. Explain and predict the causal relationships between the phenomena we have identified.
+3. Control and use those relationships productively (applied sciences).
 
-> [!question] Drill 1: Epistemological Hypothesis Generation
-> A researcher observes that individuals living in urban environments report higher subjective stress levels than rural residents. Which way of knowing was most likely instrumental in generating the initial descriptive observation, and which method should be used next to establish a causal relationship?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The initial observations rely on the **Descriptive method** (categorizing natural occurrences in the real world with high ecological validity). To establish a causal relationship rather than mere correlation, the researcher must transition to the **Experimental method**, actively manipulating environmental variables while controlling for potential confounds `(Slides 5, 10, 19)`.
+### The cycle of the method
 
----
+The basic procedure by which we probe the phenomenon and build (validate) scientific knowledge is a loop ([[COGS 14A Lecture 03 Slides.pdf#page=24|S24]]):
 
-> [!question] Drill 2: Identifying Experimental Variables
-> In a study investigating reading comprehension, participants read 200 sentences—half grammatically correct and half containing grammatical errors—while their response times and brainwave measures are recorded after each sentence comprehension question `(Slides 17–18)`. Identify the Independent Variable (IV) and Dependent Variable(s) (DV).
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > *   **Independent Variable (IV):** Whether the sentence was grammatical or ungrammatical (manipulated by the experimenter in advance) `(Slide 18)`.
-> > *   **Dependent Variable(s) (DV):** Participant response times and brainwave measures (outcomes measured during the experiment whose values are not known in advance) `(Slides 17, 18)`.
+```mermaid
+flowchart TD
+    T["Theory/Observations"] --> H["Hypothesis"]
+    H --> R["Research Design"]
+    R -.-> H
+    R --> D["Data Collection"]
+    D --> DS["Descriptive Statistics"]
+    DS --> IS["Inferential Statistics"]
+    IS --> P["Report/Publish"]
+    P --> T
+    P --> H
+```
 
----
+([[COGS 14A Lecture 03 Slides.pdf#page=24|S24]])
 
-> [!question] Drill 3: Epistemological Status of Scientific Theories
-> A student argues that a well-established cognitive theory has finally been "proven true" because over 50 distinct empirical experiments have supported its core hypotheses. How would the philosophy of science and Lecture 03 evaluate this claim?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The student's claim is incorrect. According to scientific principles, scientific theories and hypotheses are **never proven to be true**. Theories are broader than specific hypotheses, cannot be refuted by a single observation, and are merely *supported* or *not supported* based on current explanatory and predictive power. Because new experiments can always be conducted, future information can alter how a theory is evaluated `(Slide 25)`.
+A dashed arrow runs from Research Design back to Hypothesis. No explanation of that arrow is given ([[COGS 14A Lecture 03 Slides.pdf#page=24|S24]]).
 
----
+## What is a scientific theory?
 
-> [!question] Drill 4: Confounds in Experimental Design
-> During a replication of the Stroop experiment, researchers notice that participants who are native Spanish speakers and non-fluent in English make significantly fewer errors on incongruent English color-words than fluent English speakers. What experimental design problem does this represent?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** This represents a **confound** (an uncontrolled, hidden variable). Language fluency acts as a confounding variable because semantic reading automaticity differs across languages, providing an alternative explanation for the observed differences in response latency and error rates independently of the intended independent variable manipulation `(Slides 11, 16)`.
+> [!definition] Scientific theory
+> A set of related statements that both explain and predict natural phenomena. It is broader than any specific hypothesis and cannot be refuted by a single observation or experiment ([[COGS 14A Lecture 03 Slides.pdf#page=25|S25]]).
+
+Theories and hypotheses are never proven to be true ([[COGS 14A Lecture 03 Slides.pdf#page=25|S25]]). The right words are:
+
+- A theory is **supported** or **not supported**.
+- A hypothesis is **supported** or **rejected** ([[COGS 14A Lecture 03 Slides.pdf#page=25|S25]]).
+
+Because new experiments can always be done, new information could change how you evaluate a theory or its hypotheses. Scientists therefore try to construct theories (models) with the most explanatory and predictive power ([[COGS 14A Lecture 03 Slides.pdf#page=25|S25]]).
+
+> [!warning] Common confusion
+> "Proven" is not the word for a theory or hypothesis. A single supportive experiment does not prove it, and a single failed observation does not refute a whole theory ([[COGS 14A Lecture 03 Slides.pdf#page=25|S25]]).
+
+## Know for the exam
+
+- [ ] Define tenacity/obstinacy, intuition, authority, rational-inductive and descriptive ways of knowing ([[COGS 14A Lecture 03 Slides.pdf#page=4|S4]]).
+- [ ] State the advantages and disadvantages of the descriptive method and give examples such as Cajal's drawings and the fly connectome ([[COGS 14A Lecture 03 Slides.pdf#page=5|S5]], [[COGS 14A Lecture 03 Slides.pdf#page=6|S6]], [[COGS 14A Lecture 03 Slides.pdf#page=7|S7]]).
+- [ ] Explain which way of knowing is most useful for generating hypotheses, and why (marked "Be able to explain") ([[COGS 14A Lecture 03 Slides.pdf#page=8|S8]], [[COGS 14A Lecture 03 Slides.pdf#page=9|S9]]).
+- [ ] Define independent variable, dependent variable, hypothesis and confound, and pick them out of a described experiment ([[COGS 14A Lecture 03 Slides.pdf#page=11|S11]], [[COGS 14A Lecture 03 Slides.pdf#page=18|S18]]).
+- [ ] Lay out the Stroop experiment's variables, hypothesis and confounds ([[COGS 14A Lecture 03 Slides.pdf#page=16|S16]]).
+- [ ] State the advantages and disadvantages of the experimental method, including ecological validity ([[COGS 14A Lecture 03 Slides.pdf#page=19|S19]]).
+- [ ] Explain why the scientific method is not the same as the experimental method ([[COGS 14A Lecture 03 Slides.pdf#page=21|S21]]).
+- [ ] List the three objectives of the scientific method ([[COGS 14A Lecture 03 Slides.pdf#page=23|S23]]).
+- [ ] Describe the cycle of steps from theory/observations through publication ([[COGS 14A Lecture 03 Slides.pdf#page=24|S24]]).
+- [ ] Define a scientific theory and use "supported/not supported" for theories and "supported/rejected" for hypotheses ([[COGS 14A Lecture 03 Slides.pdf#page=25|S25]]).

@@ -1,147 +1,141 @@
-# COGS 14A — Lecture 02: Ways of Knowing: Introduction to the Scientific Method(s)
+# COGS 14A Lecture 02: Ways of knowing: Introduction to the Scientific Method(s)
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture establishes the epistemological foundations of cognitive science by examining the various ways humans acquire, validate, and structure knowledge about natural phenomena. Moving from prescientific epistemologies—such as tenacity, intuition, authority, and rational-inductive reasoning—to empirical methodologies like descriptive observation and controlled experimentation, the curriculum outlines how scientific research relies on systematic prediction, observation, measurement, evaluation, and communication `(Slides 1–29)`. Special emphasis is placed on understanding the methodological trade-offs of each approach, the mechanics of variable manipulation in experiments, and the critical distinction between correlation and causation.
+## What this lecture is about
 
----
+Scientists are not the only people who form beliefs about the world, and the scientific method is one of several ways of arriving at a belief. Epistemology, the study of how knowledge is acquired and validated, frames six ways of knowing: tenacity, intuition, authority, the rational-inductive method, the descriptive method and the experimental method ([[COGS 14A Lecture 02 Slides.pdf#page=13|S13]], [[COGS 14A Lecture 02 Slides.pdf#page=4|S4]]). The ways of knowing often interact ([[COGS 14A Lecture 02 Slides.pdf#page=13|S13]]). The last section gives the basic parts of an experiment ([[COGS 14A Lecture 02 Slides.pdf#page=28|S28]]). The opening part of class covers policies that matter for graded work ([[COGS 14A Lecture 02 Slides.pdf#page=5|S5]], [[COGS 14A Lecture 02 Slides.pdf#page=7|S7]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Class organization that affects your work
 
-### Introduction to Scientific Research and Epistemology `(Slides 1–13)`
-* **Definition of Scientific Research:** Scientific research is defined as a systematic set of practices dedicated to studying natural phenomena and building empirical knowledge. It is characterized by the systematic application of prediction, experimentation, observation, measurement, evaluation, and communication `(Slides 10–12)`.
-* **Epistemology:** The branch of philosophy concerned with the nature of knowledge, how it is acquired, and critically, how it is validated to establish truth `(Slide 13)`. While scientific inquiry relies heavily on empirical observation and controlled experimentation, it sits within a broader landscape of human "ways of knowing" that frequently interact `(Slide 13)`.
+Quizzes are released on Canvas, give you three attempts with the highest score recorded, and are timed as practice for the exams ([[COGS 14A Lecture 02 Slides.pdf#page=5|S5]]). On graded work you may use only class resources: slides, lectures, your notes and book ([[COGS 14A Lecture 02 Slides.pdf#page=5|S5]]). Outside websites, search engines, writing aides such as Grammarly and any GenAI (ChatGPT, Co-pilot, browser extensions) are off limits, and you should not copy and paste from or into assignments ([[COGS 14A Lecture 02 Slides.pdf#page=5|S5]]).
 
-### Prescientific Ways of Knowing `(Slides 14–19)`
-* **Method of Tenacity (Obstinacy):** 
-  * *Mechanics:* Reliance on tradition, accepted truths, and habits learned through mere exposure or habitual practice `(Slide 14)`.
-  * *Advantages:* Safe, highly efficient with resources in the short term, does not create novel problems, and leverages practices that have historically worked `(Slide 14)`.
-  * *Disadvantages:* Inhibits error correction and improvement; inflexible in changing environments, causing it to lose out in competitive settings `(Slide 14)`.
-* **The Intuitive Method:**
-  * *Mechanics:* Believing what "feels" right via gut feelings, often influenced by folk beliefs, cultural superstitions, and an absence of structured reasoning or deliberation `(Slide 15)`.
-  * *Advantages:* Simple, easy to process, and self-reinforcing because it feels emotionally satisfying `(Slide 15)`.
-  * *Disadvantages:* Highly subjective, emotion-driven, immune to disproof by objective facts, and highly susceptible to **confirmation bias**—the active search for evidence that aligns with pre-existing beliefs `(Slide 15)`.
-* **The Method of Authority:**
-  * *Mechanics:* Believing information because an individual of high status or perceived authority asserts it `(Slide 16)`. Fundamental to educational structures, media consumption, religious institutions, and military organizations for maintaining social cohesion `(Slide 16)`.
-  * *Disadvantages:* Authorities can be entirely incorrect; the original source of the authority's information is often opaque; comparing competing authorities is difficult; susceptible to confirmation bias; and acutely vulnerable in modern digital landscapes populated by unverified influencers and generative AI `(Slide 17)`.
-* **The Rational-Inductive Method (Armchair Philosophy):**
-  * *Mechanics:* Logical thinking and theorizing that moves from specific facts, observations, or premises to general hypotheses about nature (e.g., assessing logical conditionals: "If X and Y are true, what logically follows?") `(Slide 18)`. Can operate inductively (generalizing from specifics) or deductively (arguing for specific conclusions) `(Slide 18)`.
-  * *Advantages:* Highly productive for generating novel hypotheses and is a necessary (though insufficient on its own) component of science `(Slide 19)`.
-  * *Disadvantages:* Vulnerable to incorrect baseline assumptions invalidating conclusions; incapable of independently confirming hypotheses without empirical test; prone to subjective bias in selecting premises `(Slide 19)`.
+Exams draw on lecture content, are given in person during class time, and use multiple choice, fill-in and short-answer questions with a mix of conceptual and applied problems ([[COGS 14A Lecture 02 Slides.pdf#page=6|S6]]). The final is cumulative but emphasizes the later material ([[COGS 14A Lecture 02 Slides.pdf#page=6|S6]]).
 
-### Empirical Methodologies: Descriptive and Experimental `(Slides 24–28)`
-* **The Descriptive Method:**
-  * *Mechanics:* Categorizing nature through specimen collection and the direct observation of important natural features `(Slide 24)`. 
-  * *Historical & Modern Examples:* Santiago Ramón y Cajal’s cellular drawings of chick brains leading to the *neuron doctrine* (overturning the continuous reticular theory) `(Slide 25)`. Modern connectomics mapping 139,000 neurons and 50 million synapses in the common fruit fly (*Drosophila melanogaster*) via electron microscopy `(Slide 26)`.
-  * *Advantages:* High ecological validity due to observation in real-world natural environments; essential for generating initial scientific ideas and data `(Slide 24)`.
-  * *Disadvantages:* Fails to establish direct cause-and-effect relationships (though it can uncover correlations); impossible to observe every facet of a system `(Slide 24)`.
-* **The Experimental Method:**
-  * *Mechanics:* Understanding nature through the controlled manipulation of environmental events to establish strict cause-and-effect relationships `(Slide 27)`. Relies on objective measures accessible to any independent observer (e.g., replacing subjective assessments like "fast" with precise chronometric timing) `(Slide 27)`.
-  * *Core Experimental Components `(Slide 28)`:*
-    * **Independent Variable (IV):** The variable manipulated by the experimenter; values are determined in advance and administered at various levels (e.g., dosages, treatment types).
-    * **Dependent Variable (DV):** The variable measured by the experimenter to assess outcomes; values are unknown in advance.
-    * **Hypothesis:** A predictive statement formulated prior to running the experiment regarding the expected measurements of the dependent variable.
-    * **Confound:** A hidden, uncontrolled variable that threatens internal validity by influencing the outcome or offering alternative explanations.
+> [!definition] Academic integrity violations
+> The listed violations are: presenting somebody else's work as your own, even if modified; accepting help to gain unearned credit, including unauthorized outside resources like Generative AI; falsifying data in any way; using deception to extend a deadline or gain an advantage; and helping other people do any of these. The list is incomplete, and all suspected violations must be reported to the AIO ([[COGS 14A Lecture 02 Slides.pdf#page=7|S7]]).
 
----
+### A student's goal
 
-## 2. Key Terminology & Comparative Taxonomy
-
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Epistemology** | The philosophical study of the nature of knowledge, how it is acquired, and how it is validated to establish truth `(Slide 13)`. |
-| **Method of Tenacity** | Acquiring knowledge through reliance on habit, tradition, and accepted truths learned via mere exposure; highly efficient but resistant to error correction `(Slide 14)`. |
-| **Intuitive Method** | Forming beliefs based on gut feelings or emotional resonance, marked by a lack of deliberation and high susceptibility to confirmation bias `(Slide 15)`. |
-| **Method of Authority** | Accepting beliefs based on the statements of high-status figures or institutions; efficient for social cohesion but vulnerable to unverified errors `(Slides 16–17)`. |
-| **Rational-Inductive Method** | Generating hypotheses through logical reasoning and philosophical deduction/induction from specific premises; productive for theory generation but lacks empirical confirmation `(Slides 18–19)`. |
-| **Descriptive Method** | Categorizing nature through direct observation and specimen collection in natural settings, yielding high ecological validity but lacking causal isolation `(Slide 24)`. |
-| **Neuron Doctrine** | The historically established principle that the nervous system is composed of discrete cellular units, proven via descriptive histological observations by Ramón y Cajal `(Slide 25)`. |
-| **Connectome** | A comprehensive structural map of neural connections within a brain, constructed using electron microscopy data (e.g., mapping 50 million synapses in the fruit fly) `(Slide 26)`. |
-| **Experimental Method** | A controlled empirical approach focused on manipulating independent variables and measuring dependent variables to establish causal relationships `(Slides 27–28)`. |
-| **Independent Variable (IV)** | The experimental factor manipulated by the researcher across predetermined levels or values to observe its causal impact `(Slide 28)`. |
-| **Dependent Variable (DV)** | The measured outcome variable in an experiment whose values are unknown prior to observation and hypothesized to depend on the IV `(Slide 28)`. |
-| **Confound** | An uncontrolled, hidden variable that varies alongside the independent variable, providing alternative explanations for experimental results `(Slide 28)`. |
-
----
-
-## 3. Structural Architecture & Systems Dynamics
+GenAI aims at an "acceptable" answer in the shortest time possible ([[COGS 14A Lecture 02 Slides.pdf#page=8|S8]]). A student's goal is different: to build domain knowledge, critical thinking, intellectual stamina and metacognition, and then apply them to novel situations so you can innovate and solve new problems ([[COGS 14A Lecture 02 Slides.pdf#page=9|S9]]).
 
 ```mermaid
-graph TD
-    A["Epistemological Inquiry: Ways of Knowing"] --> B["Prescientific Methods"]
-    A --> C["Empirical Methods"]
-    
-    B --> D["Method of Tenacity / Obstinacy"]
-    B --> E["Intuitive Method"]
-    B --> F["Method of Authority"]
-    B --> G["Rational-Inductive Method"]
-    
-    C --> H["Descriptive Method"]
-    C --> I["Experimental Method"]
-    
-    D -->|"Adheres to tradition & habit"| J["Low resource cost, inflexible"]
-    E -->|"Relies on gut feelings"| K["Subjective, confirmation bias"]
-    F -->|"Trusts high-status sources"| L["Efficient social cohesion, vulnerable to error"]
-    G -->|"Logical deduction/induction"| M["Generates hypotheses, lacks empirical test"]
-    
-    H -->|"Natural observation & mapping"| N["High ecological validity, no causation"]
-    I -->|"Controlled IV manipulation"| O["Establishes cause-and-effect, requires objective measurement"]
+flowchart LR
+    Problem --> DK["Domain knowledge"]
+    Problem --> CT["Critical thinking"]
+    Problem --> IS["Intellectual stamina"]
+    Problem --> MC["Metacognition"]
+    DK --> Solutions
+    CT --> Solutions
+    IS --> Solutions
+    MC --> Solutions
 ```
+Skills a student builds to get from a problem to solutions ([[COGS 14A Lecture 02 Slides.pdf#page=9|S9]]).
 
----
+## Review: what scientific research is
 
-## 4. Quantitative & Statistical Formalism
-*(Note: Explicit mathematical or statistical equations are not introduced in Lecture 02 slides; experimental design relies on functional relationships between Independent Variables ($IV$) and Dependent Variables ($DV$).)*
+Scientific research is defined by the systematic application of prediction, experimentation, observation, measurement, evaluation and communication ([[COGS 14A Lecture 02 Slides.pdf#page=12|S12]]). It is a set of practices for studying natural phenomena and building empirical knowledge, defined by applying the scientific method ([[COGS 14A Lecture 02 Slides.pdf#page=11|S11]]).
 
----
+```mermaid
+flowchart TD
+    A["Identify a topic"] --> B["Scientific question"]
+    B --> C["Learn about the topic"]
+    C --> D["Form a hypothesis"]
+    D --> E["Design the study"]
+    E --> F["Collect data / Measurements"]
+    F --> G["Analyze data (Statistical analysis)"]
+    G --> H["Interpret results"]
+    H --> I["Communicate results"]
+    I --> A
+```
+Steps in Scientific Research, a cycle ([[COGS 14A Lecture 02 Slides.pdf#page=12|S12]]).
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+## Epistemology and ways of knowing
 
-> [!question] Drill 1: Epistemological Classification
-> Dr. Arisaka continues to use a specific lecture delivery format because "it has been used successfully in this department for thirty years," refusing to test newer interactive modalities. Which way of knowing is Dr. Arisaka exhibiting?
-> A. The Rational-Inductive method
-> B. The Method of Tenacity (Obstinacy)
-> C. The Intuitive method
-> D. The Method of Authority
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** B
-> > **Explanation:** The Method of Tenacity relies on tradition, accepted truths, and habits learned through mere exposure or habitual practice. Dr. Arisaka's refusal to change solely based on long-standing departmental tradition exemplifies tenacity, which prioritizes short-term efficiency and safety over potential error correction or optimization.
+> [!definition] Epistemology
+> The study of the nature of knowledge and how it is acquired. It asks above all how knowledge is validated, that is, how we establish its truth ([[COGS 14A Lecture 02 Slides.pdf#page=13|S13]]).
 
----
+Scientific knowledge relies mainly on empirical observation and experimentation, but it helps to contrast that with other sources of knowledge, because the ways of knowing often interact ([[COGS 14A Lecture 02 Slides.pdf#page=13|S13]]).
 
-> [!question] Drill 2: Methodological Trade-offs in Cognitive Science
-> A cognitive researcher decides to record natural conversation patterns in public cafes without intervening or altering the environment. What is the primary methodological advantage of this approach?
-> A. It allows the researcher to establish strict cause-and-effect relationships between environmental noise and speech rates.
-> B. It provides high ecological validity by observing phenomena in their natural, real-world environment.
-> C. It eliminates all confounding variables through rigorous laboratory control.
-> D. It utilizes the rational-inductive method to generate deductive mathematical proofs.
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** B
-> > **Explanation:** The descriptive method prioritizes observing nature in natural environments, conferring high ecological validity. However, because there is no active manipulation of variables or control over confounds, descriptive observation cannot establish cause-and-effect relationships (which requires the experimental method).
+| Method | Core idea | Advantages | Disadvantages |
+| --- | --- | --- | --- |
+| Tenacity (obstinacy) | Reliance on tradition, accepted truths and habits ([[COGS 14A Lecture 02 Slides.pdf#page=14\|S14]]) | Safe; things that worked in the past tend to keep working; efficient in the short term ([[COGS 14A Lecture 02 Slides.pdf#page=14\|S14]]) | No improvement or error correction; tends to lose out in competitive environments ([[COGS 14A Lecture 02 Slides.pdf#page=14\|S14]]) |
+| Intuition | Believing what feels right, with no deliberation or reasoning ([[COGS 14A Lecture 02 Slides.pdf#page=15\|S15]]) | Easy and self-reinforcing ([[COGS 14A Lecture 02 Slides.pdf#page=15\|S15]]) | Subjective, emotional, can't be disproven by objective information, prone to confirmation bias, unlikely to gain or improve knowledge ([[COGS 14A Lecture 02 Slides.pdf#page=15\|S15]]) |
+| Authority | Believing what we are told ([[COGS 14A Lecture 02 Slides.pdf#page=16\|S16]]) | Very efficient and often helpful; effective for social cohesion ([[COGS 14A Lecture 02 Slides.pdf#page=16\|S16]]) | Authorities can be wrong; source of the information is often unknown; competing authorities are hard to compare; confirmation bias ([[COGS 14A Lecture 02 Slides.pdf#page=17\|S17]]) |
+| Rational-inductive | Logical thinking and theorizing ([[COGS 14A Lecture 02 Slides.pdf#page=18\|S18]]) | Very productive in generating hypotheses; necessary but not sufficient for science ([[COGS 14A Lecture 02 Slides.pdf#page=19\|S19]]) | Assumptions may be wrong; can't independently confirm hypotheses; subjectivity and bias ([[COGS 14A Lecture 02 Slides.pdf#page=19\|S19]]) |
+| Descriptive | Categorizing nature by collecting specimens and directly observing ([[COGS 14A Lecture 02 Slides.pdf#page=24\|S24]]) | High ecological validity; essential for generating ideas and collecting data ([[COGS 14A Lecture 02 Slides.pdf#page=24\|S24]]) | No immediate attempt to understand cause and effect; can't observe everything ([[COGS 14A Lecture 02 Slides.pdf#page=24\|S24]]) |
 
----
+The experimental method is covered in its own section below. Its focus is predicting and explaining, with cause and effect as the goal ([[COGS 14A Lecture 02 Slides.pdf#page=27|S27]]).
 
-> [!question] Drill 3: Experimental Design & Variables
-> An experiment is conducted to test whether varying caffeine dosages (0mg, 100mg, 250mg) affect reaction times on a computerized vigilance task. Identify the Independent Variable (IV) and Dependent Variable (DV) in this design.
-> A. IV: Reaction time; DV: Caffeine dosage levels
-> B. IV: Caffeine dosage levels (0mg, 100mg, 250mg); DV: Reaction time on the vigilance task
-> C. IV: The computerized vigilance task; DV: Participant caffeine metabolism
-> D. IV: Laboratory temperature; DV: Caffeine dosage levels
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** B
-> > **Explanation:** The Independent Variable (IV) is the factor manipulated by the experimenter at known preset levels (caffeine dosage: 0mg, 100mg, 250mg). The Dependent Variable (DV) is the measured outcome whose precise value is unknown prior to the experiment (reaction time on the task).
+### Tenacity (obstinacy)
 
----
+The method of tenacity relies on tradition, accepted truths and habits, learned through "mere exposure" or habitual practice ([[COGS 14A Lecture 02 Slides.pdf#page=14|S14]]). Its appeal is that newer isn't always better: sticking with what has worked avoids creating new problems and spends few resources in the short term ([[COGS 14A Lecture 02 Slides.pdf#page=14|S14]]). The cost is that nothing gets corrected or improved, even when some change would be beneficial ([[COGS 14A Lecture 02 Slides.pdf#page=14|S14]]).
 
-> [!question] Drill 4: Flaws in Prescientific Epistemologies
-> A consumer reads an online forum post written by an unverified internet influencer claiming that a specific herbal supplement cures cognitive fatigue. The consumer immediately buys a year's supply because the influencer "sounds very confident and professional." Which cognitive pitfall and prescientific method are primarily at play?
-> A. Rational-induction; lack of deductive premises
-> B. Method of Authority; vulnerability to unverified "instant experts" and susceptibility to confirmation bias
-> C. The Descriptive method; lack of ecological validity
-> D. Method of Tenacity; adherence to historical habit
-> 
-> > [!faq]- Click to restructure
-> > **Answer:** B
-> > **Explanation:** Believing information simply because a perceived high-status figure or influencer asserts it represents the Method of Authority. Disadvantages of this method include the lack of transparency in how the authority acquired information, vulnerability to incorrect claims, and susceptibility to confirmation bias, particularly via internet influencers.
+### Intuition
+
+The intuitive method means believing what "feels" right, a gut feeling. It can be shaped by folk beliefs and superstition and is marked by an absence of deliberation or reasoning ([[COGS 14A Lecture 02 Slides.pdf#page=15|S15]]). It is easy and self-reinforcing (it feels good) ([[COGS 14A Lecture 02 Slides.pdf#page=15|S15]]). Because it is often driven by emotion, such as wanting something to be true, objective information can't disprove it ([[COGS 14A Lecture 02 Slides.pdf#page=15|S15]]).
+
+> [!definition] Confirmation bias
+> The search for information that is consistent with already held beliefs ([[COGS 14A Lecture 02 Slides.pdf#page=15|S15]]).
+
+### Authority
+
+The method of authority is believing what we are told, often by people with authority or high status ([[COGS 14A Lecture 02 Slides.pdf#page=16|S16]]). All education systems and consumers of media use it, and it is often used to enforce a belief system ([[COGS 14A Lecture 02 Slides.pdf#page=16|S16]]). Religions and military organizations rely on it for social cohesion ([[COGS 14A Lecture 02 Slides.pdf#page=16|S16]]).
+
+Its weaknesses are that "authorities" can be wrong, we often don't know how the authority first acquired the information, and competing authorities are hard to compare ([[COGS 14A Lecture 02 Slides.pdf#page=17|S17]]). It is also open to confirmation bias, here the acceptance of information that reinforces previous beliefs ([[COGS 14A Lecture 02 Slides.pdf#page=17|S17]]). The internet makes this worse, with "instant experts," influencers and GenAI ([[COGS 14A Lecture 02 Slides.pdf#page=17|S17]]).
+
+### The rational-inductive method
+
+This is "armchair philosophy": working from specific facts or observations to form general hypotheses about nature, asking "If X and Y are true, what logically follows?" ([[COGS 14A Lecture 02 Slides.pdf#page=18|S18]]). It is used extensively in the humanities ([[COGS 14A Lecture 02 Slides.pdf#page=18|S18]]). It is often inductive, generalizing from specific facts to larger principles, but it can be deductive, arguing for specific conclusions ([[COGS 14A Lecture 02 Slides.pdf#page=18|S18]]).
+
+It generates hypotheses very productively and is necessary but not sufficient for science ([[COGS 14A Lecture 02 Slides.pdf#page=19|S19]]). The danger is that incorrect assumptions make the conclusions unjustified, hypotheses can't be independently confirmed, and facts and premises may be chosen to support a specific conclusion ([[COGS 14A Lecture 02 Slides.pdf#page=19|S19]]).
+
+### Applying the categories
+
+> [!example] Worked example: Eva and the smartphone
+> Eva, a market researcher, picks the existing features that have been used in the past because they tend to be very successful ([[COGS 14A Lecture 02 Slides.pdf#page=20|S20]]). This is the method of tenacity: she goes with what is known ([[COGS 14A Lecture 02 Slides.pdf#page=21|S21]]). No specific authority is involved, only the general practices everyone seems to follow ([[COGS 14A Lecture 02 Slides.pdf#page=21|S21]]).
+
+> [!example] Worked example: Tristan and the chemtrails
+> Tristan reads blogs about "chemtrails" and then learns from more blogs that the Illuminati are behind the conspiracy ([[COGS 14A Lecture 02 Slides.pdf#page=22|S22]]). The answer is probably the method of authority, because he believes what he reads ([[COGS 14A Lecture 02 Slides.pdf#page=23|S23]]). If he had connected the dots himself to reach a conclusion, his new belief might instead be based on a deduction ([[COGS 14A Lecture 02 Slides.pdf#page=23|S23]]).
+
+> [!warning] Common confusion
+> Tradition with no specific source (general practices everyone follows) is tenacity, not authority ([[COGS 14A Lecture 02 Slides.pdf#page=21|S21]], [[COGS 14A Lecture 02 Slides.pdf#page=14|S14]]).
+
+### The descriptive method
+
+The descriptive method categorizes nature by collecting specimens and directly observing important features ([[COGS 14A Lecture 02 Slides.pdf#page=24|S24]]). Its high ecological validity means phenomena are observed carefully in their natural, real-world environment, not only in a laboratory ([[COGS 14A Lecture 02 Slides.pdf#page=24|S24]]). It does not try to understand cause and effect right away, although it may often uncover correlations, and you can't observe everything ([[COGS 14A Lecture 02 Slides.pdf#page=24|S24]]).
+
+Santiago Ramon y Cajal made many observations and drawings of cells in chick brains before proposing the neuron doctrine, the idea that the nervous system is made of discrete cellular units ([[COGS 14A Lecture 02 Slides.pdf#page=25|S25]]). Further observations by Camillo Golgi, Franz Nissl and others supported it, and it was used as evidence to overcome the reticular theory, which suggested that nervous tissue was continuous ([[COGS 14A Lecture 02 Slides.pdf#page=25|S25]]).
+
+> [!figure] Drawing: Drawing of branching brain cells
+> An ink drawing of many branching cells in brain tissue, the kind of direct observation that preceded the neuron doctrine. ([[COGS 14A Lecture 02 Slides.pdf#page=25|S25]])
+
+A modern example is the first complete map of neurons and their connections, a connectome, of the common fruit fly, published by an NIH-supported group in October 2024 ([[COGS 14A Lecture 02 Slides.pdf#page=26|S26]]). Electron microscope images were used to build a connectivity model of 50 million connections between approximately 139,000 neurons ([[COGS 14A Lecture 02 Slides.pdf#page=26|S26]]). A detailed map of the brain lets you hypothesize the function of specific circuitry ([[COGS 14A Lecture 02 Slides.pdf#page=26|S26]]).
+
+## The experimental method
+
+The experimental method understands nature through controlled manipulation of events. It focuses on predicting and explaining observed phenomena and tries to establish cause-and-effect relationships ([[COGS 14A Lecture 02 Slides.pdf#page=27|S27]]). It uses objective measures: you can't just feel or intuit the answer, you need a measure that anyone could use and get the same result ([[COGS 14A Lecture 02 Slides.pdf#page=27|S27]]). If you time a task, you can't call the person "fast"; you use a chronometer ([[COGS 14A Lecture 02 Slides.pdf#page=27|S27]]).
+
+An experiment manipulates one aspect of an environment and observes (measures) the effect, if any ([[COGS 14A Lecture 02 Slides.pdf#page=28|S28]]).
+
+| Term | Meaning |
+| --- | --- |
+| Independent variable | What the experimenter manipulates; values are known in advance; can be manipulated at different levels, such as different dosages or treatment types ([[COGS 14A Lecture 02 Slides.pdf#page=28\|S28]]) |
+| Dependent variable | What the experimenter measures; values are not known in advance ([[COGS 14A Lecture 02 Slides.pdf#page=28\|S28]]) |
+| Hypothesis | Stated before the experiment is run; predicts what the measurements of the dependent variable will be ([[COGS 14A Lecture 02 Slides.pdf#page=28\|S28]]) |
+| Confound | A hidden (uncontrolled) variable that may affect the outcome or allow alternative explanations ([[COGS 14A Lecture 02 Slides.pdf#page=28\|S28]]) |
+
+> [!warning] Common confusion
+> The independent variable's values are known in advance. The dependent variable's values are not known in advance ([[COGS 14A Lecture 02 Slides.pdf#page=28|S28]]).
+
+Reading assigned: chapter 1 ([[COGS 14A Lecture 02 Slides.pdf#page=29|S29]]).
+
+## Know for the exam
+
+- [ ] Define epistemology and say what it asks about knowledge ([[COGS 14A Lecture 02 Slides.pdf#page=13|S13]]).
+- [ ] Name the six ways of knowing and give an advantage and a disadvantage of each of the first five (none are given for the experimental method) ([[COGS 14A Lecture 02 Slides.pdf#page=4|S4]], [[COGS 14A Lecture 02 Slides.pdf#page=14|S14]], [[COGS 14A Lecture 02 Slides.pdf#page=15|S15]], [[COGS 14A Lecture 02 Slides.pdf#page=16|S16]], [[COGS 14A Lecture 02 Slides.pdf#page=17|S17]], [[COGS 14A Lecture 02 Slides.pdf#page=19|S19]], [[COGS 14A Lecture 02 Slides.pdf#page=24|S24]]).
+- [ ] Define confirmation bias and say which methods are susceptible to it ([[COGS 14A Lecture 02 Slides.pdf#page=15|S15]], [[COGS 14A Lecture 02 Slides.pdf#page=17|S17]]).
+- [ ] Classify a scenario by way of knowing, as with Eva and Tristan ([[COGS 14A Lecture 02 Slides.pdf#page=21|S21]], [[COGS 14A Lecture 02 Slides.pdf#page=23|S23]]).
+- [ ] Say why the rational-inductive method is necessary but not sufficient for science ([[COGS 14A Lecture 02 Slides.pdf#page=19|S19]]).
+- [ ] Explain ecological validity and the limit of the descriptive method ([[COGS 14A Lecture 02 Slides.pdf#page=24|S24]]).
+- [ ] Define independent variable, dependent variable, hypothesis and confound ([[COGS 14A Lecture 02 Slides.pdf#page=28|S28]]).
+- [ ] State the definition of scientific research ([[COGS 14A Lecture 02 Slides.pdf#page=12|S12]]).
+- [ ] Describe the exam format and the quiz and academic-integrity rules ([[COGS 14A Lecture 02 Slides.pdf#page=5|S5]], [[COGS 14A Lecture 02 Slides.pdf#page=6|S6]], [[COGS 14A Lecture 02 Slides.pdf#page=7|S7]]).

@@ -1,153 +1,175 @@
-# COGS 14A — Lecture 17: Correlations vs. Controlled Between-Groups Designs
+# COGS 14A Lecture 17: Correlations vs. Controlled between-groups designs
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture bridges bivariate/multivariate correlational methods and controlled experimental between-groups designs. It formalizes Pearson’s $r$, multiple correlation, interpolation vs. extrapolation, and the perils of causal fallacies (*cum hoc ergo propter hoc* and Simpson's Paradox). Transitioning to experimental methodology, the lecture establishes the foundational requirements for controlled between-groups (independent measures) designs: ensuring baseline group equivalence, minimizing error variance, and deploying rigorous techniques like random selection, pre-screening, random assignment, and matched pairs assignment. Finally, it contrasts fundamental methodological artifacts, distinguishing between sampling error, sampling bias, selection bias, nuisance variables, and confounds.
+## What this lecture is about
 
----
+Correlational studies can describe how variables go together, but they cannot justify causal claims. Controlled between-groups experiments can, provided the groups are equivalent before the manipulation and the design is free of confounds ([[COGS 14A Lecture 17 Slides.pdf#page=17|S17]], [[COGS 14A Lecture 17 Slides.pdf#page=19|S19]]). The first part finishes the measures of relationships, then shows how to build equivalent groups using a caffeine and typing example. It ends with the vocabulary of sampling and selection that you need to keep apart ([[COGS 14A Lecture 17 Slides.pdf#page=3|S3]], [[COGS 14A Lecture 17 Slides.pdf#page=38|S38]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Finishing measures of relationships
 
-### Bivariate and Multivariate Measures of Relationships (Slides 4–9)
-- **Karl Pearson’s Correlation Coefficient ($r$):** 
-  - Defined as a quantitative metric bounded between $-1.00$ and $+1.00$ evaluating the linear relationship between pairs of quantitative variables measured on interval or ratio scales `(Slides 4–5)`.
-  - Measures both direction (positive or negative) and strength: $|r| = 1$ (perfect), $\approx 0.85$ (very strong), $0.5$ (strong), $0.3$ (moderate), $0.1$ (weak) `(Slide 5)`.
-  - Calculated as the ratio of shared variability to separate variability:
-    $$r = \frac{\text{degree to which } X \text{ and } Y \text{ vary together}}{\text{degree to which } X \text{ and } Y \text{ vary separately}} \approx \frac{\text{relationship between } X \text{ and } Y}{\text{random variability of } X \text{ and } Y}$$
-  - Note: Spearman’s $\rho$ (rho) is utilized when data are measured on an ordinal scale `(Slide 4)`.
-- **Regression Line & Predictions:** 
-  - Simple linear regression computes a "line of best fit" that minimizes the squared distances of all data points from the line `(Slide 6)`.
-  - **Interpolation:** Predicting data points *within* the observed range of collected data. Generally safe and reliable `(Slide 6)`.
-  - **Extrapolation:** Predicting data points *outside* the observed range of collected data. Highly susceptible to error and often nonsensical (e.g., calculating metric tons of lemons to achieve zero highway fatalities) `(Slides 6, 12–13)`.
-- **Multivariate Correlation & Regression:** 
-  - When analyzing more than two variables simultaneously (e.g., predicting midterm scores from study hours, sleep hours, and GPA), a **multiple correlation coefficient** is computed `(Slide 9)`.
-  - Bounded between $0.0$ and $+1.00$, measuring overall predictive strength without directional sign (since predictor variables may exert opposing effects) `(Slide 9)`.
-  - **Multiple regression analysis** is subsequently required to parse out the unique directional weights and relative contributions of each individual predictor `(Slide 9)`.
+### Pearson's r
 
-### Observational-Correlational Studies: Advantages and Fallacies (Slides 10–16)
-- **Methodological Utility:** 
-  - Essential for studying **subject variables** (attributes like age, sex, ethnicity, medical history) that cannot be experimentally manipulated `(Slide 10)`.
-  - Indispensable when direct manipulation is physically impossible or ethically indefensible (e.g., studying the impact of early childhood malnutrition or brain tumors) `(Slide 10, 17)`.
-  - Highly effective for early-stage hypothesis generation `(Slide 10)`.
-- **Causal Limitations & Spurious Relationships:** 
-  - Observational studies **cannot** establish causal claims; correlation strictly does not imply causation `(Slide 10)`.
-  - **Spurious relationships:** Observed correlations that are purely coincidental (e.g., imported lemons vs. highway fatalities) `(Slide 11)`.
-  - **Third Variable Problem (*Cum hoc ergo propter hoc* — "With this, therefore because of this"):** A hidden third variable (e.g., ambient temperature) drives both measured variables (e.g., ice cream sales and murder rates), creating a false bivariate link `(Slide 14)`.
-- **Simpson’s Paradox:** 
-  - The phenomenon where an apparent statistical relationship observed in aggregated population data completely reverses or disappears when the data are disaggregated along a secondary lurking variable `(Slide 16)`.
-  - Example: Combining athletes from vastly different sports (e.g., Sumo wrestlers vs. Volleyball players) yields a misleading negative aggregate correlation ($r = -0.77$), masking the true positive correlations within each sport's subpopulation `(Slides 15–16)`.
+Pearson's correlation coefficient (r) is a number between -1.00 and 1.00 that describes a linear relationship between pairs of quantitative variables, if one exists ([[COGS 14A Lecture 17 Slides.pdf#page=4|S4]]). It gives both the direction (positive or negative) and the strength of the relationship, meaning how much two variables vary together ([[COGS 14A Lecture 17 Slides.pdf#page=4|S4]]). It is only useful for linear relationships and is used for interval or ratio data; Spearman's rho is used for ordinal data ([[COGS 14A Lecture 17 Slides.pdf#page=4|S4]]).
 
-### Experimental vs. Correlational Frameworks (Slide 17)
-- **Correlational Studies:** Observational, descriptive, handles unmanipulated subject/ethical variables, generates hypotheses, but lacks causal validity `(Slide 17)`.
-- **Experimental Studies:** Directly manipulates independent variables, allowing researchers to infer causal relationships on dependent variables *if and only if* the experimental environment is strictly controlled `(Slide 17)`.
+The idea behind r is a ratio of shared variation to separate variation:
 
-### Controlled Experiments & Between-Groups Designs (Slides 18–25)
-- **The General Experimental Ratio:** 
-  - Experiments evaluate whether variability *between* treatment groups exceeds variability *within* groups, accounting for inherent sampling error `(Slide 18)`:
-    $$\frac{\text{Difference between groups}}{\text{Difference within groups}} = \frac{\text{Effect of independent variable} + \text{Error}}{\text{Error}}$$
-  - Controlled experiments aim to drive the error variance term as low as possible `(Slide 18)`.
-- **Core Requirements of Between-Groups (Independent-Groups / Between-Subjects) Designs:** 
-  1. The comparison groups (e.g., control vs. experimental treatment) **must be equivalent** prior to manipulating the independent variable `(Slide 19)`.
-  2. The experimental design **must be free of confounds** to prevent alternative explanations for dependent variable shifts `(Slide 19)`.
-- **Operationalization Example:** Investigating whether caffeine impacts typing performance (speed in words per minute, accuracy via discrete whole-number error counts) `(Slides 20–24)`. Note that error count represents a **ratio, discrete** scale of measurement because an absolute zero (zero errors) exists and values are whole integers `(Slide 23)`.
+$$r = \frac{degree\ to\ which\ X\ and\ Y\ vary\ together}{degree\ to\ which\ X\ and\ Y\ vary\ separately} \approx \frac{relationship\ between\ X\ and\ Y}{random\ variability\ of\ X\ and\ Y}$$ ([[COGS 14A Lecture 17 Slides.pdf#page=4|S4]])
 
-### Creating Equivalent Groups & Sampling Methodologies (Slides 26–37)
-- **Population Variability & Central Tendency:** 
-  - Complex systems exhibit massive natural dispersion around parameters ($\mu$) `(Slide 26)`. Experiments utilize controlled sampling to limit how population variability distorts dependent measures `(Slide 26)`. When distributions display positive skew, the **median** is preferred over the mean because the mean is artificially pulled toward extreme tail values `(Slide 28–29)`.
-- **Participant Recruitment & Pre-Screening:** 
-  - **Random Selection:** Every member of the target population has an equal probability of inclusion, ensuring population-level variability is evenly distributed `(Slide 27)`.
-  - **Sampling Bias:** Systematic recruitment flaws that render the sample unrepresentative of the wider population (e.g., recruiting computer programmers for a typing study), threatening **external validity** `(Slide 27)`.
-  - **Pre-Screening:** Restricting recruitment to specific parameter bounds (e.g., typing speed between 25–60 wpm, excluding medication users) to minimize nuisance variables, though this trade-off reduces **ecological validity** `(Slide 30)`.
-- **Assignment Techniques (Post-Sampling):** 
-  - **Random Assignment:** Each sampled participant is randomly allocated to experimental conditions, ensuring equivalent baseline variability (barring sampling error) and neutralizing selection bias `(Slide 32, 36–37)`. Large sample sizes smooth out imperfect randomization `(Slide 32)`.
-  - **Matched Assignment:** Pre-testing participants on a critical variable (e.g., baseline typing speed) and pairing individuals with near-equal scores, assigning each member of a pair to opposing groups. Highly effective for guaranteeing equivalence in small sample sizes `(Slide 33)`.
+Here X and Y are the two variables being correlated ([[COGS 14A Lecture 17 Slides.pdf#page=4|S4]]).
 
----
+> [!figure] Scatterplot: a positive linear relationship
+> Points rise from lower left to upper right and cluster near a straight line, illustrating a linear positive relationship. ([[COGS 14A Lecture 17 Slides.pdf#page=4|S4]])
 
-## 2. Key Terminology & Comparative Taxonomy
+### Interpreting strength and direction
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Karl Pearson’s Correlation Coefficient ($r$)** | A quantitative metric bounded between $-1.00$ and $+1.00$ measuring the direction and linear strength of association between two interval/ratio variables by dividing shared variability by separate variability. |
-| **Interpolation** | The methodological practice of predicting data points *within* the empirically observed range of collected data values; considered statistically safe and reliable. |
-| **Extrapolation** | The methodological practice of predicting data points *outside* the observed range of collected data; highly vulnerable to error and frequently nonsensical. |
-| **Third Variable Problem** | An unmeasured extraneous variable (lurking variable) that simultaneously drives two independent variables, producing a spurious correlation (*cum hoc ergo propter hoc*). |
-| **Simpson’s Paradox** | A statistical phenomenon where an observed aggregate relationship between variables reverses or inverts when the dataset is dispartitioned by a lurking subpopulation variable. |
-| **Between-Groups Design** | An experimental architecture where mutually exclusive groups of participants receive distinct levels of the independent variable, requiring baseline equivalence and confound control. |
-| **Sampling Error** | The unavoidable statistical discrepancy between sample statistics and true population parameters driven by natural population variability. |
-| **Sampling Bias** | A recruitment-stage methodological flaw where sample selection procedures yield an unrepresentative subset of the target population, impairing external validity. |
-| **Selection Bias** | A procedural error during experimental assignment where non-random allocation (by experimenter or participant) creates systematic baseline differences between groups. |
-| **Nuisance Variables** | Extraneous variables that inflate within-group error variance, thereby reducing statistical power and increasing the probability of Type II errors. |
-| **Confound** | An unmonitored extraneous variable that provides an alternative causal explanation for observed dependent variable shifts, heavily associated with Type I errors. |
+Read the size of r for strength and the sign for direction ([[COGS 14A Lecture 17 Slides.pdf#page=5|S5]]). Examples and cut-offs:
 
----
+| r | Interpretation |
+| --- | --- |
+| r = 1 | perfect and positive |
+| r = -0.4 | moderate and negative |
+| r = .85 | very strong and positive |
+| r = .15 | weak and positive |
 
-## 3. Structure & Reference Architecture
+Cut-offs: .1 = weak, .3 = moderate, .5 = strong ([[COGS 14A Lecture 17 Slides.pdf#page=5\|S5]]).
 
-```mermaid
-graph TD
-    A["Target Population (e.g., 33,792 Undergrads)"] -->|"Random Selection"| B["Representative Sample"]
-    B -->|"Pre-Screening Criteria"| C["Controlled Uniform Sample"]
-    C -->|"Random Assignment"| D1["Experimental Group (Caffeine)"]
-    C -->|"Random Assignment"| D2["Control Group (No Caffeine) / Matched Pairs"]
-    
-    subgraph "Threats to Validity & Design Artifacts"
-        E1["Sampling Bias (External Validity Threat)"]
-        E2["Selection Bias (Systematic Baseline Confound)"]
-        E3["Sampling Error (Unavoidable Natural Variance)"]
-        E4["Nuisance Variables (Inflates Within-Group Error)"]
-    end
-    
-    B -.-> E1
-    D1 -.-> E2
-    D2 -.-> E2
-    A -.-> E3
-    D1 -.-> E4
-```
+> [!warning] Common confusion
+> A negative sign does not mean a weaker relationship. Of +0.67, -0.39, +0.25 and -0.76, the strongest is -0.76; the sign only indicates direction ([[COGS 14A Lecture 17 Slides.pdf#page=8|S8]]).
 
----
+### Regression line
 
-## 4. Quantitative & Statistical Formalism
+A regression line (simple linear regression, or "line of best fit") tries to minimize the distance of all points from the line ([[COGS 14A Lecture 17 Slides.pdf#page=6|S6]]). It lets you predict new data points within your range of data (interpolation) or outside it (extrapolation), and interpolation is generally safer than extrapolation ([[COGS 14A Lecture 17 Slides.pdf#page=6|S6]]).
 
-- **Pearson’s Correlation Coefficient ($r$):**
-  $$r = \frac{\text{degree to which } X \text{ and } Y \text{ vary together}}{\text{degree to which } X \text{ and } Y \text{ vary separately}} \approx \frac{\text{relationship between } X \text{ and } Y}{\text{random variability of } X \text{ and } Y}$$
+### Multiple correlation
 
-- **Between-Groups Variance Ratio:**
-  $$\frac{\text{Difference between groups}}{\text{Difference within groups}} = \frac{\text{Effect of independent variable} + \text{Error}}{\text{Error}}$$
+With more than two variables you use a multiple correlation to relate several predictors to one predicted variable. For example, predicting midterm scores from hours of studying, hours of sleep and current GPA ([[COGS 14A Lecture 17 Slides.pdf#page=9|S9]]). Its range is 0.0 to 1.00, where 1.00 is a perfect prediction. It measures strength but not direction, because predictors can have different effects ([[COGS 14A Lecture 17 Slides.pdf#page=9|S9]]). A multiple regression analysis gives the direction and relative contribution of each predictor ([[COGS 14A Lecture 17 Slides.pdf#page=9|S9]]).
 
----
+## What observational studies can and cannot do
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+Observational (correlational) studies are often used for subject variables, which are attributes such as age, sex, ethnicity or history that the experimenter cannot manipulate ([[COGS 14A Lecture 17 Slides.pdf#page=10|S10]]). Sometimes they are the only possible study (gender and social attitudes) or the only ethical one (early nutrition and academic success), and they are good for hypothesis generation ([[COGS 14A Lecture 17 Slides.pdf#page=10|S10]]).
 
-> [!question] Drill 1: Correlation Interpretation & Strength
-> A cognitive psychology researcher calculates four distinct Pearson correlation coefficients from different experimental datasets: $A = +0.67$, $B = -0.39$, $C = +0.25$, and $D = -0.76$. Which correlation coefficient indicates the strongest linear relationship between the tested variables?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **D. $-0.76$**
-> > **Explanation:** The absolute value of the correlation coefficient determines the strength of the linear relationship, regardless of whether the sign is positive or negative. Comparing absolute magnitudes: $|+0.67| = 0.67$, $|-0.39| = 0.39$, $|+0.25| = 0.25$, and $|-0.76| = 0.76$. Because $0.76$ is the largest absolute value, option D represents the strongest relationship. The negative sign simply indicates an inverse directional relationship.
+Their weaknesses: they cannot support causal claims, and they are very susceptible to confounding variables, meaning any extraneous variable that compromises the interpretation of a study, such as the third variable problem ([[COGS 14A Lecture 17 Slides.pdf#page=10|S10]]).
 
----
+### Spurious relationships
 
-> [!question] Drill 2: Methodological Artifacts vs. Error
-> During a controlled between-groups study examining memory retention, a researcher notices that participants in the experimental group were inadvertently permitted to self-select their preferred treatment condition, resulting in systematic baseline differences prior to any manipulation. What specific methodological issue has occurred?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **Selection bias**
-> > **Explanation:** Selection bias occurs specifically during the assignment phase when participants or experimenters non-randomly assign conditions, generating systematic baseline differences between groups before the independent variable is applied. By contrast, *sampling bias* refers to recruitment errors from the broader population, *sampling error* is the unavoidable natural variance between sample statistics and population parameters, and *nuisance variables* inflate within-group variance without necessarily creating a systematic baseline confound.
+A graph of fresh lemons imported to the USA from Mexico (metric tons) against the total US highway fatality rate shows a relationship, yet one variable changing does not mean it is causing the other. Such a relationship may be spurious, a pure coincidence ([[COGS 14A Lecture 17 Slides.pdf#page=11|S11]]).
 
----
+> [!figure] Scatterplot with line: imported lemons vs. highway fatality rate
+> Labelled yearly points fall along a downward-sloping line; the horizontal axis is lemons imported from Mexico in metric tons and the vertical axis is the total US highway fatality rate. The point is that a fitted line does not make the relationship causal. ([[COGS 14A Lecture 17 Slides.pdf#page=11|S11]])
 
-> [!question] Drill 3: Scale of Measurement Analysis
-> In an experimental investigation tracking motor performance, a researcher records typing accuracy by counting the exact number of typing errors committed on a standard text passage (yielding integer values from $0$ up to $50$, where $0$ represents a completely flawless performance). What level of measurement is this dependent variable?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **Ratio, discrete**
-> > **Explanation:** The variable is classified as a *ratio* scale because it possesses a true, non-arbitrary zero point (zero errors indicates absolute absence of errors). It is classified as *discrete* because errors are counted in whole numbers (integers), where fractional or continuous intermediate values between whole error counts (e.g., $1.5$ errors) do not exist.
+Extrapolating this line to find how many tons of lemons give zero fatalities would be extrapolation, because the predictor falls outside the range of known values; it is also ridiculous ([[COGS 14A Lecture 17 Slides.pdf#page=13|S13]]).
 
----
+### The third variable problem
 
-> [!question] Drill 4: Simpson's Paradox & Aggregated Data
-> A public health researcher merges patient recovery data across two vastly different hospital departments and discovers an unexpected negative correlation between treatment dosage and recovery speed. However, when the data are separated by department, the correlation becomes strongly positive for both departments individually. What statistical artifact does this scenario illustrate?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **Simpson’s Paradox**
-> > **Explanation:** Simpson's paradox occurs when an apparent statistical relationship observed in aggregated population data completely reverses or inverts when the data are disaggregated along another lurking variable (in this case, hospital department). Combining heterogeneous subpopulations can mask true underlying trends and yield deceptive aggregate conclusions.
+"Cum hoc ergo propter hoc" means "With this, therefore because of this." Murder rates and ice cream sales are positively correlated, but you cannot make a causal claim: a third variable (for example hot temperatures) drives both ([[COGS 14A Lecture 17 Slides.pdf#page=14|S14]]).
+
+> [!figure] Scatterplot: murder rates and ice cream sales
+> A positive trend between murder rates and ice cream sales, used to show a correlation with no causal link. ([[COGS 14A Lecture 17 Slides.pdf#page=14|S14]])
+
+### Simpson's paradox
+
+For athletes, taller height goes with a negative correlation to mass in the combined data (r = -0.77) ([[COGS 14A Lecture 17 Slides.pdf#page=15|S15]]). The combined data aggregate athletes from very different sports. Separated by sport, the trend reverses: sumo wrestlers show r = 0.996 and volleyball players r = 0.977 ([[COGS 14A Lecture 17 Slides.pdf#page=16|S16]]).
+
+> [!definition] Simpson's paradox
+> The apparent relationship in a set of data may reverse if the data is separated along some other variable. Combining different populations may show opposite trends in the aggregate ([[COGS 14A Lecture 17 Slides.pdf#page=16|S16]]).
+
+> [!figure] Scatterplots: combined athletes vs. sumo wrestlers and volleyball players
+> Two separate scatterplots, each with a rising line (sumo wrestlers, r = 0.996; volleyball players, r = 0.977), labelled against a combined-athletes value of r = -0.77. ([[COGS 14A Lecture 17 Slides.pdf#page=16|S16]])
+
+## Correlations vs. experiments
+
+| | Correlational studies | Experimental studies |
+| --- | --- | --- |
+| Nature | Observational/descriptive | Directly manipulate an independent variable |
+| Participants | Sometimes the only study possible for subject variables (sex, height, ethnicity, IQ, age) | Can in principle use any participants in the target population [[COGS 14A Lecture 17 Slides.pdf#page=17\|S17]] |
+| Strength | Useful for collecting data, finding relationships and generating hypotheses | Can infer a causal relationship if the dependent variable changes as a result [[COGS 14A Lecture 17 Slides.pdf#page=17\|S17]] |
+| Limit | Can't justify causal inferences | The causal relationship can only be uncovered if the experiments are tightly controlled [[COGS 14A Lecture 17 Slides.pdf#page=17\|S17]] |
+
+([[COGS 14A Lecture 17 Slides.pdf#page=17\|S17]])
+
+## Controlled between-groups experiments
+
+### Between versus within variability
+
+Comparing groups asks whether the variability between the groups is larger than the variability within them. Sampling error ensures groups will almost always differ ([[COGS 14A Lecture 17 Slides.pdf#page=18|S18]]).
+
+$$\frac{Difference\ between\ groups}{Difference\ within\ groups} = \frac{Effect\ of\ independent\ variable + Error}{Error}$$ ([[COGS 14A Lecture 17 Slides.pdf#page=18|S18]])
+
+The numerator is the difference between group means; the denominator is the difference within groups. The Error term is called error variance ([[COGS 14A Lecture 17 Slides.pdf#page=18|S18]]). Controlled experiments keep the error term as low as possible ([[COGS 14A Lecture 17 Slides.pdf#page=18|S18]]).
+
+### Two requirements
+
+A controlled between-groups experiment (also called between-subjects or independent-groups) needs two things ([[COGS 14A Lecture 17 Slides.pdf#page=19|S19]]):
+
+1. The groups being compared (control vs. experimental) must be equivalent before the independent variable is manipulated. ([[COGS 14A Lecture 17 Slides.pdf#page=19|S19]])
+2. The design must be free of confounds as much as practically possible, since confounds may influence the dependent variable and interfere with interpretation. ([[COGS 14A Lecture 17 Slides.pdf#page=19|S19]])
+
+If both requirements are not met, you cannot make a valid causal inference between the independent and dependent variables ([[COGS 14A Lecture 17 Slides.pdf#page=19|S19]]).
+
+## Worked example: caffeine and typing
+
+The research question is whether caffeine improves the rate at which participants read and type printed text ([[COGS 14A Lecture 17 Slides.pdf#page=20|S20]]). Performance is operationalized as the speed at which a task is completed without losing accuracy, measured as response time (words per minute) and accuracy (number of mistakes) ([[COGS 14A Lecture 17 Slides.pdf#page=20|S20]]). The task is typing a page of prepared text under different levels of caffeine ([[COGS 14A Lecture 17 Slides.pdf#page=20|S20]]).
+
+The design is between-groups: the independent variable is caffeine or no caffeine, and the dependent measures are words per minute and number of errors ([[COGS 14A Lecture 17 Slides.pdf#page=21|S21]]). Two groups of participants get different treatments, and no one can be in both groups ([[COGS 14A Lecture 17 Slides.pdf#page=24|S24]]). The population of interest is young, working-age people ([[COGS 14A Lecture 17 Slides.pdf#page=24|S24]]).
+
+> [!example] Worked example: scale of measurement
+> Number of errors is a ratio, discrete measure: zero errors is possible (perfect accuracy) and errors come in whole numbers, with nothing between 1 and 2 ([[COGS 14A Lecture 17 Slides.pdf#page=23|S23]]).
+
+The sampling picture: a population of 33,792 UCSD undergrads yields Sample 1 (30 students) and Sample 2 (30 students). Each sample gets a different level of the independent variable, and these are fairly small samples ([[COGS 14A Lecture 17 Slides.pdf#page=25|S25]]). The open question is whether anyone in the population can be used to form two equivalent groups ([[COGS 14A Lecture 17 Slides.pdf#page=25|S25]]).
+
+> [!figure] Diagram: population and two samples
+> A large circle labelled "Population 33,792 undergrads at UCSD" with arrows to "Sample 1, 30 students" and "Sample 2, 30 students". ([[COGS 14A Lecture 17 Slides.pdf#page=25|S25]])
+
+## Creating equivalent groups
+
+### Variability in populations
+
+Complex systems have tremendous variability, and a central tendency comes with dispersion ([[COGS 14A Lecture 17 Slides.pdf#page=26|S26]]). Experiments try to limit how natural variability affects the dependent variables. Typing speed (wpm) varies in the population, and so can medications, sleep, experience and age ([[COGS 14A Lecture 17 Slides.pdf#page=26|S26]]).
+
+### Random selection
+
+Ideally, samples are drawn by random selection: every member of the population is equally likely to be in each condition or sample, so population variability is equally represented in both groups ([[COGS 14A Lecture 17 Slides.pdf#page=27|S27]]). A sampling bias occurs when participants are chosen so they do not represent the population as a whole (for example, computer programmers may be faster typists), which can affect external validity ([[COGS 14A Lecture 17 Slides.pdf#page=27|S27]]). Sampling error will always be present ([[COGS 14A Lecture 17 Slides.pdf#page=27|S27]]).
+
+> [!figure] Histogram: distribution of all typing speed scores
+> A histogram of words per minute in 5-minute timed writing, with header values n = 3475, Mean = 40, Median = 38, Mode = 31. The distribution has a long right tail. ([[COGS 14A Lecture 17 Slides.pdf#page=28|S28]])
+
+Because the distribution has positive skew, the mean is pulled to the right by extreme values, so the median is the best measure of central tendency here ([[COGS 14A Lecture 17 Slides.pdf#page=29|S29]]).
+
+### Pre-screening
+
+Sometimes participants are pre-screened on an important characteristic, such as requiring that all can type between 25 and 60 wpm, or excluding people on medication that may affect motor skills ([[COGS 14A Lecture 17 Slides.pdf#page=30|S30]]). The goal is a more uniform sample with fewer extraneous variables. The cost: you limit ecological validity as you exclude more people or characteristics ([[COGS 14A Lecture 17 Slides.pdf#page=30|S30]]).
+
+### Assigning participants to groups
+
+After sampling, participants must be assigned to experimental and control groups in one of two main ways: random assignment, or matching on some important characteristic (for example typing speed and caffeine intake) ([[COGS 14A Lecture 17 Slides.pdf#page=31|S31]]). A third option is to sort by a subject variable (for example sex or age), done in an observational study where the subject variable is the predictor and can't be assigned. By definition these groups are not equivalent, but would be similar aside from the subject variable ([[COGS 14A Lecture 17 Slides.pdf#page=31|S31]]).
+
+**Random assignment.** If done randomly, the variability of the population is equivalently represented in all groups, except for variability due to sampling error ([[COGS 14A Lecture 17 Slides.pdf#page=32|S32]]). A selection bias occurs when the researcher assigns non-randomly, leading to systematic differences, or when a participant selects the group they are in (for example drug vs. placebo) ([[COGS 14A Lecture 17 Slides.pdf#page=32|S32]]). Large sample sizes help smooth out the effects of some non-random assignment ([[COGS 14A Lecture 17 Slides.pdf#page=32|S32]]).
+
+**Matching assignment.** To be certain two groups are equivalent on a variable (for example wpm), pre-test participants and assign matching pairs (near-equal typing speeds) to different groups ([[COGS 14A Lecture 17 Slides.pdf#page=33|S33]]). This ensures equivalence on the variable most important to the experiment and is especially useful with small samples ([[COGS 14A Lecture 17 Slides.pdf#page=33|S33]]).
+
+> [!warning] Common confusion
+> No matter how random or representative the sampling and group selection, samples will always have sampling error, due to natural variability in the population ([[COGS 14A Lecture 17 Slides.pdf#page=35|S35]]). Random assignment avoids selection bias, which is non-random assignment leading to systematic differences before the manipulation. Sampling bias refers to the original sampling from the target population ([[COGS 14A Lecture 17 Slides.pdf#page=37|S37]]).
+
+### Key vocabulary
+
+| Term | Meaning |
+| --- | --- |
+| Sampling error | The mismatch between sample statistics and the population parameters they estimate. It occurs due to inherent variability in the population and ensures sample statistics will not match each other exactly (except by chance). [[COGS 14A Lecture 17 Slides.pdf#page=38\|S38]] |
+| Sampling bias | The degree to which recruitment causes the sample to be unrepresentative of the population of interest. [[COGS 14A Lecture 17 Slides.pdf#page=38\|S38]] |
+| Selection bias | Occurs during assignment to conditions: either the experimenter or the participant selects their condition in a way that creates a confound. [[COGS 14A Lecture 17 Slides.pdf#page=38\|S38]] |
+| Nuisance variables | Any extraneous variable that increases variability within your groups, increasing the chance of type II errors. [[COGS 14A Lecture 17 Slides.pdf#page=38\|S38]] |
+| Confound | Any extraneous variable that provides an alternative explanation for the observed effect. Most associated with type I errors. [[COGS 14A Lecture 17 Slides.pdf#page=38\|S38]] |
+
+([[COGS 14A Lecture 17 Slides.pdf#page=38\|S38]]) Sampling bias and selection bias are the two terms not to confuse ([[COGS 14A Lecture 17 Slides.pdf#page=38|S38]]).
+
+## Know for the exam
+
+- [ ] Describe Pearson's r: range, direction vs. strength, linear and interval/ratio data only, and Spearman's rho for ordinal data ([[COGS 14A Lecture 17 Slides.pdf#page=4|S4]]).
+- [ ] Judge strength from |r| and not the sign, using the .1, .3 and .5 cut-offs ([[COGS 14A Lecture 17 Slides.pdf#page=5|S5]], [[COGS 14A Lecture 17 Slides.pdf#page=8|S8]]).
+- [ ] Distinguish interpolation from extrapolation ([[COGS 14A Lecture 17 Slides.pdf#page=6|S6]], [[COGS 14A Lecture 17 Slides.pdf#page=13|S13]]).
+- [ ] Explain what multiple correlation and multiple regression each tell you ([[COGS 14A Lecture 17 Slides.pdf#page=9|S9]]).
+- [ ] Explain why observational studies cannot support causal claims: confounds, spurious relationships, the third variable problem ([[COGS 14A Lecture 17 Slides.pdf#page=10|S10]], [[COGS 14A Lecture 17 Slides.pdf#page=11|S11]], [[COGS 14A Lecture 17 Slides.pdf#page=14|S14]]).
+- [ ] Recognize Simpson's paradox ([[COGS 14A Lecture 17 Slides.pdf#page=16|S16]]).
+- [ ] State the two requirements of a controlled between-groups experiment ([[COGS 14A Lecture 17 Slides.pdf#page=19|S19]]).
+- [ ] Classify a measure's scale (for example number of errors is ratio, discrete) ([[COGS 14A Lecture 17 Slides.pdf#page=23|S23]]).
+- [ ] Compare random selection, pre-screening, random assignment and matching ([[COGS 14A Lecture 17 Slides.pdf#page=27|S27]], [[COGS 14A Lecture 17 Slides.pdf#page=30|S30]], [[COGS 14A Lecture 17 Slides.pdf#page=32|S32]], [[COGS 14A Lecture 17 Slides.pdf#page=33|S33]]).
+- [ ] Define and tell apart sampling error, sampling bias, selection bias, nuisance variables and confounds ([[COGS 14A Lecture 17 Slides.pdf#page=38|S38]]).

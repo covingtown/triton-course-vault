@@ -1,154 +1,195 @@
-# COGS 14A — Lecture 16: More Measures & Correlational Data
+# COGS 14A Lecture 16: More measures & Correlational data
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture bridges descriptive statistics and correlational research methodologies. It systematically examines measures of central tendency (median, mode, and their sensitivities), measures of dispersion (range and standard deviation), and bivariate relationships via Karl Pearson's correlation coefficient ($r$). Furthermore, it contrasts observational correlational designs with true experimental methodologies, detailing critical empirical vulnerabilities such as the third-variable problem, spurious correlations, and Simpson's Paradox.
+## What this lecture is about
 
----
+Before groups can be compared, the data must be described with sample statistics, and three kinds of estimates are used: measures of central tendency, measures of dispersion and measures of relationships ([[COGS 14A Lecture 16 Slides.pdf#page=4|S4]]). Central tendency here covers the median and the mode ([[COGS 14A Lecture 16 Slides.pdf#page=5|S5]], [[COGS 14A Lecture 16 Slides.pdf#page=10|S10]]); dispersion covers range and standard deviation ([[COGS 14A Lecture 16 Slides.pdf#page=15|S15]], [[COGS 14A Lecture 16 Slides.pdf#page=19|S19]]); relationships are measured with the correlation coefficient ([[COGS 14A Lecture 16 Slides.pdf#page=30|S30]]). Variability also decides whether a group difference is believable, and correlational data cannot support causal claims the way experiments can ([[COGS 14A Lecture 16 Slides.pdf#page=23|S23]], [[COGS 14A Lecture 16 Slides.pdf#page=41|S41]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Median, skew and when to prefer the median
 
-### Descriptive Statistics & Central Tendency
-- **Purpose of Sample Statistics**: Before comparing groups, researchers must compute sample statistics to estimate unknown population parameters. The choice of statistic depends strictly on the measurement scale (nominal, ordinal, interval, or ratio) `(Slides 3–4)`.
-- **Median vs. Mean**: The median represents the middle score when data are ordered. It is uniquely valuable when distributions are heavily skewed by extreme values (outliers), whereas the mean is highly sensitive because it incorporates every data point in its calculation `(Slides 5–6, 13–14)`.
-- **Distribution Skewness**: Skew occurs when extreme values elongate one tail of a distribution `(Slide 7)`:
-  - *Positively skewed (right-skewed)*: The tail extends toward higher positive values.
-  - *Negatively skewed (left-skewed)*: The tail extends toward lower values. From a student's perspective on an exam, a negative skew is advantageous because most individuals score high while low scores pull the mean down `(Slides 7–9)`.
-- **Mode**: The value or category with the greatest frequency `(Slide 10)`:
-  - Appropriate across all measurement scales (nominal, ordinal, interval, ratio) and acts as the *only* measure of central tendency usable for nominal data.
-  - Completely unaffected by outliers.
-  - Can be *bimodal* or multimodal, signaling that the sample may be drawn from more than one underlying population (e.g., first-year lawyers' salaries) `(Slides 10–12)`.
+The median is the best measure of central tendency when the mean looks very different from it because extreme values skew the data; report the mean as well ([[COGS 14A Lecture 16 Slides.pdf#page=5|S5]]). US household income shows why: the median household income is $80,610 while the mean is $106,270. The census does not differentiate income over $200k ([[COGS 14A Lecture 16 Slides.pdf#page=6|S6]]).
 
-### Measures of Dispersion & Variability
-- **Dispersion Overview**: Quantifies how "spread out" sample data are around the center `(Slide 15)`:
-- **Range**: The (exclusive) difference between maximum and minimum observed values ($\text{Max} - \text{Min}$) `(Slides 16–18)`:
-  - *Limitations*: Derived from only two extreme observations, ignores the majority of data points, fails to replicate reliably across samples, scales upward with sample size due to higher probability of capturing extremes, and displays extreme sensitivity to outliers.
-- **Standard Deviation ($s$ for samples, $\sigma$ for populations)**: The most critical measure of variability `(Slides 19–21)`:
-  - Defined as the typical (standard) distance that scores deviate from the mean.
-  - Utilizes *all* observations to quantify spread.
-  - Essential for inferential statistics, allowing sample variance to estimate unknown population variance.
+> [!definition] Skew
+> A distribution is skewed if extreme values elongate one tail. A tail pulled to the right is positively skewed (right-skewed); a tail pulled to the left is negatively skewed (left-skewed). A skewed distribution is not normal. ([[COGS 14A Lecture 16 Slides.pdf#page=7|S7]])
 
-### Group Comparisons & Statistical Testing
-- **Group Comparison Logic**: To determine if group differences reflect true experimental effects rather than random chance, researchers evaluate the ratio of between-group variability to within-group variability `(Slides 22–23)`:
-  $$\frac{\text{Difference between groups}}{\text{Difference within groups}} = \frac{\text{Effect of Independent Variable} + \text{Error}}{\text{Error}}$$
-  - *Error term* encompasses sampling error, measurement error, and nuisance variables. Nuisance variables inflate within-group variability.
-- **Statistical Tests by Scale**:
-  - *Qualitative data*: Chi-squared ($\chi^2$) for nominal data; Mann-Whitney U or Wilcoxon rank-sum for ordinal data `(Slide 24)`.
-  - *Quantitative data (interval/ratio)*: Student's t-test compares two sample means; Fisher's F-test (ANOVA) compares three or more sample means. Quantitative tests offer higher statistical power, minimizing Type II errors (misses) `(Slide 24)`.
+> [!figure] Bar chart: US household income distribution
+> A histogram of household incomes in millions of households, with bars from "Under $5k" up to "Over $200k". The median household income ($80,610) sits well left of the mean ($106,270), and the last bar (over $200k, labeled 19.04) is a note on the chart says it rises 4 times as high as the next highest bar, and that the census does not differentiate income over $200k. ([[COGS 14A Lecture 16 Slides.pdf#page=6|S6]])
 
-### Measures of Relationships & Bivariate Data
-- **Correlational Data**: Observational designs examining relationships between two quantitative variables without direct manipulation of an independent variable `(Slides 25–27)`:
-  - *Bivariate Data*: Each observation pairs two measurements ($X$ and $Y$) from a single unit of analysis (e.g., hours slept and GPA, stress and cortisol, income and happiness).
-- **Directional Relationships**:
-  - *Positive Relationship*: As $X$ increases, $Y$ tends to increase `(Slide 29)`.
-  - *Negative Relationship*: As $X$ increases, $Y$ tends to decrease `(Slide 29)`.
-  - *No Relationship*: Absence of systematic co-variation between variables `(Slide 29)`.
-- **Karl Pearson's Correlation Coefficient ($r$)**: A standardized metric ranging from $-1.00$ to $+1.00$ quantifying the strength and direction of a linear relationship between interval or ratio variables `(Slides 30–31)`:
-  - Measures the degree to which $X$ and $Y$ vary together relative to how they vary separately.
-  - Spearman's rho ($\rho$) is substituted when data are measured on an ordinal scale `(Slide 30)`.
-- **Simple Linear Regression**: The "line of best fit" minimizing squared distances of points from the line `(Slide 32)`:
-  - Permits *interpolation* (predicting points within the observed data range safely) and *extrapolation* (predicting outside the observed range, which carries higher risk) `(Slide 32)`.
-- **Multivariate Data & Multiple Correlation**: Evaluates relationships involving more than two variables `(Slide 35)`:
-  - Multiple correlation coefficient ranges from $0.0$ to $1.00$, measuring predictive strength without directional sign.
-  - Multiple regression analysis provides the specific direction and relative contribution of each predictor variable.
+Exam scores show the practical meaning. Students would generally prefer scores that are negatively skewed: most people did well, and a few low scores pull the mean down ([[COGS 14A Lecture 16 Slides.pdf#page=9|S9]]).
 
-### Observational Pitfalls & Experimental Control
-- **Strengths of Correlational Studies**: Essential for studying immutable subject variables (age, sex, ethnicity, IQ) and investigating topics where experimental manipulation is unethical (tumors, early nutrition) or impractical `(Slide 36)`.
-- **Weaknesses of Correlational Studies**: Incapable of establishing causal inferences due to susceptibility to confounding variables and the *third-variable problem* `(Slides 36–38)`:
-  - *Spurious Relationships*: Coincidental statistical associations driven by unmeasured third variables (e.g., positive correlation between ice cream sales and murder rates driven by ambient temperature; imported lemons and highway fatalities) `(Slides 37–38)`.
-- **Simpson's Paradox**: An empirical phenomenon where an apparent statistical relationship within an aggregated dataset reverses or disappears when the data are disaggregated into distinct subpopulations `(Slides 39–40)` (e.g., negative height-mass correlation in combined athletes transforms into strong positive correlations within specific sports like sumo wrestling or volleyball).
-- **Correlations vs. Experiments**: Experiments manipulate independent variables directly to isolate causal mechanisms under tight controls, whereas correlational studies are restricted to observational description and hypothesis generation `(Slide 41)`.
+## Mode
 
----
+The mode is the value or category with the greatest frequency ([[COGS 14A Lecture 16 Slides.pdf#page=10|S10]]).
 
-## 2. Key Terminology & Comparative Taxonomy
+- It works for nominal, ordinal, interval and ratio data, and it is the only measure of central tendency usable with nominal data ([[COGS 14A Lecture 16 Slides.pdf#page=10|S10]]).
+- Outliers do not affect it ([[COGS 14A Lecture 16 Slides.pdf#page=10|S10]]).
+- A distribution can have more than one mode (unimodal, bimodal), which suggests more than one population is being sampled ([[COGS 14A Lecture 16 Slides.pdf#page=10|S10]]).
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Median** | The middle score in an ordered distribution; used instead of the mean when extreme values skew the dataset. |
-| **Mode** | The most frequently occurring value or category in a distribution; usable across nominal, ordinal, interval, and ratio scales. |
-| **Positive Skew** | A non-normal distribution where extreme high values elongate the right tail, pulling the mean above the median. |
-| **Negative Skew** | A non-normal distribution where extreme low values elongate the left tail, pulling the mean below the median. |
-| **Exclusive Range** | The difference between the maximum and minimum observed values in a sample ($\text{Max} - \text{Min}$). |
-| **Standard Deviation** | The typical or average distance that individual scores deviate from the distribution mean, utilizing all data points. |
-| **Bivariate Data** | A dataset where each observational unit contains measurements of two distinct quantitative variables ($X$ and $Y$). |
-| **Pearson's Correlation ($r$)** | A parametric coefficient ranging from $-1.00$ to $+1.00$ measuring the direction and linear strength of bivariate co-variation. |
-| **Simple Linear Regression** | The mathematical line of best fit that minimizes point distances, enabling data interpolation and extrapolation. |
-| **Multiple Correlation** | A statistical method assessing the predictive strength of two or more predictor variables on a single criterion variable. |
-| **Subject Variable** | An immutable participant attribute (e.g., sex, ethnicity, age, medical history) that cannot be experimentally manipulated. |
-| **Third-Variable Problem** | A methodological confound where an unmeasured extraneous variable drives co-variation between two observed variables. |
-| **Spurious Relationship** | A mathematical association between two variables that is entirely coincidental or driven by an unacknowledged third factor. |
-| **Simpson's Paradox** | A statistical reversal phenomenon where aggregated population trends invert when data are separated by subpopulations. |
+First-year lawyers' salaries are bimodal: two separate peaks. The mean ($116,398) and adjusted mean ($109,732) fall between the two peaks, in a region where few salaries sit ([[COGS 14A Lecture 16 Slides.pdf#page=12|S12]]).
 
----
+> [!figure] Line chart: bimodal first-year lawyers' salaries
+> The x-axis is annual salary ($20,000 to $240,000) and the y-axis is the percent of reported salaries. Two peaks appear, a broad one on the left and a sharp, high one on the right, with the printed mean = $116,398 and adjusted mean = $109,732 marked by vertical lines between them. ([[COGS 14A Lecture 16 Slides.pdf#page=12|S12]])
 
-## 3. Structural Architecture & Systems Dynamics
+Of the three measures, the mean is the most sensitive, because it uses all the collected data in its calculation ([[COGS 14A Lecture 16 Slides.pdf#page=14|S14]]).
 
-```mermaid
-graph TD
-    A["Statistical Data Analysis"] --> B["Descriptive Statistics"]
-    A --> C["Relational & Inferential Statistics"]
+## Dispersion: how spread out the data are
 
-    B --> D["Measures of Central Tendency"]
-    B --> E["Measures of Dispersion"]
+Dispersion tells you the variability, or how "spread out" the data in a sample are. Three measures: range, variance and standard deviation ([[COGS 14A Lecture 16 Slides.pdf#page=15|S15]]).
 
-    D --> D1["Mode (Nominal/All Scales)"]
-    D --> D2["Median (Ordinal/Interval/Ratio, Skew-Resistant)"]
-    D --> D3["Mean (Interval/Ratio, Highly Sensitive)"]
+### Range
 
-    E --> E1["Range (Max minus Min, Sample-Size Dependent)"]
-    E --> E2["Standard Deviation (Average Distance from Mean)"]
+The (exclusive) range is the maximum minus the minimum value observed. The inclusive range adds 1, which is not the typical calculation in statistics books ([[COGS 14A Lecture 16 Slides.pdf#page=16|S16]]). In the height example, the minimum is 64 and the maximum is 73, so Max. - Min. = 73 - 64 = 9 ([[COGS 14A Lecture 16 Slides.pdf#page=16|S16]]).
 
-    C --> F["Bivariate & Multivariate Correlation"]
-    C --> G["Group Comparison Tests"]
+Range has three problems:
 
-    F --> F1["Pearson's r (Linear Interval/Ratio Data)"]
-    F --> F2["Spearman's rho (Ordinal Data)"]
-    F --> F3["Multiple Regression (Multivariate Prediction)"]
+- It is derived from only two observations, so it ignores the majority of observations and may not replicate well in other groups ([[COGS 14A Lecture 16 Slides.pdf#page=17|S17]]).
+- It depends on sample size: bigger samples tend to have bigger ranges because extreme values become more likely ([[COGS 14A Lecture 16 Slides.pdf#page=17|S17]]).
+- It is sensitive to extreme values. Adding one very tall observation changes the range from 73 - 64 = 9 to 95 - 64 = 31 ([[COGS 14A Lecture 16 Slides.pdf#page=18|S18]]).
 
-    G --> G1["Qualitative (Chi-Squared, Mann-Whitney U)"]
-    G --> G2["Quantitative (Student's t-test, ANOVA F-test)"]
-```
+### Standard deviation
 
----
+The standard deviation is the most critical measure of variability: the typical (standard) amount that scores differ (deviate) from the mean. Unlike range it uses all observations, and it matters for inferential statistics, because the sample standard deviation lets you estimate the unknown variance in a population ([[COGS 14A Lecture 16 Slides.pdf#page=19|S19]]).
 
-## 4. Quantitative & Statistical Formalism
+> [!definition] Standard deviation
+> Population: $\sigma$ ("sigma"). Sample: $s$ (also SD). To find either value, you first calculate the variance of the distribution. ([[COGS 14A Lecture 16 Slides.pdf#page=20|S20]])
 
-- **Exclusive Range Calculation**:
-  $$\text{Range} = X_{\max} - X_{\min}$$
-  *(Where $X_{\max}$ and $X_{\min}$ represent the maximum and minimum observed values in the sample distribution).*
+Think of it as a rough measure of the average distance that scores in a population deviate from the mean $\mu$ ([[COGS 14A Lecture 16 Slides.pdf#page=21|S21]]). No computing formula is given for the variance or standard deviation.
 
-- **Group Comparison Variability Ratio**:
-  $$\frac{\text{Between-Group Variability}}{\text{Within-Group Variability}} = \frac{\text{Effect of IV} + \text{Error}}{\text{Error}}$$
-  *(Where Error includes sampling error, measurement error, and nuisance variables).*
+## Using variability to compare groups
 
-- **Pearson's Correlation Conceptual Ratio**:
-  $$r \approx \frac{\text{Degree to which } X \text{ and } Y \text{ vary together}}{\text{Random variability of } X \text{ and } Y} = \frac{\text{Covariance}(X, Y)}{\text{Variability}(X) \cdot \text{Variability}(Y)}$$
-  *(Bounded strictly within the mathematical interval $[-1.00, +1.00]$).*
+Group comparison uses central tendency to describe what most of the data are like and dispersion to describe how they vary; the two together let you compare samples ([[COGS 14A Lecture 16 Slides.pdf#page=22|S22]]).
 
----
+The general question is whether the variability between the groups is larger than the variability within the groups. Sampling error ensures that groups will almost always differ ([[COGS 14A Lecture 16 Slides.pdf#page=23|S23]]).
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+$\frac{Difference\ between\ groups}{Difference\ within\ groups} = \frac{Effect\ of\ independent\ variable + Error}{Error}$ ([[COGS 14A Lecture 16 Slides.pdf#page=23|S23]])
 
-> [!question] Drill 1: Central Tendency Sensitivity
-> Which measure of central tendency is considered the most sensitive to raw data values, and why?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The **Mean** is the most sensitive measure of central tendency because its mathematical calculation incorporates *every single data point* collected in the sample. By contrast, the median relies on the middle rank, and the mode relies solely on category frequencies.
+The numerator is the between-group difference: the effect of the independent variable plus error. The denominator is the within-group difference, which is error alone. Error includes sampling error, measurement error, nuisance variables and other factors ([[COGS 14A Lecture 16 Slides.pdf#page=23|S23]]). Nuisance variables increase variability. In the figure, the curves with nuisance variables are wider ([[COGS 14A Lecture 16 Slides.pdf#page=23|S23]]). The question being asked is whether the difference found has a 0.05 probability of happening due to chance alone ([[COGS 14A Lecture 16 Slides.pdf#page=23|S23]]).
 
----
+Which test to use depends on the scale of the data ([[COGS 14A Lecture 16 Slides.pdf#page=24|S24]]):
 
-> [!question] Drill 2: Evaluating Correlation Coefficients
-> A researcher calculates four Pearson correlation coefficients in a cognitive psychology study: $A = +0.67$, $B = -0.39$, $C = +0.25$, and $D = -0.76$. Which correlation coefficient indicates the strongest relationship between the two variables?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **D ($r = -0.76$)** represents the strongest relationship. 
-> > *Explanation:* The absolute value ($|-0.76| = 0.76$) determines the *strength* of the association, which is larger than $0.67$, $0.39$, and $0.25$. The negative sign merely indicates the *direction* of the relationship (inverse co-variation), not its magnitude.
+| Data | Test | Use |
+| --- | --- | --- |
+| Nominal | χ²  (chi-squared) test | qualitative data |
+| Ordinal | Mann-Whitney U or Wilcoxon ranked sum test | two samples |
+| Interval or ratio | Student's t-test | asks if the means of two samples are significantly different |
+| Interval or ratio | Fisher's F test (ANOVA) | compares more than two samples |
 
----
+Tests using quantitative data tend to be more powerful, making a Type II error (a miss) less likely ([[COGS 14A Lecture 16 Slides.pdf#page=24|S24]]).
 
-> [!question] Drill 3: Methodological Confounding & Simpson's Paradox
-> An investigator combines data from sumo wrestlers and volleyball players, finding an unexpected negative correlation ($r = -0.77$) between height and mass. However, when analyzed separately, both sports show strong positive correlations. What statistical phenomenon explains this reversal?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **Simpson's Paradox**.
-> > *Explanation:* Simpson's paradox occurs when an apparent statistical relationship within an aggregated dataset reverses or disappears entirely when the data are disaggregated along another variable (in this case, athletic discipline/sport). Combining distinct populations can generate misleading aggregate trends due to underlying group differences.
+## Measures of relationships
+
+### Correlational data and scatter plots
+
+Sometimes you want to know whether a relationship exists between two quantitative variables. This is usually observational, with no direct manipulation of an independent variable, and is called correlational data ([[COGS 14A Lecture 16 Slides.pdf#page=25|S25]]). Each point on a scatter plot represents two variables for one unit (bivariate data), for example a son's height and a father's height. The question is whether one variable is predictive of the other ([[COGS 14A Lecture 16 Slides.pdf#page=25|S25]]).
+
+Scatter plots are best when both variables are interval or ratio scale, usually continuous, and they visually suggest whether a relationship may exist. Different axis scales may be used ([[COGS 14A Lecture 16 Slides.pdf#page=26|S26]]).
+
+Bivariate data means each observation includes measurements of two quantitative variables, X and Y. Examples: hours slept per night and GPA; perceived stress and cortisol; happiness and income. In each case the interest is the direction and strength of the correlation ([[COGS 14A Lecture 16 Slides.pdf#page=27|S27]]).
+
+> [!figure] Scatterplot: father's and son's height
+> Each point is one father-son pair, with the father's height on one axis and the son's on the other, from Sir Francis Galton. ([[COGS 14A Lecture 16 Slides.pdf#page=25|S25]])
+
+### Direction of a relationship
+
+- Positive relationship: as one variable increases, the other tends to increase.
+- Negative relationship: as one variable increases, the other tends to decrease.
+- No relationship: no regularity exists among the variable values. ([[COGS 14A Lecture 16 Slides.pdf#page=29|S29]])
+
+Try the sign on the example data ([[COGS 14A Lecture 16 Slides.pdf#page=28|S28]]):
+
+| X | Y |
+| --- | --- |
+| 11 | 55 |
+| 14 | 46 |
+| 7 | 44 |
+| 4 | 34 |
+| 17 | 72 |
+| 19 | 85 |
+
+The question is the sign of the correlation (positive, negative, no correlation, or can't tell yet). No answer is printed.
+
+### Pearson's correlation coefficient
+
+> [!definition] Pearson's r
+> Karl Pearson's correlation coefficient $r$ is a number between -1.00 and 1.00 that describes a linear relationship between pairs of quantitative variables (if it exists). It measures the direction and strength of the relationship: how much two variables vary together and whether that is positive or negative. It is only useful for linear relationships and is used for interval or ratio data. Spearman's rho is used for ordinal data. ([[COGS 14A Lecture 16 Slides.pdf#page=30|S30]])
+
+$r = \frac{degree\ to\ which\ X\ and\ Y\ vary\ together}{degree\ to\ which\ X\ and\ Y\ vary\ separately} \approx \frac{relationship\ between\ X\ and\ Y}{random\ variability\ of\ X\ and\ Y}$ ([[COGS 14A Lecture 16 Slides.pdf#page=30|S30]])
+
+Here $r$ is the correlation coefficient and $X$ and $Y$ are the two variables ([[COGS 14A Lecture 16 Slides.pdf#page=30|S30]]). No computational formula is given.
+
+The sign gives the direction and the size gives the strength. Examples ([[COGS 14A Lecture 16 Slides.pdf#page=31|S31]]):
+
+| Value | Interpretation |
+| --- | --- |
+| r = 1 | perfect and positive |
+| r = .85 | very strong and positive |
+| r = -0.4 | moderate and negative |
+| r = .15 | weak and positive |
+
+Benchmarks: .1 = weak, .3 = moderate, .5 = strong ([[COGS 14A Lecture 16 Slides.pdf#page=31|S31]]).
+
+> [!warning] Common confusion
+> A negative sign does not mean a weak relationship; it only gives direction. Of +0.67, -0.39, +0.25 and -0.76, the strongest is -0.76 ([[COGS 14A Lecture 16 Slides.pdf#page=34|S34]]).
+
+> [!figure] Scatterplots: four values of r
+> Four scatterplots with fitted lines: r = 1 (points fall exactly on a rising line), r = .85 (a tight rising cloud), r = -0.4 (a falling, loose cloud), r = .15 (a nearly flat cloud). ([[COGS 14A Lecture 16 Slides.pdf#page=31|S31]])
+
+### Regression line
+
+The regression line (simple linear regression, or "line of best fit") attempts to minimize the distance of all points from the line. It can predict new data points within the range of your data (interpolation) or outside it (extrapolation). Interpolation is generally safer than extrapolation ([[COGS 14A Lecture 16 Slides.pdf#page=32|S32]]).
+
+### More than two variables
+
+With multivariate data (more than two variables) you use multiple correlation. For example, predicting midterm scores from hours of studying, hours of sleep and current GPA gives a multiple correlation coefficient describing the relationship between the predictors and the predicted variable. It ranges from 0.0 to 1.00, where 1.00 is perfect prediction. It measures strength but not direction, since variables can have different effects. A multiple regression analysis gives the direction and relative contribution of each predictor ([[COGS 14A Lecture 16 Slides.pdf#page=35|S35]]).
+
+## Correlation is not causation
+
+Observational (correlational) studies have advantages and disadvantages ([[COGS 14A Lecture 16 Slides.pdf#page=36|S36]]):
+
+| Advantages | Disadvantages |
+| --- | --- |
+| Often used to study subject variables (age, sex, ethnicity, history) that the experimenter can't manipulate | Cannot make causal claims (correlation does not imply causation) |
+| Sometimes only observational studies are possible (e.g. correlations of gender and social attitudes) or ethical (e.g. early nutrition and academic success) | Very susceptible to confounding variables, including the third variable problem |
+| Good for hypothesis generation | |
+
+A confound is any extraneous variable that compromises the interpretation of a study ([[COGS 14A Lecture 16 Slides.pdf#page=36|S36]]).
+
+A relationship may be spurious, purely a coincidence. A graph of imported lemons against highway fatalities shows an apparent relationship, but you can't say one change is causing the other ([[COGS 14A Lecture 16 Slides.pdf#page=37|S37]]).
+
+> [!example] Worked example: third variable problem
+> Murder rates and ice cream sales are positively correlated, but you can't make a causal claim (cum hoc ergo propter hoc, "with this, therefore because of this"). A third variable such as hot temperatures drives both. ([[COGS 14A Lecture 16 Slides.pdf#page=38|S38]])
+
+### Simpson's paradox
+
+Across all athletes, taller athletes tend to have less mass: r = -0.77 ([[COGS 14A Lecture 16 Slides.pdf#page=39|S39]]). That combines athletes from very different sports. Separated by sport, the trend reverses: sumo wrestlers r = 0.996, volleyball players r = 0.977 ([[COGS 14A Lecture 16 Slides.pdf#page=40|S40]]).
+
+> [!definition] Simpson's paradox
+> The apparent relationship in a set of data may reverse if the data is separated along some other variable. Combining different populations may show opposite trends in the aggregate. ([[COGS 14A Lecture 16 Slides.pdf#page=40|S40]])
+
+> [!figure] Scatterplots: height and mass for athletes, combined and by sport
+> The combined scatterplot of height (about 64 to 80) against mass has a downward regression line, r = -0.77. Split by sport, each group slopes upward: sumo wrestlers (r = 0.996) and volleyball players (r = 0.977). ([[COGS 14A Lecture 16 Slides.pdf#page=39|S39]], [[COGS 14A Lecture 16 Slides.pdf#page=40|S40]])
+
+## Correlations vs. experiments
+
+| | Correlational studies | Experimental studies |
+| --- | --- | --- |
+| Type | Observational/descriptive | Directly manipulate an independent variable |
+| Participants | Sometimes the only study possible for subject variables (sex, height, ethnicity, IQ, age) | Can in principle use any participants in the target population |
+| Ethics | Sometimes the only ethical study (tumors, illnesses) | |
+| Use | Collecting data, finding relationships, generating hypotheses | Can infer a causal relationship if the dependent variable changes as a result |
+| Limit | Can't justify causal inferences | Causal relationship only uncovered if tightly controlled |
+
+([[COGS 14A Lecture 16 Slides.pdf#page=41\|S41]])
+
+## Know for the exam
+
+- [ ] Say when the median is preferred over the mean, and identify positive and negative skew ([[COGS 14A Lecture 16 Slides.pdf#page=5|S5]], [[COGS 14A Lecture 16 Slides.pdf#page=7|S7]])
+- [ ] State the properties of the mode and recognize a bimodal distribution ([[COGS 14A Lecture 16 Slides.pdf#page=10|S10]])
+- [ ] Say which measure of central tendency is most sensitive (the mean) and why ([[COGS 14A Lecture 16 Slides.pdf#page=14|S14]])
+- [ ] Compute a range and explain the three problems with it ([[COGS 14A Lecture 16 Slides.pdf#page=16|S16]], [[COGS 14A Lecture 16 Slides.pdf#page=17|S17]], [[COGS 14A Lecture 16 Slides.pdf#page=18|S18]])
+- [ ] Define the standard deviation, and give the symbols for population and sample ([[COGS 14A Lecture 16 Slides.pdf#page=19|S19]], [[COGS 14A Lecture 16 Slides.pdf#page=20|S20]])
+- [ ] Explain the between-groups over within-groups logic and the role of nuisance variables ([[COGS 14A Lecture 16 Slides.pdf#page=23|S23]])
+- [ ] Pick a test from the scale of the data ([[COGS 14A Lecture 16 Slides.pdf#page=24|S24]])
+- [ ] Interpret the sign and size of $r$, and know it is for linear, interval or ratio data ([[COGS 14A Lecture 16 Slides.pdf#page=30|S30]], [[COGS 14A Lecture 16 Slides.pdf#page=31|S31]], [[COGS 14A Lecture 16 Slides.pdf#page=34|S34]])
+- [ ] Distinguish interpolation from extrapolation ([[COGS 14A Lecture 16 Slides.pdf#page=32|S32]])
+- [ ] Explain why correlational studies cannot support causal claims: spurious relationships, the third variable problem, Simpson's paradox ([[COGS 14A Lecture 16 Slides.pdf#page=37|S37]], [[COGS 14A Lecture 16 Slides.pdf#page=38|S38]], [[COGS 14A Lecture 16 Slides.pdf#page=40|S40]])
+- [ ] Contrast correlational and experimental studies ([[COGS 14A Lecture 16 Slides.pdf#page=41|S41]])

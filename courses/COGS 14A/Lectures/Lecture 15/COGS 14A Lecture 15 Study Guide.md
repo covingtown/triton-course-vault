@@ -1,119 +1,131 @@
-# COGS 14A — Lecture 15: Measures for Comparing Groups & Scales of Measurement
+# COGS 14A Lecture 15: Measures for comparing groups
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture establishes the foundational statistical mechanics for empirical measurement, descriptive statistics, and group comparisons in cognitive science. We examine how sample statistics estimate unobserved population parameters under random sampling error, and how measurement scales dictate valid statistical operations. The curriculum progresses from qualitative scales (Nominal, Ordinal) to quantitative scales (Interval, Ratio), contrasting discrete versus continuous data types. Finally, we introduce descriptive measures of central tendency (Mean, Median) and outline the core experimental logic of evaluating whether observed group differences reflect genuine experimental manipulations, random sampling error, or confounding variables `(Slides 1–36)`.
+## What this lecture is about
 
----
+Before two groups can be compared, you need to know what kind of measurement you have and how to summarize it. Four scales of measurement, the difference between discrete and continuous data, and descriptive statistics for central tendency (the mean and the median) make up the toolkit. The scale of a measurement decides which statistics and tests are valid ([[COGS 14A Lecture 15 Slides.pdf#page=10|S10]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Where measurements come from
 
-### Foundations of Measurement and Sampling
-- **Population vs. Sample Dynamics**: In empirical research, we aim to characterize population parameters (e.g., a population of 2.4 million adults in San Diego with an average IQ of 100 and a 48%/52% male/female split) but can only measure finite subsets called samples `(Slide 4)`.
-- **Random Sampling Error**: Due to random sampling error, sample statistics (e.g., Sample 1: Average IQ 103, 43% male; Sample 2: Average IQ 105, 48% male) will almost never exactly match population parameters nor will they match each other `(Slide 4)`.
-- **Normal Distribution**: In the entire population, the average IQ score is 100 by definition, with approximately 95% of the population falling between 70 and 130 in a normal distribution `(Slide 5)`.
-- **Properties of Natural Distributions**: Many natural measurement distributions share key characteristics: they are symmetric, have means, medians, and modes of roughly equal value, and resemble bell-shaped curves `(Slide 6)`. Examples include human heights and weights, plant/animal physical characteristics, operationalized psychological constructs, and measurement errors `(Slide 6)`.
-- **Mathematical Model of the Normal Curve**: The idealized normal curve specifies the relative frequency of scores in a population via a mathematical equation `(Slide 7)`. While infinite normal curves exist sharing identical bell shapes and symmetry (where mean = median = mode), they vary only in location ($\mu$) and dispersion ($\sigma$) `(Slide 7)`.
-- **Experimental Logic & Group Comparisons**: Experiments compare two samples treated with different levels of an independent variable (e.g., placebo vs. smart drug) to assess effects on a dependent variable (e.g., IQ score) `(Slide 8)`. Observed differences must be evaluated to determine if they stem from (1) the independent variable, (2) random sampling error, or (3) confounding variables, requiring valid statistical tests to establish statistical significance `(Slides 8–9)`.
+A population has parameters (for example, an average IQ of 100 and 48% male, 52% female). A sample drawn from it has statistics (for example, an average IQ of 103 and 43% male, 57% female). Because of random sampling error, sample statistics almost never match the population parameters exactly, and two samples almost never match each other ([[COGS 14A Lecture 15 Slides.pdf#page=4|S4]]).
 
-### Scales of Measurement
-- **Constraint on Statistical Tests**: Valid statistical comparisons between samples depend strictly on the form and nature of measurements—specifically, their scale or level `(Slide 10)`.
-- **Qualitative (Categorical) Scales**:
-  - **Nominal Measures**: Labels or categories classifying qualitative data representing differences in kind `(Slides 10–11)`. Examples: place of birth, favorite food, political affiliation, blood type, eye color, cultural group, academic major, gender, favorite sport `(Slides 11, 23–24)`.
-  - **Ordinal Measures**: Qualitative categories organized in an ordered/ranked sequence representing differences in degree or magnitude, though intervals between values are not directly comparable `(Slides 12, 15)`. Examples: clothing sizes, competition results, letter grades, freshman/sophomore/junior/senior status, position in line at a cashier `(Slides 12, 15, 23–24)`.
-- **Quantitative (Numerical) Scales**:
-  - **Interval Measures**: Ordered categories forming intervals of equal size, allowing quantitative comparisons of amounts, but featuring an **arbitrary zero point** that does not indicate the complete absence of the construct `(Slides 13, 15)`. Examples: 12-hour clock time, GPA, temperature in Fahrenheit or Celsius, calendar date `(Slides 13, 15, 23–24)`.
-  - **Ratio Measures**: Ordered categories with equal intervals and a **true zero** point allowing measurement of the total absolute amount of something present `(Slides 14–15)`. Examples: distance, weight, income, temperature in Kelvin, cooking time for pasta, reaction time, car speed, age, Olympic medals `(Slides 14–15, 23–24)`.
-- **Methodological Nuance on Rating Scales**: Psychological rating scales (e.g., 1–10 happiness scales, depression indices, preferences) are generally treated as ordinal data because extreme ratings (e.g., 9 vs 10) may not equal middle intervals (e.g., 5 vs 6), though some standardized tests like IQ are treated as interval data `(Slides 20–22)`. Note that most standard statistical tests do not require distinguishing between interval and ratio data `(Slide 22)`.
+### The normal curve
 
-### Data Types: Discrete vs. Continuous
-- **Discrete Data**: Consists of isolated numbers or categories with no intermediate values between neighboring categories (e.g., number of siblings, children, vocabulary size, political party) `(Slide 25)`.
-- **Continuous Data**: Possesses potentially infinite intermediate values between any two observed points; finer measurement yields higher precision (e.g., height, weight, reaction time, temperature, interest rates, batting averages) `(Slide 25)`.
+Many measurements in nature are symmetric, have a mean, median and mode of roughly equal value, and form a bell-shaped curve. Examples are heights and weights of people, physical characteristics of plants and animals, operationalized psychological constructs, and errors in measurement ([[COGS 14A Lecture 15 Slides.pdf#page=6|S6]]). IQ is the running example: the population average is 100 by definition, and about 95% of the population falls between 70 and 130 ([[COGS 14A Lecture 15 Slides.pdf#page=5|S5]]).
 
-### Descriptive Statistics: Measures of Central Tendency
-- **Purpose**: Descriptive statistics summarize sample data (estimating population parameters) using central tendency (what most data look like) and dispersion/variability (how data vary) `(Slides 27, 30)`.
-- **Arithmetic Mean ($\mu$ vs. $\bar{X}$)**:
-  - Calculated as the sum of all score values divided by the total number of scores ($\sum X / N$) `(Slide 31)`.
-  - Utilizes every score, making it the most sensitive measure of central tendency and the standard for parametric statistical analyses `(Slide 31)`.
-  - Appropriate exclusively for interval and ratio scale data; invalid for nominal or ordinal data `(Slide 31)`.
-  - Highly vulnerable to outliers, which pull the mean in the direction of extreme values `(Slide 31)`.
-  - Notation: Population mean parameter is $\mu$ (mu); sample mean statistic is $\bar{X}$ ("x-bar", frequently denoted as $M$ in publications) `(Slide 32)`.
-- **Median**:
-  - The middle value when observations are ordered from least to greatest, dividing the distribution such that exactly 50% of observations fall at or below that value `(Slide 33)`.
-  - Appropriate for ordinal, interval, and ratio scale data; invalid for nominal data `(Slide 33)`.
-  - Robust against outliers; preferred over the mean when extreme values skew the distribution `(Slides 33–35)`.
+> [!definition]
+> The **normal curve** is an idealized mathematical model that specifies the relative frequency of a set of scores in a population. Many different normal curves exist, but the bell shape and symmetry stay the same, and the mean, median and mode are equal within any one curve. Only the location of the mean and the dispersion (standard deviation) change. The curve helps determine how likely or unlikely a value is ([[COGS 14A Lecture 15 Slides.pdf#page=7|S7]]).
 
----
+### Why a statistical test is needed
 
-## 2. Key Terminology & Comparative Taxonomy
+In many experiments two samples get different levels of an independent variable and are then compared on a dependent variable. In the running example, 100 students get a placebo (average IQ 103, 44% male, 56% female) and another 100 get a smart drug (average IQ 110, 49% male, 51% female). A difference between the groups could come from the independent variable, from random sampling error, or from a confounding variable ([[COGS 14A Lecture 15 Slides.pdf#page=8|S8]]). Deciding whether the difference is statistically significant (a real effect or a false alarm) requires a valid statistical test, and the comparison would use a different distribution from the one pictured ([[COGS 14A Lecture 15 Slides.pdf#page=9|S9]]).
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Population Parameter** | Numerical characteristic describing an entire target population (e.g., population mean $\mu = 100$), estimated via sample statistics but rarely measured directly due to logistical constraints `(Slide 4)`. |
-| **Sample Statistic** | Numerical summary calculated from a finite subset (sample) of a population (e.g., sample mean $\bar{X}$), which estimates population parameters but diverges due to random sampling error `(Slide 4)`. |
-| **Normal Distribution** | A symmetric, bell-shaped theoretical probability distribution where the mean, median, and mode are equal, and approximately 95% of scores fall within $\pm 2$ standard deviations of the mean `(Slides 5–7)`. |
-| **Nominal Scale** | Qualitative measurement scale where discrete categories represent differences in kind without numerical properties or intrinsic ordering (e.g., blood type, eye color, political party) `(Slides 10–11)`. |
-| **Ordinal Scale** | Qualitative measurement scale where categories possess an ordered sequence reflecting differences in magnitude or degree, but with unequal or unmeasurable intervals between ranks (e.g., letter grades, clothing sizes) `(Slides 12, 15)`. |
-| **Interval Scale** | Quantitative measurement scale featuring equal-sized intervals between adjacent units and ordered categories, but possessing an arbitrary zero point that does not represent the total absence of the attribute (e.g., Fahrenheit temperature) `(Slides 13, 15)`. |
-| **Ratio Scale** | Quantitative measurement scale possessing equal intervals, ordered categories, and an absolute **true zero** point that permits statements about proportional amounts and total absolute quantities (e.g., reaction time, distance, Kelvin temperature) `(Slides 14–15)`. |
-| **Discrete Data** | Quantitative data restricted to isolated, distinct numerical values or categories with no intermediate values existing between adjacent units (e.g., number of children, siblings) `(Slide 25)`. |
-| **Continuous Data** | Quantitative data capable of taking on an infinite number of intermediate values along a continuum between any two points, limited only by measurement precision (e.g., reaction time, weight) `(Slide 25)`. |
-| **Arithmetic Mean ($\bar{X}$ / $\mu$)** | The sum of all observed scores divided by the total number of scores ($N$), serving as the most sensitive measure of central tendency for interval/ratio data, though vulnerable to skewing by outliers `(Slides 31–32)`. |
-| **Median** | The exact middle score in a distribution ordered from least to greatest, dividing the dataset into two equal halves (50% above, 50% below), immune to distortion from extreme outlier values `(Slides 33–35)`. |
+## Scales of measurement
 
----
+The scale of a measurement determines which statistical comparisons between samples are valid. The four levels are nominal, ordinal, interval and ratio. Nominal and ordinal are qualitative or categorical in nature; interval and ratio are quantitative, with values representing numerical counts ([[COGS 14A Lecture 15 Slides.pdf#page=10|S10]]).
 
-## 3. Structural Architecture & Systems Dynamics
+> [!definition]
+> **Nominal**: labels or categories that classify qualitative data, often names that express a difference in kind. Examples: place of birth, favorite food, political affiliation, blood type, eye color ([[COGS 14A Lecture 15 Slides.pdf#page=11|S11]]).
 
-```mermaid
-graph TD
-    A["Empirical Data Collection"] --> B{"Data Type Classification"}
-    
-    B -->|"Qualitative (Categorical)"| C{"Ordering Present?"}
-    B -->|"Quantitative (Numerical)"| D{"True Zero Point?"}
-    
-    C -->|"No (Differences in Kind)"| E["Nominal Scale\n(e.g., Gender, Blood Type)"]
-    C -->|"Yes (Ranked Sequence)"| F["Ordinal Scale\n(e.g., Letter Grades, Finishes)"]
-    
-    D -->|"No (Arbitrary Zero)"| G["Interval Scale\n(e.g., Fahrenheit, GPA)"]
-    D -->|"Yes (Absolute Zero)"| H["Ratio Scale\n(e.g., Reaction Time, Mass)"]
-    
-    E --> I["Allowed Statistics:\nFrequencies, Modes"]
-    F --> J["Allowed Statistics:\nMedians, Percentiles, Rank-Order"]
-    G --> K["Allowed Statistics:\nMeans, Variances, Parametric Tests"]
-    H --> L["Allowed Statistics:\nGeometric Means, Coefficients of Variation, Parametric Tests"]
-```
+> [!definition]
+> **Ordinal**: qualitative categories organized in a ranked sequence. Differences of magnitude or degree separate the values, but the differences between all values may not be directly comparable. Examples: clothing sizes, competition results, letter grades ([[COGS 14A Lecture 15 Slides.pdf#page=12|S12]]).
 
----
+> [!definition]
+> **Interval**: ordered categories that form intervals of equal size, which allows quantitative measures of comparable amounts. The zero point is arbitrary and does not indicate the absence of the thing being measured. Examples: time of day on a 12-hour clock, some standardized tests, temperature in degrees Fahrenheit or Celsius. GPA is listed with a question mark ([[COGS 14A Lecture 15 Slides.pdf#page=13|S13]]).
 
-## 4. Quantitative & Statistical Formalism
+> [!definition]
+> **Ratio**: like interval, with ordered categories of equal-size intervals and comparable amounts, but with a true zero, so it measures the total amount of something present. Examples: distance, weight, income, temperature in degrees Kelvin ([[COGS 14A Lecture 15 Slides.pdf#page=14|S14]]).
 
-- **Arithmetic Mean Formula (Sample)**:
-  $$\bar{X} = \frac{\sum_{i=1}^{N} X_i}{N}$$
-  *Where $\sum X_i$ represents the summation of all individual score values in the sample, and $N$ represents the total sample size `(Slide 31)`.*
+| Level | Properties | Observations reflect | Example | Type of data |
+| --- | --- | --- | --- | --- |
+| Nominal | Classification | Differences in kind | Favorite food | Qualitative |
+| Ordinal | Ordered classification | Differences in degree or magnitude | Letter grade | Ranked, qualitative |
+| Interval | Ordered classification; Equal intervals | Differences in amount | Temperature in Fahrenheit | Quantitative |
+| Ratio | Interval, but with a true zero | Differences in total amount | Distance | Quantitative |
 
-- **Arithmetic Mean Formula (Population)**:
-  $$\mu = \frac{\sum_{i=1}^{N} X_i}{N}$$
-  *Where $\mu$ represents the population parameter for central tendency `(Slide 32)`.*
+([[COGS 14A Lecture 15 Slides.pdf#page=15|S15]]) A blue downward arrow runs beside the table.
 
----
+### Rating scales and the true zero
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+A rating scale, such as happiness from 1 to 10, is generally treated as ordinal. Preferences, depression indices and other measures of ability are often rankings compared to a mean. The extremes may not be the same interval value as the ratings in the middle, so the gap between 9 and 10 may be larger than the gap between 5 and 6. Check the relevant literature to see what researchers in that area use. Some standardized tests, such as IQ, may be treated as interval ([[COGS 14A Lecture 15 Slides.pdf#page=22|S22]]).
 
-> [!question] Drill 1: Scales of Measurement Identification
-> You design an experiment measuring participants' reaction times (in milliseconds) across three distinct stress conditions: high, medium, and low stress. 
-> 1. What is the level of measurement for the **dependent variable** (reaction time)?
-> 2. What is the level of measurement for the **independent variable** (stress conditions)?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:**
-> > 1. **Dependent Variable (Reaction Time): Ratio scale.** Time has equal intervals and an absolute true zero point (0 ms represents a complete absence of elapsed time), allowing proportional comparisons (e.g., 400 ms is twice as slow as 200 ms) `(Slides 14, 17)`.
-> > 2. **Independent Variable (Stress Conditions - High/Medium/Low): Ordinal scale.** The conditions form an ordered sequence representing increasing magnitudes of stress, but the exact quantitative intervals of stress between "low-medium" and "medium-high" are not mathematically guaranteed to be equal `(Slides 19)`.
+> [!warning] Common confusion
+> Mood on a 1 to 10 happiness scale looks numeric, but B (ordinal) is the safest answer. Is the difference between 9 and 10 the same as between 5 and 6? Is your 7 the same as someone else's? Researchers disagree on this, but many cognitive science researchers would say ordinal unless it was a standardized scale ([[COGS 14A Lecture 15 Slides.pdf#page=21|S21]]).
 
----
+A true zero (ratio) is more useful for physical quantities than for psychological constructs: can someone have zero intelligence? Most statistical tests do not need to distinguish between interval and ratio ([[COGS 14A Lecture 15 Slides.pdf#page=22|S22]]).
 
-> [!question] Drill 2: Selecting Measures of Central Tendency Under Skew
-> A cognitive science research team records household annual incomes in a sample of graduates. Due to several high-earning software engineers, the income distribution is severely right-skewed, with the mean income calculated at $\$106,270$. Which measure of central tendency—the mean or the median—provides a more representative reflection of the "typical" graduate's income, and why?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **The median is more representative.** 
-> > *Explanation:* The arithmetic mean uses every score and is highly sensitive to extreme values (outliers). In a right-skewed distribution, a few extremely high earners artificially inflate ("pull") the mean upward, making it higher than the vast majority of scores. The median identifies the exact middle score (50th percentile) and remains unaffected by extreme outlier magnitudes, thereby providing a more accurate representation of the central tendency for skewed quantitative data `(Slides 31, 33–35)`.
+### Progress checks: stress and reaction time
+
+An experiment measures reaction times in three stress conditions: high, medium and low.
+
+- **Dependent variable (reaction time)**: ratio. Time is ratio ([[COGS 14A Lecture 15 Slides.pdf#page=17|S17]]).
+- **Independent variable (high, medium, low stress)**: ordinal. These are ordered categories, but there is no way to know whether each includes the same amount (range) of stress. That matters when comparing with another experiment that also uses "high, medium, and low" stress, because the levels may not be the same ([[COGS 14A Lecture 15 Slides.pdf#page=19|S19]]).
+
+### Sorting practice
+
+A 15-item practice list is sorted by text formatting: bold marks nominal, underline marks ordinal, plain text marks interval and italic marks ratio ([[COGS 14A Lecture 15 Slides.pdf#page=24|S24]]).
+
+| Level | Items |
+| --- | --- |
+| Nominal | Cultural Group; Academic Major; Political Preference; Favorite Sport; Gender |
+| Ordinal | Olympic medals; Freshman, Sophomore, Junior, Senior; Position in line at a cashier |
+| Interval | Temperature in Fahrenheit; Time of day on analog clock; Calendar date |
+| Ratio | Age; Cooking Time for Pasta; Reaction time; Car speed |
+
+([[COGS 14A Lecture 15 Slides.pdf#page=24|S24]])
+
+## Discrete versus continuous data
+
+> [!definition]
+> **Discrete** data consist of isolated numbers or categories, with no values between neighboring categories (number of siblings, children, vocabulary size, political party). **Continuous** data have potentially infinite values between any two observed values, and finer measurement could yield more precise values (height, weight, reaction time, temperature, interest rates, batting averages) ([[COGS 14A Lecture 15 Slides.pdf#page=25|S25]]).
+
+## Comparing groups with descriptive statistics
+
+Statistical analyses compare different conditions or samples and generalize from sample data back to the larger population of interest. Central tendency tells what most of the data in a sample are like. Dispersion (variability) tells how the data vary. Together they let you compare samples. The question for a comparison of two sample means, $\bar{X}_1$ and $\bar{X}_2$, is whether a difference of the size found has a 0.05 probability of happening due to chance alone ([[COGS 14A Lecture 15 Slides.pdf#page=27|S27]]).
+
+Small samples do not fit the idealized normal distribution. Histograms of two small IQ samples are ragged, unlike the smooth curve built from many observations ([[COGS 14A Lecture 15 Slides.pdf#page=28|S28]]).
+
+> [!figure] Histograms: a smooth IQ curve beside two small-sample histograms
+> A large smooth bell-shaped histogram of IQ scores points by arrows to two small bar histograms, "Sample 1 IQ scores" and "Sample 2 IQ scores", each plotted on an axis from 50 to 150. The small samples are bumpy, not bell-shaped. ([[COGS 14A Lecture 15 Slides.pdf#page=28|S28]])
+
+An intuition check asks which sample seems to have the higher or better IQ scores (options Sample 1 or Sample 2); no answer is printed ([[COGS 14A Lecture 15 Slides.pdf#page=29|S29]]). Sample statistics are computed before the groups are compared ([[COGS 14A Lecture 15 Slides.pdf#page=30|S30]]).
+
+Sample statistics are estimates of population parameters that describe the data. They include measures of central tendency, measures of dispersion and measures of relationships. Together they are called descriptive statistics ([[COGS 14A Lecture 15 Slides.pdf#page=30|S30]]).
+
+### Mean
+
+> [!definition]
+> The **mean** is the sum of all score values divided by the number of scores, the arithmetic average. It uses all scores, so it is the most sensitive measure of central tendency, and most parametric statistical analyses use it. It is appropriate for interval and ratio data and should always be reported for them. It is not valid for nominal or ordinal data. It is affected by outliers: extreme values pull the mean in one direction ([[COGS 14A Lecture 15 Slides.pdf#page=31|S31]]).
+
+Notation differs for populations and samples. The population mean, a parameter, is $\mu$ (mu). The sample mean, a statistic, is $\bar{X}$ ("x-bar"), often written M in publications. The sample mean estimates the population mean, which usually cannot be measured entirely ([[COGS 14A Lecture 15 Slides.pdf#page=32|S32]]).
+
+### Median
+
+> [!definition]
+> The **median** is the middle value when observations are ordered from least to greatest, the score that divides the distribution so that 50% of observations are at or below it. It is appropriate for quantitative ordinal, interval or ratio data, is not valid for nominal data, and is not affected by outliers ([[COGS 14A Lecture 15 Slides.pdf#page=33|S33]]).
+
+> [!example] Worked example
+> Numbers of siblings, ordered: 0, 2, 2, 3, 5. The middle value is the third one, so the median is 2 ([[COGS 14A Lecture 15 Slides.pdf#page=33|S33]]).
+
+### Mean versus median
+
+When the mean is very different from the median because extreme values skew the data, the median is the best measure, and the mean should be reported as well ([[COGS 14A Lecture 15 Slides.pdf#page=34|S34]]).
+
+> [!figure] Histogram: 2010 household income distribution, right-skewed
+> Bars of the share of households (percent) by household income in $1,000s fall steadily from a tall peak near the low end to a long right tail, with the final bar marking $250k or more. Arrows show that the median sits to the left of the mean. ([[COGS 14A Lecture 15 Slides.pdf#page=34|S34]])
+
+> [!figure] Histogram: US household income distribution, 2023
+> A bar chart of millions of households by income bracket is skewed right, with a tall last bar for incomes over $200k. The median household income is marked at $80,610 and the mean at $106,270, so the mean sits well above the median. The chart notes that the Census Bureau does not differentiate income over $200k, and that each color category holds 20% (1 in 5) of all households. ([[COGS 14A Lecture 15 Slides.pdf#page=35|S35]])
+
+Skewed data such as income pull the mean away from the median, so the median represents a typical household better ([[COGS 14A Lecture 15 Slides.pdf#page=34|S34]]).
+
+## Know for the exam
+
+- [ ] Define nominal, ordinal, interval and ratio data, and say what each reflects and give an example ([[COGS 14A Lecture 15 Slides.pdf#page=15|S15]]).
+- [ ] Classify a variable's scale, for example reaction time as ratio and stress level (high, medium, low) as ordinal ([[COGS 14A Lecture 15 Slides.pdf#page=17|S17]], [[COGS 14A Lecture 15 Slides.pdf#page=19|S19]]).
+- [ ] Explain why rating scales are generally treated as ordinal, and why some standardized tests may be treated as interval ([[COGS 14A Lecture 15 Slides.pdf#page=22|S22]]).
+- [ ] Explain interval versus ratio, and the role of a true zero ([[COGS 14A Lecture 15 Slides.pdf#page=22|S22]]).
+- [ ] Distinguish discrete from continuous data ([[COGS 14A Lecture 15 Slides.pdf#page=25|S25]]).
+- [ ] Describe the normal curve and which of its features change between curves ([[COGS 14A Lecture 15 Slides.pdf#page=7|S7]]).
+- [ ] Define the mean and the median, say which scales each is valid for, and compute a median ([[COGS 14A Lecture 15 Slides.pdf#page=31|S31]], [[COGS 14A Lecture 15 Slides.pdf#page=33|S33]]).
+- [ ] Use $\mu$ for a population mean and $\bar{X}$ (or M) for a sample mean ([[COGS 14A Lecture 15 Slides.pdf#page=32|S32]]).
+- [ ] Explain when the median is preferred to the mean ([[COGS 14A Lecture 15 Slides.pdf#page=34|S34]]).

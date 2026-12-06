@@ -1,143 +1,119 @@
-# COGS 14A — Lecture 24: Natural Settings & Nonreactive Measurement Techniques
+# COGS 14A Lecture 24: Natural settings and nonreactive measurement techniques
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture explores observational data collection methodologies within naturalistic settings, contrasting traditional reactive measurement with nonreactive measurement techniques. Core concepts include data collection instruments (narrative records, checklists, and technology-mediated methods), temporal and spatial sampling strategies (time, event, and situation sampling), and nonreactive designs divided into physical trace studies (accretion vs. erosion, natural vs. controlled) and archival data investigations (continuous vs. discontinuous records, records vs. documents). Special emphasis is placed on methodological validity threats—specifically selective deposit, selective survival, reactivity (Hawthorne effect, demand characteristics), and ethical considerations regarding privacy and informed consent.
+## What this lecture is about
 
----
+Observing behavior in natural settings means choosing how to record it and when and where to look, so the sample stays representative ([[COGS 14A Lecture 24 Slides.pdf#page=5|S5]], [[COGS 14A Lecture 24 Slides.pdf#page=12|S12]]). Reactive measures can change the behavior they measure, so researchers also use nonreactive measures, collected without the participant present: physical traces and archival data ([[COGS 14A Lecture 24 Slides.pdf#page=13|S13]]). Trace studies and archival data carry their own limitations and ethical problems ([[COGS 14A Lecture 24 Slides.pdf#page=16|S16]], [[COGS 14A Lecture 24 Slides.pdf#page=17|S17]], [[COGS 14A Lecture 24 Slides.pdf#page=22|S22]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Techniques for data collection
 
-### Data Collection Instruments in Natural Settings (Slides 5–11)
-- **Determinants of Observation:** Research questions dictate the dependent variable and recording mechanism (Slides 5).
-- **Narrative Records:** Continuous running records of behavior in pre-defined situations using audio, video, or handwritten notes `(Slides 6, 9)`.
-  - *Pros:* Rich raw data; no restrictions on pre-defined behaviors; optimal for generating new hypotheses and observing spontaneous actions.
-  - *Cons:* Require extensive data reduction procedures (coding) to organize information before hypothesis testing.
-- **Checklists:** Guided observations based on strict operational definitions, best suited for studying a limited set of behaviors `(Slides 7, 9)`.
-  - *Static Checklists:* Record immutable participant/environmental characteristics (e.g., location, sex, age).
-  - *Action Checklists:* Record the presence or absence of specific, time-varying behaviors (e.g., movements, altercations, play types).
-  - *Pros:* Require minimal data reduction; highly efficient for evaluating hypotheses in field experiments.
-  - *Cons:* Limited scope of measurable phenomena.
-- **Technology-Advanced Methods:** Specialized tech augmenting narrative/checklist records (e.g., HD cameras, gaming systems, app usage, internet search activity) `(Slides 8)`. Enables longitudinal tracking of user behavior and minimizes human observer bias via blind researcher coding `(Slides 11)`.
+The research question decides what is observed (the dependent variable) and how it is recorded ([[COGS 14A Lecture 24 Slides.pdf#page=5|S5]]). There are three families of technique.
 
-### Sampling Techniques in Natural Settings (Slide 12)
-To avoid sample bias when observing in natural environments where complete enumeration is impossible, three primary sampling strategies are employed `(Slides 12)`:
-1. **Time Sampling:** Taking observational measurements at systematic or random intervals representative of the group (ideal for continuous behaviors, e.g., comparing rush-hour traffic vs. average flow).
-2. **Event Sampling:** Random or systematic sampling of specific events containing behaviors of interest (e.g., studying fleeing behaviors during natural disasters/wildfires).
-3. **Situation Sampling:** Observing an operationally defined situation across multiple diverse settings and circumstances (e.g., observing child play patterns across various neighborhoods) to enhance external validity.
+| Technique | What it is | Typical use |
+| --- | --- | --- |
+| Narrative records | Continuous running records of behavior in a pre-defined situation, kept as audio, video or handwritten notes ([[COGS 14A Lecture 24 Slides.pdf#page=6\|S6]]) | Broad, qualitative; good for generating hypotheses ([[COGS 14A Lecture 24 Slides.pdf#page=9\|S9]]) |
+| Checklists | Observation guided by clear operational definitions of specific behaviors ([[COGS 14A Lecture 24 Slides.pdf#page=7\|S7]]) | Narrow; good for gathering data in a field experiment to evaluate a hypothesis ([[COGS 14A Lecture 24 Slides.pdf#page=9\|S9]]) |
+| Technology-mediated advanced methods | Specialized technology that captures something specific about the situation ([[COGS 14A Lecture 24 Slides.pdf#page=8\|S8]]) | A specific device or technique built for one research issue ([[COGS 14A Lecture 24 Slides.pdf#page=5\|S5]]) |
 
-### Reactive vs. Nonreactive Measures (Slide 13)
-- **Reactive Measures:** Procedures where the act of measurement influences participant behavior `(Slides 13)`. Driven by participant awareness of observation (*Hawthorne effect*) and environmental/device structures (*demand characteristics*). Yields artifacts such as socially desirable responses on surveys.
-- **Nonreactive Measures:** Collected in the absence of participants with zero effect on prior behavior `(Slides 13)`. Implemented via physical trace studies or archival data investigations.
+### Narrative records
 
-### Physical Trace Studies (Slides 14–19)
-Physical trace studies analyze physical evidence left behind by behaviors `(Slides 14)`:
-- **Accretion Measures:** Examine the build-up of material resulting from a behavior (e.g., examining a full trash can to infer beverage and food consumption) `(Slides 14)`ptor.
-- **Erosion Measures:** Based on the wearing down of material through use (e.g., a footpath worn through grass) `(Slides 14)`.
-- **Intervention Taxonomy:**
-  - *Natural Trace Measures:* Occur without researcher intervention (e.g., analyzing wear or dust accumulation on computer lab keyboards to determine high-usage positions) `(Slides 15)`.
-  - *Controlled Trace Measures:* Intentionally established by researchers to measure specific activity (e.g., installing a delicate carpet in a building to track traffic patterns) `(Slides 15)`ptor.
-- **Methodological Limitations (`(Slides 16)`):**
-  - *Selective Survival:* Differential degradation of traces over time; researchers only observe what successfully persists.
-  - *Selective Deposit:* Differential rates of leaving traces across populations (e.g., experienced campers leave fewer garbage traces than novices).
-- **Ethical Considerations (`(Slides 17)`):** Absence of free and informed consent, potential exposure of sensitive/illegal personal activities (e.g., garbage analysis), and health/safety risks to personnel (e.g., requiring tetanus vaccinations).
+Narrative records give a rich set of raw data, but you usually need data reduction (coding) to organize them when testing hypotheses ([[COGS 14A Lecture 24 Slides.pdf#page=6|S6]]). Raw, uncoded data may be better for generating hypotheses ([[COGS 14A Lecture 24 Slides.pdf#page=6|S6]]). They place no restriction on pre-defined behaviors, so they suit new or spontaneous observations ([[COGS 14A Lecture 24 Slides.pdf#page=9|S9]]).
 
-### Archival Data Investigations (Slides 20–22)
-Analysis of previously recorded information `(Slides 20)`:
-- **Temporal Structure:**
-  - *Continuous (Running) Records:* Updated regularly/scheduled (e.g., government income reports, Census data, daily weather logs) `(Slides 20)`.
-  - *Discontinuous Records:* Sporadic or unique events (e.g., newspaper columns, social media posts, event photographs) `(Slides 20)`.
-- **Intended Audience Categorization (`(Slides 21)`):**
-  - *Records:* Items intended for public/others' use at creation (lower privacy expectation; vulnerable to coding bias and selective deposit).
-  - *Documents:* Items intended strictly for personal use (e.g., personal diaries, private photographs; high privacy expectations).
-- **Ethical & Statistical Concerns (`(Slides 22)`):** Cross-referencing small datasets can unintentionally re-identify individuals or expose private salary/health information, violating privacy boundaries without informed consent.
+### Checklists
 
----
+Checklists work best when you study a limited number of behaviors ([[COGS 14A Lecture 24 Slides.pdf#page=7|S7]]). They come in two kinds:
 
-## 2. Key Terminology & Comparative Taxonomy
+- **Static checklists** record characteristics that won't change during the observation, such as location, participants, sex and age ([[COGS 14A Lecture 24 Slides.pdf#page=7|S7]]).
+- **Action checklists** record the presence or absence of specific behaviors over time, such as movements, play type and altercations ([[COGS 14A Lecture 24 Slides.pdf#page=7|S7]]).
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Narrative Records** | Continuous running audio, video, or written logs of behavior in a pre-defined situation, requiring qualitative data reduction (coding) to test hypotheses. |
-| **Static Checklists** | Observational instruments that record unchanging, baseline characteristics of participants or environments (e.g., sex, age, location). |
-| **Action Checklists** | Observational instruments designed to record the presence or absence of specific, time-varying behaviors according to operational definitions. |
-| **Time Sampling** | Selecting systematic or random observation time intervals to ensure a representative sample of continuous behaviors across varying temporal conditions. |
-| **Event Sampling** | Random or systematic observation focused exclusively on occurrences of specific, predefined events or crisis behaviors. |
-| **Situation Sampling** | Observing operationally defined behaviors across diverse settings and physical locations to enhance the generalizability of findings. |
-| **Reactive Measures** | Measurement procedures that alter participant behavior due to awareness of observation (Hawthorne effect) or experimental demand characteristics. |
-| **Nonreactive Measures** | Data collection methods gathered independently of participants, ensuring zero causal reactivity on past or ongoing behavior. |
-| **Accretion Measures** | Physical trace studies that evaluate the accumulation of material resulting from human or animal behaviors over time. |
-| **Erosion Measures** | Physical trace studies that evaluate the degradation or wearing down of physical materials resulting from active use. |
-| **Natural Trace Measures** | Physical evidence examined entirely without researcher intervention or manipulation of the environment. |
-| **Controlled Trace Measures** | Physical evidence measures intentionally established or manipulated by the researcher to track specific activity. |
-| **Selective Survival** | A validity threat where physical traces or documents degrade differentially over time, leaving a biased subset for analysis. |
-| **Selective Deposit** | A validity threat where different demographic groups or populations vary in their tendency to leave behind physical traces or records. |
-| **Continuous Records** | Archival data sources that are systematically updated on a regular, scheduled basis (e.g., Census reports, weather logs). |
-| **Discontinuous Records** | Archival data sources characterized by sporadic, unpredicted, or unique creation (e.g., social media posts, book publications). |
-| **Archival Records** | Public or semi-public documents generated with the explicit intention of being shared with or used by others. |
-| **Archival Documents** | Private items generated strictly for personal use with high privacy expectations (e.g., personal diaries, private journals). |
+Checklists need less data reduction than narrative records, but they are limited in what they can measure ([[COGS 14A Lecture 24 Slides.pdf#page=9|S9]]).
 
----
+### Technology-mediated advanced methods
 
-## 3. Structural Architecture & Systems Dynamics
+These may augment narrative records or checklists. An example is an HD camera recording several subjects interacting ([[COGS 14A Lecture 24 Slides.pdf#page=8|S8]]). Technology can also trigger and record behaviors (gaming systems, app usage, internet search activity), and tracking users over time makes the study longitudinal ([[COGS 14A Lecture 24 Slides.pdf#page=8|S8]]).
 
-```mermaid
-graph TD
-    A["Observational Research Design"] --> B["Natural Settings (Non-Laboratory)"]
-    B --> C["Reactive Measures"]
-    B --> D["Nonreactive Measures"]
-    
-    C --> C1["Participant Aware (Hawthorne Effect)"]
-    C --> C2["Demand Characteristics Present"]
-    
-    D --> E["Physical Trace Studies"]
-    D --> F["Archival Data Investigations"]
-    
-    E --> E1["Accretion Measures (Build-up)"]
-    E --> E2["Erosion Measures (Wear-down)"]
-    
-    E1 --> E3["Natural Traces (No Intervention)"]
-    E1 --> E4["Controlled Traces (Researcher Imposed)"]
-    E2 --> E3
-    E2 --> E4
-    
-    F --> F1["Continuous Records (Scheduled)"]
-    F --> F2["Discontinuous Records (Sporadic)"]
-    
-    F1 --> F3["Public Records (Low Privacy)"]
-    F2 --> F4["Private Documents (High Privacy)"]
-```
+> [!warning] Common confusion
+> Narrative records fit hypothesis generation. Checklists fit evaluating a hypothesis, for example in a field experiment ([[COGS 14A Lecture 24 Slides.pdf#page=9|S9]]).
 
----
-
-## 4. Quantitative & Statistical Formalism
-
-*(Note: No mathematical equations, statistical formulas, or quantitative algorithms were presented in the source lecture slides for Lecture 24.)*
-
----
-
-## 5. Exam-Ready Active Recall & Scenario Drills
-
-> [!question] Drill 1: Data Collection Selection
-> You are making observations in an elementary school classroom. You will observe students during a 10-minute lesson and see who is paying attention, squirming in their seat, moving around, goofing off, etc. The goal is to quantify the different behaviors that occur during the lesson. What is the best recording instrument?
-> A. Narrative record
-> B. Static checklist
-> C. Action checklist
-> D. Technology-mediated advanced techniques
+> [!question] Intuition check
+> You observe students during a 10-minute elementary school lesson to quantify behaviors such as paying attention, squirming, moving around and goofing off. What is the best way to record them: narrative record, static checklist, action checklist, or technology-mediated advanced techniques? ([[COGS 14A Lecture 24 Slides.pdf#page=10|S10]])
 >
-> > [!faq]- Click to reveal solution
-> > **Answer:** **C. Action checklist**
-> > *Explanation:* Action checklists are specifically designed to record the presence or absence of specific, time-varying behaviors (such as squirming, moving around, and goofing off) over time using clear operational definitions. Narrative records require heavy coding and are better for open-ended hypothesis generation, while static checklists only record unvarying background characteristics (age, sex, location).
+> > [!note]- Answer
+> > Action checklist (C): you can check off or count the specific behaviors of interest. Technology-mediated techniques (D) are good if you want to control for bias and have a blind researcher code the data. ([[COGS 14A Lecture 24 Slides.pdf#page=11|S11]])
 
----
+## Sampling techniques
 
-> [!question] Drill 2: Physical Trace Classification
-> You are interested in studying use trends for a new campus scooter-sharing service. You install special handlebar grips that wear down with usage to determine which scooters are utilized most frequently. What type of measure is this?
-> A. Reactive measure
-> B. Accretion, natural trace measure
-> C. Accretion, controlled trace measure
-> D. Erosion, natural trace measure
-> E. Erosion, controlled trace measure
+In a natural setting you are limited in the number and location of your measurements. The task is to choose when and where to observe without collecting a biased sample ([[COGS 14A Lecture 24 Slides.pdf#page=12|S12]]). In every case you want observations that are representative of the phenomenon of interest ([[COGS 14A Lecture 24 Slides.pdf#page=12|S12]]).
+
+| Technique | What you sample | Example |
+| --- | --- | --- |
+| Time sampling | Observations at systematic or random times that are most representative of the group; best for continuous behaviors ([[COGS 14A Lecture 24 Slides.pdf#page=12\|S12]]) | Traffic patterns: rush hour versus average flow ([[COGS 14A Lecture 24 Slides.pdf#page=12\|S12]]) |
+| Event sampling | Random or systematic sampling of events that include the behaviors of interest ([[COGS 14A Lecture 24 Slides.pdf#page=12\|S12]]) | Evacuation and fleeing behaviors during wildfires ([[COGS 14A Lecture 24 Slides.pdf#page=12\|S12]]) |
+| Situation sampling | Observations of an operationally defined situation made in different settings and circumstances ([[COGS 14A Lecture 24 Slides.pdf#page=12\|S12]]) | Children's play patterns in different neighborhoods ([[COGS 14A Lecture 24 Slides.pdf#page=12\|S12]]) |
+
+## Reactive and nonreactive measures
+
+**Reactive measures** are procedures where taking the measurement may influence a participant's behavior, such as surveys that yield socially desirable responses ([[COGS 14A Lecture 24 Slides.pdf#page=13|S13]]). In lab or field experiments, reactivity comes from knowing you are being observed (the Hawthorne effect) and from the structure of the response device, environment and procedure (demand characteristics) ([[COGS 14A Lecture 24 Slides.pdf#page=13|S13]]).
+
+> [!definition] Nonreactive measures
+> Measures collected in the absence of the participant. They have no effect on behavior that already happened, so they don't cause reactivity in those observed ([[COGS 14A Lecture 24 Slides.pdf#page=13|S13]]).
+
+Two nonreactive approaches follow: physical trace studies and archival data ([[COGS 14A Lecture 24 Slides.pdf#page=13|S13]]).
+
+## Physical trace studies
+
+Physical trace studies look at physical evidence left behind as a result of behaviors or activities ([[COGS 14A Lecture 24 Slides.pdf#page=14|S14]]). Traces can be classified in two ways ([[COGS 14A Lecture 24 Slides.pdf#page=14|S14]], [[COGS 14A Lecture 24 Slides.pdf#page=15|S15]]).
+
+**By how the evidence forms** ([[COGS 14A Lecture 24 Slides.pdf#page=14|S14]]):
+
+- **Accretion measures** examine the build-up of material over time. A full trash can records the activities in that vicinity, such as beverages and food eaten. ([[COGS 14A Lecture 24 Slides.pdf#page=14|S14]])
+- **Erosion measures** are based on the wearing down of material through use. A trail worn through the grass indicates passage of people or animals. ([[COGS 14A Lecture 24 Slides.pdf#page=14|S14]])
+
+**By degree of experimenter intervention** ([[COGS 14A Lecture 24 Slides.pdf#page=15|S15]]):
+
+- **Natural trace measures** occur without any action by the researcher. Wear or dirt build-up in a computer lab shows which machines or positions are used most. ([[COGS 14A Lecture 24 Slides.pdf#page=15|S15]])
+- **Controlled trace measures** are put in place by the researcher to measure some activity. Intentionally installing a carpet that wears easily shows which areas see more use. ([[COGS 14A Lecture 24 Slides.pdf#page=15|S15]])
+
+### Limitations and ethics
+
+- **Selective survival.** Not all traces, and the behaviors behind them, are equally represented over time. Traces or products may degrade, and you only see what survived ([[COGS 14A Lecture 24 Slides.pdf#page=16|S16]]).
+- **Selective deposit.** Different populations are more or less likely to leave traces. In a campsite-use study, more experienced campers leave fewer traces, such as garbage ([[COGS 14A Lecture 24 Slides.pdf#page=16|S16]]).
+- **Consent and sensitivity.** A trace study typically has no free and informed consent, and the information may be sensitive or damaging. Going through someone's garbage is unexpected and could uncover embarrassing or illegal activities ([[COGS 14A Lecture 24 Slides.pdf#page=17|S17]]).
+- **Risk to research personnel.** Garbage studies may require tetanus inoculations ([[COGS 14A Lecture 24 Slides.pdf#page=17|S17]]).
+
+> [!question] Progress check
+> You study use trends for a new scooter borrowing service on campus. You place special grips on the handlebars that will wear down with use, which tells you which scooters are used more. Is this a reactive measure, an accretion natural trace, an accretion controlled trace, an erosion natural trace, or an erosion controlled trace? ([[COGS 14A Lecture 24 Slides.pdf#page=18|S18]])
 >
-> > [!faq]- Click to reveal solution
-> > **Answer:** **E. Erosion, controlled trace measure**
-> > *Explanation:* The measure is based on the wearing down of material, which classifies it as an *erosion* measure. Because the special grips were intentionally installed and put in place by the researcher to track usage rather than occurring completely naturally without interference, it is a *controlled* trace measure.
+> > [!note]- Answer
+> > Erosion, controlled trace measure (E). The researcher put the measure in place, and the evidence is wear. ([[COGS 14A Lecture 24 Slides.pdf#page=19|S19]])
+
+## Archival data
+
+An archival data study is another nonreactive approach. Its focus is previously recorded information ([[COGS 14A Lecture 24 Slides.pdf#page=20|S20]]). Sources can be sorted in two ways.
+
+| Split | Type | Meaning | Examples |
+| --- | --- | --- | --- |
+| By timing ([[COGS 14A Lecture 24 Slides.pdf#page=20\|S20]]) | Continuous (running) records | Updated on a regular or scheduled basis | Official government reports (income/revenue, Census data, unemployment), diaries, daily weather reports |
+| By timing ([[COGS 14A Lecture 24 Slides.pdf#page=20\|S20]]) | Discontinuous records | Sporadic or unique | Newspaper columns, books, event pictures, social media posts |
+| By intended audience ([[COGS 14A Lecture 24 Slides.pdf#page=21\|S21]]) | Records | Intended for the use of others at the time of creation; fewer privacy expectations, but possible concern over bias in coding or selective deposit | No example printed on S21 |
+| By intended audience ([[COGS 14A Lecture 24 Slides.pdf#page=21\|S21]]) | Documents | Generally intended for personal use only, typically not considered public | A personal diary or journal has strong privacy expectations; pictures of an event may have been for personal use only |
+
+Selective survival can be an issue for both records and documents, because formats, storage conditions and preservation techniques differ ([[COGS 14A Lecture 24 Slides.pdf#page=21|S21]]).
+
+### Ethics of archival data
+
+Ethical considerations are usually less of an issue for public documents or large, anonymized data sets. Smaller data sets or private documents can be problematic ([[COGS 14A Lecture 24 Slides.pdf#page=22|S22]]).
+
+> [!example] Worked example
+> One source gives salary information for a company but omits one person. A second source gives average income data, from which you can figure out the omitted salary. Cross-referencing small data sets can therefore reveal private information ([[COGS 14A Lecture 24 Slides.pdf#page=22|S22]]).
+
+Private documents can contain rich information, but it may not be ethical or legal to disclose it without consent ([[COGS 14A Lecture 24 Slides.pdf#page=22|S22]]).
+
+## Know for the exam
+
+- [ ] Distinguish narrative records, static checklists, action checklists and technology-mediated methods, and pick the one that fits a research question ([[COGS 14A Lecture 24 Slides.pdf#page=5|S5]], [[COGS 14A Lecture 24 Slides.pdf#page=9|S9]])
+- [ ] Define time, event and situation sampling and give an example of each ([[COGS 14A Lecture 24 Slides.pdf#page=12|S12]])
+- [ ] Contrast reactive and nonreactive measures, naming the Hawthorne effect and demand characteristics ([[COGS 14A Lecture 24 Slides.pdf#page=13|S13]])
+- [ ] Classify a physical trace as accretion or erosion, and as natural or controlled ([[COGS 14A Lecture 24 Slides.pdf#page=14|S14]], [[COGS 14A Lecture 24 Slides.pdf#page=15|S15]])
+- [ ] State the limits of trace studies: selective survival, selective deposit, no informed consent, risk to personnel ([[COGS 14A Lecture 24 Slides.pdf#page=16|S16]], [[COGS 14A Lecture 24 Slides.pdf#page=17|S17]])
+- [ ] Distinguish continuous from discontinuous records, and records from documents ([[COGS 14A Lecture 24 Slides.pdf#page=20|S20]], [[COGS 14A Lecture 24 Slides.pdf#page=21|S21]])
+- [ ] Explain how cross-referencing small data sets can reveal private information ([[COGS 14A Lecture 24 Slides.pdf#page=22|S22]])

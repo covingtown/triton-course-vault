@@ -1,148 +1,106 @@
-# COGS 14A — Lecture 06: Measurement Requirements & Hypotheses
+# COGS 14A Lecture 06: Measurement requirements
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture establishes the fundamental empirical standards required for scientific measurement in cognitive science and psychology: **Objectivity**, **Reliability**, **Validity** (Internal, External, and Ecological), and **Sensitivity**. It examines how methodological flaws—such as confounding variables, demand characteristics, observer-expectancy effects, and sampling biases (specifically WEIRD populations)—undermine experimental conclusions. Finally, it bridges measurement with statistical inference by demonstrating how research questions translate into testable research and statistical hypotheses (null and alternate) `(Slides 1–25)`.
+## What this lecture is about
 
----
+Measurements of the dependent variable are the basis for evaluating a hypothesis, so they have to meet four standards: objectivity, reliability, validity and sensitivity ([[COGS 14A Lecture 06 Slides.pdf#page=4|S4]]). The four standards are completed here, with validity split into internal and external, and then turns to how a hypothesis is stated, as a research hypothesis and as competing statistical hypotheses ([[COGS 14A Lecture 06 Slides.pdf#page=24|S24]]). No measurement is perfect, so there are always trade-offs ([[COGS 14A Lecture 06 Slides.pdf#page=4|S4]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Objectivity
 
-### Standards of Scientific Measurement (Slides 4–22)
-*   **Overview of Measurement Standards**: Measurements of the dependent variable form the empirical foundation for evaluating hypotheses. Because no measurement is perfect, experimental design always involves trade-offs among four core standards: Objectivity, Reliability, Validity, and Sensitivity `(Slides 3–4)`.
-*   **Objectivity**: 
-    *   Objective measurements minimize the influence of bias and individual interpretation, aiming to be free from subjective preferences or attitudes `(Slide 5)`.
-    *   *The Theory-Laden Observation*: All observations occur within a theoretical architecture. Some degree of inference or bias is always present because observations are influenced by terminology, measurement tools, and theoretical contexts `(Slide 5)`.
-    *   Techniques relying heavily on human skill and clinical judgment (e.g., clinical exams, field studies, interviews) are acutely susceptible to observer bias `(Slide 5)`.
-*   **Reliability**:
-    *   Reliable measurements yield consistent results across repeated administrations and across different experimenters, applying to both instruments and procedural protocols `(Slide 6)`.
-    *   *Methodological Vulnerabilities*: Complex techniques (e.g., fMRI) depend heavily on scanning methods, software versions, and analytical pipelines. Different research groups do not always produce identical results `(Slide 6)`.
-    *   *Historical Caution*: Bennett et al. (2009) demonstrated significant BOLD fMRI neural activity in a dead Atlantic salmon, exposing severe statistical false-positive flaws in early uncorrected analyses `(Slide 6)`.
-*   **Validity (Internal & External)**:
-    *   Validity evaluates the extent to which a technique or experiment accurately measures the phenomenon it intends to capture `(Slides 7, 13)`.
-    *   **Internal Validity**: Ensures that the independent variable—rather than an uncontrolled confound—is exclusively responsible for observed changes in the dependent variable `(Slide 7)`.
-        *   *Task Demand Characteristics*: Cues within the task instructions or testing environment that inadvertently signal the expected participant behavior, causing participants to alter responses to comply with perceived demands `(Slide 7)`.
-        *   *Experimenter Effects (Observer-Expectancy)*: Experimenter expectations can unintentionally bias instruction delivery, result recording, participant interactions, or stimulus presentation `(Slide 8)`. 
-        *   *Mitigation Strategies*: Automated procedures standardize experimental protocols, while blinded designs conceal experimental conditions from experimenters and/or participants `(Slide 8)`.
-        *   *Order Effects*: Presenting stimuli in a fixed, invariant sequence (e.g., always presenting Coke before Pepsi) introduces a confounding order effect that violates internal validity `(Slides 20–21)`.
-    *   **External Validity**: Evaluates how well empirical results generalize beyond the specific confines of a single experiment `(Slide 13)`.
-        *   *Sampling Bias*: Demographics or characteristics of the experimental sample may differ systematically from the broader target population `(Slide 13)`.
-        *   *Extraneous Variables*: Environmental or procedural factors (e.g., time of day) that do not confound the current study but may alter outcomes in future replications `(Slide 13)`.
-        *   *Distinction from Ecological Validity*: Ecological validity specifically queries whether an observed effect replicates in messy, real-world environments rather than strictly controlled laboratory settings `(Slide 13)`.
-    *   **Populations, Samples, and WEIRD Demographics**:
-        *   *Population*: The complete collection of all observations or potential observational units of interest, defined explicitly by the researcher `(Slide 14)`.
-        *   *Sample*: A subset of observations drawn from the population. While ideally representative and randomly selected, researchers frequently rely on convenience or accidental samples (e.g., university SONA pools) `(Slide 14)`.
-        *   *WEIRD Biases*: Undergraduates at Western, Educated, Industrialized, Rich, and Democratic (WEIRD) universities frequently yield biased measures for universal cognitive constructs `(Slide 15)`. Examples include intelligence heritability measurements across diverse educational/economic backgrounds and basic sensory anomalies like cultural divergence in susceptibility to the Müller-Lyer optical illusion `(Slides 15–16)`.
-*   **Sensitivity**:
-    *   Instruments and procedures must possess sufficient resolution to detect relevant distinctions mandated by the research question `(Slide 19)`.
-    *   *Temporal vs. Spatial Trade-offs*: Working memory operates on a scale of seconds, whereas manual reaction times occur within milliseconds. In neuroimaging, functional MRI (fMRI) provides high spatial localization but slow temporal resolution (seconds), whereas Electroencephalography (EEG) provides millisecond temporal resolution with poor spatial localization `(Slide 19)`.
+Objective measurements minimize the influence of bias and individual interpretation ([[COGS 14A Lecture 06 Slides.pdf#page=5|S5]]). Perfect objectivity is not possible: all observations are made within some theoretical architecture, so they are theory-laden, shaped by the meaning of terms, the tools used and the theoretical context ([[COGS 14A Lecture 06 Slides.pdf#page=5|S5]]). Techniques that rely on the skill and experience of individuals, such as clinical exams, field studies and interviews, are more susceptible to bias ([[COGS 14A Lecture 06 Slides.pdf#page=5|S5]]).
 
-### Building Scientific & Statistical Hypotheses (Slides 22–24)
-*   **Comparative Measurement Logic**: The ultimate goal of scientific measurement is establishing valid comparisons between experimental conditions (e.g., conjunction searches vs. single-feature visual searches, SSRI drug efficacy vs. placebo controls, website design A vs. design B) `(Slide 22)`.
-*   **Hypothesis Formulation Pipeline**:
-    *   *Research Topic*: Broad exploratory inquiry (e.g., "How does complexity affect visual search?") `(Slide 23)`
-    *   *Research Question*: Specific operational focus (e.g., "Do simple feature conjunctions of color and shape increase manual response time in a visual search task in healthy adults?") `(Slide 23)`
-    *   *Research Hypothesis*: Directional prediction asserting a specific relationship between variables (e.g., "During a visual search task, reaction time to feature conjunctions of color and shape will take longer than detecting a single feature alone in healthy adults") `(Slide 23)`
-*   **Dual Hypothesis Framework**:
-    1.  *Research Hypothesis*: Posed as a declarative statement or question predicting a specific variable relationship (e.g., Consuming 100 mg of caffeine increases declarative memory recall) `(Slide 24)`.
-    2.  *Statistical Hypotheses*: Competing mathematical propositions evaluating population parameters, where only one accurately reflects the true relationship:
-        *   *Alternate Hypothesis ($H_1$ or $H_a$)*: Proposes an effect or directional difference (e.g., $\mu_{\text{caffeine}} > \mu_{\text{control}}$) `(Slide 24)`.
-        *   *Null Hypothesis ($H_0$)*: Proposes no effect or an opposing constraint (e.g., $\mu_{\text{caffeine}} \le \mu_{\text{control}}$) `(Slide 24)`.
+## Reliability
 
----
+Reliable measurements give consistent results each time and across experimenters, which applies to instruments and to the procedures governing their use ([[COGS 14A Lecture 06 Slides.pdf#page=6|S6]]). fMRI shows why: results depend on the software, the scanning methods and the statistical analyses, so different groups do not always get the same results ([[COGS 14A Lecture 06 Slides.pdf#page=6|S6]]). Bennet et al. (2009) found significant neural activity in a dead Atlantic salmon, which reflected a statistical flaw in some early analyses that has since been corrected ([[COGS 14A Lecture 06 Slides.pdf#page=6|S6]]).
 
-## 2. Key Terminology & Comparative Taxonomy
+## Validity
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Objectivity** | The property of measurements minimizing subjective bias, investigator preferences, and individual interpretation. Constrained empirically by the theory-laden nature of all observations `(Slides 5, 18)`. |
-| **Reliability** | The consistency of measurement results across repeated administrations and independent experimenters, applying to both hardware instruments and procedural protocols `(Slide 6)`. |
-| **Internal Validity** | The methodological rigor of an experimental design ensuring that the manipulated independent variable—and no confounding variable—is exclusively responsible for changes in the dependent variable `(Slide 7)`. |
-| **External Validity** | The degree to which empirical findings generalize beyond the specific experimental sample to broader populations and varied settings `(Slide 13)`. |
-| **Ecological Validity** | The extent to which experimental effects generalize to messy, naturalistic, real-world environments rather than artificial laboratory setups `(Slide 13)`. |
-| **Task Demand Characteristics** | Environmental cues or instructional phrasings that inadvertently signal expected participant behaviors, leading participants to alter performance to comply with perceived hypotheses `(Slide 7)`. |
-| **Experimenter Effects** | Unintentional biases introduced by researchers during instruction delivery, data recording, or participant interaction that compromise internal validity (Observer-Expectancy Effect) `(Slide 8)`. |
-| **WEIRD Sample** | Participant cohorts drawn from Western, Educated, Industrialized, Rich, and Democratic societies, which frequently limit the external validity and cross-cultural generalizability of cognitive science findings `(Slide 15)`. |
-| **Sensitivity** | The resolution threshold of an instrument or experimental procedure required to detect subtle, relevant distinctions mandated by a research question (e.g., spatial vs. temporal neuroimaging trade-offs) `(Slide 19)`. |
-| **Population** | The complete collection of all observational units or potential data points of interest, explicitly defined by the investigator `(Slide 14)`. |
-| **Sample** | A partial, typically smaller subset of observations drawn from a target population, ideally representative but frequently implemented as a convenience sample `(Slide 14)`. |
-| **Null Hypothesis ($H_0$)** | A statistical proposition stating that no true relationship, difference, or effect exists in the population (or stating an inequality opposing the experimental prediction) `(Slide 24)`. |
-| **Alternate Hypothesis ($H_1$ / $H_a$)** | A statistical proposition proposing that a specific directional relationship, difference, or effect exists between variables in the population `(Slide 24)`. |
+Validity is the extent to which a technique or experiment measures the phenomenon it intends to measure ([[COGS 14A Lecture 06 Slides.pdf#page=7|S7]]). It comes in two kinds.
 
----
+### Internal validity
 
-## 3. Structural Architecture & Systems Dynamics
+Internal validity means the design ensures that the independent variable, and not some confound, is responsible for the change in the dependent variable ([[COGS 14A Lecture 06 Slides.pdf#page=7|S7]]). Two threats follow.
 
-```mermaid
-graph TD
-    A["Scientific Research Inquiry"] --> B["Operationalize Research Question"]
-    B --> C["Design Experimental Methodology"]
-    
-    C --> D["Evaluate Measurement Standards"]
-    D --> E["Objectivity (Minimize Bias & Theory-Laden Inference)"]
-    D --> F["Reliability (Cross-Instance & Cross-Experimenter Consistency)"]
-    D --> G["Sensitivity (Temporal & Spatial Resolution Match)"]
-    D --> H["Validity Assessment"]
+- **Task demand characteristics.** A cue in the task (for example the wording of a question) or the environment indicates what the participant is supposed to do, and participants essentially try to comply with the experiment ([[COGS 14A Lecture 06 Slides.pdf#page=7|S7]]). The deception example raises two questions: is this a good operationalization and measurement of lying, and can the person guess what the questioner wants them to say ([[COGS 14A Lecture 06 Slides.pdf#page=7|S7]])?
+- **Experimenter effects.** Experimenters may unintentionally affect the outcome ([[COGS 14A Lecture 06 Slides.pdf#page=8|S8]]). Their expectations can change how they deliver instructions, record results, interact with participants or present stimuli, which interferes with the impact of the independent variable ([[COGS 14A Lecture 06 Slides.pdf#page=8|S8]]). This is also called the observer-expectancy effect, and the Clever Hans case (1907) is the example ([[COGS 14A Lecture 06 Slides.pdf#page=8|S8]]). Two remedies: automated procedures that standardize the protocol, and blinded designs in which the experimenter and/or participant is unaware of the condition ([[COGS 14A Lecture 06 Slides.pdf#page=8|S8]]).
 
-    H --> I["Internal Validity (Control Confounds & Experimenter Effects)"]
-    H --> J["External Validity (Generalizability & WEIRD Population Limits)"]
-    H --> K["Ecological Validity (Real-World Generalization)"]
+> [!example] Worked example
+> An experiment tests sentence comprehension under differing levels of stress. One research assistant always reads the instructions to the "low-stress" group and another always reads them to the "high-stress" group. This violates internal validity: the research assistants are a confound with the stress condition, since they may read instructions differently or give different cues ([[COGS 14A Lecture 06 Slides.pdf#page=9|S9]], [[COGS 14A Lecture 06 Slides.pdf#page=10|S10]]).
+>
+> If instead a single research assistant reads the instructions to everyone, internal validity is probably not violated. Nothing suggests that the assistant biases the results, and running all participants may control for any impact they have ([[COGS 14A Lecture 06 Slides.pdf#page=11|S11]], [[COGS 14A Lecture 06 Slides.pdf#page=12|S12]]). What a better approach would be is posed as a question with no answer given ([[COGS 14A Lecture 06 Slides.pdf#page=12|S12]]).
 
-    C --> L["Formulate Hypotheses"]
-    L --> M["Research Hypothesis (Directional Prediction)"]
-    L --> N["Statistical Hypotheses"]
-    
-    N --> O["Null Hypothesis (H0: Parameter Equality or Inverse Constraint)"]
-    N --> P["Alternate Hypothesis (H1: Target Parameter Difference)"]
-```
+### External validity
 
----
+External validity asks how well a result generalizes beyond a specific experiment ([[COGS 14A Lecture 06 Slides.pdf#page=13|S13]]). Two threats:
 
-## 4. Quantitative & Statistical Formalism
+- **Sampling bias:** the participants in the experiment may differ, for example demographically, from the general population ([[COGS 14A Lecture 06 Slides.pdf#page=13|S13]]).
+- **Extraneous variables:** a factor such as time of day may not be a confound in the current experiment but may change results in other experiments ([[COGS 14A Lecture 06 Slides.pdf#page=13|S13]]).
 
-*(Note: While Lecture 06 focuses primarily on conceptual measurement standards and hypothesis formulation rather than complex parametric derivations, statistical hypotheses operate on underlying population parameters as formalized below `(Slide 24)`)*
+> [!warning] Common confusion
+> Ecological validity is different from external validity. It asks whether the effect would be found in the messy real world, not just in a laboratory experimental study ([[COGS 14A Lecture 06 Slides.pdf#page=13|S13]]).
 
-*   **General Statistical Hypothesis Framework**:
-    $$\begin{aligned}
-    H_0 &: \mu_{\text{treatment}} \le \mu_{\text{control}} \\
-    H_1 &: \mu_{\text{treatment}} > \mu_{\text{control}}
-    \end{aligned}$$
-    *Where $\mu$ represents the true population mean for a cognitive metric (e.g., word recall count or response time).*
+### Population and sample
 
----
+To judge sampling bias you need to know who participates.
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+> [!definition]
+> **Population:** a complete collection of observations (data) or potential observations for all individuals or units of interest. The investigator defines it, and it can be targeted (heat tolerance in women over 65) or very broad (pain tolerance in all adults over 21). **Sample:** a partial set of observations taken from the population ([[COGS 14A Lecture 06 Slides.pdf#page=14|S14]]).
 
-> [!question] Drill 1: Internal Validity & Confounds
-> In an experiment investigating sentence comprehension under varying levels of stress, one research assistant always reads the instructions to the low-stress group, while a second research assistant reads instructions to the high-stress group. Does this experimental setup threaten internal validity, and why?
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** Yes, this **violates internal validity**. 
-> > **Explanation:** The research assistants act as an unconstrained **confounding variable**. Because different individuals read the instructions, variations in tone, pacing, emphasis, or subtle nonverbal cues between the two assistants could drive differences in sentence comprehension rather than the intended independent variable (stress level).
+A sample is typically much smaller than the population (for example 20 volunteers from a community center or SONA) and should be representative of the population of interest ([[COGS 14A Lecture 06 Slides.pdf#page=14|S14]]). In practice experimenters often use a convenience sample (or accidental sample), which is not randomly drawn from the population of interest; SONA is the example ([[COGS 14A Lecture 06 Slides.pdf#page=14|S14]]).
 
-> [!question] Drill 2: Objectivity and Theory-Laden Observations
-> A student researcher claims that their observational data on infant attachment styles is completely objective because they recorded purely physical behaviors without consulting psychological literature during data collection. How would a cognitive science researcher evaluate this claim based on lecture principles?
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** The student's claim is false. 
-> > **Explanation:** As discussed in lecture, **all observations are theory-laden**. Even when attempting to maintain strict objectivity, observations are inextricably linked to the theoretical architecture, definitions of terms, and measurement tools utilized by the researcher. Some degree of inference and conceptual framing is always present.
+### WEIRD samples
 
-> [!question] Drill 3: External Validity and WEIRD Demographics
-> Researchers conduct a novel behavioral economics experiment using undergraduate psychology students at a major American university, concluding that human decision-making operates via universally rational economic maximization. What specific measurement standard is most severely compromised by this sampling strategy?
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** **External validity** (specifically impacted by sampling bias and **WEIRD populations**).
-> > **Explanation:** Undergraduate samples from Western, Educated, Industrialized, Rich, and Democratic (WEIRD) societies often fail to represent the broader human population. Basic sensory processes, reasoning strategies, and fairness judgments (such as behavior in the Ultimatum game) vary widely across diverse cultures, rendering broad generalizations invalid.
+Undergraduates at U.S. universities are sometimes WEIRD: Western, educated, industrialized, rich and democratic ([[COGS 14A Lecture 06 Slides.pdf#page=15|S15]]). Such a sample may give biased measures when used to study some underlying theoretical constructs ([[COGS 14A Lecture 06 Slides.pdf#page=15|S15]]). Two examples:
 
-> [!question] Drill 4: Sensitivity in Neuroimaging
-> A cognitive neuroscientist wishes to investigate the rapid, millisecond-by-millisecond temporal unfolding of lexical access during spoken word recognition. Based on measurement sensitivity principles, should the researcher select functional Magnetic Resonance Imaging (fMRI) or Electroencephalography (EEG), and why?
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** The researcher should select **EEG**.
-> > **Explanation:** **Sensitivity** requirements dictate matching instrument resolution to the research question. While fMRI provides exceptional spatial localization, its hemodynamic response takes seconds to develop, making it insufficiently sensitive for millisecond-scale cognitive timing. EEG provides millisecond temporal resolution necessary to track rapid electrophysiological changes during language processing.
+- **Intelligence heritability.** Educational, nutritional and economic opportunities are so diverse that it is difficult to compare populations across cultures on a supposedly objective measure such as IQ score ([[COGS 14A Lecture 06 Slides.pdf#page=15|S15]]).
+- **Decision making.** Basic reasoning and judgments of fairness vary widely across cultures, with the ultimatum game as the example ([[COGS 14A Lecture 06 Slides.pdf#page=15|S15]]).
 
-> [!question] Drill 5: Identifying Experimental Flaws in Soda Preferences
-> In an experiment testing consumer preferences between two unmarked brands of soda, every single participant receives the sodas in an identical presentation order: Coke always served first, followed immediately by Pepsi second. Which measurement standard does this experimental design violate?
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** It violates **internal validity** due to an **order effect**.
-> > **Explanation:** Because presentation order is held constant across all participants, any observed preference for the second soda could be an artifact of tasting order (e.g., fatigue, contrast effects, or lingering taste of the first brand) rather than an intrinsic preference for the brand itself.
+The problem reaches basic sensory properties too. American participants report that the top line of the Muller-Lyer illusion is longer than the bottom line, though they are the same length, but Segall et al. (1966) found that people in some cultures did not see the illusion or experienced it much less ([[COGS 14A Lecture 06 Slides.pdf#page=16|S16]]).
+
+> [!figure] Bar chart: Muller-Lyer illusion across societies
+> Paired bars (adults in black, children in white) for a series of societies, from San foragers on the left to Evanston on the right, with PSE on the vertical axis. The bars rise toward the right-hand end, where Evanston is highest. The PSE axis is numbered 0 to 22 and a legend marks adults and children, but no bar carries a value label. ([[COGS 14A Lecture 06 Slides.pdf#page=16|S16]])
+
+## Check: which standard does a problem violate?
+
+The statement that all observations are theory-laden most affects objectivity: the theory in use biases interpretation. If it does so the same way every time, reliability stays the same ([[COGS 14A Lecture 06 Slides.pdf#page=17|S17]], [[COGS 14A Lecture 06 Slides.pdf#page=18|S18]]).
+
+If two sodas are always presented in the same order in a preference test (Coke first, Pepsi second), the standard violated is internal validity: any preference may be due to order of presentation, an order effect that belongs to the internal design of the experiment ([[COGS 14A Lecture 06 Slides.pdf#page=20|S20]], [[COGS 14A Lecture 06 Slides.pdf#page=21|S21]]).
+
+## Sensitivity
+
+An instrument or procedure must be sensitive enough to make the distinctions relevant to the research question, and different hypotheses need different levels of sensitivity ([[COGS 14A Lecture 06 Slides.pdf#page=19|S19]]). Working memory occurs on a scale of seconds, while reaction times take a few hundred milliseconds ([[COGS 14A Lecture 06 Slides.pdf#page=19|S19]]). fMRI gives good spatial resolution in the brain but takes seconds for an effect to be detected; EEG gives millisecond time resolution but poor spatial resolution ([[COGS 14A Lecture 06 Slides.pdf#page=19|S19]]). The question to ask is whether you are more interested in timing or brain localization ([[COGS 14A Lecture 06 Slides.pdf#page=19|S19]]).
+
+| Technique | Strength | Weakness |
+| --- | --- | --- |
+| fMRI | good spatial resolution | takes seconds for an effect to be detected ([[COGS 14A Lecture 06 Slides.pdf#page=19\|S19]]) |
+| EEG | millisecond time resolution | poor spatial resolution ([[COGS 14A Lecture 06 Slides.pdf#page=19\|S19]]) |
+
+## From measurement to hypotheses
+
+Good measurements provide a basis for comparing experimental conditions, meaning different levels of the independent variable ([[COGS 14A Lecture 06 Slides.pdf#page=22|S22]]). Examples: reaction times of conjunction search (color+shape) versus single-feature (shape) search; anxiety reduction with a new SSRI versus a placebo; money spent by visitors of website design A versus design B ([[COGS 14A Lecture 06 Slides.pdf#page=22|S22]]). In each, measurements from two samples that received different treatments are compared, and this is the basis for evaluating the prediction (hypothesis) ([[COGS 14A Lecture 06 Slides.pdf#page=22|S22]]).
+
+Building a hypothesis moves from topic to question to hypothesis ([[COGS 14A Lecture 06 Slides.pdf#page=23|S23]]):
+
+| Level | Visual search example |
+| --- | --- |
+| Research topic | "How does complexity affect visual search?" ([[COGS 14A Lecture 06 Slides.pdf#page=23\|S23]]) |
+| Research question | "Do simple feature conjunctions of color and shape increase manual response time in a visual search task in healthy adults?" ([[COGS 14A Lecture 06 Slides.pdf#page=23\|S23]]) |
+| Research hypothesis | "During a visual search task, reaction time to the detection of feature conjunctions of color and shape will take longer than detecting a single feature alone in healthy adults" ([[COGS 14A Lecture 06 Slides.pdf#page=23\|S23]]) |
+
+### Research and statistical hypotheses
+
+A hypothesis is a prediction that can be expressed in two forms ([[COGS 14A Lecture 06 Slides.pdf#page=24|S24]]).
+
+1. A **research hypothesis** (sometimes posed as a question) suggests a specific relationship between two variables. Does caffeine improve declarative memory? Consuming caffeine will increase the number of items recalled from a list ([[COGS 14A Lecture 06 Slides.pdf#page=24|S24]]).
+2. **Statistical hypotheses** propose two (or more) competing statistical values, only one of which can accurately express the nature of the relationship between two variables ([[COGS 14A Lecture 06 Slides.pdf#page=24|S24]]). For the caffeine example: after 100 mg of caffeine, the average number of words recalled is greater than ($>$) the average recalled without caffeine, versus less than or equal to ($\le$) it ([[COGS 14A Lecture 06 Slides.pdf#page=24|S24]]).
+
+The null and alternate hypotheses and decision errors appear only as an outline entry ([[COGS 14A Lecture 06 Slides.pdf#page=3|S3]]), and no explanation of them is given.
+
+## Know for the exam
+
+- [ ] Name the four measurement standards: objectivity, reliability, validity, sensitivity ([[COGS 14A Lecture 06 Slides.pdf#page=4|S4]]).
+- [ ] Explain why all observations are theory-laden and which standard that affects ([[COGS 14A Lecture 06 Slides.pdf#page=5|S5]], [[COGS 14A Lecture 06 Slides.pdf#page=18|S18]]).
+- [ ] Distinguish internal validity (confounds, task demand characteristics, experimenter effects) from external validity (sampling bias, extraneous variables) and from ecological validity ([[COGS 14A Lecture 06 Slides.pdf#page=7|S7]], [[COGS 14A Lecture 06 Slides.pdf#page=8|S8]], [[COGS 14A Lecture 06 Slides.pdf#page=13|S13]]).
+- [ ] Identify a confound such as different research assistants per condition, and an order effect ([[COGS 14A Lecture 06 Slides.pdf#page=10|S10]], [[COGS 14A Lecture 06 Slides.pdf#page=21|S21]]).
+- [ ] Define population, sample and convenience sample, and explain WEIRD samples ([[COGS 14A Lecture 06 Slides.pdf#page=14|S14]], [[COGS 14A Lecture 06 Slides.pdf#page=15|S15]]).
+- [ ] Match instruments to hypotheses by sensitivity (fMRI versus EEG) ([[COGS 14A Lecture 06 Slides.pdf#page=19|S19]]).
+- [ ] Write a research hypothesis and the competing statistical hypotheses for a prediction ([[COGS 14A Lecture 06 Slides.pdf#page=24|S24]]).

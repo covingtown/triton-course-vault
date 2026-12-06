@@ -1,142 +1,229 @@
-# COGS 14A — Lecture 22: Factorial Designs; Studying Change and Difference Due to Time
+# COGS 14A Lecture 22: Factorial designs; studying change and difference due to time
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture explores the methodological architecture of factorial designs, extending from $2 \times 2$ frameworks to higher-order $2 \times 3$ and $2 \times 2 \times 3$ mixed designs. It details how multi-factor matrices allow researchers to simultaneously evaluate main effects and interaction terms while controlling Type I error rates compared to running isolated $t$-tests. Furthermore, the lecture transitions from controlled experimental manipulation to developmental and chronological research methodologies—contrasting cross-sectional designs (identifying age-related *differences* via between-group comparisons) with longitudinal designs (tracking age-related *changes* within subjects over time). Key longitudinal subtypes (trend and cohort studies) and directional frameworks (prospective vs. retrospective research) are analyzed, anchored by major empirical paradigms such as the Seattle Longitudinal Study (SLS), the PING study, and the ABCD study.
+## What this lecture is about
 
----
+Factorial designs let one experiment test several independent variables at once, and the cell and marginal means show main effects and interactions ([[COGS 14A Lecture 22 Slides.pdf#page=5|S5]]). Some variables can't be manipulated, so changes over time call for observational designs ([[COGS 14A Lecture 22 Slides.pdf#page=19|S19]]). Cross-sectional studies find differences between groups, and longitudinal studies track changes ([[COGS 14A Lecture 22 Slides.pdf#page=22|S22]], [[COGS 14A Lecture 22 Slides.pdf#page=23|S23]]). The two can disagree because of cohort effects ([[COGS 14A Lecture 22 Slides.pdf#page=33|S33]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Reading a 2 x 2 factorial design
 
-### Factorial Designs & Multi-Factorial Experimentation (Slides 4–18)
-- **$2 \times 2$ Factorial Architecture:**
-  - In a $2 \times 2$ design, each cell in the matrix represents a specific treatment combination of two independent variables (e.g., Sleep Deprivation $\times$ Caffeine), with each cell containing a value of the dependent variable (e.g., reaction times in milliseconds during a feature search task) `(Slides 4–5)`.
-  - **Marginal Means:** Row and column marginal means summarize the average effect of one independent variable collapsed across the levels of the other independent variable. Column marginal means reveal the main effect of sleep deprivation; row marginal means reveal the main effect of caffeine `(Slides 4–5)`.
-- **Graphical Construction & Interpretation:**
-  - *Axes Conventions:* The dependent variable is always plotted on the $y$-axis. The independent variable with the most levels is placed on the $x$-axis. Cell means for the second independent variable are plotted and connected with lines (for continuous data) `(Slide 6)`.
-  - *Evaluating Effects:* Parallel lines indicate the absence of an interaction. Non-parallel (converging, diverging, or crossing) lines indicate an interaction. Main effects are evaluated by comparing the marginal means (averaging across levels) `(Slide 6)`.
-- **$2 \times 3$ Factorial Architecture & Statistical Mechanics:**
-  - Expanding to a $2 \times 3$ design incorporates an independent variable with three levels (e.g., Heavy Sleep Deprivation vs. Mild Sleep Deprivation vs. No Sleep Deprivation) crossed with a two-level variable (Caffeine vs. No Caffeine) `(Slide 13)`.
-  - **Hypothesis Testing via ANOVA:** A single two-way ANOVA tests three separate null hypotheses simultaneously:
-    1. $H_0: \mu_1 = \mu_2 = \mu_3$ (No main effect across columns/sleep deprivation levels) `(Slide 14)`.
-    2. $H_0: \mu_1 = \mu_2$ (No main effect across rows/caffeine levels) `(Slide 14)`.
-    3. $H_0$: There is no interaction between the independent variables `(Slide 14)`.
-  - **Statistical Efficiency & Type I Error Control:** A two-way ANOVA uses a single omnibus test structure ($F_{\text{column}}$, $F_{\text{row}}$, $F_{\text{interaction}}$), whereas evaluating an equivalent 6-group or 9-group matrix via individual experiments would require up to 9 separate $t$-tests `(Slide 14)`. Running multiple $t$-tests exponentially inflates the cumulative risk of a false alarm (Type I error) `(Slide 15)`. Note that an omnibus ANOVA only confirms the presence of effects; follow-up post-hoc tests are required to uncover specific cell contrasts `(Slide 15)`.
-- **Three-Factor Designs ($2 \times 2 \times 3$ Mixed Designs):**
-  - Incorporates three independent variables, which can be configured as entirely between-subjects, entirely within-subjects, or mixed designs (e.g., one within-group variable like sleep deprivation, and two between-group variables like caffeine and sex) `(Slides 16–17)`.
-  - **Subject Variables & Scientific Representation:** Utilizing sex as a between-group factor addresses historical methodological biases (such as the heavy reliance on male rodents in neuroscience and pharmacological research), preventing missed clinical and physiological discoveries—such as sex-specific pain inhibition circuits in regulatory T cells `(Slide 18)` (Midavaine et al., 2025; Beery, 2018; Puri et al., 2023).
+A 2 x 2 design crosses two independent variables with two levels each. The example measures reaction time (ms) in a feature search task, with caffeine (caffeine / no caffeine) crossed with sleep (sleep deprived / no sleep deprivation). Each cell holds a value of the dependent variable that may be affected by both independent variables. ([[COGS 14A Lecture 22 Slides.pdf#page=4|S4]])
 
-### Studying Change and Difference Over Time (Slides 19–25)
-- **The Challenge of Natural Systems:** Observing long-term changes in climatology, economics, social trends, and human development introduces massive numbers of uncontrolled variables and complex interactions, making controlled laboratory experiments impractical or ethically impossible `(Slide 19)`.
-- **Methodological Progression:** 
-  1. *Descriptive / Observational Studies:* Categorize nature with high ecological validity but no causal control, generating foundational hypotheses `(Slide 20)`.
-  2. *Quasi-Experiments:* Time-series studies that establish correlational relationships and specific hypotheses `(Slide 21)`.
-  3. *True Experiments & Interventions:* Lead to actionable interventions to improve human development and health `(Slide 21)`.
-- **Taxonomy of Temporal Research Designs:**
-  - **Cross-Sectional Studies:** Collect data at a single point in time across multiple age groups (between-group design) `(Slide 22)`. Highly cost-efficient with minimal logistical friction, but restricted to identifying *differences* rather than causal developmental *changes*, and highly vulnerable to *cohort effects* (differences arising from separate generational upbringings rather than aging) `(Slide 22)`.
-  - **Longitudinal Studies:** Collect data at multiple points in time from the same individuals (within-subjects design) `(Slide 23)`. Superior for tracking developmental *changes* and establishing causal processes, but highly resource-intensive, logistically complex, and vulnerable to participant attrition `(Slide 23)`.
-  - **Longitudinal Subtypes:**
-    - *Trend Studies:* Examine changes within the general population over time using different samples at each time point (e.g., censuses and polls) `(Slide 24)`.
-    - *Cohort Studies:* Track a specific, bounded population (e.g., individuals born in the year 2000 tested every 7 years) as a within-subjects design `(Slide 24)`.
-  - **Temporal Directionality:**
-    - *Prospective Research:* Begin with a sample and follow them forward in time `(Slide 25)`.
-    - *Retrospective Research:* Reconstruct past activities using archival records (military, religious, social security) or participant recall (subject to subjective memory errors) `(Slide 25)`.
+| | Sleep deprived | No sleep deprivation |
+| --- | --- | --- |
+| Caffeine | 1001 | 921 |
+| No caffeine | 1017 | 1005 |
 
-### Empirical Paradigms & Large-Scale Developmental Studies (Slides 28–39)
-- **The Seattle Longitudinal Study (SLS):**
-  - Initiated in 1956 by K. Warner Schaie as a cross-sectional study and expanded into a longitudinal design with successive cohort additions to track age-related cognitive trajectories and identify antecedents of cognitive decline and dementia `(Slides 28–29)`.
-  - *Dependent Measures (Repeated Measures):* Verbal comprehension (passive vocabulary), spatial orientation, inductive reasoning, numeric ability, perceptual speed, and verbal memory `(Slide 30)`.
-  - *Cross-Sectional vs. Longitudinal Divergence:* Cross-sectional data shows a premature, steep decline in cognitive factors starting around age 25 (except numeric and verbal abilities peaking in mid-life) `(Slide 31)`, whereas longitudinal tracking of the same individuals reveals vastly different stability patterns `(Slide 32)`. The mismatch proves the presence of strong *cohort effects* (generational differences in education, nutrition, and historical context) `(Slide 33)`.
-- **Modern Neurodevelopmental Imaging Consortia:**
-  - *PING (Pediatric Imaging, Neurocognition, and Genetics) Study:* Multi-site project coordinated via UCSD (Dr. Terry Jernigan) tracking neurodevelopmental histories, brain imaging, and genotypes of over 1,000 children (ages 3–20), alongside longitudinal tracking (PLING) of specific environmental interventions like music and martial arts training `(Slide 37)`.
-  - *ABCD (Adolescent Brain Cognitive Development) Study:* The largest long-term study of child health and brain development in the U.S., enrolling 11,800 children (ages 9–10) across 21 sites, tracking behavioral tests annually and high-resolution neuroimaging every two years over a 10-year span `(Slide 38)`.
+([[COGS 14A Lecture 22 Slides.pdf#page=4|S4]])
 
----
+Averaging across a row or column gives the **marginal means**. The column marginal means test the main effect of sleep, the row marginal means test the main effect of caffeine, and the individual cell (treatment combination) means reveal interactions. ([[COGS 14A Lecture 22 Slides.pdf#page=5|S5]])
 
-## 2. Key Terminology & Comparative Taxonomy
+| | Sleep deprived | No sleep deprivation | Marginal means |
+| --- | --- | --- | --- |
+| Caffeine | 1001 | 921 | 961 |
+| No caffeine | 1017 | 1005 | 1011 |
+| Marginal means | 1009 | 963 | |
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Factorial Design** | An experimental architecture combining two or more independent variables (factors) to evaluate individual main effects and interactive treatment combinations simultaneously within a single study. |
-| **Cell Mean** | The arithmetic mean of the dependent variable for a specific experimental condition representing the unique intersection of specific levels of all independent variables in a factorial matrix. |
-| **Marginal Mean** | The mean of the dependent variable for one level of an independent variable, averaged (collapsed) across all levels of the other independent variable(s), used to evaluate main effects. |
-| **Main Effect** | The independent, overall effect of a single independent variable on the dependent variable, ignoring the levels of any other independent variables. |
-| **Interaction Effect** | A condition in a factorial design where the effect of one independent variable on the dependent variable differs depending on the specific level of another independent variable. |
-| **Cross-Sectional Study** | A research design measuring data from multiple age groups (cohorts) at a single point in time to identify age-related *differences* using a between-groups framework. |
-| **Longitudinal Study** | A research design tracking the exact same individuals at multiple points in time to evaluate age-related *changes* using a within-subjects framework. |
-| **Cohort Effect** | Differences observed between age groups that are caused by distinct generational experiences (e.g., historical events, education quality, nutrition) rather than biological aging processes. |
-| **Trend Study** | A longitudinal research design that examines changes in the general population over time by sampling different individuals at each successive time point. |
-| **Prospective Research** | A temporal research strategy where a sample is established in the present and tracked forward over time to record emerging data and events. |
-| **Retrospective Research** | A temporal research strategy where researchers reconstruct past behaviors or medical trajectories using historical archival records or participant recall. |
+([[COGS 14A Lecture 22 Slides.pdf#page=5|S5]])
 
----
+> [!definition]
+> A **main effect** is a difference between the marginal means of one independent variable. An **interaction** shows up in the treatment combination (cell) means. ([[COGS 14A Lecture 22 Slides.pdf#page=5|S5]])
 
-## 3. Structural Architecture & Systems Dynamics
+## Graphing cell means
+
+Three rules for building (and reading) the graph of cell means: ([[COGS 14A Lecture 22 Slides.pdf#page=6|S6]])
+
+1. The dependent variable always goes on the y-axis.
+2. The independent variable with the most levels goes on the x-axis.
+3. The cell means for the second independent variable are plotted and connected with lines (for continuous data).
+
+Parallel lines indicate no interaction. To find main effects, average the two levels (for example caffeine and no caffeine) and see whether they differ, which means comparing marginal means. The graph does not start the y-axis at zero, and it is labeled as such. ([[COGS 14A Lecture 22 Slides.pdf#page=6|S6]])
 
 ```mermaid
-graph TD
-    A["Research Domain: Studying Change & Time"] --> B["Experimental Manipulation"]
-    A --> C["Observational / Developmental Tracking"]
-    
-    B --> D["Factorial Designs"]
-    D --> E["2 x 2 Factorial Matrix"]
-    D --> F["2 x 3 Factorial Matrix"]
-    D --> G["2 x 2 x 3 Mixed Factorial Design"]
-    
-    C --> H["Cross-Sectional Approach"]
-    C --> I["Longitudinal Approach"]
-    
-    H --> J["Between-Groups Design"]
-    H --> K["Identifies Age-Related Differences"]
-    H --> L["Vulnerable to Cohort Effects"]
-    
-    I --> M["Within-Subjects Design"]
-    I --> N["Identifies Age-Related Changes"]
-    I --> O["Subtypes: Trend & Cohort Studies"]
-    
-    O --> P["Prospective Tracking"]
-    O --> Q["Retrospective Reconstruction"]
+xychart-beta
+    title "Reaction time (ms) by sleep and caffeine"
+    x-axis ["Sleep deprived", "No sleep deprivation"]
+    y-axis "Reaction time (ms)" 860 --> 1040
+    line [1001, 921]
+    line [1017, 1005]
 ```
 
----
+First line: Caffeine (1001, 921). Second line: No caffeine (1017, 1005). Values are the cell means from the table. ([[COGS 14A Lecture 22 Slides.pdf#page=6|S6]], [[COGS 14A Lecture 22 Slides.pdf#page=4|S4]])
 
-## 4. Quantitative & Statistical Formalism
+Here the lines are not parallel: with caffeine the means are 1001 and 921, and without caffeine 1017 and 1005. Parallel lines would indicate no interaction. ([[COGS 14A Lecture 22 Slides.pdf#page=6|S6]])
 
-The omnibus evaluation of main effects and interaction terms in factorial designs (such as the $2 \times 3$ ANOVA) relies on variance-ratio $F$-statistics, contrasting systematic between-condition variance against unsystematic within-cell error variance:
+### Practice: what effects does a graph show?
 
-$$F_{\text{column}} = \frac{\text{Between Columns Variance}}{\text{Within Cells Variance}}$$
+Three progress checks ask what kind of effects a graph likely shows, without knowing the study. Each graph plots two lines (level one, level two) across group 1 and group 2. The options are: A. one main effect, B. two main effects, C. one interaction, D. one main effect and one interaction, E. two main effects and two interactions (the third check replaces E with "two main effects, one interaction"). ([[COGS 14A Lecture 22 Slides.pdf#page=7|S7]], [[COGS 14A Lecture 22 Slides.pdf#page=9|S9]], [[COGS 14A Lecture 22 Slides.pdf#page=11|S11]]; answers on [[COGS 14A Lecture 22 Slides.pdf#page=8|S8]], [[COGS 14A Lecture 22 Slides.pdf#page=10|S10]], [[COGS 14A Lecture 22 Slides.pdf#page=12|S12]])
 
-$$F_{\text{row}} = \frac{\text{Between Rows Variance}}{\text{Within Cells Variance}}$$
+> [!figure] Line graph: parallel lines that overlap, rising from group 1 to group 2
+> Level one and level two nearly coincide, both rising steeply from group 1 to group 2. The answer is A: both lines move in parallel, so there is no interaction, with differences by group but not by level. ([[COGS 14A Lecture 22 Slides.pdf#page=8|S8]])
 
-$$F_{\text{interaction}} = \frac{\text{Interaction Variance}}{\text{Within Cells Variance}}$$
+> [!figure] Line graph: parallel lines separated by a constant gap
+> Both lines rise from group 1 to group 2, with level two above level one at both groups. The answer is B: both lines move in parallel, so there is no interaction. One independent variable is not influencing the other. ([[COGS 14A Lecture 22 Slides.pdf#page=10|S10]])
 
----
+> [!figure] Line graph: one flat line and one steep line starting at the same point
+> The level one line stays nearly flat while the level two line rises sharply from about the same starting value at group 1. The answer is E, two main effects and one interaction, and the interaction may be driving the main effects here. ([[COGS 14A Lecture 22 Slides.pdf#page=12|S12]])
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+Parallel lines mean no interaction ([[COGS 14A Lecture 22 Slides.pdf#page=6|S6]], [[COGS 14A Lecture 22 Slides.pdf#page=8|S8]], [[COGS 14A Lecture 22 Slides.pdf#page=10|S10]]). Where would the marginal means be? ([[COGS 14A Lecture 22 Slides.pdf#page=9|S9]]) In the last graph, the interaction may be driving the main effects ([[COGS 14A Lecture 22 Slides.pdf#page=12|S12]]).
 
-> [!question] Drill 1: Factorial Graph Interpretation
-> > [!abstract] Scenario
-> > A researcher plots the cell means of a $2 \times 2$ factorial experiment on a line graph, placing Independent Variable 1 on the $x$-axis and plotting Independent Variable 2 as two separate lines. Upon inspection, the two lines representing Independent Variable 2 are perfectly parallel across both levels of Independent Variable 1. What does this indicate regarding statistical effects?
-> > 
-> > A. The graph shows a significant interaction effect and no main effects.
-> > B. The graph shows no interaction effect, though main effects may still be present.
-> > C. The graph indicates that the dependent variable was measured incorrectly.
-> > D. The graph proves the presence of two interactions and one main effect.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **B. The graph shows no interaction effect, though main effects may still be present.**
-> > **Explanation:** In factorial graphs, parallel lines indicate that the effect of one independent variable does not depend on the level of the other independent variable; hence, there is no interaction. However, main effects can still be evaluated independently by looking at whether the marginal means differ (i.e., whether the overall height of the lines or their averaged values differ across rows and columns).
+## More levels: the 2 x 3 design
 
----
+Adding a third level of sleep deprivation (heavy, mild, none) gives a 2 x 3 design with six groups. More levels allow more comparisons, and the design can be between- or within-subjects. ([[COGS 14A Lecture 22 Slides.pdf#page=13|S13]])
 
-> [!question] Drill 2: Cross-Sectional vs. Longitudinal Methodologies
-> > [!abstract] Scenario
-> > A developmental cognitive psychologist wishes to determine whether fluid intelligence declines with age. They recruit 100 participants from each of the following age brackets—20, 40, 60, and 80 years old—and administer a battery of cognitive tests on a single afternoon. What primary methodological limitation threatens the internal validity of this specific research design?
-> > 
-> > A. High participant attrition due to the multi-decade duration of the study.
-> > B. Severe practice effects caused by repeatedly taking the same cognitive test.
-> > C. Cohort effects, where generational differences in education and upbringing masquerade as age-related decline.
-> > D. Type II statistical errors resulting from an insufficient number of omnibus $F$-tests.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** **C. Cohort effects, where generational differences in education and upbringing masquerade as age-related decline.**
-> > **Explanation:** The scenario describes a cross-sectional study (collecting data from multiple age groups at a single point in time). While cost-efficient, cross-sectional designs cannot isolate true developmental changes within individuals over time; instead, differences between age groups frequently reflect generational (cohort) differences in schooling, nutrition, and environment rather than aging itself. Attrition and practice effects (options A and B) are specific vulnerabilities of longitudinal designs.
+| | Heavy sleep deprivation | Mild sleep deprivation | No sleep deprivation |
+| --- | --- | --- | --- |
+| Caffeine | 1221 | 1001 | 921 |
+| No caffeine | 1535 | 1017 | 1005 |
+
+([[COGS 14A Lecture 22 Slides.pdf#page=13|S13]])
+
+The statistical hypotheses, in terms of reaction times: ([[COGS 14A Lecture 22 Slides.pdf#page=14|S14]])
+
+- $H_0$: $\mu_1 = \mu_2 = \mu_3$ (no main effect due to columns: sleep deprivation). ([[COGS 14A Lecture 22 Slides.pdf#page=14|S14]])
+- $H_0$: $\mu_1 = \mu_2$ (no main effect due to rows: caffeine). ([[COGS 14A Lecture 22 Slides.pdf#page=14|S14]])
+- $H_0$: there is no interaction. ([[COGS 14A Lecture 22 Slides.pdf#page=14|S14]])
+- $H_1$: the null is false. This applies to all null hypotheses. ([[COGS 14A Lecture 22 Slides.pdf#page=14|S14]])
+
+One two-way ANOVA produces three F tests: ([[COGS 14A Lecture 22 Slides.pdf#page=14|S14]])
+
+$$F_{column} = \frac{Between\ columns}{Within\ cells} \qquad F_{row} = \frac{Between\ rows}{Within\ cells} \qquad F_{interaction} = \frac{Interaction}{Within\ cells}$$ ([[COGS 14A Lecture 22 Slides.pdf#page=14|S14]])
+
+Each $F$ is a between-source over within-cells ratio: $F_{column}$ tests the sleep-deprivation main effect, $F_{row}$ tests the caffeine main effect, and $F_{interaction}$ tests the interaction. No definition of how each between-source and the within-cells term are computed is given. ([[COGS 14A Lecture 22 Slides.pdf#page=14|S14]])
+
+### Why not run many t-tests?
+
+The same information from separate two-group experiments would take 9 t-tests. The 2 x 3 design examines 6 experimental groups at once and replaces 9 individual two-group experiments. Every extra test risks a false alarm, so more tests means more false alarms. ([[COGS 14A Lecture 22 Slides.pdf#page=14|S14]], [[COGS 14A Lecture 22 Slides.pdf#page=15|S15]])
+
+> [!warning] Common confusion
+> An ANOVA by itself does not uncover specific effects. It says that something differs, and other statistical tests are needed to locate which groups differ. ([[COGS 14A Lecture 22 Slides.pdf#page=15|S15]])
+
+## Three-factor designs
+
+A three-factor design has three independent variables, each with two or more levels, so it can test main effects and interactions. It can be between- or within-subjects and is analyzed with a three-factor (three-way) ANOVA. The example is a 2 x 2 x 3 design. ([[COGS 14A Lecture 22 Slides.pdf#page=16|S16]])
+
+In the **mixed** version, sleep deprivation is within-group, while caffeine and sex are between-group. It still requires a three-way ANOVA. ([[COGS 14A Lecture 22 Slides.pdf#page=17|S17]])
+
+| Men | Heavy sleep deprivation | Mild sleep deprivation | No sleep deprivation |
+| --- | --- | --- | --- |
+| Caffeine | 1221 | 1001 | 921 |
+| No Caffeine | 1535 | 1017 | 1005 |
+
+| Women | Heavy sleep deprivation | Mild sleep deprivation | No sleep deprivation |
+| --- | --- | --- | --- |
+| Caffeine | 1147 | 942 | 950 |
+| No Caffeine | 1529 | 1045 | 988 |
+
+([[COGS 14A Lecture 22 Slides.pdf#page=17|S17]])
+
+**Why separate men and women?** Explicit between-group comparisons with a subject variable can find potential differences. Neuroscience and other sciences, including basic pharmacological studies, have been biased toward male rodents, which has led to missed opportunities to find differences that may have important clinical effects. A pain inhibition circuit in regulatory T cells was recently found in female mice. ([[COGS 14A Lecture 22 Slides.pdf#page=18|S18]])
+
+## Why we need designs for studying change
+
+Researchers often want to observe changes in natural systems over time: climate, economics, market and social trends, human development, evolution. Two obstacles arise. ([[COGS 14A Lecture 22 Slides.pdf#page=19|S19]])
+
+- Differences emerging over long periods likely involve a huge number of variables that are hard to understand, as with interactions in high-order factorial designs.
+- Some variables can't be manipulated for practical or ethical reasons, making a controlled experiment very difficult.
+
+So the question becomes how to gather data in an ecologically valid way that begins to characterize relationships between events, in a correlational fashion, and starts generating testable hypotheses. ([[COGS 14A Lecture 22 Slides.pdf#page=19|S19]])
+
+The earliest answer is the **descriptive method**: categorizing nature by collecting specimens and directly observing its features. Its advantage is high ecological validity, since phenomena are observed in the real world rather than a laboratory, and it is important for generating ideas. Its disadvantages: no immediate attempt to understand cause and effect (though correlational methods may be used), and not everything can be observed. ([[COGS 14A Lecture 22 Slides.pdf#page=20|S20]])
+
+The working example is how cognitive abilities change with age, starting from assumptions (people may think more slowly or become more forgetful) but no specific hypotheses. The path runs from observational studies, which give descriptive information for later quasi-experiments (such as time-series studies), to quasi-experiments, which give specific relationships to test in controlled, true experiments, and ideally to interventions that improve lives as people age. These elements can be mixed in the same large study. ([[COGS 14A Lecture 22 Slides.pdf#page=21|S21]])
+
+## Cross-sectional vs. longitudinal studies
+
+| | Cross-sectional | Longitudinal |
+| --- | --- | --- |
+| What it does | Collects data at one point in time, often from many age groups | Collects data at multiple points in time |
+| Design | Between-group design (age as a subject variable) | Within-subjects design (time as an independent variable) |
+| Finds | Differences in groups | Patterns of change over a long period of development |
+| Advantages | Very cost-efficient (one sample period gives a lot of data); fewer logistics problems | Better for understanding causal processes; more in-depth understanding of complex behaviors and processes |
+| Disadvantages | Can only find group differences, with no causal explanation; cohort effects may emerge | Very expensive; logistically very difficult; attrition |
+
+([[COGS 14A Lecture 22 Slides.pdf#page=22|S22]], [[COGS 14A Lecture 22 Slides.pdf#page=23|S23]])
+
+> [!definition]
+> A **cohort effect** is a difference due to how the age groups developed separately, not to how they aged. ([[COGS 14A Lecture 22 Slides.pdf#page=22|S22]])
+
+Cross-sectional studies are excellent for exploratory and descriptive work. ([[COGS 14A Lecture 22 Slides.pdf#page=22|S22]])
+
+### Ways to run longitudinal studies
+
+- **Trend studies** examine changes within the general population over time. Census studies and polls are major examples. Different people may be involved at each time point. ([[COGS 14A Lecture 22 Slides.pdf#page=24|S24]])
+- **Cohort studies** examine a more specific population as those individuals change over time. For example, you could track people born in 2000 and give them memory tests every 7 years for 28 years. These are within-subjects designs. ([[COGS 14A Lecture 22 Slides.pdf#page=24|S24]])
+
+### Direction of time
+
+- **Prospective research** begins with a sample and follows them over time. ([[COGS 14A Lecture 22 Slides.pdf#page=25|S25]])
+- **Retrospective research** may go through old records (military, social security, religious groups, and so on) and reconstruct activities of cohorts over time. It could also ask participants to recall their past, which is more susceptible to subjective errors. ([[COGS 14A Lecture 22 Slides.pdf#page=25|S25]])
+
+### Check yourself
+
+A memory check asks: in general, ____ studies use between-groups designs and identify ____ thought to be due to age (options: longitudinal changes, longitudinal differences, cross-sectional changes, cross-sectional differences, none). The answer is D, cross-sectional and differences: cross-sectional designs collect data from many age groups (cohorts) at a single point in time, identifying differences between groups that may be due to age. ([[COGS 14A Lecture 22 Slides.pdf#page=26|S26]], [[COGS 14A Lecture 22 Slides.pdf#page=27|S27]])
+
+A second progress check describes 50-year-olds categorized as high risk for dementia, a similar low-risk comparison group, and health and cognitive information collected every two years for 20 years. Its labeled explanations: ([[COGS 14A Lecture 22 Slides.pdf#page=34|S34]], [[COGS 14A Lecture 22 Slides.pdf#page=35|S35]])
+
+- A quasi-experiment, because participants were not randomly assigned (multiple time series).
+- A longitudinal study, because individuals are tracked over time and changes, not just differences, can be noted.
+- A cohort study, because it started with a specific age group, so it is not cross-sectional.
+
+## The Seattle Longitudinal Study (SLS)
+
+The SLS began in 1956 as a cross-sectional study and continued as a longitudinal study. Its goal was to study age-related changes in a number of cognitive abilities and identify antecedents (causes?) of those changes. Noting trends might suggest interventions that improve performance or delay the onset of age-related pathologies such as dementia. ([[COGS 14A Lecture 22 Slides.pdf#page=28|S28]])
+
+Multiple cohorts, meaning groups of people within certain age ranges, were added over time. ([[COGS 14A Lecture 22 Slides.pdf#page=29|S29]])
+
+> [!figure] Table: SLS study waves from 1956 to 1998
+> Columns are the waves (1956, 1963, 1970, 1977, 1984, 1991, 1998), and each wave lists the samples tested, labeled S for sample and T for time of measurement, with sample sizes. Early samples reappear in later waves, and new samples are added at each wave. ([[COGS 14A Lecture 22 Slides.pdf#page=29|S29]])
+
+The study measured six cognitive abilities, so many dependent measures were tracked over time in a repeated measures design: ([[COGS 14A Lecture 22 Slides.pdf#page=30|S30]])
+
+| Ability | What it covers |
+| --- | --- |
+| Verbal comprehension | Passive vocabulary |
+| Spatial orientation | Visualize and manipulate spatial configurations |
+| Inductive reasoning | Understand novel concepts and planning |
+| Numeric ability | Work with numerical relationships and numbers |
+| Perceptual speed | Visual perception during search tasks |
+| Verbal memory | Memory for lists |
+
+### Differences versus changes
+
+> [!figure] Line graph: age-related differences, cross-sectional data
+> Mean T-scores for six abilities are plotted against age (25 to 81). Most abilities decline gradually starting at age 25, while numeric and verbal abilities appear to improve until mid-life. ([[COGS 14A Lecture 22 Slides.pdf#page=31|S31]])
+
+> [!figure] Line graph: age-related changes, longitudinal data
+> Mean T-scores for the same abilities are plotted against age (25 to 88) for the total sample, tracking the same individuals over time. A different pattern emerges: the pattern differs from the cross-sectional graph, with red arrows marking the end-points at the oldest ages. ([[COGS 14A Lecture 22 Slides.pdf#page=32|S32]])
+
+The mismatch between the two analyses is due to cohort effects: people of different generations have different abilities at the same age. Different experiences by cohort, such as education, nutrition and history effects, lead to differences in ability. ([[COGS 14A Lecture 22 Slides.pdf#page=33|S33]])
+
+> [!warning] Common confusion
+> Differences (cross-sectional) are not changes (longitudinal). A cross-sectional group difference can reflect generation rather than aging. ([[COGS 14A Lecture 22 Slides.pdf#page=33|S33]])
+
+## Age-related brain differences and changes
+
+Past research suggests different brain regions show different patterns of gray matter volume loss. This is cross-sectional data, and most studies you will hear about regarding aging are cross-sectional. ([[COGS 14A Lecture 22 Slides.pdf#page=36|S36]])
+
+> [!figure] Scatterplots: adjusted volume against age in three brain regions
+> Three panels (lateral prefrontal cortex, primary visual cortex, hippocampus) plot adjusted volume (cm3) against age in years, each with a fitted line. The regions show different patterns of decline with age. ([[COGS 14A Lecture 22 Slides.pdf#page=36|S36]])
+
+Two large longitudinal projects illustrate the approach: ([[COGS 14A Lecture 22 Slides.pdf#page=37|S37]], [[COGS 14A Lecture 22 Slides.pdf#page=38|S38]])
+
+| | PING | ABCD |
+| --- | --- | --- |
+| Full name | Pediatric Imaging, Neurocognition, and Genetics | Adolescent Brain Cognitive Development |
+| Scope | Multi-site; neurodevelopmental histories, mental and emotional health, brain imaging and genotypes for over 1,000 children aged 3 to 20 | Largest long-term study of brain development and child health in the US; 21 sites; 11,800 children aged 9-10 |
+| Follow-up | A longitudinal study (PLING) examined how experiences like music training and martial arts training affect brain development over time | Participants followed for 10 years; behavioral testing and interviews semi-annually and annually; high resolution MRI every two years |
+| Data | Shared with other researchers to investigate development and treatment of mental disorders, addictions, and academic problems | Shared (minus personally identifying information) with researchers worldwide |
+
+## Know for the exam
+
+- [ ] Compute and compare row and column marginal means in a 2 x 2 table, and say which are main effects ([[COGS 14A Lecture 22 Slides.pdf#page=5|S5]])
+- [ ] Build and read a graph of cell means: DV on the y-axis, variable with most levels on the x-axis, parallel lines mean no interaction ([[COGS 14A Lecture 22 Slides.pdf#page=6|S6]])
+- [ ] Classify a graph as showing main effects and/or an interaction, remembering that an interaction may drive apparent main effects ([[COGS 14A Lecture 22 Slides.pdf#page=12|S12]])
+- [ ] State the three null hypotheses and three F ratios of a two-way ANOVA ([[COGS 14A Lecture 22 Slides.pdf#page=14|S14]])
+- [ ] Explain why one factorial design beats many t-tests, and why ANOVA alone doesn't locate specific effects ([[COGS 14A Lecture 22 Slides.pdf#page=15|S15]])
+- [ ] Describe three-factor and mixed designs and why sex is included as a subject variable ([[COGS 14A Lecture 22 Slides.pdf#page=17|S17]], [[COGS 14A Lecture 22 Slides.pdf#page=18|S18]])
+- [ ] Compare cross-sectional and longitudinal studies: design, what each finds, advantages, disadvantages ([[COGS 14A Lecture 22 Slides.pdf#page=22|S22]], [[COGS 14A Lecture 22 Slides.pdf#page=23|S23]])
+- [ ] Distinguish trend from cohort studies and prospective from retrospective research ([[COGS 14A Lecture 22 Slides.pdf#page=24|S24]], [[COGS 14A Lecture 22 Slides.pdf#page=25|S25]])
+- [ ] Explain cohort effects and why SLS cross-sectional and longitudinal results differ ([[COGS 14A Lecture 22 Slides.pdf#page=33|S33]])
