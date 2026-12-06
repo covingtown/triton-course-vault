@@ -282,4 +282,12 @@ main.report-page .meta { margin-bottom: 1.2rem; }
 /* ---------- course page: left sidebar (shares the guide's contents styling) ---------- */
 .guide-wrap main.course { padding-top: 1.2rem; }
 main.course h2#lectures { margin-top: 1.6rem; }
-aside .toc li.l3 a { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.glossary { margin-top: 2.5rem; }
+.glossary h2 { margin-bottom: .2rem; }
+.glossary .hint { color: var(--muted); font-size: .88rem; margin: 0 0 .8rem; }
+.glossary dl { margin: 0; }
+.glossary dt { font-weight: 600; padding-top: .7rem; border-top: 1px solid var(--border); }
+.glossary dd { margin: .2rem 0 .7rem; line-height: 1.5; }
+.glossary dd p { margin: 0; }
+.glossary .glec { display: block; margin-top: .2rem; font-size: .84rem; }
+.glossary .glec a { color: var(--muted); }

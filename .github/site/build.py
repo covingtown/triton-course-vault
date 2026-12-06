@@ -526,6 +526,57 @@ def course_readings(courses, texts, sources):
         c["readings"] = [(apa[n], lecture_list(labels)) for n, labels in items]
 
 
+GLOSS_CITE = re.compile(r"\s*\((?:[^()]*?\[\[[^\]]+\]\][^()]*?)+\)|\s*\[\[[^\]]+\]\]|[ \t]*%%.*?%%", re.S)
+
+
+def glossary_entries(text):
+    """(term, definition) pairs from a guide, by rule, no model: titled definition callouts,
+    untitled ones that open with "**Term**: …" (or a short "Term: …"), and "| Term | Meaning |" tables."""
+    text = re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)
+    out = []
+    for m in re.finditer(r"^> \[!definition\][+-]?[ \t]*(.*)\n((?:>.*\n?)+)", text, re.M):
+        title = m.group(1).strip()
+        body = re.sub(r"^> ?", "", m.group(2), flags=re.M).strip().split("\n\n")[0].replace("\n", " ")
+        if title:
+            out.append((title, body))
+            continue
+        lead = re.match(r"((?:\*\*[^*]+\*\*[^:*]{0,15}){1,3}|[A-Z][^:.()$]{1,50}):\s+(.+)", body)
+        if lead and (lead.group(1).startswith("**") or len(lead.group(1).split()) <= 5):
+            out.append((lead.group(1), lead.group(2)))
+    for m in re.finditer(r"^\|\s*Term\s*\|\s*(?:Meaning|Definition)\s*\|\s*\n\|[-:| ]+\|\s*\n((?:\|.*\n?)+)", text, re.M):
+        for row in m.group(1).splitlines():
+            cells = [c.strip() for c in re.split(r"(?<!\\)\|", row.strip().strip("|"))]
+            if len(cells) >= 2 and cells[0] and cells[1]:
+                out.append((cells[0], cells[1]))
+    clean = lambda x: re.sub(r"\s+", " ", GLOSS_CITE.sub("", x)).strip()
+    res = []
+    for t, d in out:
+        t = re.sub(r"[*_`]", "", clean(t)).strip(" :")
+        d = clean(d)
+        d = d[0].upper() + d[1:] if d else d
+        if t and d and len(t) <= 80:
+            res.append((t, d if d.endswith((".", "?", "!", ")", "$")) else d + "."))
+    return res
+
+
+def course_glossary(c, texts):
+    """Alphabetical glossary for a course page, each term linked to the lectures that define it."""
+    dest = out_path(c["hub"])
+    terms = collections.OrderedDict()
+    for g in c["guides"]:
+        for t, d in glossary_entries(texts[g["rel"]]):
+            e = terms.setdefault(t.lower(), {"term": t, "def": d, "lec": []})
+            if g["label"] not in [l for l, _ in e["lec"]]:
+                e["lec"].append((g["label"], rel_url(dest, out_path(g["rel"]))))
+    if not terms:
+        return ""
+    md = []
+    for e in sorted(terms.values(), key=lambda e: e["term"].lower().lstrip("\"'(")):
+        links = ", ".join(f"[{l}]({u.replace(' ', '%20')})" for l, u in e["lec"])
+        md.append(f'{e["term"]}\n\n:   {e["def"]} <span class="glec">{links}</span>\n')
+    return render("\n".join(md))
+
+
 def lecture_list(labels):
     """["Lecture 01", "Lecture 02", "Lecture 03", "Lecture 05"] -> ["Lectures 01–03, 05"]."""
     nums = [re.fullmatch(r"Lecture (\d+)", l) for l in labels]
@@ -566,12 +617,16 @@ def course_page(c):
     else:
         out.append('<p class="hint">No listed readings for this course.</p>')
     out.append("</section>")
-    # Left sidebar, styled like a guide's contents: each lecture's guide, then the readings.
-    lecs = "".join(f'<li class="l3"><a href="{rel_url(dest, out_path(g["rel"]))}" title="{esc(g["title"])}">'
-                   f'{esc(g["label"])}{": " + esc(g["title"]) if g["title"] else ""}</a></li>' for g in c["guides"])
+    gl = c.get("glossary", "")
+    out.append('<section class="glossary"><h2 id="glossary">Glossary</h2>')
+    out.append('<p class="hint">Terms defined in this course\'s study guides, with the lectures that define them.</p>'
+               + gl if gl else '<p class="hint">No glossary terms found in this course\'s guides yet.</p>')
+    out.append("</section>")
+    # Left sidebar, like a guide's contents: the page's own headings.
     side = ('<details class="toc" open><summary>Contents</summary><ol>'
-            f'<li class="l2"><a href="#lectures">Lectures</a></li>{lecs}'
-            '<li class="l2"><a href="#readings">Assigned readings</a></li></ol></details>')
+            '<li class="l2"><a href="#lectures">Lectures</a></li>'
+            '<li class="l2"><a href="#readings">Assigned readings</a></li>'
+            '<li class="l2"><a href="#glossary">Glossary</a></li></ol></details>')
     crumbs = crumbs_html(dest, [("Courses", "index.html"), (c["code"], None)], "crumbs side-crumbs")
     page(dest, f'{c["code"]}: {c["title"]}',
          f'<div class="guide-wrap"><aside><div class="side">{crumbs}{side}</div></aside>'
@@ -741,6 +796,8 @@ def main():
             words = len(re.findall(r"\w+", strip_tags(g["body"])))
             g["minutes"] = max(1, round(words / 230))
     course_readings(courses, texts, sources)
+    for c in courses.values():
+        c["glossary"] = course_glossary(c, texts)
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
     os.makedirs(OUT)
