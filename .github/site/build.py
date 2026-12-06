@@ -500,7 +500,11 @@ def home(courses, texts, pages, dates):
     data = graph_data(courses, texts, pages)
     open(os.path.join(OUT, "graph.json"), "w", encoding="utf-8").write(data)
     graph = (f'<canvas id="graph" data-src="graph.json?v={hashlib.sha1(data.encode()).hexdigest()[:10]}" aria-hidden="true"></canvas>'
-             '<div id="graph-tip" hidden></div>')
+             '<div id="graph-tip" hidden></div>'
+             '<div class="graph-controls" role="group" aria-label="Graph view">'
+             '<button type="button" id="graph-in" aria-label="Zoom in" title="Zoom in">+</button>'
+             '<button type="button" id="graph-out" aria-label="Zoom out" title="Zoom out">−</button>'
+             '<button type="button" id="graph-reset" disabled>Reset view</button></div>')
     page("index.html", SITE, f'<main class="home stage">{graph}{hero}{rec}</main>'
          f'<script defer src="graph.js?v={asset_version()}"></script>', "home")
     page("courses.html", "Courses", f'<main class="home">{"".join(cards)}</main>', "home")

@@ -1,5 +1,6 @@
 // Home page background: the vault as a slowly turning 3D network (school, departments,
-// courses, lectures). Data comes from graph.json, written by build.py. No libraries.
+// courses, lectures). Signals travel up it, and it can be dragged and zoomed.
+// Data comes from graph.json, written by build.py. No libraries.
 (function () {
   var canvas = document.getElementById("graph");
   if (!canvas) return;
@@ -9,11 +10,18 @@
   var still = calm || matchMedia("(max-width: 700px), (pointer: coarse)").matches;
   var RADIUS = [9, 7, 5, 2.6], REST = [0, 120, 110, 75];  // by kind: school, department, course, lecture
   var nodes, edges, W = 0, H = 0, raf = 0, last = 0, hover = null;
-  var angle = .6, born = 0, rxz = 1, ex = 1, ey = 1, grown = still;
+  var HOME = { angle: .6, tilt: 0, zoom: 1, panX: 0, panY: 0 };
+  var tilt = 0, zoom = 1, panX = 0, panY = 0, pulses = [], fired = 0, glow = null, glowColor = "";
+  var drag = null, touches = {}, moved = false, reset = document.getElementById("graph-reset");
+  var angle = HOME.angle, born = 0, rxz = 1, ex = 1, ey = 1, grown = still;
 
   fetch(canvas.dataset.src).then(function (r) { return r.json(); }).then(function (g) {
     nodes = g.nodes;
     edges = g.edges.map(function (e) { return [nodes[e[0]], nodes[e[1]]]; });
+    edges.forEach(function (e, i) {
+      if (e[0].kind < e[1].kind) { e[1].up = e[0]; e[1].link = e; }  // the parent: school, department or course
+      e.bend = (i % 2 ? 1 : -1) * (.08 + (i % 5) * .02);
+    });
     layout3d();
     size();
     draw(0);
@@ -74,43 +82,123 @@
 
   // Turn around the vertical axis and project with a little perspective.
   function project(t) {
-    var c = Math.cos(angle), s = Math.sin(angle);
+    var c = Math.cos(angle), s = Math.sin(angle), ct = Math.cos(tilt), st = Math.sin(tilt);
     var k = Math.min((W / 2 - 14) / ex, (H / 2 - 14) / ey), far = rxz * 4;
     nodes.forEach(function (n) {
-      var x = n.x * c - n.z * s, z = n.x * s + n.z * c, p = far / (far + z);
-      n.sx = W / 2 + x * k * p; n.sy = H / 2 + n.y * k * p; n.p = p;
+      var x = n.x * c - n.z * s, z0 = n.x * s + n.z * c;
+      var y = n.y * ct - z0 * st, z = n.y * st + z0 * ct, p = far / Math.max(far + z, far * .3);
+      n.sx = W / 2 + panX + x * k * zoom * p; n.sy = H / 2 + panY + y * k * zoom * p; n.p = p;
       n.near = Math.max(0, Math.min(1, .5 - z / (2 * rxz)));  // 0 at the back, 1 at the front
       n.show = grown ? 1 : Math.max(0, Math.min(1, (t - born - n.at) / 600));
     });
   }
 
+  // A link is a gentle curve; this is its control point.
+  function bend(e) {
+    var a = e[0], b = e[1];
+    return [(a.sx + b.sx) / 2 - (b.sy - a.sy) * e.bend, (a.sy + b.sy) / 2 + (b.sx - a.sx) * e.bend];
+  }
+  function along(a, m, b, u) {
+    var v = 1 - u;
+    return [v * v * a.sx + 2 * v * u * m[0] + u * u * b.sx, v * v * a.sy + 2 * v * u * m[1] + u * u * b.sy];
+  }
+
+  // A soft halo, drawn once per color and stamped behind nodes and signals.
+  function halo(color) {
+    if (color === glowColor) return;
+    glowColor = color;
+    glow = document.createElement("canvas");
+    glow.width = glow.height = 64;
+    var g = glow.getContext("2d");
+    g.fillStyle = color; g.fillRect(0, 0, 64, 64);
+    var fade = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+    fade.addColorStop(0, "rgba(0,0,0,.6)"); fade.addColorStop(1, "rgba(0,0,0,0)");
+    g.globalCompositeOperation = "destination-in"; g.fillStyle = fade; g.fillRect(0, 0, 64, 64);
+  }
+  function stamp(x, y, r, alpha) {
+    ctx.globalAlpha = alpha; ctx.drawImage(glow, x - r, y - r, 2 * r, 2 * r);
+  }
+
+  // The route from a node up to its school.
+  function route(n) {
+    var r = [];
+    for (; n; n = n.up) r.push(n);
+    return r;
+  }
+
   function draw(t) {
-    var color = getComputedStyle(document.documentElement).getPropertyValue("--accent").trim();
+    var style = getComputedStyle(document.documentElement);
+    var color = style.getPropertyValue("--accent").trim();
+    var path = hover ? route(hover) : [];
+    halo(color);
     project(t);
     ctx.clearRect(0, 0, W, H);
     ctx.strokeStyle = ctx.fillStyle = color;
-    ctx.lineWidth = 1;
     edges.forEach(function (e) {
       var a = e[0], b = e[1], g = b.show;  // a link reaches out from its parent as the child appears
       if (!g) return;
-      ctx.globalAlpha = hover === a || hover === b ? .8 : .08 + .22 * (a.near + b.near) / 2;
+      var lit = path.indexOf(b) >= 0 && b.up === a;
+      ctx.lineWidth = lit ? 2.2 : 1;
+      ctx.globalAlpha = lit ? 1 : hover === a || hover === b ? .6 : .08 + .22 * (a.near + b.near) / 2;
+      var m = bend(e);
       ctx.beginPath(); ctx.moveTo(a.sx, a.sy);
-      ctx.lineTo(a.sx + (b.sx - a.sx) * g, a.sy + (b.sy - a.sy) * g); ctx.stroke();
+      // The first g of the curve.
+      var end = along(a, m, b, g);
+      ctx.quadraticCurveTo(a.sx + (m[0] - a.sx) * g, a.sy + (m[1] - a.sy) * g, end[0], end[1]);
+      ctx.stroke();
     });
     nodes.forEach(function (n) {
-      ctx.globalAlpha = (n === hover ? 1 : .18 + .55 * n.near) * n.show;
-      ctx.beginPath(); ctx.arc(n.sx, n.sy, RADIUS[n.kind] * n.p + (n === hover ? 2 : 0), 0, 6.283); ctx.fill();
+      if (!n.show) return;
+      var lit = path.indexOf(n) >= 0;
+      var r = RADIUS[n.kind] * n.p * Math.sqrt(zoom);
+      var flash = n.flash ? Math.max(0, 1 - (t - n.flash) / 500) : 0;  // a signal just arrived
+      stamp(n.sx, n.sy, r * (3 + 2 * flash), (lit ? .9 : .15 + .35 * n.near + .5 * flash) * n.show);
+      ctx.globalAlpha = (lit ? 1 : .18 + .55 * n.near) * n.show;
+      ctx.beginPath(); ctx.arc(n.sx, n.sy, r + (lit ? 2 : 0), 0, 6.283); ctx.fill();
+    });
+    pulses.forEach(function (s) {
+      var b = s.node, at = along(b.up, bend(b.link), b, 1 - s.u);
+      stamp(at[0], at[1], 11, .9);
+      ctx.globalAlpha = .95;
+      ctx.beginPath(); ctx.arc(at[0], at[1], 2.2, 0, 6.283); ctx.fill();
+    });
+    // Names along the lit route (the hovered node itself has the tooltip).
+    ctx.font = "600 12px -apple-system, BlinkMacSystemFont, sans-serif";
+    ctx.lineWidth = 3; ctx.lineJoin = "round";
+    path.slice(1).forEach(function (n) {
+      var name = n.kind === 2 ? n.label.split(":")[0] : n.label, x = n.sx + 10, y = n.sy + 4;
+      ctx.globalAlpha = 1;
+      ctx.strokeStyle = style.getPropertyValue("--bg").trim(); ctx.strokeText(name, x, y);
+      ctx.fillStyle = style.getPropertyValue("--fg").trim(); ctx.fillText(name, x, y);
     });
     ctx.globalAlpha = 1;
+  }
+
+  // Signals: now and then one starts at a lecture and climbs to the school.
+  function signals(t, dt) {
+    if (grown && t - fired > 450) {
+      var leaves = nodes.filter(function (n) { return n.kind === 3 && n.up; });
+      var n = leaves[Math.floor(Math.random() * leaves.length)];
+      if (n) pulses.push({ node: n, u: 0 });
+      fired = t;
+    }
+    pulses = pulses.filter(function (s) {
+      s.u += dt / 700;
+      if (s.u < 1) return true;
+      s.node = s.node.up; s.node.flash = t; s.u = 0;
+      return !!s.node.up;
+    });
   }
 
   function frame(t) {
     raf = requestAnimationFrame(frame);
     if (!born) born = t;
     if (t - last < 33) return;  // about 30 frames a second
-    if (!hover) angle += Math.min(t - last, 100) * .00004;  // a full turn in about 2.5 minutes
+    var dt = Math.min(t - last, 100);
+    if (!hover && !drag) angle += dt * .00004;  // a full turn in about 2.5 minutes
     last = t;
     if (t - born > 3000) grown = true;
+    signals(t, dt);
     draw(t);
   }
   function start() { if (!still && !raf && !document.hidden) raf = requestAnimationFrame(frame); }
@@ -127,9 +215,71 @@
   new MutationObserver(function () { if (nodes) draw(last); })
     .observe(document.documentElement, { attributes: true });
 
+  // Dragging turns and tilts, the wheel or a pinch zooms toward the pointer, and Reset
+  // puts the view back. These are the reader's own moves, so they work when still too.
+  function redraw() { if (nodes && !raf) draw(last); }
+  function changed() { reset.disabled = false; setHover(null); redraw(); }
+  function zoomBy(f, x, y) {
+    var z = Math.max(.6, Math.min(5, zoom * f));
+    f = z / zoom; zoom = z;
+    panX = x - (x - panX) * f; panY = y - (y - panY) * f;  // x, y: from the middle of the canvas
+    changed();
+  }
+  function fromMiddle(e) {
+    var r = canvas.getBoundingClientRect();
+    return [e.clientX - r.left - W / 2, e.clientY - r.top - H / 2];
+  }
+  function spread() {
+    var p = Object.keys(touches).map(function (i) { return touches[i]; });
+    return p.length < 2 ? 0 : Math.hypot(p[0].clientX - p[1].clientX, p[0].clientY - p[1].clientY);
+  }
+  var stage = canvas.parentNode;
+  stage.addEventListener("pointerdown", function (e) {
+    moved = false;
+    if (e.button || e.target.closest(FRONT)) return;
+    touches[e.pointerId] = e;
+    drag = { x: e.clientX, y: e.clientY };
+  });
+  addEventListener("pointermove", function (e) {
+    if (!drag || !touches[e.pointerId]) return;
+    var before = spread();
+    touches[e.pointerId] = e;
+    if (before) {
+      moved = true;
+      var at = fromMiddle(e);
+      zoomBy(spread() / before, at[0], at[1]);
+      return;
+    }
+    var dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+    if (!moved && Math.hypot(dx, dy) < 5) return;  // a click, not a drag
+    moved = true;
+    angle -= dx * .006;
+    tilt = Math.max(-1.3, Math.min(1.3, tilt - dy * .006));
+    drag = { x: e.clientX, y: e.clientY };
+    changed();
+  });
+  function release(e) {
+    delete touches[e.pointerId];
+    var left = Object.keys(touches)[0];
+    drag = left ? { x: touches[left].clientX, y: touches[left].clientY } : null;
+  }
+  addEventListener("pointerup", release);
+  addEventListener("pointercancel", release);
+  stage.addEventListener("wheel", function (e) {
+    e.preventDefault();
+    var at = fromMiddle(e);
+    zoomBy(Math.exp(-e.deltaY * .0015), at[0], at[1]);
+  }, { passive: false });
+  document.getElementById("graph-in").addEventListener("click", function () { zoomBy(1.3, 0, 0); });
+  document.getElementById("graph-out").addEventListener("click", function () { zoomBy(1 / 1.3, 0, 0); });
+  reset.addEventListener("click", function () {
+    angle = HOME.angle; tilt = HOME.tilt; zoom = HOME.zoom; panX = HOME.panX; panY = HOME.panY;
+    reset.disabled = true; redraw();
+  });
+
   // The canvas sits behind the page, so pointer events are read from the document and
   // ignored over anything in front of it.
-  var FRONT = "a, button, input, summary, nav, header, footer, h1, h2, p, li, .stats span";
+  var FRONT = "a, button, input, summary, nav, header, footer, h1, h2, p, li, .stats span, .recent, .graph-controls";
   function nodeAt(e) {
     if (!nodes || e.target.closest(FRONT)) return null;
     var r = canvas.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
@@ -148,16 +298,17 @@
     if (n) {
       tip.textContent = n.label;
       tip.style.left = Math.max(8, Math.min(n.sx + canvas.getBoundingClientRect().left + 12, W - tip.offsetWidth - 8)) + "px";
-      tip.style.top = (n.sy + canvas.getBoundingClientRect().top - 12) + "px";
+      tip.style.top = (n.sy + canvas.getBoundingClientRect().top + 14) + "px";
     }
-    if (still && nodes) draw(last);
+    redraw();
   }
   document.addEventListener("pointermove", function (e) {
+    if (drag && moved) return;
     var n = nodeAt(e);
     if (n !== hover) setHover(n);
   });
   document.addEventListener("click", function (e) {
-    var n = nodeAt(e);
+    var n = !moved && nodeAt(e);
     if (!n) return;
     if (e.metaKey || e.ctrlKey) window.open(n.url); else location.href = n.url;
   });
