@@ -192,9 +192,10 @@
     var ui = new PagefindUI({
       element: "#pagefind", showSubResults: true, showImages: false, highlightParam: "highlight",
       translations: { placeholder: course ? "Search " + course : "Search every study guide" },
-      // Results show the term (quarter) after the title.
+      // Results show the school and term (quarter) after the title.
       processResult: function (r) {
-        if (r.meta && r.meta.term) r.meta.title = r.meta.title + " · " + r.meta.term;
+        var m = r.meta || {}, extra = [m.school, m.term].filter(Boolean).join(" · ");
+        if (extra) r.meta.title = r.meta.title + " · " + extra;
         return r;
       }
     });

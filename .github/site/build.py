@@ -71,10 +71,12 @@ def rel_url(frm, to):
 
 
 def last_updated(files):
-    """Date of the last commit that touched each file (YYYY-MM-DD)."""
+    """Time of the last commit that touched each file (Pacific time, YYYY-MM-DDTHH:MM:SS, so
+    same-day updates sort by time; the first 10 characters are the date)."""
     try:
-        out = subprocess.run(["git", "-c", "core.quotepath=off", "log", "--format=%x00%cs", "--name-only"],
-                             cwd=ROOT, capture_output=True, check=True).stdout.decode()
+        out = subprocess.run(["git", "-c", "core.quotepath=off", "log", "--date=format-local:%Y-%m-%dT%H:%M:%S",
+                              "--format=%x00%cd", "--name-only"],
+                             cwd=ROOT, env={**os.environ, "TZ": "America/Los_Angeles"}, capture_output=True, check=True).stdout.decode()
     except (OSError, subprocess.CalledProcessError):
         return {}
     seen, date = {}, None
@@ -386,7 +388,7 @@ def crumbs_html(dest, items, cls="crumbs"):
     parts = []
     for label, target in items:
         parts.append(f'<a href="{rel_url(dest, target)}">{esc(label)}</a>' if target
-                     else f'<span aria-current="page">{esc(label)}</span>')
+                     else f'<a href="{quote(os.path.basename(dest))}" aria-current="page">{esc(label)}</a>')
     sep = '<span class="sep" aria-hidden="true">›</span>'
     return f'<nav class="{cls}" aria-label="Breadcrumb">{sep.join(parts)}</nav>'
 
@@ -428,12 +430,12 @@ is a page in the assigned reading.</p>
 Each course page shows the quarter its guides were written in; content can change from one quarter to the next.</p>
 </div>
 </section>"""
-    recent = sorted((g for g in guides if dates.get(g["rel"])), key=lambda g: dates[g["rel"]], reverse=True)[:5]
+    recent = sorted((g for g in guides if dates.get(g["rel"])), key=lambda g: (dates[g["rel"]], natural(g["rel"])), reverse=True)[:5]
     rec = ""
     if recent:
         items = "".join(
             f'<li><a href="{rel_url("index.html", out_path(g["rel"]))}"><span class="code">{esc(g["course"])}</span> '
-            f'{esc(g["label"])}: {esc(g["title"])}</a><span class="date">Updated {esc(dates[g["rel"]])}</span></li>'
+            f'{esc(g["label"])}: {esc(g["title"])}</a><span class="date">Updated {esc(dates[g["rel"]][:10])}</span></li>'
             for g in recent)
         rec = f'<section class="recent"><h2>Recently updated</h2><ul>{items}</ul></section>'
     cards = ['<section id="courses"><div class="courses-head"><h2>Courses</h2>'
@@ -693,7 +695,7 @@ def guide_page(c, i, texts, pages, dates):
     # course and lecture as a small line above, the topic as the title, then course name and length.
     body = re.sub(r"<h1[^>]*>.*?</h1>", "", body, count=1, flags=re.S)
     course_url = rel_url(dest, out_path(c["hub"]))
-    meta = " · ".join(x for x in (esc(c["title"]), esc(c["quarter"]), f'{g["minutes"]} min read') if x)
+    meta = " · ".join(x for x in (esc(c["title"]), esc(c["school"]), esc(c["quarter"]), f'{g["minutes"]} min read') if x)
     head = (f'<header class="guide-head"><p class="eyebrow" data-pagefind-ignore><a href="{course_url}">{esc(c["code"])}</a>'
             f'<span class="sep" aria-hidden="true">·</span><span>{esc(g["label"])}</span></p>'
             f'<h1>{esc(g["title"] or strip_tags(g["h1"]))}</h1><p class="gmeta" data-pagefind-ignore>{meta}</p></header>')
@@ -704,6 +706,7 @@ def guide_page(c, i, texts, pages, dates):
                f'<main class="guide" data-pagefind-body>'
                # Search filters and the term shown in results (one hidden span each, so commas in values are safe).
                f'<span data-pagefind-filter="school" hidden>{esc(c["school"])}</span>'
+               f'<span data-pagefind-meta="school" hidden>{esc(c["school"])}</span>'
                f'<span data-pagefind-filter="department" hidden>{esc(c["dept"])}</span>'
                f'<span data-pagefind-filter="course" hidden>{esc(c["code"])}</span>'
                + (f'<span data-pagefind-filter="term" hidden>{esc(c["quarter"])}</span>'
@@ -713,7 +716,7 @@ def guide_page(c, i, texts, pages, dates):
                f'{head}{tools}{CITE_NOTE}{body}<nav class="pager">{"".join(nav)}</nav></main></div>')
     root = rel_url(dest, "index.html")[: -len("index.html")]
     content += HIGHLIGHT.replace("{root}", root)
-    page(dest, strip_tags(g["h1"]), content, "guide", "", MATH_HEAD, dates.get(g["rel"]) or "",
+    page(dest, strip_tags(g["h1"]), content, "guide", "", MATH_HEAD, (dates.get(g["rel"]) or "")[:10],
          desc=g.get("preview") or BLURB)
 
 
@@ -740,8 +743,7 @@ def report_page():
 <button type="submit">Continue on GitHub</button>
 <p class="hint">GitHub opens with your report filled in; review it and click <b>Create</b>. You need a free GitHub account to file it.</p>
 </form>"""
-    page("report.html", "Report a problem", f'<main class="doc report-page">{body}</main>', "doc",
-         [("Courses", "index.html"), ("Report a problem", None)])
+    page("report.html", "Report a problem", f'<main class="doc report-page">{body}</main>', "doc")
 
 
 def settings_page():
@@ -769,16 +771,14 @@ The first component captures the most variance, and each later one captures the 
 <p class="hint">Ticked items in the guides' "Know for the exam" checklists are remembered per guide. <span id="checks-count"></span></p>
 <div class="choices"><button type="button" id="clear-checks">Clear saved checklists</button>
 <button type="button" id="reset-settings">Reset all settings</button></div></section>"""
-    page("settings.html", "Settings", f'<main class="doc settings">{body}</main>', "doc",
-         [("Courses", "index.html"), ("Settings", None)])
+    page("settings.html", "Settings", f'<main class="doc settings">{body}</main>', "doc")
 
 
 def contribute_page(texts, pages):
     if CONTRIB not in texts:
         return
     body = render(prepare(CONTRIB, texts[CONTRIB], pages))
-    page("contribute.html", "Contribute a course", f'<main class="doc">{body}</main>', "doc",
-         [("Courses", "index.html"), ("Contribute", None)])
+    page("contribute.html", "Contribute a course", f'<main class="doc">{body}</main>', "doc")
 
 
 def main():
