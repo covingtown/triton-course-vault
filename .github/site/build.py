@@ -18,7 +18,7 @@ Needs Python 3 (standard library) and pandoc. Search is added afterwards by Page
 (`npx pagefind --site _site`), which the GitHub Action runs. Links to files that are not
 in the repo (slides, quizzes, readings) become plain text; slide citations become tags.
 """
-import collections, html, json, os, re, shutil, subprocess, sys
+import collections, hashlib, html, json, os, re, shutil, subprocess, sys
 from urllib.parse import urlencode
 from urllib.parse import quote, unquote
 
@@ -388,9 +388,8 @@ if (document.querySelector("pre.mermaid")) {
 def asset_version():
     """Short hash of the stylesheet and script. Their URLs carry it, so a browser (or the
     offline cache) fetches the new copy as soon as either changes."""
-    import hashlib
     h = hashlib.sha1()
-    for f in ("style.css", "site.js"):
+    for f in ("style.css", "site.js", "graph.js"):
         h.update(open(os.path.join(HERE, f), "rb").read())
     return h.hexdigest()[:10]
 
@@ -418,6 +417,32 @@ def page(dest, title, content, kind, crumbs="", extra_head="", updated="", desc=
 
 
 # ------------------------------------------------------------------ pages
+def graph_data(courses, texts, pages):
+    """The home page's background graph: a node per course and per study guide, an edge from
+    each guide to its course, and one for every link from one guide to another."""
+    nodes, edges, index = [], [], {}
+    for c in sorted(courses.values(), key=lambda c: natural(c["code"])):
+        hub = len(nodes)
+        nodes.append({"label": f'{c["code"]}: {c["title"]}', "url": quote(out_path(c["hub"])), "group": c["code"], "hub": 1})
+        for g in c["guides"]:
+            index[g["rel"]] = len(nodes)
+            edges.append([hub, len(nodes)])
+            nodes.append({"label": f'{c["code"]} {g["label"]}: {g["title"]}', "url": quote(out_path(g["rel"])), "group": c["code"]})
+    seen = set()
+    for rel, i in index.items():
+        here = os.path.dirname(rel)
+        links = [m.group(2).strip() for m in WIKI.finditer(texts[rel])] + [unquote(m.group(2)) for m in MDLINK.finditer(texts[rel])]
+        for t in links:
+            p = os.path.normpath(os.path.join(here, t)).replace(os.sep, "/")
+            hit = next((q for q in (p, p + ".md") if q in index), None) or next(
+                (q for q in index if q.endswith("/" + t) or q.endswith("/" + t + ".md")), None)
+            pair = tuple(sorted((i, index[hit]))) if hit else None
+            if pair and pair[0] != pair[1] and pair not in seen:
+                seen.add(pair)
+                edges.append(list(pair))
+    return json.dumps({"nodes": nodes, "edges": edges}, ensure_ascii=False, separators=(",", ":"))
+
+
 def home(courses, texts, pages, dates):
     """Home (stats and recently updated guides) and the Courses page (course filter,
     course cards by department)."""
@@ -460,7 +485,12 @@ def home(courses, texts, pages, dates):
                 f'<span class="cmeta">{n} guide{"s" * (n != 1)}{" · " + esc(c["quarter"]) if c["quarter"] else ""}</span></a>')
         cards.append("</div></div>")
     cards.append('<p id="nomatch" class="missing" hidden>No course matches that filter.</p></section>')
-    page("index.html", SITE, f'<main class="home">{hero + rec}</main>', "home")
+    data = graph_data(courses, texts, pages)
+    open(os.path.join(OUT, "graph.json"), "w", encoding="utf-8").write(data)
+    graph = (f'<canvas id="graph" data-src="graph.json?v={hashlib.sha1(data.encode()).hexdigest()[:10]}" aria-hidden="true"></canvas>'
+             '<div id="graph-tip" hidden></div>')
+    page("index.html", SITE, f'{graph}<main class="home">{hero + rec}</main>'
+         f'<script defer src="graph.js?v={asset_version()}"></script>', "home")
     page("courses.html", "Courses", f'<main class="home">{"".join(cards)}</main>', "home")
 
 
@@ -824,7 +854,7 @@ def main():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
     os.makedirs(OUT)
-    for f in ("style.css", "site.js", "sw.js", "logo.svg", "og.png"):
+    for f in ("style.css", "site.js", "graph.js", "sw.js", "logo.svg", "og.png"):
         shutil.copy(os.path.join(HERE, f), os.path.join(OUT, f))
     home(courses, texts, pages, dates)
     contribute_page(texts, pages)
