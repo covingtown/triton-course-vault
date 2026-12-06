@@ -501,7 +501,14 @@ def home(courses, texts, pages, dates):
     open(os.path.join(OUT, "graph.json"), "w", encoding="utf-8").write(data)
     graph = (f'<canvas id="graph" data-src="graph.json?v={hashlib.sha1(data.encode()).hexdigest()[:10]}" aria-hidden="true"></canvas>'
              '<div id="graph-tip" hidden></div>'
+             '<div id="graph-forces" class="graph-forces" role="group" aria-label="Graph forces" hidden>'
+             '<label>Center force<input type="range" name="center" min="0.2" max="3" step="0.05" value="1"></label>'
+             '<label>Link force<input type="range" name="link" min="0.2" max="3" step="0.05" value="1"></label>'
+             '<label>Repel force<input type="range" name="repel" min="0.2" max="3" step="0.05" value="1"></label>'
+             '<label>Link distance<input type="range" name="distance" min="0.2" max="3" step="0.05" value="1"></label>'
+             '<button type="button" id="graph-defaults">Reset forces</button></div>'
              '<div class="graph-controls" role="group" aria-label="Graph view">'
+             '<button type="button" id="graph-cog" aria-label="Graph forces" title="Graph forces" aria-expanded="false" aria-controls="graph-forces">⚙</button>'
              '<button type="button" id="graph-in" aria-label="Zoom in" title="Zoom in">+</button>'
              '<button type="button" id="graph-out" aria-label="Zoom out" title="Zoom out">−</button>'
              '<button type="button" id="graph-reset" disabled>Reset view</button></div>')

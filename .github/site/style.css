@@ -306,7 +306,13 @@ main.stage { touch-action: none; overflow: hidden; user-select: none; -webkit-us
 .graph-controls { position: absolute; left: .75rem; bottom: .5rem; display: flex; gap: .3rem; }
 .graph-controls button { min-width: 2rem; font-size: .8rem; padding: .2rem .55rem; }
 .graph-controls button:disabled { opacity: .45; cursor: default; }
-@media (max-width: 640px) { .graph-controls { flex-direction: column; align-items: flex-start; } }
+.graph-forces { position: absolute; left: .75rem; bottom: 3rem; z-index: 8; width: min(15rem, calc(100% - 1.5rem));
+                display: grid; gap: .55rem; padding: .7rem .8rem; font-size: .8rem; background: var(--bg);
+                border: 1px solid var(--border); border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,.18); }
+.graph-forces label { display: grid; gap: .15rem; }
+.graph-forces input { width: 100%; margin: 0; accent-color: var(--accent); }
+.graph-forces button { font-size: .8rem; padding: .2rem .55rem; }
+@media (max-width: 640px) { .graph-controls { flex-direction: column; align-items: flex-start; } .graph-forces { left: 3.4rem; bottom: .5rem; width: min(13rem, calc(100% - 4.2rem)); } }
 #graph-tip { position: fixed; z-index: 9; pointer-events: none; max-width: 20rem; font-size: .82rem; line-height: 1.4;
              padding: .3rem .55rem; border-radius: 6px; background: var(--fg); color: var(--bg); }
 .stage .hero { position: relative; padding: .8rem 1.25rem; pointer-events: none; }
@@ -325,4 +331,4 @@ body:has(#graph) .hero h1, body:has(#graph) .tagline, body:has(#graph) footer { 
 .stage .recent .date { display: none; }
 @media (max-width: 640px) { .stage .recent { width: min(15rem, 75%); } .stage .recent li:nth-child(n+4) { display: none; } }
 body:has(#graph) footer { padding: .45rem 1rem; border-top: 1px solid var(--border); }
-@media print { #graph, #graph-tip, .graph-controls { display: none; } body:has(#graph) { display: block; height: auto; } }
+@media print { #graph, #graph-tip, .graph-controls, .graph-forces { display: none; } body:has(#graph) { display: block; height: auto; } }

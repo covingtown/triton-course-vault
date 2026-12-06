@@ -12,7 +12,7 @@
   var nodes, edges, W = 0, H = 0, raf = 0, last = 0, hover = null;
   var HOME = { angle: .6, tilt: 0, zoom: 1, panX: 0, panY: 0 };
   var tilt = 0, zoom = 1, panX = 0, panY = 0, pulses = [], fired = 0, glow = null, glowColor = "";
-  var drag = null, touches = {}, moved = false, reset = document.getElementById("graph-reset");
+  var drag = null, held = null, touches = {}, moved = false, reset = document.getElementById("graph-reset");
   var angle = HOME.angle, born = 0, rxz = 1, ex = 1, ey = 1, grown = still;
 
   fetch(canvas.dataset.src).then(function (r) { return r.json(); }).then(function (g) {
@@ -35,49 +35,80 @@
     ctx.setTransform(d, 0, 0, d, 0, 0);
   }
 
-  // Settle the network once, then only turn it: no jitter. The start positions are fixed
-  // (a spiral on a sphere), so the shape is the same on every visit.
+  // Forces, as in Obsidian's graph view: each is a multiple of the starting value, set from
+  // the cog menu and kept in this browser.
+  var F = { center: 1, link: 1, repel: 1, distance: 1 }, heat = 0;
+  try {
+    var saved = JSON.parse(localStorage.getItem("tcv-graph") || "{}");
+    for (var key in F) if (saved[key] >= .2 && saved[key] <= 3) F[key] = saved[key];
+  } catch (e) {}
+
+  // One step of the simulation. No node moves further than cap; a dragged node stays put.
+  function tick(cap, damped) {
+    var N = nodes.length;
+    // Longer links loosen the pull to the center too, or it would cancel most of the change.
+    var g = F.center / (F.distance * F.distance);
+    nodes.forEach(function (n) { n.dx = -n.x * .004 * g; n.dy = -n.y * .017 * g; n.dz = -n.z * .004 * g; });
+    for (var i = 0; i < N; i++) {
+      var a = nodes[i];
+      for (var j = i + 1; j < N; j++) {
+        var b = nodes[j], x = a.x - b.x, y = a.y - b.y, z = a.z - b.z;
+        var f = F.repel * (a.kind < 3 && b.kind < 3 ? 900 : 420) / (x * x + y * y + z * z + 1);
+        a.dx += x * f; a.dy += y * f; a.dz += z * f; b.dx -= x * f; b.dy -= y * f; b.dz -= z * f;
+      }
+    }
+    edges.forEach(function (e) {
+      var p = e[0], q = e[1], x = q.x - p.x, y = q.y - p.y, z = q.z - p.z;
+      var d = Math.sqrt(x * x + y * y + z * z) || 1, s = .04 * F.link * (d - REST[q.kind] * F.distance) / d;
+      p.dx += x * s; p.dy += y * s; p.dz += z * s; q.dx -= x * s; q.dy -= y * s; q.dz -= z * s;
+    });
+    nodes.forEach(function (n) {
+      if (n === held) return;
+      // Nodes with many links are damped while live, so stiff settings don't make them shake.
+      var soft = damped ? Math.min(1, .8 / (.04 * F.link * n.links + .05 * F.center + .05)) : 1;
+      var d = Math.sqrt(n.dx * n.dx + n.dy * n.dy + n.dz * n.dz) || 1, s = Math.min(d * soft, cap) / d;
+      n.x += n.dx * s; n.y += n.dy * s; n.z += n.dz * s;
+    });
+  }
+
+  // Settle the network once. The start positions are fixed (a spiral on a sphere), so the
+  // shape is the same on every visit; after that it only moves when someone moves it.
   function layout3d() {
     var N = nodes.length;
     nodes.forEach(function (n, i) {
       var y = 1 - 2 * (i + .5) / N, r = Math.sqrt(1 - y * y), a = i * 2.39996;
       n.x = 250 * r * Math.cos(a); n.y = 250 * y; n.z = 250 * r * Math.sin(a);
       n.at = n.kind * 500 + (i % 37) * 14;  // when it appears as the network builds, in ms
+      n.links = 0;
     });
-    for (var k = 0; k < 300; k++) {
-      var cool = 1 - k / 320;
-      nodes.forEach(function (n) { n.dx = -n.x * .004; n.dy = -n.y * .017; n.dz = -n.z * .004; });
-      for (var i = 0; i < N; i++) {
-        var a = nodes[i];
-        for (var j = i + 1; j < N; j++) {
-          var b = nodes[j], x = a.x - b.x, y = a.y - b.y, z = a.z - b.z;
-          var f = (a.kind < 3 && b.kind < 3 ? 900 : 420) / (x * x + y * y + z * z + 1);
-          a.dx += x * f; a.dy += y * f; a.dz += z * f; b.dx -= x * f; b.dy -= y * f; b.dz -= z * f;
-        }
-      }
-      edges.forEach(function (e) {
-        var p = e[0], q = e[1], x = q.x - p.x, y = q.y - p.y, z = q.z - p.z;
-        var d = Math.sqrt(x * x + y * y + z * z) || 1, s = .04 * (d - REST[q.kind]) / d;
-        p.dx += x * s; p.dy += y * s; p.dz += z * s; q.dx -= x * s; q.dy -= y * s; q.dz -= z * s;
-      });
-      nodes.forEach(function (n) {
-        var d = Math.sqrt(n.dx * n.dx + n.dy * n.dy + n.dz * n.dz) || 1, s = Math.min(d, 20 * cool) / d;
-        n.x += n.dx * s; n.y += n.dy * s; n.z += n.dz * s;
-      });
-    }
+    edges.forEach(function (e) { e[0].links++; e[1].links++; });
+    for (var k = 0; k < 300; k++) tick(20 * (1 - k / 320));
     var mid = [0, 0, 0];
     nodes.forEach(function (n) { mid[0] += n.x / N; mid[1] += n.y / N; mid[2] += n.z / N; });
-    nodes.forEach(function (n) {
-      n.x -= mid[0]; n.y -= mid[1]; n.z -= mid[2];
-      rxz = Math.max(rxz, Math.sqrt(n.x * n.x + n.z * n.z));
-    });
-    // The furthest each node reaches on screen over a whole turn, so none ever leaves the frame.
+    nodes.forEach(function (n) { n.x -= mid[0]; n.y -= mid[1]; n.z -= mid[2]; });
+    fit();
+  }
+
+  // The furthest each node reaches on screen over a whole turn, so the view frames them all.
+  function fit() {
+    rxz = ex = ey = 1;
+    nodes.forEach(function (n) { rxz = Math.max(rxz, Math.sqrt(n.x * n.x + n.z * n.z)); });
     var far = rxz * 4;
     nodes.forEach(function (n) {
       var r = Math.sqrt(n.x * n.x + n.z * n.z);
       ex = Math.max(ex, r * far / Math.sqrt(far * far - r * r));
       ey = Math.max(ey, Math.abs(n.y) * far / (far - r));
     });
+  }
+
+  // Let the forces act again, after a drag or a slider change.
+  function wake(h) {
+    heat = Math.max(heat, h);
+    if (calm && !held) {  // reduced motion: jump to the result
+      for (; heat > .02; heat *= .97) tick(20 * heat, true);
+      redraw();
+    } else if (calm) redraw();
+    else start();
   }
 
   // Turn around the vertical axis and project with a little perspective.
@@ -87,6 +118,7 @@
     nodes.forEach(function (n) {
       var x = n.x * c - n.z * s, z0 = n.x * s + n.z * c;
       var y = n.y * ct - z0 * st, z = n.y * st + z0 * ct, p = far / Math.max(far + z, far * .3);
+      n.cz = z; n.k = k * zoom * p;
       n.sx = W / 2 + panX + x * k * zoom * p; n.sy = H / 2 + panY + y * k * zoom * p; n.p = p;
       n.near = Math.max(0, Math.min(1, .5 - z / (2 * rxz)));  // 0 at the back, 1 at the front
       n.show = grown ? 1 : Math.max(0, Math.min(1, (t - born - n.at) / 600));
@@ -199,13 +231,17 @@
     if (!born) born = t;
     if (t - last < 33) return;  // about 30 frames a second
     var dt = Math.min(t - last, 100);
-    if (!hover && !drag) angle += dt * .00004;  // a full turn in about 2.5 minutes
     last = t;
-    if (t - born > 3000) grown = true;
-    signals(t, dt);
+    if (heat > .02) { tick(20 * heat, true); if (!held) heat *= .97; }
+    if (!still) {
+      if (!hover && !drag && !held) angle += dt * .00004;  // a full turn in about 2.5 minutes
+      if (t - born > 3000) grown = true;
+      signals(t, dt);
+    }
     draw(t);
+    if (still && heat <= .02) stop();
   }
-  function start() { if (!still && !raf && !document.hidden) raf = requestAnimationFrame(frame); }
+  function start() { if ((!still || heat > .02) && !calm && !raf && !document.hidden) raf = requestAnimationFrame(frame); }
   function stop() { cancelAnimationFrame(raf); raf = 0; }
   document.addEventListener("visibilitychange", function () { document.hidden ? stop() : start(); });
 
@@ -222,6 +258,14 @@
   // Dragging turns and tilts, the wheel or a pinch zooms toward the pointer, and Reset
   // puts the view back. These are the reader's own moves, so they work when still too.
   function redraw() { if (nodes && !raf) draw(last); }
+
+  // Put a dragged node under the pointer, at the depth it already had.
+  function pull(n, at) {
+    var x = (at[0] - panX) / n.k, y = (at[1] - panY) / n.k;
+    var c = Math.cos(angle), s = Math.sin(angle), ct = Math.cos(tilt), st = Math.sin(tilt);
+    var z0 = n.cz * ct - y * st;
+    n.y = y * ct + n.cz * st; n.x = x * c + z0 * s; n.z = z0 * c - x * s;
+  }
   function changed() { reset.disabled = false; setHover(null); redraw(); }
   function zoomBy(f, x, y) {
     var z = Math.max(.6, Math.min(5, zoom * f));
@@ -241,7 +285,10 @@
   stage.addEventListener("pointerdown", function (e) {
     moved = false;
     if (e.button || e.target.closest(FRONT)) return;
+    var n = nodeAt(e);
     touches[e.pointerId] = e;
+    if (Object.keys(touches).length > 1) held = null;  // a second finger: pinch instead
+    else held = n;
     drag = { x: e.clientX, y: e.clientY };
   });
   addEventListener("pointermove", function (e) {
@@ -249,7 +296,7 @@
     var before = spread();
     touches[e.pointerId] = e;
     if (before) {
-      moved = true;
+      moved = true; held = null;
       var at = fromMiddle(e);
       zoomBy(spread() / before, at[0], at[1]);
       return;
@@ -257,12 +304,24 @@
     var dx = e.clientX - drag.x, dy = e.clientY - drag.y;
     if (!moved && Math.hypot(dx, dy) < 5) return;  // a click, not a drag
     moved = true;
+    if (held) {
+      pull(held, fromMiddle(e));
+      hover = held; tip.hidden = true;
+      wake(.6);
+      return;
+    }
     angle -= dx * .006;
     tilt = Math.max(-1.3, Math.min(1.3, tilt - dy * .006));
     drag = { x: e.clientX, y: e.clientY };
     changed();
   });
   function release(e) {
+    if (!touches[e.pointerId]) return;
+    if (held) {
+      var wasMoved = moved;
+      held = null;
+      if (wasMoved) { setHover(null); wake(1); }
+    }
     delete touches[e.pointerId];
     var left = Object.keys(touches)[0];
     drag = left ? { x: touches[left].clientX, y: touches[left].clientY } : null;
@@ -270,6 +329,7 @@
   addEventListener("pointerup", release);
   addEventListener("pointercancel", release);
   stage.addEventListener("wheel", function (e) {
+    if (e.target.closest(".graph-forces")) return;
     e.preventDefault();
     var at = fromMiddle(e);
     zoomBy(Math.exp(-e.deltaY * .0015), at[0], at[1]);
@@ -278,12 +338,33 @@
   document.getElementById("graph-out").addEventListener("click", function () { zoomBy(1 / 1.3, 0, 0); });
   reset.addEventListener("click", function () {
     angle = HOME.angle; tilt = HOME.tilt; zoom = HOME.zoom; panX = HOME.panX; panY = HOME.panY;
-    reset.disabled = true; redraw();
+    reset.disabled = true;
+    if (nodes) fit();
+    redraw();
+  });
+
+  var cog = document.getElementById("graph-cog"), panel = document.getElementById("graph-forces");
+  var sliders = panel.querySelectorAll("input[type=range]");
+  function showForces() { sliders.forEach(function (i) { i.value = F[i.name]; }); }
+  function openForces(open) { panel.hidden = !open; cog.setAttribute("aria-expanded", open); }
+  cog.addEventListener("click", function () { showForces(); openForces(panel.hidden); });
+  addEventListener("keydown", function (e) { if (e.key === "Escape") openForces(false); });
+  function setForces() {
+    localStorage.setItem("tcv-graph", JSON.stringify(F));
+    reset.disabled = false;
+    if (nodes) wake(.7);
+  }
+  sliders.forEach(function (i) {
+    i.addEventListener("input", function () { F[i.name] = +i.value; setForces(); });
+  });
+  document.getElementById("graph-defaults").addEventListener("click", function () {
+    for (var key in F) F[key] = 1;
+    showForces(); setForces();
   });
 
   // The canvas sits behind the page, so pointer events are read from the document and
   // ignored over anything in front of it.
-  var FRONT = "a, button, input, summary, nav, header, footer, h1, h2, p, li, .stats span, .recent, .graph-controls";
+  var FRONT = "a, button, input, summary, nav, header, footer, h1, h2, p, li, .stats span, .recent, .graph-controls, .graph-forces";
   function nodeAt(e) {
     if (!nodes || e.target.closest(FRONT)) return null;
     var r = canvas.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
