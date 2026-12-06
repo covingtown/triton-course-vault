@@ -491,12 +491,18 @@ def preview(body):
     if not m:
         return ""
     t = re.sub(r'<span class="cite"[^>]*>.*?</span>', "", m.group(1), flags=re.S)
-    t = re.sub(r'<span class="math[^"]*">(.*?)</span>', r"\1", t, flags=re.S)
+    t = re.sub(r'<span class="math[^"]*">(.*?)</span>', lambda m: "\x02" + m.group(1) + "\x03", t, flags=re.S)
     t = re.sub(r"\s*\(\s*\)|`?\((?:Slides?|Slide)[^)]*\)`?", "", strip_tags(t))
     t = re.sub(r"\s+", " ", t).strip()
     first = re.match(r"(.+?[.!?])(\s|$)", t)
     t = first.group(1) if first else t
-    return t if len(t) <= 220 else t[:217].rsplit(" ", 1)[0] + "…"
+    t = t if len(t) <= 220 else t[:217].rsplit(" ", 1)[0] + "…"
+    return re.sub(r"\x02[^\x03]*(?=…?$)", "", t)  # never end inside a formula
+
+
+def preview_html(t):
+    """A preview as HTML, its formulas wrapped again so KaTeX typesets them."""
+    return re.sub("\x02(.*?)\x03", r'<span class="math inline">\1</span>', esc(t))
 
 
 READINGS = os.path.join(HERE, "readings.json")
@@ -611,7 +617,7 @@ def course_page(c):
            f'<section class="course-search"><div id="pagefind" data-course="{esc(c["code"])}"></div></section>',
            '<h2 id="lectures">Lectures</h2><ol class="lectures">']
     for g in c["guides"]:
-        pv = f'<span class="preview">{esc(g["preview"])}</span>' if g.get("preview") else ""
+        pv = f'<span class="preview">{preview_html(g["preview"])}</span>' if g.get("preview") else ""
         out.append(f'<li><a href="{rel_url(dest, out_path(g["rel"]))}"><span class="num">{esc(g["label"])}</span>'
                    f'<span class="lbody"><span class="ltitle">{esc(g["title"])}</span>{pv}</span>'
                    f'<span class="rt">{g.get("minutes", "")} min</span></a></li>')
@@ -640,7 +646,7 @@ def course_page(c):
     page(dest, f'{c["code"]}: {c["title"]}',
          f'<div class="guide-wrap"><aside><div class="side">{crumbs}{side}</div></aside>'
          f'<main class="course">{"".join(out)}</main></div>', "course", "",
-         extra_head=PAGEFIND_HEAD.format(root=rel_url(dest, "index.html")[: -len("index.html")]),
+         extra_head=PAGEFIND_HEAD.format(root=rel_url(dest, "index.html")[: -len("index.html")]) + MATH_HEAD,
          desc=f'{n} lecture study guides for {c["code"]} {c["title"]} at UC San Diego.')
 
 
@@ -723,7 +729,7 @@ def guide_page(c, i, texts, pages, dates):
     root = rel_url(dest, "index.html")[: -len("index.html")]
     content += HIGHLIGHT.replace("{root}", root)
     page(dest, strip_tags(g["h1"]), content, "guide", "", MATH_HEAD, (dates.get(g["rel"]) or "")[:10],
-         desc=g.get("preview") or BLURB)
+         desc=re.sub("[\x02\x03]", "", g.get("preview") or "") or BLURB)
 
 
 def report_href(dest, title):
