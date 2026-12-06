@@ -20,7 +20,7 @@ Professor Terry Cronan's guest talk is about turning a cognitive science degree 
 | Self-assessment | Identify your **values** (what is important to you), **interests** (what you enjoy) and **skills** (what you are competent at) | Do it before you apply |
 | Informational interview | A 15 to 20 minute conversation to learn about a career path | Never ask for a job in one; the goal is information and networking |
 | Job shadowing | Spending half a day or a full day watching someone at work | Use it to check whether the daily reality of the job matches your expectations |
-| The hidden job market | Many positions are filled through internal referrals and networking before they are ever posted | Networking reaches jobs that applications can't |
+| The hidden job market | Many positions are filled through internal referrals and networking before they are ever posted | — |
 
 **Networking as a student.** When you contact professionals on LinkedIn or by email, say that you are a student. Professionals are more likely to help students than ordinary job seekers.
 
