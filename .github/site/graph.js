@@ -177,8 +177,11 @@
 
   // Signals: now and then one starts at a lecture and climbs to the school.
   function signals(t, dt) {
-    if (grown && t - fired > 450) {
-      var leaves = nodes.filter(function (n) { return n.kind === 3 && n.up; });
+    var leaves = nodes.filter(function (n) { return n.kind === 3 && n.up; });
+    // One every 1.2 s at 224 guides, growing with the square root of the guide count,
+    // and never more often than every 0.5 s.
+    var every = Math.max(500, 1200 * Math.sqrt(224 / (leaves.length || 1)));
+    if (grown && t - fired > every) {
       var n = leaves[Math.floor(Math.random() * leaves.length)];
       if (n) pulses.push({ node: n, u: 0 });
       fired = t;
