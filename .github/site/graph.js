@@ -48,7 +48,7 @@
     var N = nodes.length;
     // Longer links loosen the pull to the center too, or it would cancel most of the change.
     var g = F.center / (F.distance * F.distance);
-    nodes.forEach(function (n) { n.dx = -n.x * .004 * g; n.dy = -n.y * .017 * g; n.dz = -n.z * .004 * g; });
+    nodes.forEach(function (n) { n.dx = -n.x * .007 * g; n.dy = -n.y * .007 * g; n.dz = -n.z * .007 * g; });  // equal on every axis
     for (var i = 0; i < N; i++) {
       var a = nodes[i];
       for (var j = i + 1; j < N; j++) {
@@ -71,15 +71,35 @@
     });
   }
 
-  // Settle the network once. The start positions are fixed (a spiral on a sphere), so the
-  // shape is the same on every visit; after that it only moves when someone moves it.
+  // The i-th of n points spread evenly over a sphere of radius r around a center.
+  function onSphere(i, n, r, at) {
+    var y = 1 - 2 * (i + .5) / n, q = Math.sqrt(1 - y * y), a = i * 2.39996;
+    return [at[0] + r * q * Math.cos(a), at[1] + r * y, at[2] + r * q * Math.sin(a)];
+  }
+  function place(n, p) { n.x = p[0]; n.y = p[1]; n.z = p[2]; }
+
+  // Settle the network once. Courses start spread evenly in every direction, with their
+  // lectures around them and each department between its courses, so the shape is round.
+  // The start is fixed, so it's the same on every visit; after that it only moves when
+  // someone moves it.
   function layout3d() {
     var N = nodes.length;
+    var courses = nodes.filter(function (n) { return n.kind === 2; });
     nodes.forEach(function (n, i) {
-      var y = 1 - 2 * (i + .5) / N, r = Math.sqrt(1 - y * y), a = i * 2.39996;
-      n.x = 250 * r * Math.cos(a); n.y = 250 * y; n.z = 250 * r * Math.sin(a);
+      place(n, onSphere(i, N, 40, [0, 0, 0]));
       n.at = n.kind * 500 + (i % 37) * 14;  // when it appears as the network builds, in ms
-      n.links = 0;
+      n.links = 0; n.kids = [];
+    });
+    edges.forEach(function (e) { if (e[1].up === e[0]) e[0].kids.push(e[1]); });
+    courses.forEach(function (c, i) {
+      place(c, onSphere(i, courses.length, 200, [0, 0, 0]));
+      c.kids.forEach(function (l, j) { place(l, onSphere(j, c.kids.length, 70, [c.x, c.y, c.z])); });
+    });
+    nodes.forEach(function (d) {
+      if (d.kind !== 1 || !d.kids.length) return;
+      var m = [0, 0, 0];
+      d.kids.forEach(function (c) { m[0] += c.x / d.kids.length; m[1] += c.y / d.kids.length; m[2] += c.z / d.kids.length; });
+      place(d, [m[0] * .5, m[1] * .5, m[2] * .5]);
     });
     edges.forEach(function (e) { e[0].links++; e[1].links++; });
     for (var k = 0; k < 300; k++) tick(20 * (1 - k / 320));
@@ -348,6 +368,9 @@
   function showForces() { sliders.forEach(function (i) { i.value = F[i.name]; }); }
   function openForces(open) { panel.hidden = !open; cog.setAttribute("aria-expanded", open); }
   cog.addEventListener("click", function () { showForces(); openForces(panel.hidden); });
+  document.addEventListener("pointerdown", function (e) {  // a press anywhere else closes it
+    if (!panel.hidden && !panel.contains(e.target) && e.target !== cog) openForces(false);
+  });
   addEventListener("keydown", function (e) { if (e.key === "Escape") openForces(false); });
   function setForces() {
     localStorage.setItem("tcv-graph", JSON.stringify(F));
