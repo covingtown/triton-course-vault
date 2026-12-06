@@ -1,146 +1,174 @@
-# COGS 108 — Lecture 13: Model Assessment Metrics
+# COGS 108 Lecture 13: Model Assessment Metrics
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture explores the foundational frameworks of model assessment and selection within machine learning and data science pipelines. It addresses the mathematical and conceptual differences between continuous and categorical variable prediction errors, details the severe limitations of standard accuracy metrics under class imbalance, and breaks down the components of the confusion matrix (TP, FP, FN, TN) along with derived performance metrics (Accuracy, Recall/Sensitivity, Specificity, Precision/PPV, and ROC-AUC). Finally, the lecture analyzes model selection strategies, hyperparameter tuning ($k$-NN, SVM, decision trees), the dangers of data leakage, and the fundamental tradeoff between model complexity, dataset size, and generalization performance.
+## What this lecture is about
 
----
+Once a model makes predictions, you need a number that says how good they are. The right number depends on whether you predict a continuous variable (squared or absolute error) or a category (accuracy, recall, specificity, precision, the confusion matrix, ROC-AUC) ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=5|S5]], [[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=6|S6]], [[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=7|S7]], [[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=11|S11]], [[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=13|S13]], [[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=15|S15]]). The second half is about model selection, where the goal is to prevent overfitting ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=16|S16]]). You choose among algorithms, hyperparameters and features, and you split your data so that the test set never influences those choices ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=22|S22]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Assessing continuous predictions
 
-### Continuous Variable Prediction & Error Mechanics
-- **Squared Error Formulation**: Used in continuous variable prediction. It is computationally simpler and maintains the same units as the target variable $y$ `(Slides 4–5)`.
-- **Outlier Sensitivity**: A small number of outliers can lead to a massive increase in squared errors, even when all other predictions are highly accurate `(Slides 4–5)`.
-- **Alternative Weighting**: If the objective is to prioritize the majority of typical errors while downweighting or ignoring extreme outliers, alternative loss formulations or robust metrics must be considered `(Slide 6)`.
+### Squared error
 
-### Categorical Variable Prediction & The Failure of Accuracy
-- **Class Imbalance Trap**: Standard accuracy can severely mislead model evaluation when classes are heavily imbalanced `(Slide 8)`. 
-- **Cancer Detection Paradigm**: Consider a population where 1 in 1,000 individuals actually has cancer (0.1% base rate). If a naive prediction algorithm misdiagnoses 1% of healthy people, the math dictates that for every 1 true positive patient correctly identified, the algorithm falsely tells 10 healthy individuals they are sick `(Slide 8)`.
-- **Confusion Matrix Architecture**: To resolve the blind spots of accuracy, classification performance is mapped across a $2 \times 2$ contingency table comparing predicted versus actual categorical outcomes `(Slides 9–14)`:
-  - **True Positive (TP)**: Model predicts positive; actual outcome is positive `(Slide 9)`.
-  - **False Positive (FP)**: Model predicts positive; actual outcome is negative `(Slide 9)`.
-  - **False Negative (FN)**: Model predicts negative; actual outcome is positive `(Slide 9)`.
-  - **True Negative (TN)**: Model predicts negative; actual outcome is negative `(Slide 9)`.
+For a continuous target, the average squared difference between each true value and its prediction is the mean squared error. Its square root is RMSE ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=5|S5]]).
 
-### Derived Classification Metrics
-- **Accuracy**: The overall percentage of instances predicted correctly: $\frac{\text{TP} + \text{TN}}{\text{TP} + \text{TN} + \text{FP} + \text{FN}}$ `(Slide 13)`.
-- **Recall (Sensitivity)**: Of all actual positive cases, what percentage were correctly predicted to be positive? $\frac{\text{TP}}{\text{TP} + \text{FN}}$ `(Slide 13)`.
-- **Specificity**: Of all actual negative cases, what percentage were correctly predicted to be negative? $\frac{\text{TN}}{\text{TN} + \text{FP}}$ `(Slide 13)`.
-- **Precision (Positive Predictive Value - PPV)**: Of all instances predicted to be positive, what percentage were actually positive? $\frac{\text{TP}}{\text{TP} + \text{FP}}$ `(Slide 13)`.
-- **Receiver Operating Characteristic (ROC-AUC)**: Evaluates trade-offs across classification thresholds, yielding a score ranging from 0 to 1, where a random classifier yields an AUC of 0.5 on balanced data `(Slide 15)`.
+$$\text{MSE} = \frac{1}{n}\sum_{i=1}^{n}\left(Y_i - \hat{Y}_i\right)^2 \qquad RMSE = \sqrt{\frac{1}{n}\sum_{i=1}^{n}(y_i - \hat{y}_i)^2}$$ [[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=5|S5]]
 
-### Model Selection, Hyperparameters, and Overfitting
-- **Core Objective**: The primary goal in model selection is to **prevent overfitting** `(Slide 16)`.
-- **Search Space Components**: Model selection encompasses choosing algorithm types ($k$-NN, linear SVM, neural networks), hyperparameter values, and feature subsets `(Slide 17)`:
-  - **$k$-NN Hyperparameter $k$**: Values like $k = 1, 3, 5, 7, 9, 11\dots$ Selected based on dataset dimensions. For example, 300 samples with 10 categories dictates a small $k$, whereas 300,000 samples with 2 categories permits a large $k$ `(Slides 18)`.
-  - **SVM Hyperparameter $C$**: Regularization values like $C \in \{0.0001, 0.001, 0.01, 0.1, 1, 10, 100, 1000, 10000\}$. Noisy problems require soft $C$ values ($C < 1$) `(Slide 18)`.
-  - **Decision Tree Hyperparameter $\text{max\_depth}$**: Depths like $2, 3, 4, 5, 6, 7\dots$ Note that the number of tree nodes scales exponentially ($2^{\text{max\_depth}}$), representing an exponential progression in complexity `(Slide 18)`.
-- **Real-World Impact of Overfitting**: Flawed modeling procedures and careless validation can lead to high error rates in deployed systems (e.g., automated AI systems misclassifying patients in nursing home settings), compounding technical failure with severe ethical consequences `(Slide 19)`.
-- **Dataset Size vs. Model Complexity Rules**:
-  - **Bigger Datasets + Simpler Models** $\rightarrow$ Optimal generalization and reduced variance `(Slide 20)`.
-  - **Smaller Datasets + Complex Models** $\rightarrow$ Extreme risk of overfitting and poor out-of-sample performance `(Slide 23)`.
 
-### Data Partitioning & Information Leakage
-- **Information Leakage**: Strict prohibition against leaking information from the training or model selection process into the final test set `(Slide 22)`.
-- **Resource Allocation Trade-offs**: Real-world constraints often mean limited data must be split across training, validation, and test sets `(Slide 22)`:
-  - **Low Training Data**: Results in poor model fit and high bias `(Slide 22)`.
-  - **Low Validation Data**: Results in poor selection of models, features, and hyperparameters `(Slide 22)`.
-  - **Low Test Data**: Results in high variance and an unreliable estimate of true generalization performance `(Slide 22)`.
+MSE is computationally simpler. RMSE is in the same units as $y$ ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=5|S5]]).
 
----
+> [!warning] Common confusion
+> Squaring makes large errors count disproportionately. A few outliers can cause a big increase in squared error even when all the other predictions are pretty good ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=5|S5]]).
 
-## 2. Key Terminology & Comparative Taxonomy
+### Absolute error
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Squared Error** | A continuous prediction error metric computed as $(y - \hat{y})^2$. It is computationally simple and maintains the units of $y$, but is disproportionately sensitive to extreme outliers. |
-| **Class Imbalance** | A classification scenario where one target category heavily outnumbers the other (e.g., 999 healthy vs. 1 sick patient), rendering raw accuracy uninformative. |
-| **Confusion Matrix** | A $2 \times 2$ tabular contingency matrix cross-classifying binary predictions against actual ground-truth labels across True Positives, False Positives, False Negatives, and True Negatives. |
-| **Recall (Sensitivity)** | The proportion of actual positive instances correctly identified by the model, calculated as $\frac{\text{TP}}{\text{TP} + \text{FN}}$. |
-| **Precision (PPV)** | The proportion of predicted positive instances that are truly positive, calculated as $\frac{\text{TP}}{\text{TP} + \text{FP}}$. |
-| **Specificity** | The proportion of actual negative instances correctly identified by the model, calculated as $\frac{\text{TN}}{\text{TN} + \text{FP}}$. |
-| **ROC-AUC** | A threshold-independent evaluation metric ranging from 0 to 1 measuring discrimination capacity, where a random classifier yields 0.5 on balanced data. |
-| **Hyperparameter** | Model configuration variables set prior to training (e.g., $k$ in $k$-NN, $C$ in SVM, $\text{max\_depth}$ in decision trees) tuned via validation datasets. |
-| **Information Leakage** | The methodological error of exposing training or model selection procedures to test-set information, leading to overly optimistic generalization estimates. |
+If you care more about most errors and less about the outliers, use the mean absolute error instead ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=6|S6]]).
 
----
+$$\text{MAE} = \frac{\sum_{i=1}^{n}|y_i - x_i|}{n} = \frac{\sum_{i=1}^{n}|e_i|}{n}.$$ [[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=6|S6]]
 
-## 3. Structural Architecture & Systems Dynamics
 
-```mermaid
-graph TD
-    A["Raw Dataset"] --> B["Data Partitioning"]
-    B -->|"Training Set"| C["Model Fitting & Algorithm Selection"]
-    B -->|"Validation Set"| D["Hyperparameter Tuning & Feature Selection"]
-    C --> E["Trained Model Candidate"]
-    D --> E
-    E -->|"Unseen Test Set"| F["Final Assessment & Generalization Metric"]
-    
-    subgraph "Selection Tradeoffs"
-        G["Bigger Datasets"] --> H["Simpler Models"]
-        I["Smaller Datasets"] --> J["Complex Models Risk Overfitting"]
-    end
-```
+## Assessing categorical predictions
 
----
+### Accuracy, and why it can mislead
 
-## 4. Quantitative & Statistical Formalism
+$$\text{Accuracy} = \frac{\#\text{ of samples predicted correctly}}{\#\text{ of samples predicted}} * 100$$ [[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=7|S7]]
 
-- **Squared Error (Continuous Prediction)**:
-  $$\text{SE} = (y - \hat{y})^2$$
+Accuracy is the percentage of samples predicted correctly ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=7|S7]]).
 
-- **Accuracy (Categorical Prediction)**:
-  $$\text{Accuracy} = \frac{\text{TP} + \text{TN}}{\text{TP} + \text{TN} + \text{FP} + \text{FN}}$$
+Accuracy misleads when classes are imbalanced, because you have to ask what "chance performance" would be ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=8|S8]]).
 
-- **Recall / Sensitivity**:
-  $$\text{Recall} = \frac{\text{TP}}{\text{TP} + \text{FN}}$$
+> [!example] Worked example: detecting cancer
+> Suppose 1 in 1000 people actually have cancer, and your algorithm misdiagnoses 1% of healthy people. The algorithm tells 10 people who are healthy they are sick for every 1 person who is actually sick ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=8|S8]]).
 
-- **Precision / Positive Predictive Value (PPV)**:
-  $$\text{Precision} = \frac{\text{TP}}{\text{TP} + \text{FP}}$$
+### The confusion matrix
 
-- **Specificity**:
-  $$\text{Specificity} = \frac{\text{TN}}{\text{TN} + \text{FP}}$$
+Predictions are sorted by what the model said (rows) against what is actually true (columns) ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=11|S11]]).
 
-- **Decision Tree Complexity Growth**:
-  $$\text{Number of Nodes} \propto 2^{\text{max\_depth}}$$
+| | Actual Positive | Actual Negative |
+| --- | --- | --- |
+| **Predicted Positive** | True Positive (TP) | False Positive (FP) |
+| **Predicted Negative** | False Negative (FN) | True Negative (TN) |
 
----
+([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=9|S9]])
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+The pregnancy-test example makes the cells concrete. A positive test for a truly pregnant person is a true positive. A negative test for a truly pregnant person is a Type II error (false negative), shown as a doctor telling a pregnant patient she is not pregnant. A positive result for someone who is truly not pregnant is a Type I error (false positive), shown as a doctor telling a man he is pregnant. A negative test for someone not pregnant is a true negative ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=10|S10]]).
 
-> [!question] Drill 1: Continuous Error Outlier Sensitivity
-> > [!abstract] Question
-> > Why might a data scientist choose an alternative to Squared Error when evaluating a continuous variable prediction model on a dataset with extreme outliers?
-> >
-> > > [!faq]- Click to reveal solution
-> > > **Answer:** Squared Error squares prediction residuals $((y - \hat{y})^2)$, which disproportionately magnifies the penalty for large errors. Even if a model predicts all typical data points with high accuracy, a tiny fraction of extreme outliers will dominate the overall error score. If the objective is to optimize performance for the majority of standard instances rather than being skewed by anomalous noise, alternative loss formulations should be used.
+> [!figure] Heatmap: a binary confusion matrix from code output
+> Two classes labelled 0 and 1, with true label on the vertical axis and predicted label on the horizontal axis. The cell counts are the ones tabulated below; the colour scale runs up to 12. ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=12|S12]])
 
----
+| | Predicted 0 | Predicted 1 |
+| --- | --- | --- |
+| **True 0** | 12 (True Negative) | 1 (False Positive) |
+| **True 1** | 2 (False Negative) | 10 (True Positive) |
 
-> [!question] Drill 2: The Fallacy of Accuracy Under Class Imbalance
-> > [!abstract] Question
-> > In a medical screening dataset where 1 in 1,000 patients has a rare disease (0.1% positive class), a naive classifier achieves 99% accuracy by predicting "healthy" for every single patient. Explain why this metric is misleading using confusion matrix mechanics.
-> >
-> > > [!faq]- Click to reveal solution
-> > > **Answer:** Raw accuracy is defined as $\frac{\text{TP} + \text{TN}}{\text{Total}}$. Because 999 out of 1,000 patients are healthy, a model predicting all negatives achieves 999 TNs and 0 TPs, yielding an accuracy of $\frac{0 + 999}{1000} = 99.9\%$. However, its **Recall** (Sensitivity) is $0\%$, meaning it fails to catch a single actual disease case. Relying on accuracy masks complete catastrophic failure on the minority class due to severe class imbalance.
+([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=12|S12]])
 
----
+The same display works with more than two classes. The second matrix has three classes (Adelie, Chinstrap, Gentoo):
 
-> [!question] Drill 3: Precision vs. Recall Trade-off Mechanics
-> > [!abstract] Question
-> > Define Precision and Recall mathematically using Confusion Matrix components, and explain what happens to each if a model's classification threshold is adjusted to predict "positive" much more frequently.
-> >
-> > > [!faq]- Click to reveal solution
-> > > **Answer:** 
-> > > - **Precision (PPV)** = $\frac{\text{TP}}{\text{TP} + \text{FP}}$
-> > > - **Recall (Sensitivity)** = $\frac{\text{TP}}{\text{TP} + \text{FN}}$
-> > > 
-> > > If the model predicts "positive" more frequently, it will capture more actual positives (increasing $\text{TP}$ and decreasing $\text{FN}$, thereby raising **Recall**). However, it will also flag more false alarms (drastically increasing $\text{FP}$), which decreases **Precision**.
+| True \ Predicted | Adelie | Chinstrap | Gentoo |
+| --- | --- | --- | --- |
+| **Adelie** | 46 | 4 | 2 |
+| **Chinstrap** | 11 | 7 | 2 |
+| **Gentoo** | 1 | 0 | 37 |
 
----
+([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=12|S12]])
 
-> [!question] Drill 4: Hyperparameter Tuning and Overfitting Risk
-> > [!abstract] Question
-> > When tuning a decision tree's `max_depth` hyperparameter on a small dataset, why does increasing the depth from 3 to 7 drastically increase the risk of overfitting?
-> >
-> > > [!faq]- Click to reveal solution
-> > > **Answer:** The number of nodes in a decision tree scales exponentially with depth according to $2^{\text{max\_depth}}$. Moving from depth 3 ($2^3 = 8$ potential terminal leaves) to depth 7 ($2^7 = 128$ potential leaves) exponentially increases model complexity. On a small dataset, this high capacity allows the tree to memorize idiosyncratic noise and peculiarities specific to that exact training sample rather than learning generalizable population patterns.
+### Four metrics read from the matrix
+
+Each metric answers a different question ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=13|S13]]).
+
+| Metric | Question it answers |
+| --- | --- |
+| Accuracy | What % were predicted correctly? |
+| Recall (a.k.a. Sensitivity) | Of those that were positives, what % were predicted to be positive? |
+| Specificity | Of those that were negatives, what % were predicted to be negative? |
+| Precision (a.k.a. PPV) | Of those that we predicted positive, what % were positives? |
+
+([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=13|S13]])
+
+Recall and specificity start from the actual class (a column of the matrix). Precision starts from the predicted class (a row of the matrix). That follows directly from how each question is worded.
+
+> [!figure] Diagram: sick and healthy distributions split by a cut-off
+> Two bell curves, healthy and sick, along a unit of measure of the test, cut by a vertical cut-off line. The sick curve's area to the right of the cut-off is true positive and to the left is false negative. The healthy curve's area to the left of the cut-off is true negative and to the right is false positive. Small fraction pictures of these areas define PPV, NPV, sensitivity and specificity next to a coloured confusion matrix. ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=14|S14]])
+
+> [!warning] Common confusion
+> The fraction pictures label both PPV and sensitivity "aka recall" ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=14|S14]]). The definitions list recall as sensitivity and PPV as precision ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=13|S13]]). Treat the definitions as the rule: recall is sensitivity, and PPV is precision. NPV is shown in the picture but not defined in words.
+
+### ROC and AUC
+
+The Receiver Operating Characteristic (ROC) plots the true positive rate (TPR) against the false positive rate (FPR). The area under it, ROC-AUC, ranges from 0 to 1. A random classifier on balanced data scores 0.5 ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=15|S15]]).
+
+> [!figure] Line plot: ROC curves for bad, good and great models
+> Three curves of TPR against FPR, with a dashed diagonal for chance. The "great model" hugs the top-left corner, the "good model" bends well above the diagonal, and the "bad model" stays closest to the diagonal. Two small examples on the right pair a pair of overlapping predictor distributions with an ROC: one with a visible shift between classes has AUC = 0.853, and one where the two distributions almost completely overlap has AUC = 0.496, close to the diagonal. ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=15|S15]])
+
+## Model selection: preventing overfitting
+
+The goal of model selection is to prevent overfitting ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=16|S16]]).
+
+### What you can select
+
+- Different algorithms: k-NN, SVM-linear, neural network, and so on.
+- For each algorithm, a variety of hyperparameters, such as k = 1, 3, 5, 7, 9.
+- For each algorithm, different features: all possible subsets of n variables.
+- Or any subset of the above ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=17|S17]]).
+
+### Hyperparameters, the most common choice
+
+The dataset informs the grid you search ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=18|S18]]).
+
+| Algorithm | Hyperparameter values tried | How the dataset guides you |
+| --- | --- | --- |
+| k-NN | k = 1, 3, 5, 7, 9, 11, … | 300 samples and 10 categories: don't go very high. 300k samples and 2 categories: you can go very big. |
+| SVM | C = 0.0001, 0.001, 0.01, 0.1, 1, 10, 100, 1000, 10000 | A noisy problem needs soft C values (< 1). |
+| Decision tree | max_depth = 2, 3, 4, 5, 6, 7, … | The number of tree nodes is $2^{\text{max\_depth}}$ ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=18\|S18]]), so complexity grows exponentially. |
+
+([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=18|S18]])
+
+### Why it matters: a real failure
+
+A news story about UnitedHealth using an AI model with a 90% error rate to deny care illustrates the stakes. When AI models err, it is typically because the dataset is a bad sample, which raises the chance of overfitting patterns particular to that sample. Two issues are at play: bad procedures (or carelessness) led to a bad model, and then ethical failings put the model into service and kept it there ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=19|S19]]).
+
+### Data versus model size
+
+Simpler models pair with bigger datasets ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=20|S20]]). Complex models pair with smaller datasets ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=23|S23]]). 
+
+### Train / validation / test split
+
+A hand-drawn procedure shows how to select a model without peeking at the test set ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=21|S21]]).
+
+1. Randomly shuffle the rows of the dataset.
+2. Split into training, validation and test sets.
+3. If you have M models to try, train each on the training set and see how good it is on the validation set, once for each.
+4. Pick the best model from validation set performance, train it on training plus validation (T+V), then test it on the test set to estimate how good it will be in the future.
+
+([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=21|S21]])
+
+### K-fold cross-validation
+
+The remaining data is split into K folds ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=24|S24]]).
+
+1. Randomly shuffle the rows of the dataset.
+2. Split off a test set.
+3. Split the remaining data into K folds with even(ish) amounts of data and same(ish) distributions.
+4. Every split gets its turn as the validation set, using all other splits as training. Validation performance is the mean across splits.
+5. Do steps 3 and 4 for each of M models, pick the best validation performance model, train it, and the test set gives estimated future performance.
+
+([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=24|S24]])
+
+### Needs and trade-offs
+
+- **Need:** don't leak information from the training and selection process into the test set.
+- **Trade-off:** there is usually not enough data for completely separate train, validation and test sets, so you must decide which to prioritize.
+  - Low training data gives a bad fit.
+  - Low validation data gives a bad selection of model, feature or hyperparameter.
+  - Low test data gives a poor estimate of generalization performance.
+
+([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=22|S22]])
+
+## Know for the exam
+
+- [ ] Choose between MSE, RMSE and MAE, and explain why outliers affect squared error more ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=5|S5]], [[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=6|S6]]).
+- [ ] Explain why accuracy misleads with imbalanced classes and work the cancer example ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=8|S8]]).
+- [ ] Fill in a confusion matrix and name TP, FP, FN, TN, including Type I and Type II errors ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=10|S10]], [[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=12|S12]]).
+- [ ] Define accuracy, recall (sensitivity), specificity and precision (PPV) in words ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=13|S13]]).
+- [ ] Read an ROC curve and AUC; know that a random classifier on balanced data scores 0.5 ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=15|S15]]).
+- [ ] List what can be selected (algorithm, hyperparameters, features) and give hyperparameter examples ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=17|S17]], [[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=18|S18]]).
+- [ ] Describe the train / validation / test procedure and K-fold cross-validation, and why the test set must not leak ([[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=21|S21]], [[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=24|S24]], [[COGS 108 Lecture 13 Slides - Model Assessment Metrics.pdf#page=22|S22]]).

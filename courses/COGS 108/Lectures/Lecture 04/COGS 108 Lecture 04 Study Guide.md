@@ -1,140 +1,208 @@
-# COGS 108 — Lecture 04: Data Ethics
+# COGS 108 Lecture 04: Data Ethics
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture establishes the foundational ethical frameworks, professional obligations, and methodological checkpoints required for ethical data science, AI, and statistical practice. Moving beyond legal compliance, the curriculum outlines four universal ethical principles—**Autonomy**, **Beneficence**, **Non-malfeasance**, and **Justice**—and details an 11-point practical framework designed to prevent data science projects from causing harm, perpetuating algorithmic bias, or violating human privacy. Key case studies examine the downstream dangers of biased training data, opaque black-box models, proxy variables, and a lack of continuous model monitoring. Finally, the lecture contrasts historical medical codes with the National Academies' *Data Science Oath* and introduces operational preflight checklists (such as DEON) to ensure human-centric accountability.
+## What this lecture is about
 
----
+This topic starts with four general ethical principles and the professional oaths built on them ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=3|S3]], [[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=4|S4]]). It then walks through an 11-point checklist, from the question to AI dangers ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=14|S14]]), with case studies such as the face-labelling papers, Strava and predictive policing ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=17|S17]], [[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=26|S26]], [[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=34|S34]]). It closes with a data science oath and ethics checklists ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=43|S43]], [[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=45|S45]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## What counts as "ethics"
 
-### Foundations of Ethics & Core Universal Principles
-- **Definition of Ethics:** Moral principles governing human behavior or the conduct of specific activities `(Slides 1–2)`.
-- **Universal vs. Contested Principles:** While absolute universal consensus is elusive, four modern ethical principles have withstood rigorous philosophical and practical scrutiny `(Slide 3)`:
-  - **Autonomy:** Respecting other people's self-determination and right to make informed choices.
-  - **Beneficence:** Actively doing good for others when possible.
-  - **Non-malfeasance:** The absolute obligation not to harm others. *Note:* Intent is not required for malfeasance; harms, benefits, and equity are subjective, leading reasonable people to disagree `(Slide 3)`.
-- **Professional Ethics Precedents:** Medical practitioners operate under the *Hippocratic Oath*, which demands doing no harm, preserving patient privacy, acknowledging limitations ("saying I don’t know"), and maintaining obligations to all human beings `(Slide 4)`. Data science faces analogous challenges regarding scale, opacity, and real-world societal impact `(Slides 5–44)`.
+Ethics is the set of moral principles that govern a person's behaviour or the conducting of an activity ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=2|S2]]). 
+Ethics is a separate question from what can be done legally, technically, or what an organisation would like to do ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=5|S5]]).
 
-### Defining Ethical Data Science
-- **Core Definition:** Data science pursued equitably, with strict respect for privacy and consent, designed specifically to avoid causing undue harm `(Slide 8)`.
-- **Systemic Problems:** 
-  - Commercial and organizational incentives often prioritize profit or metrics over ethical considerations.
-  - Harms originate not only from malicious intent but from corrupted/biased data or flawed analysis.
-  - Unintended consequences evolve dynamically over time as models interact with human feedback loops `(Slide 8)`.
-- **Historical & Contemporary Case Studies:** Real-world failures include the Ashley Madison and Equifax hacks, Cambridge Analytica's voter manipulation, OKCupid data publishing, discriminatory facial recognition and AI recruiting tools, Pasco County algorithmic policing, and recent generative AI copyright and deepfake violations `(Slides 10–12)`.
+> [!figure] Diagram: four overlapping regions around "Ethical Position?"
+> Four overlapping ovals for what can be done technically, what can be done legally, what an organisation would like to do, and "Ethical Position?". The red Ethical Position oval lies inside the technical and organisation ovals and partly outside the legal one. ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=5|S5]])
 
-### The 11-Point Data Ethics Framework
-Thomas Donoghue’s 11 considerations provide a systematic checklist to prevent data science practices from negatively impacting human lives `(Slides 13–37)`:
-1. **The Question:** Evaluating whether the research question is well-posed, whether the investigator understands the domain context/scope, and identifying what proxies or correlates are inadvertently tracked `(Slide 15)`.
-   - *Case Study:* Facial analysis algorithms attempting to predict criminality or sexual orientation from facial features `(Slide 17)`.
-2. **The Implications:** Identifying stakeholders, evaluating whether tools can be co-opted for nefarious purposes, and anticipating unintended consequences `(Slide 18)`.
-   - *Case Study:* Social networks (e.g., Facebook) co-opted by military personnel to spread misinformation, hate speech, and incite ethnic cleansing `(Slide 19)`.
-3. **The Data:** Assessing data availability, proximity to the core question (vs. reliance on proxies), sample size adequacy, and inherent data biases. If appropriate data is unobtainable, the project must be halted `(Slide 20)`.
-   - *Case Study:* Biomedical research historically excluding female subjects under the faulty assumption of higher biological variability, reducing clinical generalizability `(Slide 21)`.
-4. **Informed Consent:** Voluntary participation requiring clear understanding of research scope, procedures, and risks, with the absolute right to withdraw at any time `(Slide 22)`. Governed historically by the *Belmont Report* (Respect for Persons, Beneficence, and Justice) and enforced via Institutional Review Boards (IRBs) `(Slide 23)`.
-   - *Case Study:* Facebook's emotional contagion study manipulated newsfeeds to induce negative affect in 700,000 users without prior IRB oversight `(Slide 24)`.
-5. **Privacy:** Guaranteeing data privacy, assessing vulnerability levels, mitigating risks, and executing robust **anonymization** (removing personally identifiable information - PII) alongside secure, access-controlled data storage `(Slide 25)`.
-   - *Case Study:* Strava's global running app inadvertently leaked sensitive military base locations via public GPS geotagging data `(Slide 26)`.
-6. **Evaluation:** Establishing verifiable metrics of success while guarding against **Goodhart's Law**—the phenomenon where "when a measure becomes a target, it ceases to be a good measure" `(Slide 28)`.
-   - *Case Study:* Washington D.C. school districts used algorithmically derived teacher performance ratings based on test scores to terminate "low performers" without independent validation that the metric correlated with actual teaching quality `(Slide 29)`.
-7. **Analysis:** Distinguishing causation from spurious correlations, tracking confounding covariates, and validating latent variable inferences derived from proxies `(Slide 30)`.
-   - *Case Study:* Spurious correlations in biomedical and data analytics platforms (e.g., Tyler Vigen's spurious correlations) `(Slides 31–32)`.
-8. **Transparency & Appeal:** Mitigating black-box algorithmic opacity by ensuring decision pathways are interpretable and providing mechanisms for human appeal and evidentiary refutation `(Slide 33)`.
-   - *Case Study:* Predictive policing algorithms utilizing input data highly correlated with race and socioeconomic status, leading to discriminatory, un-appealable recidivism predictions `(Slide 34)`.
-9. **Continuous Monitoring:** Maintaining a dynamic feedback loop between models and the real world. Proactively tracking shifts in data distributions, assumptions, evaluation metrics, and unintended side effects with clear mechanisms for algorithmic patching `(Slide 35)`.
-   - *Case Study:* YouTube recommendation algorithms optimizing for user engagement, inadvertently creating "rabbit holes" that radicalized users toward political extremism `(Slide 36)`.
-10. **Reproducibility & Replicability:** Differentiating **reproducibility** (obtaining identical computational results using the original researcher's code and dataset) from **replicability** (obtaining consistent findings by conducting a new experiment with newly collected data). Both are mandatory to combat scientific replication crises `(Slide 37)`.
-11. **AI Dangers & Environmental Impact:** Acknowledging large-scale environmental and societal hazards. Large language models (e.g., GPT-3 training consuming 1287 MWh, emitting ~500 metric tons of CO2, and consuming 700,000 liters of freshwater) impose massive externalities, alongside risks of synthetic media and social engineering `(Slides 38–40)`.
+### Four principles that have survived a lot of argument
 
-### Systems Dynamics & Incentive Structures
-- **Incentive Conflicts:** Data and algorithms scale cheaply, creating structural incentives for corporations to enter conflicts of interest with consumers and the public `(Slide 41)`.
-- **Propagation of Inequality:** Systems built by humans using historical human data inherently reflect human biases; they do not act as neutral equalizers and typically reinforce existing social inequalities `(Slide 41)`.
+People agree to disagree about universal ethical principles, but four modern ones have stood up to lots of arguments ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=3|S3]]):
 
-### Professional Oaths & Operational Checklists
-- **Data Science Oath:** Modeled after the Hippocratic Oath (Lasagna version, 1964) and adapted in the National Academies' report (*Data Science for Undergraduates*, 2018). It binds practitioners to avoid data misrepresentation, prioritize candor and compassion over pure algorithmic precision, protect data subject privacy, and actively counteract algorithmic bias and societal inequality `(Slides 43–44)`.
-- **Ethics Checklists:** Preflight operational tools (such as the **DEON checklist** at `deon.drivendata.org`) help practitioners systematically review projects for ethical blind spots, though checklists cannot cover every conceivable edge case `(Slide 45)`.
+| Principle | Meaning |
+| --- | --- |
+| Autonomy | respect other's self determination |
+| Beneficence | do good for others when possible |
+| Non-malfeasance | do not harm others |
+| Justice | treat people equitably / equally / fairly |
 
----
+Two cautions go with them. Intent is not required for malfeasance: you can do harm without meaning to. And harms, benefits and equity are subjective rather than objective, so reasonable people will disagree about many things ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=3|S3]]).
 
-## 2. Key Terminology & Comparative Taxonomy
+### Professional ethics
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Autonomy** | An ethical principle requiring researchers to respect a subject's self-determination and independent capacity to make informed choices. Empirically operationalized through explicit, uncoerced consent protocols. |
-| **Beneficence** | The ethical duty to actively do good for others and maximize the benefit-to-harm ratio for individual subjects and society. Empirically managed by weighing expected analytical benefits against potential societal or individual damages. |
-| **Non-malfeasance** | The strict obligation not to cause harm to others. Crucially, intent is not required; harm can occur purely through flawed data, biased analysis, or downstream unintended consequences. |
-| **Justice (Ethical)** | The ethical principle mandating that people be treated equitably, equally, and fairly, with a fair distribution of the burdens and benefits of research or algorithmic deployment. |
-| **Anonymization** | The computational process of stripping personally identifiable information (PII) from datasets to protect subject privacy. However, high-dimensional datasets often remain vulnerable to re-identification via linkage attacks. |
-| **Goodhart’s Law** | An empirical axiom stating that "when a measure becomes a target, it ceases to be a good measure." Occurs when optimizing an proxy metric degrades the underlying system construct. |
-| **Reproducibility** | The methodological capacity to achieve identical computational results and conclusions using the exact same dataset, software, and analysis code provided by the original researchers. |
-| **Replicability** | The methodological capacity to arrive at consistent scientific conclusions by conducting an independent experiment, collecting new data, and applying independent analyses. |
-| **Proxy Variable** | An easily measurable secondary variable used to represent a latent, unobservable, or difficult-to-measure target construct (e.g., using ZIP code or credit history as a proxy for race or socioeconomic status). |
-| **DEON Checklist** | An open-source preflight operational checklist (drivendata.org) used by data science teams to systematically audit projects for privacy, bias, transparency, and civil liberties concerns. |
+Professions turn principles into oaths. The Hippocratic Oath for medicine boils down to four commitments: first do no harm, preserve patient privacy, do not be afraid to admit when you do not know, and recognize obligations to all human beings ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=4|S4]]). Later sections ask whether data science needs an equivalent (see the oath section below).
 
----
+## Ethical data science and why it goes wrong
 
-## 3. Structural Architecture & Systems Dynamics
+> [!definition] Ethical data science
+> Data science pursued in a manner so that it is equitable, with respect for privacy and consent, so as to ensure that it does not cause undue harm. ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=8|S8]])
+
+Three problems make this hard in practice ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=8|S8]]):
+
+1. Companies and people care about other things more than ethics.
+2. Harms can arise through bad data or bad analysis.
+3. Harms can arise through unintended consequences and evolve over time.
+
+Long lists of real incidents back this up. Examples include the Ashley Madison hack, the OKCupid data publication, the Equifax hack, Cambridge Analytica, and Amazon scrapping a secret AI recruiting tool that was biased against women ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=10|S10]]). More recent ones include Pasco County algorithmic bias, Google firing its AI ethics founder, and Air Canada being ordered to pay a customer who was misled by the airline's chatbot ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=11|S11]], [[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=12|S12]]). Others involve data breaches: 23andMe lost the genetic and ancestry data on close to 7 million customers, and the largest-ever health care record breach affected 100 million people ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=12|S12]]). You do not need to memorize these; use them as your stock of examples.
+
+> [!figure] Collage: news headlines about biased algorithms
+> A collage of headlines about bias in software, including a racist soap dispenser, facial recognition biased towards white men, machines taught by photos learning a sexist view of women, and gender problems in machine translation. It illustrates how bias seeps into software. ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=9|S9]])
+
+## The 11 things to consider
+
+The main framework is a list of 11 things to consider so as not to ruin people's lives with data science ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=13|S13]]). In order:
 
 ```mermaid
-graph TD
-    A["Raw Data & Human Sources"] -->|"Data Collection & Feature Engineering"| B["Algorithmic Model / AI System"]
-    B -->|"Optimization Loop (Engagement & Efficiency)"| C["Deployment & Scale"]
-    C -->|"Feedback Loop & Self-Fulfilling Prophecy"| A
-    
-    subgraph "Ethical Checkpoints (Donoghue 11-Point Framework)"
-        D1["1. The Question & Context"]
-        D2["2. Implications & Stakeholders"]
-        D3["3. Data Quality & Biases"]
-        D4["4. Informed Consent & IRBs"]
-        D5["5. Privacy & Anonymization"]
-        D6["6. Evaluation & Goodharts Law"]
-        D7["7. Analysis & Spurious Correlations"]
-        D8["8. Transparency & Appeal"]
-        D9["9. Continuous Monitoring"]
-        D10["10. Reproducibility & Replicability"]
-        D11["11. AI Dangers & Externalities"]
-    end
-
-    C -.->|"Requires Audit By"| D9
-    B -.->|"Evaluated Against"| D6
+flowchart TD
+    A["1. THE QUESTION"] --> B["2. THE IMPLICATIONS"]
+    B --> C["3. THE DATA"]
+    C --> D["4. INFORMED CONSENT"]
+    D --> E["5. PRIVACY"]
+    E --> F["6. EVALUATION"]
+    F --> G["7. ANALYSIS"]
+    G --> H["8. TRANSPARENCY & APPEAL"]
+    H --> I["9. CONTINUOUS MONITORING"]
+    I --> J["10. REPRODUCIBILITY"]
+    J --> K["11. AI DANGERS"]
 ```
 
----
+([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=14|S14]])
 
-## 4. Quantitative & Statistical Formalism
-*(Note: While Lecture 04 focuses primarily on qualitative ethical frameworks, quantitative data science ethics relies on mathematical formalisms for measuring disparate impact, statistical parity, and algorithmic bias. Representative formalism applied in ethical auditing includes the Four-Fifths Rule / Disparate Impact Ratio):*
+### 1. The question
 
-$$\text{Disparate Impact Ratio} = \frac{P(\hat{Y} = 1 \mid D = \text{minority})}{P(\hat{Y} = 1 \mid D = \text{majority})}$$
+Before touching data, ask whether you are asking the right question and whether it is well-posed. Do you know the context and background, or are you flying blind? What is the scope of your investigation? What correlates might you inadvertently track? ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=15|S15]])
 
-- *Where:*
-  - $\hat{Y} = 1$ represents a favorable algorithmic decision (e.g., loan approval, hiring interview).
-  - $D$ represents the protected demographic group attribute.
-  - *Ethical Threshold:* A ratio falling below $0.80$ (the 80% rule) empirically indicates severe adverse impact against protected classes, triggering mandatory model revision under ethical and legal review.
+The case study is labelling faces: papers claiming to detect criminality from faces, and sexual orientation from faces with computer vision ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=17|S17]]). A preceding image shows historical skull and face photographs from a site on race sciences of the 18th and 19th centuries ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=16|S16]]).
 
----
+> [!figure] Photos: two face-labelling studies
+> Left: sample ID photos from a "criminal" set and a "non-criminal" set. Right: composite "heterosexual" and "gay" faces for men and women. The point is that ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=17|S17]])
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+### 2. The implications
 
-> [!question] Drill 1: Principles of Data Ethics & Malfeasance
-> A data science team builds an automated hiring filter using historical company application data. Without any explicit discriminatory intent, the model learns to penalize resumes containing names and organizations associated with a specific protected demographic, leading to systematic hiring disparities. According to data ethics principles, did the team commit malfeasance, and why?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** Yes, the team committed malfeasance. As established in lecture, **intent is not required for malfeasance**. Harms, benefits, and equity are evaluated based on real-world outcomes rather than programmer intent. Because the algorithmic system was built from biased historical data and caused undue harm and inequity to protected groups, it violates the ethical principles of non-malfeasance and justice.
+Identify the stakeholders and how the work affects them. Could the information you gain, or the tool you build, be co-opted for nefarious purposes? If so, can the stakeholders be protected? Have you considered unintended consequences? ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=18|S18]])
 
----
+Case study: Facebook has been co-opted by military personnel to spread misinformation and hate speech and to promote ethnic cleansing ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=19|S19]]).
 
-> [!question] Drill 2: Goodhart's Law in Evaluation Metrics
-> A municipal school district implements an algorithm that evaluates teacher effectiveness strictly based on students' standardized test score gains from Fall to Spring. Teachers are awarded bonuses if their score gains exceed a specific threshold, and low-scoring teachers face termination. Based on the 11-point ethics framework, what specific pitfall does this scenario illustrate?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** This scenario illustrates **Goodhart's Law** under the *Evaluation* pillar. Goodhart's Law states that "when a measure becomes a target, it ceases to be a good measure." By tying high-stakes job security and financial bonuses directly to test score gains (the measure), the metric becomes the primary target of optimization (e.g., teaching to the test), corrupting its validity as a genuine indicator of pedagogical quality. Furthermore, it violates the evaluation requirement for an independent, verifiable metric of true success.
+### 3. The data
 
----
+Ask whether data is available, and whether it relates directly to your question or only through proxies. Who do you have data from? Do you have enough to make reliable inferences? What biases does it have? If you cannot get enough good, appropriate data, you may just have to stop ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=20|S20]]).
 
-> [!question] Drill 3: Reproducibility vs. Replicability
-> Researcher A publishes a machine learning paper predicting patient heart failure using electronic health records. Researcher B downloads Researcher A's exact Python scripts and CSV dataset, runs the code, and obtains the identical performance metrics. Researcher C collects an entirely new cohort of hospital patients using a separate clinical trial and attempts the same analysis script, but finds that the predictive model performs significantly worse. What do these two follow-up investigations demonstrate regarding scientific integrity?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > 1. **Researcher B demonstrates Reproducibility:** Reproducibility refers to getting the exact same computational answers when analyzing the same dataset using the original code.
-> > 2. **Researcher C tests Replicability:** Replicability refers to obtaining consistent findings when conducting a new experiment and collecting independent data. The failure in Researcher C's trial indicates that Researcher A's original findings suffered from overfitting to the initial sample and lack external validity. Science demands both reproducibility and replicability to establish robust, genuine truths.
+Case study: biomedical research has often excluded female subjects, based on a faulty assumption that females would be more variable. The resulting findings do not generalize as well ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=21|S21]]).
+
+### 4. Informed consent
+
+> [!definition] Informed consent
+> The voluntary agreement to participate in research, in which the subject has an understanding of the research and its risks. It can be withdrawn at any point in time. ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=22|S22]])
+
+Egregiously unethical medical research was conducted by Nazis, but also by Americans (the Tuskegee Syphilis Study, Chester Southam injecting people with cancer) and by other nations. This led to the Belmont report and the current system of IRBs (institutional ethics review boards) for research involving human subjects ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=23|S23]]).
+
+The Belmont report requires three principles for research on humans ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=23|S23]]):
+
+| Principle | What it means |
+| --- | --- |
+| Respect for persons | respect for the autonomy of human subjects and the importance of protecting vulnerable individuals |
+| Beneficence | more than promoting well-being: research must maximize the benefit-to-harm ratio for individual subjects and for the research program as a whole |
+| Justice | assign the burdens and benefits of research fairly |
+
+Case study: the Facebook emotional contagion study made people sadder on purpose, yet faced no IRB before experimenting on 700k people. The same slide notes that companies continuously predict what you will do, use those predictions to influence behaviour, and update their models from the results, and that models optimizing for engagement and sharing can spread misinformation ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=24|S24]]).
+
+### 5. Privacy
+
+Can you guarantee privacy? What is the level of risk to your data and how will you mitigate it? Are all subjects equally vulnerable? ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=25|S25]])
+
+> [!definition] Anonymization
+> The process of removing personally identifiable information (PII) from datasets. ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=25|S25]])
+
+Also use secure data storage with appropriate access rights ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=25|S25]]).
+
+Case study: Strava, a company that made an app, released running data geotagged from around the world ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=26|S26]]).
+
+> [!figure] Heat map: soldiers' running routes at a base
+> A news image of Strava's released running data. The glowing lines trace routes taken by joggers at a military base in Helmand Province, Afghanistan, so shared exercise data can pinpoint overseas facilities. ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=26|S26]])
+
+On the legal side, the California Consumer Privacy Act (CCPA) lets you ask companies to access, delete and stop selling your data, even if you do not live in California. It is described as "our version of Europe's GDPR law" ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=27|S27]]).
+
+### 6. Evaluation
+
+How will you evaluate the project? Do you have a verifiable metric of success? ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=28|S28]])
+
+> [!definition] Goodhart's Law
+> When a measure becomes a target, it ceases to be a good measure. ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=28|S28]])
+
+Case study: the Washington, DC school district used an algorithm to rate teachers based on test scores, and fired "low performers" on those scores. It had no independent measure of whether the score was correlated with improved teaching ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=29|S29]]).
+
+### 7. Analysis
+
+Do your analyses reflect spurious correlations, and can you tease apart causation? What covariates might you be tracking? Are you inferring latent variables from proxies, and did you do it well? ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=30|S30]])
+
+> [!figure] Scatterplot: chocolate consumption against Nobel laureates
+> Each point is a country, with annual per capita chocolate consumption (kg/yr/capita) on the x axis and Nobel laureates per 10 million population on the y axis. The plot prints r=0.791 and P<0.0001:  ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=31|S31]])
+
+> [!figure] Line charts: two spurious correlations
+> Two time-series pairs from a spurious-correlations site, each plotted on two y axes over 1999 to 2009: US spending on science, space, and technology against suicides by hanging, strangulation and suffocation (printed correlation 99.79%, r=0.99789126), and the number of people who drowned by falling into a pool against films Nicolas Cage appeared in (66.6%, r=0.666004). Unrelated series can track each other closely. ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=32|S32]])
+
+### 8. Transparency and appeal
+
+Is your model a black box, or is it interpretable as to how it came to any particular decision? Is there a way to appeal a model decision, and what evidence would you need to refute it? ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=33|S33]])
+
+Case study: predictive policing uses algorithms to predict crime and recidivism. Input data can be highly correlated with race and SES, reflecting spurious correlations and leading to discriminatory decisions, and the algorithms and decisions are often opaque and un-appealable ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=34|S34]]).
+
+### 9. Continuous monitoring
+
+Healthy models maintain a back and forth with the things in the world they are trying to understand. Track changes in your data, assumptions and evaluation metrics, look proactively for unintended side effects or harmful outputs, and have a mechanism to fix and update your algorithm ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=35|S35]]).
+
+Case study: YouTube rabbit holes may radicalize people toward more extreme political views, although algorithmic changes in recent years may mean this no longer happens very often, or only happens for users who are seeking out extreme content on their own ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=36|S36]]).
+
+### 10. Reproducibility and replicability
+
+Research is hard: you can be wrong because you messed up innocently, or knowingly, because everyone wants "good results" ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=37|S37]]).
+
+| Term | Question it answers |
+| --- | --- |
+| Reproducible | Can you get the same answers that I did when you analyze my data? |
+| Replication | Can you get the same answers that I did when you do my experiment and collect your own data? |
+
+Knowing that a result is real demands both reproducible and replicable methods. Many fields have faced reproducibility and replication crises, notably medicine and psychology ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=37|S37]]).
+
+### 11. AI dangers
+
+Yoshua Bengio (most cited computer scientist globally, 2018 Turing Award), Stuart Russell (author of "Artificial Intelligence: A Modern Approach") and Geoffrey Hinton (2024 Nobel Prize in Physics for AI work) are the researchers named on AI dangers ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=38|S38]]).
+
+AI also has an environmental cost. Training GPT-3 175B (in 2020) used about 1287 MWh of electricity, equivalent to about 130 US homes for one year. It emitted ~500 metric tons of CO2, equivalent to driving about 112 cars for 1 year, and used 700,000 liters of clean freshwater for cooling, equivalent to running 620 US homes for one day. Using it for search produces 10 to 100x more CO2 than a regular Google search, and this is just one of thousands of similar models ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=39|S39]]).
+
+> [!figure] Line chart: electricity demand from data centres, AI and crypto, 2019 to 2026
+> An International Energy Agency chart of global electricity demand (TWh) with three projected scenarios (low, base, high) fanning out after 2022, and a horizontal line marking Japan's consumption in 2023. Only the high case rises above that line by 2026. The chart prints no data values, so none are given here. ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=40|S40]])
+
+## Systems and incentive structures
+
+Why do these harms keep happening? The closing argument is structural ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=41|S41]]):
+
+- Data and algorithms exist to accomplish a task at scale, and cheaply.
+- The incentive structure pushes companies and large organizations toward conflicts of interest with customers and the general public.
+- Algorithmic systems are created by humans, from data about humans, and therefore will have human biases.
+- These systems are not, de facto, equalizers; they tend toward propagating existing inequalities.
+- The combination of damage, scale and opacity can be incredibly destructive, and can introduce feedback that enacts self-fulfilling prophecies.
+
+The "current AI world" case study is a set of headlines on generative AI and intellectual property and on AI replacing engineers ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=42|S42]]).
+
+## A data science oath and checklists
+
+The oath mirrors the Hippocratic one: first do no harm, preserve privacy, do not be afraid to admit when you do not know, and recognize obligations to all human beings ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=43|S43]]). The full Data Science Oath comes from a 2018 National Academies report. It commits you to avoid misrepresenting data and analysis results, to put consistency, candor and compassion ahead of the algorithm's precision, to respect the privacy of data subjects, and to remember that data "represent real people and situations" and that your work may lead to unintended societal consequences such as inequality, poverty and disparities due to algorithmic bias ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=44|S44]]).
+
+Ethics checklists work like a pilot's preflight checklist: they help make sure you do not forget something important and crash. But checklists cannot cover every eventuality, and different checklists give different perspectives. The course projects will require you to use the DEON checklist ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=45|S45]]).
+
+## Practice case studies
+
+Two discussion cases come last. No answers are given; work them with the 11 points above ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=47|S47]], [[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=48|S48]]).
+
+- **De-identifying a food-logging app dataset.** An app logs what users eat and when, with latitude and longitude if location services are on, optional food photos, non-food items such as medications and cholesterol measurements, and first-login personal information (name, age, income and education levels, gender, racial/ethnic identity). You must deidentify it to post the raw data online for researchers outside your lab. How will you do it, and what problems may arise? ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=47|S47]])
+- **FAFSA school order.** The order in which students list schools on the FAFSA carries information: the earlier a school appears, the more likely the student is to attend. Some universities used that running order in models to allocate grant aid, and the more likely a student was deemed to accept, the lower the grant aid they were likely to receive. Is this ethical? ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=48|S48]])
+
+## Know for the exam
+
+- [ ] Name the four ethical principles (autonomy, beneficence, non-malfeasance, justice) and explain why intent is not required for malfeasance ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=3|S3]]).
+- [ ] Define ethical data science and give the three problems that make it hard ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=8|S8]]).
+- [ ] List the 11 things to consider, in order, and give the key questions for each ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=15|S15]] to [[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=41|S41]]).
+- [ ] Define informed consent, state the Belmont report's three principles, and say what IRBs are ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=22|S22]], [[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=23|S23]]).
+- [ ] Define anonymization (removing PII) and state Goodhart's Law ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=25|S25]], [[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=28|S28]]).
+- [ ] Distinguish reproducibility (same data, same analysis) from replication (new experiment, new data) ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=37|S37]]).
+- [ ] Match each case study to its checklist point (faces to the question ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=17|S17]]), Facebook emotional contagion to consent ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=24|S24]]), Strava to privacy ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=26|S26]]), DC teacher rating to evaluation ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=29|S29]]), predictive policing to transparency and appeal ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=34|S34]]), YouTube to continuous monitoring ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=36|S36]])).
+- [ ] Explain the incentive-structure argument for why algorithmic systems tend to propagate inequality ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=41|S41]]).
+- [ ] Argue both sides of the de-identification and FAFSA cases using the checklist ([[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=47|S47]], [[COGS 108 Lecture 04 Slides - Data Ethics.pdf#page=48|S48]]).

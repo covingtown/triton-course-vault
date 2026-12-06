@@ -1,168 +1,193 @@
-# COGS 108 — Lecture 07: Statistical Inference 1
+# COGS 108 Lecture 07: Statistical Inference 1
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture establishes the foundational mechanics of statistical inference, bridging population parameters to sample statistics and emphasizing the inherent randomness of random samples `(Slides 1–4)`. It investigates empirical research paradigms examining real-world associations—such as the relationship between air pollution control ($PM_{2.5}$) and human lifespan—while parsing the methodological implications of sampling frames `(Slides 5–13)`. The curriculum categorizes approaches to inference into four distinct domains (Correlation, Comparison of Means, Regression, and Non-Parametric Tests) `(Slides 14–15)` and deep-dives into bivariate correlation metrics (`Pearson's r`, `Slides 16–28`) and group difference testing (`t-tests`, `Slides 29–35`). Crucially, it demystifies Null Hypothesis Statistical Testing (NHST), meticulously contrasting the true definition of a `p-value` ($P(D | H_0)$) against the widespread misconception of Type I error rates ($P(H_0 | D)$) `(Slides 36–52)`. Finally, it introduces foundational effect size metrics (`Cohen's d`) to quantify practical significance alongside statistical significance `(Slides 53–57)`.
+## What this lecture is about
 
----
+You almost never get to measure a whole population, so you measure a sample and use it to infer something about the population ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=2|S2]]). Because random samples differ from each other and from the population, every conclusion carries uncertainty ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=3|S3]]). Next comes one real study of air pollution and lifespan, then introduces four families of inference tools ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=14|S14]]). It develops two of them: correlation and the t-test. It ends on what a p-value does and does not tell you, and why effect size matters ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=57|S57]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## From a sample to a population
 
-### Population Sampling & Inference Foundations `(Slides 1–13)`
-* **The Inferential Challenge**: Statistical inference aims to draw generalized conclusions about an entire **population** (every individual of interest) using data collected from only a subset, known as a **sample** `(Slides 1–2)`. 
-* **Random Sampling Variability**: Random samples are inherently random. They systematically differ from one another and from the true population parameters due to sampling error `(Slide 3)`.
-* **Empirical Case Study ($PM_{2.5}$ and Lifespan)**:
-  * *Research Question*: Is there a causal/associational relationship between air pollution control and lifespan `(Slide 5)`?
-  * *Empirical Finding*: A decrease of $10\ \mu\text{g/m}^3$ in $PM_{2.5}$ concentration was associated with an increase in mean life expectancy of $0.35$ years ($SD = 0.16$, $p = 0.033$), with stronger associations in dense urban counties `(Slide 5)`.
-  * *Population vs. Sample*: The target population consists of every individual in the USA across $3,143$ counties, whereas the actual sample analyzed comprised $545$ US counties that possessed available matching $PM_{2.5}$ data for 2000 and 2007 from the EPA's Air Quality System (AQS) `(Slides 6–10)`.
-  * *Sampling Bias & Generalizability*: Selecting counties based on available AQS stations introduces selection criteria that differ markedly from a completely spatially random sample across the US or samples from different historical decades (e.g., 1980s vs. 2020s) `(Slides 11–13)`.
+The population is everyone you want to learn about; the sample is the part you can actually collect ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=2|S2]]). Drawing a sample is a random process, so different samples give different results ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=3|S3]]).
 
-### Four Core Approaches to Statistical Inference `(Slides 14–15)`
-Statistical methods for inference are categorized into four primary families based on research design and data properties:
-1. **Correlation (Association Between Variables)**: Evaluates how variables co-vary without assigning directional dependency roles (e.g., Pearson Correlation, Spearman Correlation, Chi-Square Test) `(Slides 14–15)`.
-2. **Comparison of Means (Difference in Means Between Conditions/Groups)**: Tests whether group means differ significantly (e.g., Student's t-test, ANOVA) `(Slides 14–15, 30)`.
-3. **Regression (Predictive Change)**: Assesses whether a change in one independent variable predicts a change in a dependent variable (e.g., Simple Linear Regression, Multiple Regression) `(Slides 14–15)`.
-4. **Non-Parametric Tests**: Applied when distributional or parametric assumptions of the primary three categories are violated (e.g., Wilcoxon Rank-Sum Test, Wilcoxon Sign-Rank Test, Sign Test) `(Slides 14–15)`.
+> [!figure] Clip art: a population and three samples drawn from it
+> A crowd of people in shades of green and grey sits above three smaller crowds, with arrows down (sampling) and up (inference). The three samples have different mixes of shades, so none matches the population exactly. ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=3|S3]])
 
-### Correlation Mechanics & Pearson's $r$ `(Slides 16–28)`
-* **Variables & Directionality**: Bivariate relationships involve an **Independent Variable (IV)** and a **Dependent Variable (DV)** `(Slides 16–18)`:
-  * **Positive Correlation**: As the IV value increases, the DV value tends to increase; conversely, smaller IV values correspond to smaller DV values (e.g., Father's height vs. Son's height; fewer student absences vs. higher grades) `(Slides 18–21)`.
-  * **Negative Correlation**: As the IV value increases, the DV value tends to decrease (e.g., Number of absences vs. Student grades) `(Slides 20–21)`.
-* **Pearson's $r$ Coefficient**: Measures the strength and direction of a *linear* correlation between two continuous variables, bounded strictly within the range $[-1, 1]$ `(Slide 22)`.
-* **Core Geometric Insight**: Correlation measures how closely data points cluster around a linear fit, **independent of the slope** of the line `(Slide 23)` (e.g., a line with a very shallow slope can still exhibit a high Pearson's $r$ if the residual variance is minimal).
-* **Categorical Association**: To evaluate associations between categorical variables, researchers construct contingency tables and calculate the **phi coefficient** derived from the chi-squared statistic `(Slide 28)`.
-* **Causation Warning**: Correlation strictly does not imply causation; spurious correlations frequently arise in observational datasets `(Slide 27)`.
+### Running example: air pollution and lifespan
 
-### Hypothesis Testing & The Independent Samples t-Test `(Slides 29–35)`
-* **t-Test Purpose**: Tests for statistically significant differences in means between two distinct groups `(Slide 30)` (e.g., comparing human heights between males and females across $N = 10,000$) `(Slide 32)`.
-* **Assumptions of the t-Test**:
-  1. Data must be **continuous** `(Slides 33, 34)`.
-  2. Data must be **normally distributed** within groups `(Slides 33, 34)`.
-  3. **Equal variance** between groups (if violated, **Welch's t-test** is utilized) `(Slides 33, 34)`.
-  4. Observations must be **unpaired** (independent samples) `(Slide 33)`.
-* **Empirical Output Interpretation**: A t-test yields a $t$-statistic, a $p$-value, and a Confidence Interval (CI) for the true difference in means `(Slide 35)`. For example, comparing male vs. female heights yielded $t = -95.6$, $p \ll 0.001$, and a 95% CI of $[-5.43,\ -5.21]$ cm `(Slide 35)`.
-
-### Null Hypothesis Statistical Testing (NHST) & The p-Value `(Slides 36–52)`
-* **Definition of a p-Value**: The probability, under the assumption that the null hypothesis ($H_0$) is true, of obtaining test measurements as extreme as or more extreme than the observed results by chance alone `(Slides 36, 40, 50)`.
-* **Formal Probability Notation**: 
-  $$\text{p-value} = P(D \mid H_0)$$
-  *(Probability of observing the Data $D$, given that the Null Hypothesis $H_0$ is true)* `(Slide 50)`.
-* **Coin Flipping Simulation Paradigm**: 
-  * Flipping a fair coin $16$ times across $1,000,000$ simulation runs demonstrates the expected distribution of heads by chance alone `(Slides 38–39)`.
-  * Approximately $40\%$ of the time, exactly $8$ heads and $8$ tails occur `(Slide 39)`.
-  * To calculate the $p$-value for an extreme observation (e.g., observing $10$ heads out of $16$), one sums the total frequency of simulation trials that yielded $10$ heads **plus all more extreme outcomes** ($11, 12, 13, 14, 15, 16$ heads), divided by the total number of simulated trials ($1,000,000$) `(Slides 43–47)`:
-    $$\text{p-value} = \frac{\text{Count}(\ge 10\text{ heads})}{\text{Total Flips}} = \frac{133,777}{1,000,000} = 0.133\ (13.3\%) \quad (\text{Slides 45–47})$$
-* **The Alpha Threshold ($p = 0.05$)**: Historically established as a convention representing a $1/20$ chance of observing the data under the null assumption `(Slide 50)`. 
-* **Critical Limitations & Misconceptions of NHST**:
-  * **What a p-value CANNOT determine**: When data are highly inconsistent with $H_0$, $p$-values cannot distinguish whether $H_0$ is true but sampling error produced an unusual sample, or whether $H_0$ is false `(Slide 51)`.
-  * **The Type I Error Fallacy**: **A p-value is NOT the probability of a Type I error** $P(H_0 \mid D)$ `(Slide 52)`. Type I error is rejecting a true null hypothesis (a false positive) `(Slide 52)`. 
-  * **Bayesian Perspective & Real-World Error Rates**: Accounting for the prior probability of the null hypothesis $P(H_0)$, empirical simulation studies demonstrate that a nominal $p = 0.05$ threshold frequently yields an actual Type I error rate between $23\%$ and $50\%$ in practice `(Slide 52)`.
-
-### Effect Sizes & Cohen's $d$ `(Slides 53–57)`
-* **Cohen's $d$**: Defined mathematically as the difference between two group means divided by the pooled standard deviation of the data `(Slide 57)`:
-  $$d = \frac{\bar{x}_1 - \bar{x}_2}{s_{\text{pooled}}}$$
-* **Purpose**: Provides a standardized measure of **effect size**, quantifying the magnitude of an effect independent of sample size constraints `(Slide 57)`.
-
----
-
-## 2. Key Terminology & Comparative Taxonomy
-
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Population** | The complete set of every individual or experimental unit about which an investigator wishes to draw conclusions `(Slides 2, 6)`. |
-| **Sample** | A subset of individuals actually collected from the population upon which data measurements are recorded `(Slide 2)`. |
-| **Pearson's r** | A parametric correlation coefficient measuring the linear strength and direction between two continuous variables, bounded strictly between $-1$ and $+1$ `(Slide 22)`. |
-| **Null Hypothesis ($H_0$)** | The baseline statistical assumption stating that there is no true difference, effect, or relationship between variables in the population `(Slide 50)`. |
-| **p-Value** | The exact probability of obtaining sample measurement results as extreme as, or more extreme than, those observed, calculated strictly under the assumption that the null hypothesis is true ($P(D \mid H_0)$) `(Slides 36, 50)`. |
-| **Type I Error** | The incorrect statistical decision of rejecting the null hypothesis when it is genuinely true (a false positive), incorrectly notated as $P(H_0 \mid D)$ `(Slide 52)`. |
-| **Welch's t-Test** | A variation of the independent samples t-test utilized when the assumption of equal variance between groups is violated `(Slide 33)`. |
-| **Cohen's d** | An effect size metric calculated by taking the absolute difference between two group means and dividing it by the pooled standard deviation `(Slide 57)`. |
-
----
-
-## 3. Structural Architecture & Systems Dynamics
+The question is whether air pollution control is related to lifespan ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=5|S5]]). The sample is 545 US counties ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=7|S7]]), with PM2.5 data for 2000 and 2007 ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=10|S10]]). Its finding: a decrease of 10 µg/m3 in the concentration of PM2.5 was associated with an increase in mean life expectancy of 0.35 years (SD = 0.16 years, p = 0.033), and the association was stronger in more urban and densely populated counties ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=5|S5]]).
 
 ```mermaid
-graph TD
-    A["Statistical Inference Framework"] --> B["Correlation (Association)"]
-    A --> C["Comparison of Means"]
-    A --> D["Regression (Prediction)"]
-    A --> E["Non-Parametric Tests"]
-
-    B --> B1["Pearson Correlation (Linear, Continuous)"]
-    B --> B2["Spearman Correlation"]
-    B --> B3["Chi-Square / Phi (Categorical)"]
-
-    C --> C1["Independent Samples t-Test (Equal Variance)"]
-    C --> C2["Welch's t-Test (Unequal Variance)"]
-    C --> C3["ANOVA (Multi-Group Comparison)"]
-
-    D --> D1["Simple Linear Regression"]
-    D --> D2["Multiple Regression"]
-
-    E --> E1["Wilcoxon Rank-Sum Test"]
-    E --> E2["Wilcoxon Sign-Rank Test"]
-    E --> E3["Sign Test"]
-
-    style A fill:#f9f,stroke:#333,stroke-width:2px
-    style B fill:#bbf,stroke:#333,stroke-width:1px
-    style C fill:#bbf,stroke:#333,stroke-width:1px
-    style D fill:#bbf,stroke:#333,stroke-width:1px
-    style E fill:#bbf,stroke:#333,stroke-width:1px
+flowchart LR
+    A["Air pollution control"] -- "??" --> B["Lifespan"]
 ```
+([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=5|S5]])
 
----
+Ideally the population would be every individual in the USA ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=6|S6]]). The sample is 545 of the 3143 counties in the US ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=7|S7]], [[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=8|S8]]).
 
-## 4. Quantitative & Statistical Formalism
+How were the 545 chosen? They are all counties with matching PM2.5 data for 2000 and 2007 from the EPA's Air Quality System, both metropolitan and non-metro ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=10|S10]]). That depends on where monitors sit: states typically place them in areas of relatively high population and/or areas believed to have relatively higher pollutant concentrations ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=11|S11]]).
 
-* **p-Value Probability Formulation (Null Hypothesis Conditioning)**:
-  $$\text{p-value} = P(D \mid H_0)$$
-  *Where $D$ represents the observed data (or more extreme results) and $H_0$ represents the null hypothesis model.*
+> [!figure] Map: US counties in the sample, shaded by life expectancy
+> A grayscale US map where only the sampled counties are shaded, in five bins from 71.23 (min) - 75.49 yrs up to 80.00 - 82.66 (max). Shaded counties cluster along the coasts, in California, and in the Northeast; much of the interior is blank. ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=10|S10]])
 
-* **Bayesian Relation of Posterior Null Probability**:
-  $$P(H_0 \mid D) = \frac{P(D \mid H_0) P(H_0)}{P(D)}$$
-  *Connecting the likelihood $P(D \mid H_0)$ to the Type I error fallacy $P(H_0 \mid D)$ via the prior probability of the null $P(H_0)$.*
+> [!figure] Map: current AQS monitoring stations
+> A US map of yellow pins, densest on the coasts and in the Northeast and Midwest. ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=11|S11]])
 
-* **Cohen's $d$ Effect Size Calculation**:
-  $$d = \frac{\bar{x}_1 - \bar{x}_2}{s_{\text{pooled}}}$$
-  *Where $\bar{x}_1$ and $\bar{x}_2$ represent group means, and $s_{\text{pooled}}$ represents the pooled standard deviation.*
+> [!figure] Histograms: land area and population size among US counties
+> Two histograms of count against value on log-scaled x-axes (area from about 10^0 to 10^5; population from about 10^0 to 10^7). Both are roughly bell-shaped on the log scale, so counties vary by orders of magnitude in size. ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=12|S12]])
 
----
+Ask how conclusions would change if the sample locations were instead completely spatially random across the USA, or if the sample came from the 1980s or the 2020s instead of the 2000s ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=13|S13]]). Not explained in lecture: the answers to those two questions.
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+## Four approaches to inference
 
-> [!question] Drill 1: Interpreting p-Values in NHST
-> A researcher conducts an independent samples t-test comparing cognitive reaction times between two experimental groups and reports a $p$-value of $0.03$. Which of the following statements represents the *exact* statistical definition of this $p$-value?
-> A. There is a $3\%$ probability that the null hypothesis is false.
-> B. There is a $3\%$ probability that the researcher committed a Type I error.
-> C. Assuming the null hypothesis of no difference is true, there is a $3\%$ probability of obtaining a t-statistic as extreme as or more extreme than the one observed by chance alone.
-> D. There is a $97\%$ probability that the experimental manipulation caused the difference in reaction times.
+Four families of tools ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=15|S15]]):
+
+| Approach | What it asks | Examples |
+| --- | --- | --- |
+| Correlation | Association between variables | Pearson correlation, Spearman correlation, chi-square test |
+| Comparison of means | Difference in means between conditions | t-test, ANOVA |
+| Regression | Does change in one variable mean change in another? | simple regression, multiple regression ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=15\|S15]]) |
+| Non-parametric tests | For when assumptions in the other three categories are not met | Wilcoxon rank-sum test, Wilcoxon sign-rank test, sign test ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=15\|S15]]) |
+
+([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=15|S15]], [[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=29|S29]])
+
+Correlation and comparison of means come next.
+
+## Correlation
+
+In a scatterplot, the independent variable goes on the x-axis and the dependent variable on the y-axis ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=16|S16]]). The tighter the points hug a pattern, the stronger the relationship, and a stronger relationship means a higher correlation ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=17|S17]]).
+
+> [!figure] Scatterplots: weaker vs. stronger relationship
+> Two panels with the same axes (independent variable across, dependent variable up). In the left panel the points are widely scattered around an upward trend; in the right panel they lie close to a rising line. ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=17|S17]])
+
+**Direction.** In a positive correlation, the larger the independent variable value, the larger the dependent variable tends to be, and the smaller it is, the smaller the dependent variable tends to be ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=18|S18]]). Example: the taller the father, the taller his son tends to be ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=19|S19]]). In a negative correlation, the larger the independent variable value, the smaller the dependent variable tends to be ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=20|S20]]). Example: the more absences, the lower the students' grades ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=21|S21]]).
+
+> [!definition]
+> Pearson's $r$ is the linear correlation between two variables and takes values in [-1,1] ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=22|S22]]).
+
+Correlation measures how close the data are to being in a line, but it has nothing to do with the slope ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=23|S23]]).
+
+> [!figure] Scatterplots: correlation coefficients of -1, 0 and 1
+> Three panels. With a coefficient of -1 the points lie almost on a downward line; with 0 they form a shapeless cloud; with 1 they lie almost on an upward line. ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=23|S23]])
+
+> [!figure] Scatterplots: r = 0.7, 0.3, 0 and their negatives
+> Six panels, each with a gray line. Top row: r = 0.7, r = 0.3, r = 0 (flat line). Bottom row: r = -0.7, then r = 0.3 (as printed, though the line slopes downward), then r = 0. Points hug the line more at 0.7 than at 0.3, and show no linear trend at 0. ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=24|S24]])
+
+Practice reading $r$ from a scatterplot is the point of the "Correlation Champ" exercise ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=26|S26]]); a site at guessthecorrelation.com is also linked ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=25|S25]]).
+
+> [!warning] Common confusion
+> Correlation is not causation ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=27|S27]]). The example: the number of people who drowned by falling into a pool correlates with films Nicolas Cage appeared in, from 1999 to 2009. Two curves can rise and fall together with no causal link.
+
+> [!figure] Line chart: pool drownings and Nicolas Cage films, 1999-2009
+> Two lines on a shared year axis: swimming pool drownings (left axis, 80 to 140 drownings) and Nicolas Cage films (right axis, 0 to 6 films). Both lines rise to a high in 2007 (the Cage line ties it in 2009) and both are low in 2003. ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=27|S27]])
+
+**Categorical variables.** To correlate categorical variables, make a contingency table, then calculate phi (based on the chi-squared statistic); pandas/numpy and other libraries can do this ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=28|S28]]).
+
+## Comparing means: the t-test
+
+> [!definition]
+> A t-test tests for a difference in means between groups ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=30|S30]]).
+
+The t-test was developed by William Sealy Gosset, a Guinness brewer who published under the pen name Student ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=31|S31]]).
+
+### Assumptions
+
+1. Data are continuous.
+2. Data are normally distributed.
+3. Variance is equal between groups (but you can use Welch's test).
+4. Data are not paired (paired data come later).
+
+([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=33|S33]])
+
+Unpaired (independent) samples compare two groups; paired samples compare a group at two points in time ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=55|S55]]).
+
+> [!figure] Pictogram: independent-samples vs. paired-samples t-test
+> Left: two separate groups of people, asking whether the two groups differ. Right (boxed): the same people linked by lines, with a clock, asking whether a group differs between two points in time. ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=55|S55]])
+
+### Worked example: heights of males and females
+
+Question: do the heights between males and females differ? ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=32|S32]])
+
+> [!figure] Overlaid bell curves: heights of women and men
+> Two normal curves, women on the left (median 164.7 cm) and men on the right (median 175.4 cm), with marks at plus and minus 1 and 2 SD. They overlap in the middle but are clearly offset. ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=32|S32]])
+
+Check each assumption against the data: heights are continuous, normally distributed, and have equal(ish) variance between groups (57 vs 50 cm). The sample is N=10,000, and sample size affects the statistic ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=34|S34]]).
+
+Result ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=35|S35]]):
+
+| Quantity | Value |
+| --- | --- |
+| t-statistic | -95.6 |
+| p-value | << 0.001 |
+| 95% CI for true difference in means | [-5.43, -5.21] |
+
+Conclusion: yes, they differ.
+
+## What a p-value is: the coin-flip picture
+
+> [!definition]
+> The p-value is the probability, under the null hypothesis, of getting measurements as extreme as the observed results by chance alone ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=36|S36]]). In short form: the probability of getting the observed results (or results more extreme) by chance alone ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=40|S40]]).
+
+Build it with coins. Flip a coin 16 times and record the number of heads. Repeat that 1M times. The histogram of head counts is what happens by chance alone ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=38|S38]]). It peaks at 8 heads: about 40% of the time you will see 8 heads and 8 tails ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=39|S39]]).
+
+> [!figure] Histogram: number of heads in 16 flips, repeated 1M times
+> Bars from 0 to 16 heads, tallest at 8 (a count a little under 4e+05, about 0.4 of the total), symmetric, with tiny bars below 5 and above 11. ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=38|S38]], [[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=39|S39]])
+
+Suppose your trial gives 10 heads ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=41|S41]]). The p-value counts your result and all results more extreme, highlighted in both tails ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=42|S42]]). Counts printed above the bars ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=45|S45]]):
+
+| Number of heads | 3 | 4 | 5 | 6 | 10 | 11 | 12 | 13 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Times out of 1x10^6 | 2 | 218 | 5,877 | 60,731 | 60,766 | 5,973 | 208 | 2 |
+
+> [!example] Worked example
+> The probability of getting 10 heads or something more extreme is (# of 10 or more extreme flips) / (total flips) ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=45|S45]]).
 >
-> > [!faq]- Click to reveal solution
-> > **Answer:** C
-> > **Explanation:** By definition, a $p$-value represents the conditional probability of observing the data (or more extreme data) given that the null hypothesis is true, expressed formally as $P(D \mid H_0)$. Option A and D confuse the $p$-value with posterior probabilities of hypotheses. Option B represents the common misconception that a $p$-value equals the Type I error rate $P(H_0 \mid D)$.
-
----
-
-> [!question] Drill 2: Assumptions and Mechanics of Pearson's $r$
-> Two datasets are analyzed for correlation. Dataset A has a regression line with a steep positive slope ($m = 4.5$), while Dataset B has a regression line with a very shallow positive slope ($m = 0.1$). However, the data points in Dataset B tightly cluster directly along its regression line with almost zero residual scatter, whereas Dataset A exhibits moderate scatter around its line. Which dataset will yield a higher Pearson correlation coefficient ($r$)?
-> A. Dataset A, because a steeper slope inherently reflects a stronger correlation.
-> B. Dataset B, because Pearson's $r$ measures how close data points are to forming a linear relationship, independent of the slope.
-> C. Both datasets will have identical Pearson's $r$ values because both are positively correlated.
-> D. Neither dataset has a valid Pearson's $r$ because slope dictates correlation magnitude.
+> ( 2 + 218 + 5,877 + 60,731 + 60,766 + 5,973 + 208 + 2 ) / 1x10^6 = 133,777 / 1x10^6 = 0.133 (13.3%) ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=46|S46]])
 >
-> > [!faq]- Click to reveal solution
-> > **Answer:** B
-> > **Explanation:** As established in slide 23, correlation measures how close data points are to falling on a straight line, but it has **nothing to do with the slope**. Because Dataset B has tighter clustering (less residual variance) around its line than Dataset A, Dataset B will yield a Pearson's $r$ closer to $1.0$.
+> So the p-value is 0.133 ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=47|S47]]).
 
----
+Both tails are counted: the extreme results at the low end (fewer heads) are included along with those at the high end ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=42|S42]]).
 
-> [!question] Drill 3: t-Test Assumptions
-> A data scientist attempts to run a standard independent samples t-test on a continuous dataset comparing two groups. Upon inspecting the descriptive statistics, they discover that Group 1 has a standard deviation of $58\text{ cm}$ while Group 2 has a standard deviation of $12\text{ cm}$, and the data in Group 2 are heavily bimodal and heavily skewed. Which statistical adjustment or alternative test is most appropriate?
-> A. Proceed with the standard t-test because sample size overrides variance inequality.
-> B. Utilize **Welch's t-test** to account for unequal variances, or transition to a non-parametric test if normality assumptions are severely violated.
-> C. Convert the continuous data into categorical bins and run a chi-square test.
-> D. Multiply Group 2's variance by a correction factor until variances match.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** B
-> > **Explanation:** Standard t-tests assume normal distributions and equal variances between groups. When variances are unequal, **Welch's test** is utilized `(Slide 33)`. When parametric assumptions like normality and continuity are severely violated, non-parametric tests (e.g., Wilcoxon rank-sum) must be employed `(Slide 15)`.
+If you observed 16 heads, the question is what the p-value would be ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=48|S48]], [[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=49|S49]]).
+
+## Interpreting p-values in NHST
+
+Null hypothesis statistical testing (NHST) means you assume there is no difference ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=50|S50]]). The p-value is the likelihood of getting values this weird given an assumption that A and B come from the same distribution, called the null hypothesis, $H_0$. Formally, a p-value is $P(D|H_0)$ ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=50|S50]]). Here $H_0$ is the null hypothesis, and $D$ stands for your data ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=51|S51]]).
+
+The threshold is p=0.05, a 1/20 chance of this data under the null assumption ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=50|S50]]). Not explained in lecture: the full punchline of asking 20 questions with NHST; the linked comic (xkcd 882) is the pointer.
+
+> [!warning] Common confusion
+> A very small p-value cannot tell you which of two things happened: the null is true but your sample is unusual from random sampling error, or the null is false. A high p-value likewise cannot tell you whether the null is false with an unusual sample, or true ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=51|S51]]).
+
+> [!warning] Common confusion
+> The p-value is NOT the chance of a Type I error ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=36|S36]], [[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=52|S52]]). A Type 1 error is rejecting the null when it is really true, a false positive, and it is notated as $P(H_0|D)$. The Bayesian view asks what the prior probability of the null is: the first study on a topic leaves you knowing less than the 36th. The formula given is $P(H_0|D) = P(D|H_0)P(H_0)$, with $P(H_0)$ the prior. Empirically a p=0.05 is usually a much bigger Type 1 error rate; simulation and math studies suggest something like 23 to 50% ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=52|S52]]).
+
+## When a t-test is the wrong tool
+
+Two questions probe the assumptions. Why would a t-test not be appropriate for a pair of memory-strength curves, with options not normally distributed, unequal variances, small sample size, or data not continuous ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=53|S53]])? And would a t-test find a significant difference in means between per capita incomes in Congo and Denmark, with options t-test not appropriate, yes, no, need more information ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=54|S54]])? Not explained in lecture: the answers. Check the four assumptions in the t-test list before using one.
+
+> [!figure] Density curves: memory strength for lures (innocent) and targets (guilty)
+> Two overlapping bell-shaped curves on one memory-strength axis, a solid one for lures and a dashed, wider one for targets. ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=53|S53]])
+
+> [!figure] Density curves: per capita income in Congo and Denmark
+> Two density curves on a log-scaled income axis (300 to 100000 PPP dollars). Congo's is a lower, wider peak near the low hundreds; Denmark's is a taller, narrower peak near 10000. ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=54|S54]])
+
+## Effect size
+
+With N=10,000 the sample size affects the statistic ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=56|S56]]), so a result can be statistically significant without being practically relevant ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=57|S57]]).
+
+> [!definition]
+> Cohen's $d$ is defined as the difference between two means divided by a standard deviation for the data ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=57|S57]]).
+
+> [!figure] Chart: statistical significance against practical relevance
+> A two-by-two arrow diagram. Bottom-right, "Whatever" (d=0.5, curves overlapping heavily, flagged with a red arrow reading you are here); top-right, "Yay!" (d=3, curves well separated); the left column is labeled "Huh?" (bottom) and "Really?" (top). ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=57|S57]])
+
+## Know for the exam
+
+- [ ] Explain why a sample is used to infer something about a population, and why random samples differ from each other and from the population ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=3|S3]])
+- [ ] Judge how a sampling method (monitor locations, years) limits conclusions ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=11|S11]], [[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=13|S13]])
+- [ ] Name the four inference approaches and an example test for each ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=15|S15]])
+- [ ] Read a scatterplot for strength and direction, and state the range of Pearson's $r$ ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=22|S22]])
+- [ ] State that correlation is not causation and is unrelated to slope ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=23|S23]], [[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=27|S27]])
+- [ ] List the t-test assumptions and check them on an example ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=33|S33]])
+- [ ] Define the p-value and compute one from the coin-flip counts ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=46|S46]])
+- [ ] Explain why a p-value is not the Type I error rate ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=52|S52]])
+- [ ] Define Cohen's $d$ and explain why effect size matters beyond significance ([[COGS 108 Lecture 07 Slides - EDA and Cleaning.pdf#page=57|S57]])

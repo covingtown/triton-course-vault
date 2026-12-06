@@ -1,150 +1,259 @@
-# COGS 108 — Lecture 05: Analytical Approaches & The Data Science Process
+# COGS 108 Lecture 05: Analytical Approaches; DS Process
 
-> [!abstract] Executive Summary & Scope
-> This study guide synthesizes the fundamental methodological frameworks of data science, bridging the gap between broad conceptual inquiry and rigorous empirical execution. It outlines the **Six Core Analytical Approaches** (Descriptive, Exploratory, Inferential, Predictive, Causal, and Mechanistic) and details the **Data Scientific Process** (Ask, Get, Explore, Construct, Communicate). Emphasis is placed on transforming ambiguous, high-level research questions into precise, answerable, data-driven inquiries while recognizing the inherent limitations, uncertainties, and modeling approximations of empirical science.
+## What this lecture is about
 
----
+Data analysis starts with a question. You get two tools. The first is a toolbox of six analytical approaches, from descriptive to causal analysis ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=5|S1.5]]). The second is the data science process, whose first step, asking the right question, is the focus here ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=6|S2.6]]). You practice turning a vague general question into a data science question you can actually answer ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=2|S2.2]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## The analytic toolbox
 
-### The Nature of Data Science & The Data Scientist
-- **Epistemic Stance of Data Scientists:** Data scientists are data-driven individuals who recognize that data inherently contains errors and that each analysis represents merely a distinct viewpoint attempting to model a complex, partially unobservable reality `(DS Process, Slides 3–4)`:
-  - Operate under the principle that nothing in empirical science is ever definitively 100% true or false.
-  - Maintain comfort with uncertainty, making actionable decisions despite imperfect data and incomplete information.
-  - Prioritize effective communication of analytical subtleties alongside final empirical outputs.
-- **Traits of a Great Data Scientist:** Combine methodological rigor (conscientiousness, adherence to proven methods, and triple-checking of results) with creative flexibility (openness to novel methods) `(DS Process, Slide 4)`. A master practitioner constantly alternates between microscopic focus on methodological details and macroscopic evaluation of the big picture.
-
-### The Data Scientific Process Framework
-- **Iterative Pipeline:** The formal data science workflow proceeds through five fundamental stages `(DS Process, Slide 6)`:
-  1. **Ask the Right Question:** Establishing clear goals, selecting appropriate evaluation metrics, and determining the necessary analytical or predictive framework `(DS Process, Slide 7)`.
-  2. **Get the Data:** Evaluating sampling methodologies, data relevance, privacy considerations, and protocols for handling missing values `(DS Process, Slide 7)`.
-  3. **Explore the Data:** Inspecting distributions, bivariate relationships, and underlying data anomalies.
-  4. **Construct a Model:** Building statistical, machine learning, or mechanistic models to extract insights or forecast outcomes.
-  5. **Communicate the Results:** Translating technical findings and analytical nuances for stakeholders.
-- **The Priority of Question Formulation:** Echoing Einstein's maxim, dedicating the vast majority of initial project effort to defining the proper question ensures subsequent problem-solving is targeted and efficient `(DS Process, Slide 8)`. 
-- **Criteria for a Valid Data Science Question:** Strong questions must be answerable with accessible data, unambiguous in meaning, explicit regarding required metrics and analytical techniques, and appropriately scoped—large enough to yield interesting insights yet small enough to be accomplishable `(DS Process, Slide 9)`.
-- **Project Feasibility & Constraints:** Following question definition, evaluation must encompass available resources, data attainability, certain costs versus benefits, ethical and legal risks, and pre-defined success metrics `(DS Process, Slide 23)`.
-- **Handling Unanswerable Questions:** When a well-specified question lacks sufficient data, practitioners face three paths: pivot the project to answerable sub-questions, initiate new data collection (if feasible), or highlight the unanswerable question to shift institutional perspectives (combatting "the streetlight effect") `(DS Process, Slide 24)`.
-
-### The Six Core Analytical Approaches
-Data science problems require matching the research objective to one of six primary analytical toolboxes `(Analytical Approaches, Slides 4–6)`:
-1. **Descriptive Analysis:**
-   - *Objective:* Summarize and characterize the basic features of a dataset without drawing inferences or projecting beyond the immediate data.
-   - *Mechanics:* Typically the initial step on new data, utilizing univariate plots, summary statistics, and basic data aggregation. Requires minimal analytical effort `(Analytical Approaches, Slide 6)`.
-2. **Exploratory Analysis:**
-   - *Objective:* Uncover unexpected patterns, identify latent relationships, and formulate formal hypotheses.
-   - *Mechanics:* Utilizes univariate, bivariate, and multivariate visualizations and exploratory plots to guide subsequent modeling choices `(Analytical Approaches, Slide 6)`.
-3. **Inferential Analysis:**
-   - *Objective:* Test theories and draw probabilistic conclusions about a broader population based on a sample.
-   - *Mechanics:* Employs classic parametric and nonparametric statistics, frequentist or Bayesian hypothesis testing, and uncertainty estimation (confidence intervals, p-values) to model the data-generating process `(Analytical Approaches, Slides 5–6)`.
-4. **Predictive Analysis:**
-   - *Objective:* Forecast future events or classify unknown outcomes using historical knowledge and observed patterns.
-   - *Mechanics:* Leverages statistical learning and machine learning algorithms (both supervised and unsupervised paradigms) to optimize out-of-sample prediction accuracy `(Analytical Approaches, Slides 5–6)`.
-5. **Causal Analysis:**
-   - *Objective:* Determine the average magnitude of change in a target variable ($Y$) resulting from the deliberate manipulation of a predictor variable ($X$).
-   - *Mechanics:* Requires rigorous experimental designs (such as randomized controlled trials) or advanced quasi-experimental causal inference methods to control for confounding variables and isolate true intervention effects `(Analytical Approaches, Slides 5–6)`.
-6. **Mechanistic Analysis:**
-   - *Objective:* Understand the exact, constituent-level physical or mathematical changes one variable induces on another within a complex system.
-   - *Mechanics:* Modeled using deterministic equations where specific numerical changes in $X$ result in precise, predictable mathematical changes in $Y$ (e.g., electrical current governed by wire dimensions). Typically demands the highest analytical effort `(Analytical Approaches, Slides 5–6)`.
-
-### Modeling, Abstraction, and Epistemology
-- **The Role of Models:** Mathematical and computational models (such as Copernicus's heliocentric model versus the pre-Copernican geocentric Ptolemaic model) serve to help researchers understand, explain, predict, and analyze complex phenomena `(Analytical Approaches, Slides 14–16)`.
-- **Epistemic Caution:** Different models can achieve high predictive accuracy while resting on fundamentally different underlying assumptions. The "moral of the story" in data analysis is that achieving good predictive fit does not automatically validate the underlying structural theory, making it easy to misinterpret data models if causal mechanisms are unverified `(Analytical Approaches, Slide 18)`.
-
----
-
-## 2. Key Terminology & Comparative Taxonomy
-
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Descriptive Analysis** | Initial analytical phase focused strictly on summarizing dataset features using univariate plots and summary statistics without drawing population inferences. Requires minimal effort. |
-| **Exploratory Analysis** | Data-driven examination utilizing multivariate plots and visualization to discover hidden patterns, spot anomalies, formulate hypotheses, and guide subsequent modeling strategies. |
-| **Inferential Analysis** | Statistical estimation process using sample data to test theories and quantify uncertainty regarding a broader population data-generating process via parametric/nonparametric methods. |
-| **Predictive Analysis** | Machine learning and statistical learning approach (supervised/unsupervised) that applies historical patterns to forecast future events or classify unobserved data points. |
-| **Causal Analysis** | Experimental or quasi-experimental research design that measures the average change in outcome variable $Y$ caused by the direct manipulation of intervention variable $X$. |
-| **Mechanistic Analysis** | High-effort analytical approach that breaks down complex systems into constituent parts, modeling precise, deterministic functional relationships between variables (e.g., physical laws). |
-| **Data Science Question** | A tightly scoped research inquiry that is answerable with accessible data, unambiguous in meaning, explicitly tied to specific metrics/analyses, and balanced in scope. |
-| **Streetlight Effect** | The observational bias where researchers only search for answers where the data is easiest to look (under the "streetlight"), ignoring critical unanswerable areas. |
-
----
-
-## 3. Structural Architecture & Systems Dynamics
+Data goes in one side of the analysis and "the goods" come out the other; the analytic approach is the toolbox in the middle ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=5|S1.5]]). Descriptive analysis comes first and leads into exploratory analysis. From exploratory analysis a decision point leads to four further approaches ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=5|S1.5]]).
 
 ```mermaid
-graph TD
-    A["General Vague Question"] -->|"Refine & Specify Metrics"| B["Actionable Data Science Question"]
-    B --> C["Get Data & Assess Feasibility"]
-    C --> D["Explore & Describe Data"]
-    D --> E["Select Analytical Approach"]
-    
-    E -->|"Summarize"| F["Descriptive Analysis"]
-    E -->|"Discover Patterns"| G["Exploratory Analysis"]
-    E -->|"Test Theories"| H["Inferential Analysis"]
-    E -->|"Forecast Outcomes"| I["Predictive Analysis"]
-    E -->|"Measure Intervention Effects"| J["Causal Analysis"]
-    E -->|"Model Constituent Physics"| K["Mechanistic Analysis"]
-    
-    F --> L["Communicate Results & Refine Model"]
-    G --> L
-    H --> L
-    I --> L
-    J --> L
-    K --> L
+flowchart TD
+    D["Data"] --> T["The Analytic Approach: Your Tool Box"]
+    T --> DA["Descriptive Analysis"]
+    DA <--> EA["Exploratory Analysis"]
+    EA --> Q{"?"}
+    Q --> IA["Inferential Analysis"]
+    Q --> PA["Predictive Analysis"]
+    Q --> CA["Causal Analysis"]
+    Q --> MA["Mechanistic Analysis"]
+    IA --> G["The Goods"]
 ```
 
----
+[[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=5|S1.5]]
 
-## 4. Quantitative & Statistical Formalism
+The same slide marks the approaches with green check marks and red crosses: checks on descriptive, exploratory, inferential, predictive and causal, crosses on causal and mechanistic. What the marks mean is not explained in the course material. ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=5|S1.5]])
 
-*(Note: While Lecture 05 focuses primarily on qualitative research design, problem formulation, and methodological taxonomies rather than raw equations, the structural relationship between causal and mechanistic analysis can be formally abstracted as follows)*:
+### Six approaches, from less to more effort
 
-Let $Y$ represent an outcome variable of interest, $X$ an explanatory intervention variable, and $\epsilon$ unobserved error. 
+Typically the approaches run from less effort (descriptive, exploratory, inferential) to more effort (predictive, mechanistic, causal) ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=6|S1.6]]).
 
-For a **Causal Model**, the average treatment effect (ATE) is formally estimated as:
-$$\text{ATE} = \mathbb{E}[Y \mid do(X = x_1)] - \mathbb{E}[Y \mid do(X = x_0)]$$
-*(utilizing Pearl's do-calculus to denote active experimental intervention rather than mere conditional correlation).*
+| Approach | What it does | Typical features |
+| --- | --- | --- |
+| Descriptive | Summarizes the data. It is the first thing you do on new data. | Univariate plots of variables ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=6\|S1.6]]) |
+| Exploratory | Explores relationships and asks or defines questions. | Univariate, bivariate and multivariate analysis and plotting; formulating hypotheses ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=6\|S1.6]]) |
+| Inferential | Estimates uncertainty and tests theories about the population (the data generating process). | Building inference models ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=6\|S1.6]]) |
+| Predictive | Builds predictive models that use historical knowledge to predict future events. | Finding patterns ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=6\|S1.6]]) |
+| Mechanistic | Understands the precise changes one variable has on another. | Typically modeled with deterministic equations; breaks complex systems into constituent parts ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=6\|S1.6]]) |
+| Causal | Determines the average change in one variable when you alter another. | Typically requires experiments, such as randomized studies; you manipulate one variable and observe the effect on the other ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=6\|S1.6]]) |
 
-For a **Mechanistic Model**, the relationship is governed by a deterministic function $f$:
-$$Y = f(X, \theta)$$
-*(where $\theta$ represents known physical or structural parameters governing the system's constituent parts without stochastic error terms).*
+### Tools that go with each approach
 
----
+The toolbox slide attaches methods to some of the approaches ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=5|S1.5]]):
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+- Inferential: classic statistics (parametric and nonparametric), frequentist and Bayesian methods, text and geospatial analysis. ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=5|S1.5]])
+- Predictive: statistical learning/ML (supervised and unsupervised), Monte Carlo simulations ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=5|S1.5]]).
 
-> [!question] Drill 1: Analytical Approach Selection
-> A data scientist wants to determine whether implementing a new automated tutoring software causes an increase in final exam scores, controlling for baseline student ability. Which analytical approach is required?
-> A) Descriptive Analysis
-> B) Predictive Analysis
-> C) Causal Analysis
-> D) Mechanistic Analysis
+### Causal versus mechanistic
+
+Both describe how one variable affects another, but at different levels of precision ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=5|S1.5]]).
+
+| | Causal | Mechanistic |
+| --- | --- | --- |
+| Statement | variable X (up arrow) causes variable Y (down arrow) | variable X (up arrow) 3.2 units results in variable Y (down arrow) 1.1 units ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=5\|S1.5]]) |
+| Example | effects of new medication on some illness by randomized trial | electric current governed by wire size ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=5\|S1.5]]) |
+
+[[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=5|S1.5]]
+
+> [!warning] Common confusion
+> Causal analysis determines the average change in one variable when you alter another, and it typically needs an experiment ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=6|S1.6]]). Mechanistic analysis goes further: it gives the precise change in one variable for a given change in another, usually as a deterministic equation ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=6|S1.6]]).
+
+## Mapping a project onto the toolbox
+
+A project question usually draws on several approaches at once. Each example below narrows a general question (where one is given) it to a data science question, and is tagged with the approaches it uses. ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=7|S1.7]])
+
+| General question | Data science question | Approaches tagged |
+| --- | --- | --- |
+| What impacts politics in America? | Is there a relationship between the sentiment of political words in South Park and America's presidential approval rating? ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=7\|S1.7]]) | Descriptive, Exploratory, Inferential, Text Analysis, Classic Statistics |
+| How has COVID-19 impacted students? | At UCSD, is there a difference between students' grades and how they rate their classes before COVID-19 and during remote learning, due to COVID-19? ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=8\|S1.8]]) | Descriptive, Exploratory, Inferential, Classic Statistics |
+| Why isn't police response time always the same? | Where should police cars be stationed, accounting for crime levels and time of day, to make police response times equitable throughout San Diego? ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=9\|S1.9]]) | Predictive, Descriptive, Exploratory, Inferential, Geospatial Analysis |
+| What gets too much attention in the news? | Is there a relationship over time between cause of death terms in the NYT, The Guardian, and Google trends data relative to data from the CDC? ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=10\|S1.10]]) | Descriptive, Exploratory, Inferential, Text Analysis, Classic Statistics |
+| (none stated) | In case of the total drought in California, how many desalination plant projects we need to supply residential use water for population who live in urban areas in California? ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=11\|S1.11]]) | Predictive, Descriptive, Exploratory |
+
+> [!figure] Line charts: mentions of "Vote" and a swear word by season of South Park
+> Two line charts, one per word, plot the number of times the word is mentioned in each season (1 to 21), with dashed vertical lines marking the 2000, 2004, 2008, 2012 and 2016 elections. They illustrate the descriptive and exploratory steps behind the South Park project: look at how often political words appear, and when. ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=7|S1.7]])
+
+Every example is tagged descriptive and exploratory ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=7|S1.7]]–[[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=11|S1.11]]). Descriptive analysis is the first thing you do on new data ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=6|S1.6]])..
+
+## Why model choice matters: the retrograde-motion story
+
+From Earth, a planet such as Mars sometimes appears to move backward against the stars (retrograde motion) ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=15|S1.15]]). Retrograde occurs when a planet appears to move "backwards" in the sky relative to the stars ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=15|S1.15]]). The class is asked to explain or predict it in a think-pair-share: think alone for 1 minute, pair up for 1 minute, then 3 or more hands go up for discussion ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=14|S1.14]]).
+
+> [!figure] Animation still: Mars retrograde, 2020
+> A frame from an animation shows the Sun, Earth and Mars on their orbits, with the path of Mars in Earth's sky and an inset titled View from Earth (east to west). The 2020 Mars retrograde runs Sep 9 to Nov 15. ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=15|S1.15]])
+
+Copernicus (1543) supplied a model, and models, especially math models, help us understand, explain, predict and analyze ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=16|S1.16]]). Before Copernicus, planets were placed on orbits around the Earth, and the extra loops were produced by a planet moving on an epicycle whose center rides on the orbit ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=17|S1.17]]).
+
+> [!figure] Diagrams: the pre-Copernican model
+> Left: concentric rings around Earth, labeled Moon, Mercury, Venus, Sun, Mars, Jupiter and Saturn, with stars outside. Right: a planet moves on an epicycle whose center travels on an orbit around Earth, tracing a looping curve as the resulting motion of the planet. ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=17|S1.17]])
+
+The punchline: both the heliocentric and the geocentric model predict apparent planetary motion well. The moral is that it is easy to screw up data analysis ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=18|S1.18]]).
+
+> [!figure] Animation still: Heliocentrism and Geocentrism side by side
+> Two dark panels, labeled Heliocentrism and Geocentrism, each show the Sun and a row of planets in nearly identical positions, which makes the point that the two models give the same apparent motion. ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=18|S1.18]])
+
+## The data science process
+
+The data (scientific) process has five steps: ask the right question, get the data, explore the data, construct a model, and communicate the results ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=6|S2.6]]). The process diagram marks the first step in a red box, and shows arrows both forward through the steps and back to earlier ones ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=5|S2.5]]).
+
+```mermaid
+flowchart TD
+    A["Ask an interesting question.<br/>What is the scientific goal?<br/>What would you do if you had all the data?<br/>What do you want to predict or estimate?"]
+    B["Get the data.<br/>How were the data sampled?<br/>Which data are relevant?<br/>Are there privacy issues?"]
+    C["Explore the data.<br/>Plot the data.<br/>Are there anomalies?<br/>Are there patterns?"]
+    D["Model the data.<br/>Build a model.<br/>Fit the model.<br/>Validate the model."]
+    E["Communicate and visualize the results.<br/>What did we learn?<br/>Do the results make sense?<br/>Can we tell a story?"]
+    A --> B --> C --> D --> E
+    B --> A
+    C --> B
+    D --> C
+    E --> D
+    E --> A
+```
+
+[[COGS 108 Lecture 05 Slides - DS Process.pdf#page=5|S2.5]]
+
+The loop-back arrows matter: the process is iterative, not a straight line ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=5|S2.5]]).
+
+Zooming in on the first two steps ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=7|S2.7]]):
+
+- Ask the right question: What is the goal? What is the right metric? What prediction or analysis is needed to answer the question? ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=7|S2.7]])
+- Get the data: How is the sampling? Are these data relevant? Are privacy issues addressed? How will you handle missing data? ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=7|S2.7]])
+
+### The nature of a data scientist
+
+A data scientist is data-driven, cares about answers, and analyzes data to discover something about how the world works ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=3|S2.3]]). A data scientist also knows several things that keep the work honest ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=3|S2.3]]):
+
+- Each analysis is just one viewpoint on a complex whole that cannot easily be perceived. ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=3|S2.3]])
+- Data have errors, and there is more than one way to analyze the same data. ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=3|S2.3]])
+- Nothing is ever completely true or false in science, yet you can still learn something and make decisions despite the uncertainty. ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=3|S2.3]])
+- Communicating those subtleties matters as much as communicating the results ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=3|S2.3]]).
+
+A great data scientist is conscientious and uses proven, understood methods, triple-checking things, yet stays open and creative about new methods (checking them thoroughly). They are methodical, and after working in the details they step back and question the big picture ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=4|S2.4]]).
+
+## Asking good questions
+
+A quotation attributed to Einstein sets the tone: with an hour to solve a problem, spend the first 55 minutes determining the proper question, because once you know it, solving takes less than five minutes ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=8|S2.8]]).
+
+> [!definition] A good data science question
+> A data science question should be ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=9|S2.9]]):
+> - answerable with data it is possible to collect
+> - unambiguous in meaning
+> - specific about exactly what data, metrics and analysis are required to answer it ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=9|S2.9]])
+> - big enough to be interesting, small enough to be accomplishable
+
+### Specify what you will measure
+
+A poor question leaves wiggle room for a useless answer; a good question makes the answer impossible to avoid ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=10|S2.10]]).
+
+| Poor (wiggle room) | Good (answer unavoidable) | Realistic poor questions from projects |
+| --- | --- | --- |
+| What can my data tell me about my business? | How many Model 3s will Tesla sell in San Diego during the third quarter? | What characteristics make a character in my favorite battle game more likely to win? ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=10\|S2.10]]) |
+| How can I increase my profits? | How many students will apply for admission to UCSD in 2030? | Do days when public events take place have worse traffic? ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=10\|S2.10]]) |
+| | How many students should UCSD admit in 2030 for a target class size of 50,000? | Is there a relationship between weather and people's mood? ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=10\|S2.10]]) |
+
+[[COGS 108 Lecture 05 Slides - DS Process.pdf#page=10|S2.10]]
+
+### From a vague question to a data science question
+
+The method is to start too vague and keep narrowing, step by step, until the measurement is specified ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=12|S2.12]]).
+
+> [!example] Worked example: politics
+> 1. Too vague: What impacts politics in America?
+> 2. Does pop culture have an impact on American politics?
+> 3. Do American TV shows have an impact on American politics?
+> 4. Does South Park affect American politics?
+> 5. Is there a relationship between words in South Park episodes and American politics? ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=12|S2.12]])
+> 6. Is there a relationship between the sentiment of political words in South Park and American politics? ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=12|S2.12]])
+> 7. Is there a relationship between the sentiment of political words in South Park and America's presidential approval rating? ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=12|S2.12]])
 >
-> > [!faq]- Click to reveal solution
-> > **Answer:** C) Causal Analysis
-> > **Explanation:** Causal analysis specifically determines the average change in an outcome variable ($Y$) when you alter/manipulate an intervention variable ($X$). Because the goal is to evaluate the direct causal impact of the software (typically requiring randomized controlled trials or quasi-experimental controls), Causal Analysis is the correct framework. Descriptive merely summarizes data; Predictive forecasts outcomes without proving causation; Mechanistic models deterministic physical laws.
+> ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=12|S2.12]])
 
----
-
-> [!question] Drill 2: Refining Research Questions
-> Which of the following represents the most rigorous, exam-ready Data Science question based on the criteria outlined in lecture?
-> A) What can my data tell me about traffic patterns in San Diego?
-> B) Why are people so unhappy with public transportation?
-> C) How many Model 3s will Tesla sell in San Diego during the third quarter?
-> D) How can the city improve overall urban mobility?
+> [!example] Worked example: cause of death
+> 1. Too vague: What gets attention in the news?
+> 2. Do terrorist attacks get reported too much?
+> 3. Is there a relationship between the number of people who die relative to the amount of media attention a story gets? ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=13|S2.13]])
+> 4. What causes of death are over reported in the news relative to CDC death data? Underreported? ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=13|S2.13]])
+> 5. Is there a relationship over time between cause of death terms in the NYT, The Guardian, and Google trends data relative to data from the CDC? ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=13|S2.13]])
 >
-> > [!faq]- Click to reveal solution
-> > **Answer:** C) How many Model 3s will Tesla sell in San Diego during the third quarter?
-> > **Explanation:** Options A, B, and D are poor, vague questions that leave wiggle room for ambiguous, unactionable answers. Option C is specific, names exact entities (Tesla Model 3s), a precise geographic boundary (San Diego), a defined metric (sales count), and a specific temporal window (third quarter), perfectly satisfying the criteria that a data science question must be unambiguous, answerable with data, and explicitly specified.
+> A follow-up prompt asks whether the final question would give different results on data up to 2019 versus a dataset that includes through 2021. ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=13|S2.13]])
 
----
+The politics example's final question is the same one that the earlier project-mapping slide ties to descriptive, exploratory and inferential analysis ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=7|S1.7]]).
 
-> [!question] Drill 3: Epistemology of Models
-> In the context of historical planetary models (such as Copernicus's heliocentric model versus pre-Copernican geocentric models), what is the key lesson regarding data analysis?
-> A) Simpler models always have lower predictive accuracy.
-> B) Both models can predict apparent planetary motion well, demonstrating that a good data fit does not automatically guarantee underlying structural truth.
-> C) Predictive models are entirely useless without mechanistic equations.
-> D) Complex datasets eliminate the need for exploratory analysis.
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** B) Both models can predict apparent planetary motion well, demonstrating that a good data fit does not automatically guarantee underlying structural truth.
-> > **Explanation:** Lecture slides emphasize that multiple competing models can predict apparent motion effectively. The moral of the story is that it is easy to misinterpret data analysis if one assumes high predictive performance equates to absolute structural or causal reality.
+### Practice prompts
+
+Four prompts ask you to do the narrowing yourself:
+
+- Refining a poll question: starting from the much too vague "What racial disparities exist in policing?", pick the best possible data science question from the choices offered. The answer choices are not visible in the material. ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=14|S2.14]])
+- Student success: start from "Who does well at university?" and write improvements. The improvements are left blank. ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=15|S2.15]])
+- San Diego costs: start from "Why is it so expensive to live in San Diego?" Think for 3 minutes, work in groups of 2 to 4 for 5 minutes, then share for 5 minutes. ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=16|S2.16]])
+- Are these good enough questions? What could be improved? ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=20|S2.20]]) The questions to critique are:
+  - Does one US political party have a tendency to disproportionately use more negative sentiment on Twitter than the other and if so, what motivates this? ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=20|S2.20]])
+  - Is the city's population, game day weather conditions, and this season's win rate sufficient to predict attendance at a professional sports match? ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=20|S2.20]])
+  - What effects do demographic factors such as age structure, median household income and racial diversity have in influencing pet (cat and dog) adoption rates per state during 2019? ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=20|S2.20]])
+
+Use the four criteria in S2.9 as your checklist: answerable with collectable data, unambiguous, specific about data and analysis, and right-sized ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=9|S2.9]]). Three slides after the San Diego prompt (S2.17 to S2.19) have no content.
+
+## After the question: should it become a project?
+
+Software engineering methods serve as a metaphor and tool for data science projects ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=22|S2.22]]). Three are named: waterfall, spiral and prototyping.
+
+```mermaid
+flowchart LR
+    R["Requirements"] --> De["Design"] --> I["Implementation"] --> V["Verification"] --> M["Maintenance"]
+```
+
+[[COGS 108 Lecture 05 Slides - DS Process.pdf#page=22|S2.22]] (the Waterfall panel)
+
+> [!figure] Diagrams: Spiral and Prototyping
+> Spiral is a circular diagram labeled Analysis, Evaluation, Development and Planning around a spiral of arrows. Prototyping shows "Determine Objectives" feeding a cycle labeled Develop, Refine and Demonstrate, which exits to "Test" and then "Implement". ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=22|S2.22]])
+
+Once a question is defined, ask whether it should become a project ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=23|S2.23]]):
+
+- What are the constraints?
+- What are the resources available?
+- Is the necessary data gettable? (stressed in capitals)
+- What are the sure costs and benefits?
+- What are the potential risks and rewards, including ethical ones?
+- Can we define a metric to determine the success of the project?
+
+### Unanswerable questions worth asking
+
+A well-specified question can still be unanswerable, because often only bits and pieces of the data puzzle are available ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=24|S2.24]]). The options:
+
+1. Guide the project to good questions that can be answered with the data available. ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=24|S2.24]])
+2. Create a new project to gather the data needed to answer the question (an opportunity). ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=24|S2.24]])
+
+Raising an unanswerable question can also change how people think and react ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=24|S2.24]]).
+
+> [!figure] Cartoon: the streetlight effect
+> A man searches on his hands and knees under a streetlight. A police officer asks whether this is where he lost his wallet, and he answers that he lost it in the park but this is where the light is. It is captioned "The streetlight effect". ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=24|S2.24]])
+
+A slide also jokes that the boss or customer often gives you the question, so you don't need to define one ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=21|S2.21]]). It is a joke, not a rule.
+
+## Course project
+
+Project proposals are due October 29 ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=19|S1.19]]). A proposal needs a good research question that is unambiguous and detailed enough to tell us what data you will need and what kinds of analysis it takes to answer the question. Think about how to get data, but also what you will do with it. Brainstorm, then refine ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=19|S1.19]]).
+
+Sample project ideas are offered ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=20|S1.20]]):
+
+- How many e-scooter accidents are there at UCSD, and are there more than e-bike accidents? ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=20|S1.20]])
+- EMS or hospital admissions data for UCSD Medical and/or Scripps Green. ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=20|S1.20]])
+- Is crime on campus changing year on year, in what is committed and in rates? Are most crimes committed by students or outsiders? Are crime rates positively correlated with student population size? ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=20|S1.20]])
+- Is there a relationship between a student's sleep onset time, sleep duration and academic performance, or between their normal work time of day and academic performance (and/or wellbeing)? The suggested design is a survey asking for GPA, typical work schedule for assignments and Apple Watch sleep data. ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=20|S1.20]])
+
+The reminders on the first slides of each deck (due dates, project review, discussion labs, quizzes) are housekeeping ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=1|S1.1]], [[COGS 108 Lecture 05 Slides - DS Process.pdf#page=1|S2.1]]).
+
+## Know for the exam
+
+- [ ] State the learning objectives: how to think about the data science process, and how to move from a general question to a data science question ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=2|S2.2]]).
+- [ ] Name the five steps of the data science process in order and the guiding questions for each ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=5|S2.5]], [[COGS 108 Lecture 05 Slides - DS Process.pdf#page=6|S2.6]]).
+- [ ] List the four properties of a good data science question ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=9|S2.9]]).
+- [ ] Take a vague question and narrow it in steps to a specific one, as in the South Park and cause-of-death examples ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=12|S2.12]], [[COGS 108 Lecture 05 Slides - DS Process.pdf#page=13|S2.13]]).
+- [ ] Say why a question like "How can I increase my profits?" is poor and "How many Model 3s will Tesla sell in San Diego during the third quarter?" is good ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=10|S2.10]]).
+- [ ] Name the six analytical approaches, say what each does, and order them from less to more effort ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=6|S1.6]]).
+- [ ] Tell causal from mechanistic analysis and give the example for each ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=5|S1.5]]).
+- [ ] Tag a project question with the approaches it uses ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=7|S1.7]]).
+- [ ] Explain the moral of the retrograde-motion story: two different models both predicted apparent planetary motion well, so it is easy to screw up data analysis ([[COGS 108 Lecture 05 Slides - Analytical Approaches.pdf#page=18|S1.18]]).
+- [ ] List what to weigh before turning a question into a project, and the two options when a good question is unanswerable with the data at hand ([[COGS 108 Lecture 05 Slides - DS Process.pdf#page=23|S2.23]], [[COGS 108 Lecture 05 Slides - DS Process.pdf#page=24|S2.24]]).

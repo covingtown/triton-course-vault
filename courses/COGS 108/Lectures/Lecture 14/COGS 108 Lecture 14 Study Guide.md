@@ -1,134 +1,224 @@
-# COGS 108 — Lecture 14: Natural Language Processing (NLP) & Text Analysis
+# COGS 108 Lecture 14: NLP Text Analysis
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This lecture introduces foundational Natural Language Processing (NLP) techniques applied to real-world textual data science questions—specifically tracking how pop music lyrics evolved across five years (2017–2021) using Spotify and Genius data. Students learn the full NLP pipeline from raw text preprocessing (tokenization, stop-word removal, stemming, and lemmatization) to Exploratory Data Analysis (EDA) metrics like lexical diversity and density. The core methodological focus centers on two powerful quantitative tools: **Sentiment Analysis** (programmatically inferring emotional content via sentiment lexicons like the NRC lexicon) and **Term Frequency-Inverse Document Frequency (TF-IDF)**, which isolates uniquely important words within specific documents by dampening the weight of ubiquitous terms.
+## What this lecture is about
 
----
+Some questions can only be answered by analyzing text, such as which themes are common in 19th century literature, or whether there is a gender imbalance in who gets to say lines in the movies ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=2|S2]]). This lecture works through one example question, "How has pop music changed in the last five years?", to teach the basics of sentiment analysis and TF-IDF ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=4|S4]]). Along the way you learn how raw text is cleaned and split into pieces, what each method can and can't tell you, and where the methods sit in the whole text-analysis workflow ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=41|S41]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## The data and the questions
 
-### Introduction to Text Analysis & Project Scope
-- **Motivating Questions & Applications:** Text analysis allows data scientists to investigate authorship attribution (e.g., verifying J.K. Rowling as Robert Galbraith), historical literary themes, stylistic differences in political tweets (Trump vs. staffers), narrative structures in novels (e.g., *The Hobbit*), vocabulary sizes in hip-hop, and gender imbalances in movie dialogue lines `(Slides 2–3)`.
-- **Project Ideation Domain:** Common text-processing projects include spam detection, hate speech detection, predictive text (Gmail-style), automatic article summarization (TL;DR), social media trend summarization, plagiarism detection in code repositories, and document similarity checks (e.g., preventing duplicate Campuswire questions) `(Slide 3)`.
-- **Case Study Objective:** Investigating how pop music lyrics changed over a five-year span (2017–2021) utilizing top song charts from February (Spotify) and lyrics scraped from Genius.com `(Slides 4–6)`. 
-  - Corpus size breakdown: 2017 ($n=152$), 2018 ($n=139$), 2019 ($n=127$), 2020 ($n=137$), 2021 ($n=134$) `(Slide 6)`.
-- **Investigative Questions:** Researchers ask whether total word count, uniqueness, diversity, or density changes over time; what words are most common or uniquely characteristic of each year; what sentiments songs convey; and how bigrams or $N$-grams behave `(Slides 7, 40)`.
+To say how pop music has changed, you need lyrics for the most popular songs of each year ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=5|S5]]). The data are the top songs from February music charts, 2017 to 2021. Song data come from Spotify and lyrics from genius.com ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=6|S6]]).
 
-### Text Preprocessing & Linguistic Transformations
-- **Tokenization:** The foundational process of taking a corpus of text and splitting it into smaller meaningful units (tokens) such as individual words, bigrams, or $N$-grams `(Slides 13, 41)`.
-- **Stop-Word Removal:** Filtering out extremely common words (e.g., "a", "the", "of", "to") that carry minimal analytical or semantic value `(Slide 13)`.
-- **Stemming vs. Lemmatization:** Both techniques identify the root form of a token (e.g., *jumping*, *jumped*, *jumps* share the root *jump*), but differ in execution `(Slide 14)`:
-  - **Stemmers:** Word-focused and cruder rule-based algorithms.
-  - **Lemmatizers:** Context-aware algorithms that account for parts of speech and semantics. For example, handling the polyseme *jumper* differently depending on regional/contextual usage (e.g., a type of dress in the US vs. a sweater in the UK, or an athletic long jumper) `(Slide 14)`.
+| Year | Songs |
+| --- | --- |
+| 2017 | 152 |
+| 2018 | 139 |
+| 2019 | 127 |
+| 2020 | 137 |
+| 2021 | 134 |
 
-### Exploratory Data Analysis (EDA) Metrics in Text
-- **Lexical Diversity:** Represents the proportion or count of *unique* words utilized within a song or document `(Slide 9)`.
-- **Lexical Density:** Serves as an indicator of word repetition and information load within the text `(Slide 9)`.
+([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=6|S6]])
 
-### Sentiment Analysis
-- **Definition:** The computational process of programmatically inferring the emotional content of text by breaking text down into individual words or word combinations and comparing them against a **sentiment lexicon** (a dataset classifying words by emotional valence/category) `(Slide 11)`.
-- **Lexicon Examples:** The **NRC Sentiment Lexicon**, which maps words to emotional categories `(Slide 12)`.
-- **Core Methodological Limitations:** 
-  - **Context, Homonyms, Pragmatics, and Parts of Speech:** Sarcasm, irony, or complex syntactic structures can flip sentiment. For example: *"The idea behind the movie was great, but it could have been better"* contains positive and negative components that challenge naive classification `(Slides 20–21)`. Lexical examples like *"Dude!"* or *"So bad!"* depend heavily on informal pragmatic context `(Slide 21)`.
-  - **Lexicon Coverage & Slang Drift:** Standard lexicons fail when confronted with rapidly evolving cultural slang, colloquialisms, or temporal shifts in vocabulary (e.g., *Mid*, *Shade*) `(Slide 22)`.
+The one big question breaks into ten smaller ones ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=7|S7]]), and each belongs to a method ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=40|S40]]):
 
-### Term Frequency-Inverse Document Frequency (TF-IDF)
-- **Core Purpose:** Given a corpus of documents, TF-IDF identifies which words are *uniquely important* to each specific document `(Slide 23)`.
-- **Mathematical Mechanics:**
-  - **Term Frequency (TF):** Measures how frequently a given word occurs within a specific document `(Slide 24)`.
-  - **Inverse Document Frequency (IDF):** Measures how important a word is across the entire corpus by applying a logarithmic function ($\log(x)$) `(Slide 24)`.
-  - **Weight Adjustment:** The $\log(x)$ transformation dampens and decreases the weight assigned to ubiquitous, highly common words across the corpus, while amplifying and increasing the weight assigned to rare, informative words `(Slides 24–26, 34)`.
-- **Optimization Goal:** Finding words that are sufficiently common within a specific text to be meaningful, but rare enough across the broader corpus to be distinctive `(Slide 26)`.
+| Method | Questions |
+| --- | --- |
+| EDA | 1. Does the total number of words change over time? 2. Does uniqueness change over time? 3. Does the diversity or density change? |
+| TF-IDF | 4. What words are most common? 5. What words are most unique to each year? |
+| Sentiment analysis | 6. What sentiment do songs convey most frequently? 7. Has sentiment changed over time? 8. What are the sentiment of the #1 songs? 9. What words contribute to the sentiment of these #1 songs? 10. What about bigrams? N-grams? |
 
-### The Big Picture NLP Pipeline
-1. **Identify the Problem:** Define analytical objectives, which dictate downstream modeling choices `(Slide 41)`.
-2. **Clean & Preprocess:** Execute linguistic transformations including tokenization, lemmatization, stemming, and stop-word removal `(Slide 41)`.
-3. **Optional Advanced Linguistic Steps:** Part-of-speech (POS) tagging and Named Entity Recognition (NER) `(Slide 41)`.
-4. **Exploratory Data Analysis (EDA):** Compute descriptive statistics and measurements such as lexical diversity, lexical density, sentiment scores, and TF-IDF weights `(Slide 41)`.
-5. **Representation Transformation:** Convert text into quantitative structures like Bag-of-Words (BoW) or dense vector embeddings `(Slide 41)`.
-6. **Machine Learning / Algorithmic Modeling:** Train supervised or unsupervised ML systems to accomplish specific predictive tasks (e.g., spam detection) `(Slide 41)`.
+([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=40|S40]])
 
----
+## Exploring the lyrics first (EDA)
 
-## 2. Key Terminology & Comparative Taxonomy
+Before any fancy method, look at the basic shape of the text. A histogram of the number of words per song, one panel per year, shows each year's distribution of song length.
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Tokenization** | The computational process of splitting a continuous corpus of text into discrete, meaningful linguistic units (tokens) such as words, bigrams, or $N$-grams to enable downstream quantitative analysis `(Slide 13)`. |
-| **Stop Words** | Extremely common linguistic terms (e.g., "a", "the", "of", "to") that carry negligible semantic information and are routinely filtered out during text preprocessing `(Slide 13)`. |
-| **Stemming** | A crude, word-focused rule-based procedure that strips suffixes to reduce inflectional forms to a common root word (e.g., *jumped* $\rightarrow$ *jump*) without analyzing syntactic context `(Slide 14)`. |
-| **Lemmatization** | An advanced linguistic normalization procedure that identifies the base dictionary root (lemma) of a word by analyzing parts of speech and sentence context to disambiguate polysemous terms `(Slide 14)`. |
-| **Lexical Diversity** | An EDA metric quantifying the ratio or absolute count of unique vocabulary words utilized within a distinct textual document or song `(Slide 9)`. |
-| **Lexical Density** | An EDA metric measuring the information load of a text by calculating the ratio of content-bearing words relative to total word count, serving as an indicator of word repetition `(Slide 9)`. |
-| **Sentiment Analysis** | A computational technique that infers emotional valence and content by tokenizing text and cross-referencing words against predefined sentiment lexicons `(Slides 11–12)`. |
-| **Sentiment Lexicon** | A curated reference dataset mapping individual words to specific emotional categories or valence scores (e.g., the NRC Lexicon) `(Slides 11–12)`. |
-| **Term Frequency (TF)** | A quantitative metric measuring the raw or normalized frequency with which a specific term appears within an individual document `(Slides 24, 34)`. |
-| **Inverse Document Frequency (IDF)** | A logarithmic scaling metric ($\log(x)$) that measures a term's specificity across a corpus by decreasing the weight of frequent words and increasing the weight of rare words `(Slides 24, 34)`. |
-| **TF-IDF** | A composite statistical metric multiplying Term Frequency by Inverse Document Frequency to isolate words that are uniquely important and characteristic of individual documents within a broader corpus `(Slides 23–26)`. |
+> [!figure] Histograms: number of words per song, by year
+> Five side-by-side histograms (2017 to 2021) of song length in words, with the x-axis running from 0 to 1500. Most songs in every year cluster at a few hundred words, with a thin tail of much longer songs. ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=8|S8]])
 
----
+Two further measures describe the word choice in a song ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=9|S9]]):
 
-## 3. Structural Architecture & Systems Dynamics
+> [!definition]
+> **Lexical diversity** represents how many unique words are used in a song. **Lexical density** is an indicator of word repetition. ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=9|S9]])
+
+> [!figure] Box plots: lexical diversity and lexical density by year
+> Two panels of box plots, one box per year from 2017 to 2021. In the diversity panel the median line is highest in 2017 and 2018 and slightly lower from 2019 to 2021, with outlier songs well above the boxes each year. In the density panel the five boxes sit at similar heights, with the medians close to the 0.50 tick in every year. ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=9|S9]])
+
+## Sentiment analysis
+
+**Sentiment analysis** programmatically infers the emotional content of text ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=11|S11]]). The recipe has two steps: break the text down into individual words or combinations of words, then compare them to a sentiment lexicon ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=11|S11]]).
 
 ```mermaid
-graph TD
-    A["Raw Text Corpus (e.g., Genius Lyrics)"] --> B["Tokenization & Stop-Word Removal"]
-    B --> C["Linguistic Normalization"]
-    C --> D1["Stemming (Crude Root Extraction)"]
-    C --> D2["Lemmatization (Context-Aware Root Extraction)"]
-    
-    B --> E["Exploratory Data Analysis (EDA)"]
-    E --> F1["Lexical Diversity (Unique Words)"]
-    E --> F2["Lexical Density (Repetition / Info Load)"]
-    
-    B --> G["Feature Extraction & Modeling"]
-    G --> H["Sentiment Analysis (Lexicon Cross-Reference)"]
-    G --> I["TF-IDF Analysis (TF * IDF Weighting)"]
-    
-    I --> J["Isolate Unique Document-Specific Keywords Across Years"]
-    H --> K["Track Emotional Trajectories Over Time"]
+flowchart LR
+    A["Text data"] --> B["Break down into individual or combination of words"]
+    B <--> C["Compare to a sentiment lexicon"]
 ```
 
----
+([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=11|S11]])
 
-## 4. Quantitative & Statistical Formalism
+> [!definition]
+> A **sentiment lexicon** is a dataset containing words classified by their sentiment. ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=11|S11]])
 
-While deep mathematical derivations are detailed conceptually in slides, the foundational operations governing TF-IDF involve:
+The example lexicon is the "NRC" lexicon. One word can appear on several rows, once per sentiment it is tagged with. The first rows (the lexicon has 27,304 more rows beyond these) look like this ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=12|S12]]):
 
-- **Term Frequency (TF):**
-  $$\text{TF}(t, d) = \frac{f_{t,d}}{\sum_{t' \in d} f_{t',d}}$$
-  *(Where $f_{t,d}$ is the raw count of term $t$ in document $d$)*
+| word | sentiment | lexicon |
+| --- | --- | --- |
+| abacus | trust | nrc |
+| abandon | fear | nrc |
+| abandon | negative | nrc |
+| abandon | sadness | nrc |
+| abandoned | anger | nrc |
+| abandoned | fear | nrc |
+| abandoned | negative | nrc |
+| abandoned | sadness | nrc |
+| abandonment | anger | nrc |
+| abandonment | fear | nrc |
 
-- **Inverse Document Frequency (IDF):**
-  $$\text{IDF}(t, D) = \log\left(\frac{|D|}{|\{d \in D : t \in d\}|}\right)$$
-  *(Where $|D|$ is total documents, and the denominator is the number of documents containing term $t$)*
+### Preparing text: tokens, stop words, stems
 
-- **Composite TF-IDF Weight:**
-  $$\text{TF-IDF}(t, d, D) = \text{TF}(t, d) \times \text{IDF}(t, D)$$
-  *(Logarithmic scaling dampens high-frequency corpus-wide terms while elevating rare, highly distinctive words)* `(Slides 24, 34)`
+Before you can match words to a lexicon, the text is cleaned and split ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=13|S13]]).
 
----
+> [!definition]
+> A **token** is a meaningful unit of text, and it is what you use for analysis. **Tokenization** takes a corpus of text and splits it into tokens (words, bigrams, etc.). **Stop words** are words not helpful for analysis: extremely common words such as "a", "the", "of", "to". They are typically removed from analysis. ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=13|S13]])
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+**Stemming or lemmatization** identifies the root of each token: jumping, jumped, jumps and jump all have the same root, "jump" ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=14|S14]]). Where it gets tricky is "jumper". Stemmers and lemmatizers do the same job, but stemmers are word-focused and cruder, while lemmatizers try to take context into account. So a lemmatizer can stem "jumper" differently in "I love my new jumper" (in the US a kind of dress, in the UK a sweater) than in "Shane is a long jumper" ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=14|S14]]).
 
-> [!question] Drill 1: Preprocessing & Lemmatization
-> A data scientist is preprocessing a corpus of lyrics containing the word "jumper" used across different songs in both American and British contexts. Which preprocessing technique is best suited to handle this token correctly based on sentence context, and why?
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** **Lemmatization** is superior here. While both stemmers and lemmatizers extract root forms, **lemmatizers** take into account syntactic context, part-of-speech tags, and regional/semantic differences (e.g., distinguishing whether "jumper" refers to a piece of clothing or an athletic long jumper), whereas stemmers rely on crude suffix-stripping rules without contextual awareness `(Slide 14)`.
+> [!warning] Common confusion
+> Stemming and lemmatization are not two different goals. Both find a token's root. The difference is method: a stemmer works on the word alone, a lemmatizer uses context. ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=14|S14]])
 
----
+### Sentiment of the top songs, year by year
 
-> [!question] Drill 2: Sentiment Analysis Limitations
-> Consider the sentence: *"The idea behind the movie was great, but it could have been better."* Why might a standard lexicon-based sentiment analysis fail to classify this sentence accurately?
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** Lexicon-based sentiment analysis breaks text down into individual words and sums or compares their isolated emotional valence. This sentence contains both positive valence words ("great") and concessive/negative framing ("could have been better"). Standard sentiment analysis struggles with syntax, pragmatics, and complex clause structures, frequently missing how negations, modifiers, and multi-part clauses alter the overall holistic meaning `(Slides 20–21)`.
+Counting the lexicon words in each year's lyrics gives the number of words per sentiment.
 
----
+> [!figure] Grouped bar chart: word count per sentiment, by year
+> Ten sentiment categories on the x-axis (surprise, disgust, anticipation, trust, sadness, joy, fear, anger, positive, negative) with one bar per year, 2017 to 2021, in word counts. "Negative" has the tallest bars in every year. Counts for most categories fall from 2017 to 2021. ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=15|S15]])
 
-> [!question] Drill 3: TF-IDF Mathematical Mechanics
-> In the calculation of TF-IDF, what is the specific mathematical function applied to the Inverse Document Frequency component, and what is its precise effect on common versus rare words across a corpus?
-> 
-> > [!faq]- Click to reveal solution
-> > **Answer:** The logarithmic function ($\log(x)$) is applied. Its precise effect is to **decrease** (dampen) the statistical weight assigned to extremely common words that appear across many documents in the corpus (like stop words or ubiquitous filler), while **increasing** the weight assigned to rare words that appear in very few documents, thereby isolating uniquely defining terms for each document `(Slide 24, 34)`.
+The raw counts mix two things: how much sentiment there is and how many words there are. Showing frequency puts every year on the same footing.
+
+> [!figure] Grouped bar chart: sentiment frequency by year
+> The same ten categories, now on a frequency axis from 0.00 to about 0.20. "Negative" is still highest in every year, with 2018 the tallest bar. "Positive" and "anger" come next, and "anger" is above "positive" in 2019. In this version the differences between years are much smaller than in the raw counts. ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=16|S16]])
+
+> [!figure] Line chart: change in sentiment over time
+> One line per sentiment, 2017 to 2021, with "positive" highlighted in red. "Negative" sits at the top throughout, peaking just above the 0.20 tick in 2018. "Positive" starts at about 0.16 in 2017, dips to its lowest in 2019, and climbs back to about 0.15 by 2021. ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=17|S17]])
+
+The same method works for one song: "Driver's License" ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=18|S18]], [[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=19|S19]]).
+
+> [!figure] Horizontal bar chart: sentiment word count for "Driver's License"
+> Ten horizontal bars on a "Word Count" axis running from 0 to about 11, longest at the top and shortest at the bottom. The sentiment labels beside the bars are hidden by a dark box, so the figure does not show which sentiment each bar belongs to. ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=18|S18]])
+
+### Limits of sentiment analysis
+
+A lexicon scores single words, so it misses what a sentence means as a whole. Sentiment analysis fails in two families of ways.
+
+1. **Context, homonyms, pragmatics and parts of speech.** "Dude!" and "So bad!" are the examples given of text whose sentiment depends on context, not on the words alone ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=21|S21]]).
+2. **A lexicon not up to the task, and lexicon-specific results.** "Mid" and "Shade" are the examples of words a lexicon may not be up to handling; the results are lexicon specific ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=22|S22]]).
+
+> [!warning] Common confusion
+> A sentiment score is only as good as the lexicon behind it. Results are lexicon specific. ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=22|S22]])
+
+## TF-IDF: finding the words unique to each document
+
+Counting the most frequent words only goes so far. TF-IDF addresses a different problem: given a corpus of documents, figure out which words are uniquely important to each document ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=23|S23]]). Here each year's lyrics is a document ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=26|S26]]).
+
+### What raw term frequency shows
+
+Term frequency (TF) is how frequently a word occurs in a document ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=24|S24]]). In the top 200 songs of each year, the ten most-used words are nearly the same lists, led by "yeah" and "expletive":
+
+| Rank | 2017 | 2018 | 2019 | 2020 | 2021 |
+| --- | --- | --- | --- | --- | --- |
+| 1 | expletive | expletive | yeah | yeah | expletive |
+| 2 | yeah | yeah | expletive | expletive | yeah |
+| 3 | love | wanna | love | love | wanna |
+| 4 | wanna | gang | ayy | uh | love |
+| 5 | baby | love | wanna | ooh | ooh |
+| 6 | low | ooh | uh | wanna | time |
+| 7 | time | baby | time | time | feel |
+| 8 | nah | ayy | mind | ayy | ody |
+| 9 | feel | walk | baby | em | world |
+| 10 | girl | time | thunder | baby | mind |
+
+([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=27|S27]], [[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=28|S28]], [[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=29|S29]], [[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=30|S30]], [[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=31|S31]])
+
+Word clouds show the same thing, with "yeah" dominating each year, so term frequency can only tell us so much ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=32|S32]], [[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=33|S33]]).
+
+> [!figure] Word clouds: most frequent words in each year's lyrics
+> Word clouds for 2017, 2018, 2019, 2020 and 2021, with word size showing frequency. "yeah" is by far the largest word in every cloud. ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=32|S32]], [[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=33|S33]])
+
+### The TF-IDF idea
+
+Common words tell you little about what makes one document different from the others. TF-IDF fixes this by decreasing the weight of commonly used words and increasing the weight of words that are not used very much in a collection of documents ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=24|S24]]). It is the frequency of a term adjusted for how rarely it is used ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=25|S25]]). Put another way, it looks for words that are important (that is, common) in a text, but not too common across the corpus ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=26|S26]]).
+
+The inverse document frequency piece is:
+
+$$idf(\text{term}) = \ln\left(\frac{n_{\text{documents}}}{n_{\text{documents containing term}}}\right)$$ ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=24|S24]])
+
+- $n_{\text{documents}}$ corresponds to $N$, the total number of documents. ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=25|S25]])
+- $n_{\text{documents containing term}}$ corresponds to $df_x$, the number of documents containing $x$. ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=25|S25]])
+
+The full TF-IDF weight, in the second notation ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=25|S25]]):
+
+$$w_{x,y} = tf_{x,y} \times \log\left(\frac{N}{df_x}\right)$$ ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=25|S25]])
+
+- $w_{x,y}$ is the TF-IDF weight of term $x$ within document $y$. ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=25|S25]])
+- $tf_{x,y}$ is the frequency of $x$ in $y$. ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=25|S25]])
+- $df_x$ is the number of documents containing $x$. ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=25|S25]])
+- $N$ is the total number of documents. ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=25|S25]])
+
+Both slides sit next to a plot of $\log(x)$. The curve is 0 at $x = 1$, grows slowly above 1 and plunges below 0 as $x$ approaches 0 ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=25|S25]]). The first formula is printed with $\ln$ and the second with $\log$.
+
+> [!example] Worked example
+> Apply the formula. A word that appears in every document has $N / df_x = 1$, and $\log(1) = 0$, so its weight is 0 no matter how often it occurs. A word that appears in just one document of the five years has $N / df_x = 5$, a positive log, so its frequency is boosted. This is why "yeah", which is near the top of every year's frequency list, cannot top a TF-IDF list. ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=25|S25]], [[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=27|S27]] to [[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=31|S31]])
+
+### What TF-IDF found in the lyrics
+
+Applying TF-IDF to each year's lyrics turns up words that are special to a year ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=36|S36]]). The top words per year, in the slide's order:
+
+| Rank | 2017 | 2018 | 2019 | 2020 | 2021 |
+| --- | --- | --- | --- | --- | --- |
+| 1 | witcha | stir | poom | yummy | reminds |
+| 2 | trapper | havana | baila | watermelon | watermelon |
+| 3 | panda | icon | ruin | heartless | celebrate |
+| 4 | twiddling | dura | thunder | physical | levitating |
+| 5 | thumbs | thunder | stylist | totally | bish |
+| 6 | skiddly | twisting | hurrah | quake | 1021 |
+| 7 | sacrifices | grinding | drrat | sexo | summers |
+| 8 | sooner | arriba | thun | crashing | beer |
+| 9 | | | | clearing | |
+
+> [!figure] Bar charts: top TF-IDF words by year
+> Five panels, one per year, each with horizontal bars of TF-IDF values (eight bars per panel, nine in 2020), with values reaching about 0.0012. Years differ in their top words, and the words are unusual ones rather than everyday words like "yeah". A word can appear in two years, for example "watermelon" in 2020 and 2021, and "thunder" in 2018 and 2019. ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=36|S36]])
+
+A high TF-IDF word is worth reading in context. "yummy", the top 2020 word, is shown highlighted in lines from three different songs ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=37|S37]]).
+
+> [!figure] Screenshot: lyric lines containing "yummy"
+> Three song excerpts (all from 2019) with the word "yummy" highlighted in each line, so you can see how the word is used in context. ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=37|S37]])
+
+## Putting it together: the text-analysis workflow
+
+The ten questions map onto methods ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=40|S40]], see the table above) and gives a general recipe ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=41|S41]]):
+
+```mermaid
+flowchart TD
+    A["Identify the problem you are trying to solve"] --> B["Clean and preprocess the data"]
+    B --> C["Linguistic transformations: tokenization, lemmatization, stemming, remove stop words; optional part of speech tagging, named entity recognition"]
+    C --> D["EDA"]
+    D --> E["Optional: calculate measurements and statistics, e.g. diversity, density, sentiment, TF-IDF"]
+    E --> F["Optional: transform representation: bag of words, vector embeddings"]
+    F --> G["Optional: train a ML system or write an algorithm to accomplish a task, e.g. detect spam"]
+```
+
+([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=41|S41]])
+
+What you want to answer suggests the approaches you use at each step ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=41|S41]]). Other project ideas that use the same toolkit: spam detection, hate speech detection, predictive text, article summaries, plagiarism detection and document similarity ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=3|S3]]).
+
+## Know for the exam
+
+- [ ] Describe the example question and its data: top songs from Feb music charts 2017-2021, from Spotify and genius.com ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=6|S6]])
+- [ ] Sort the ten questions into EDA, TF-IDF and sentiment analysis ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=40|S40]])
+- [ ] Define lexical diversity and lexical density ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=9|S9]])
+- [ ] Explain how sentiment analysis works: tokenize, then compare to a sentiment lexicon ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=11|S11]])
+- [ ] Define token, tokenization, stop word, stemming and lemmatization, and say how a stemmer differs from a lemmatizer ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=13|S13]], [[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=14|S14]])
+- [ ] Name the limitations of sentiment analysis: context, homonyms, pragmatics, parts of speech, and lexicon-specific results ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=21|S21]], [[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=22|S22]])
+- [ ] Explain why term frequency alone is not enough, and what TF-IDF does to common and rare words ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=24|S24]])
+- [ ] Write and interpret the TF-IDF formula, with every symbol defined ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=25|S25]])
+- [ ] Read a TF-IDF plot and say which words are most unique to a year ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=36|S36]])
+- [ ] List the steps of the text-analysis workflow ([[COGS 108 Lecture 14 Slides - NLP Text Analysis.pdf#page=41|S41]])

@@ -1,135 +1,277 @@
-# COGS 108 — Lecture 01: Git and GitHub Parts 1 & 2
+# COGS 108 Lecture 01: Version Control with Git and GitHub
 
-> [!abstract] Executive Summary & Scope (High-yield conceptual summary)
-> This study guide synthesizes the core principles and mechanical workflows of version control systems (VCS) using Git and GitHub, as introduced in **COGS 108 (Data Science in Practice)**. Version control manages the evolutionary trajectory of project files without destructive renaming or redundant local copies. Through Git (the local command-line tracking engine) and GitHub (the remote web-hosted repository hub), developers execute distributed collaboration, secure local experimentation via branching, point-in-time state recovery via cryptographic commit hashes, and structured peer review via forks, pull requests, and issue tracking. Mastering these tools is foundational for reproducible data science workflows, academic code repositories, and collaborative quarter-long projects `(Part 1 Slides 1–42, Part 2 Slides 1–33)`.
+## What this lecture is about
 
----
+Version control is a way to manage how a set of files changes over time, so that several people can work on one project without overwriting each other ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=4|S1.4]] [[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=5|S1.5]]). Git is the version control system, and GitHub is the website where git projects live online ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=11|S1.11]]). It builds the basic cycle of clone, add, commit, push and pull, then extends it with commit history, branches, merges, forks, pull requests and issues. It ends with what git is and is not good for, and how this course uses it.
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## Why version control?
 
-### Fundamentals of Version Control & The Git vs. GitHub Paradigm
-- **Definition & Purpose of Version Control:** Version control is a systematic methodology for managing the evolution of a set of files. Rather than manually creating duplicate files with ad-hoc suffixes (`File1_v1`, `File1_v2`, `File1_FINAL_final`), a version control system maintains a single canonical copy of each file while tracking every historical modification made over time `(Part 1 Slides 4–8)`.
-- **Repository Definition:** The complete collection of files and folders associated with a specific project is referred to as a **repository** (abbreviated as **repo**) `(Part 1 Slide 9)`.
-- **Core Motivations for Version Control:**
-  - **Collaboration:** Enables multiple individuals to edit their independent local copies simultaneously and synchronize contributions without overwriting or interfering with teammates' work `(Part 1 Slides 4, 14)`.
-  - **Safe State Recovery:** Provides freedom to experiment locally while knowing a stable, functioning snapshot exists as a fallback `(Part 1 Slide 15)`.
-  - **Work Exposure & Portfolio:** Public repositories function as professional coding social media, showcasing technical capabilities and facilitating the discovery of open-source data science tools `(Part 1 Slides 16–17)`.
-  - **Tracking External Contributions:** Allows developers to inspect, follow, and integrate updates from peers and maintainers `(Part 1 Slide 19)`.
-- **Git vs. GitHub Distinction:**
-  - **Git:** The local version control tracking engine (analogous to "Microsoft Word Track Changes on steroids"). It operates locally on a machine, recording diffs and managing history `(Part 1 Slide 11)`.
-  - **GitHub (Remote Hosts):** Web-based hosting services (including GitHub, Bitbucket, and GitLab) where git repositories live on the internet, functioning analogously to "Dropbox plus social media for programmers" `(Part 1 Slide 11)`.
+Without version control, edits tend to produce another copy of the file. The classic mess is a file that grows through versions `v1`, `v2`, `v3`, `v4`, `FINAL` and `FINALfinal`, next to another file with `v1` to `v3` ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=7|S1.7]]).
 
-### Core Local Workflow & Command-Line Mechanics
-- **Cloning (`git clone`):** The initial operation of copying a remote repository from a distant host server to a local computer (e.g., a laptop or Datahub environment), creating an identical working directory `(Part 1 Slides 21–22)`.
-- **Staging (`git add`):** The process of explicitly telling Git which modified or new files to track and prepare for the next snapshot. Staging filters working directory changes before they are permanently recorded:
-  - `git add <file>`: Stages a specific specified file or folder `(Part 1 Slide 28)`.
-  - `git add .`: Stages all new and modified files in the current directory `(Part 1 Slide 28)`.
-  - `git add -u`: Stages modified and deleted files `(Part 1 Slide 28)`.
-  - `git add -A`: Stages all changes across the entire working tree (new, modified, and deleted files) `(Part 1 Slide 28)`.
-  - `git add *.csv`: Stages any files matching a specific extension (e.g., `.csv`) `(Part 1 Slide 28)`.
-  - `git add *`: Stages everything (use with caution) `(Part 1 Slide 28)`.
-- **Committing (`git commit`):** Creating a permanent, immutable snapshot of the staged files at a specific point in time. A commit records metadata tracking *who* made the change, *what* changed, and *when* it occurred. Commits are annotated with informative commit messages using the `-m` flag (e.g., `git commit -m 'fix typos in car and prof'`) `(Part 1 Slides 29–31)`. Internally, a commit is stored as a **diff** (differential patch) and assigned a unique cryptographic identifier called a **hash** `(Part 1 Slide 32, Part 2 Slide 6)`.
-- **Pushing (`git push`):** Transmitting local commits from the local host repository up to the remote GitHub repository so teammates can access them `(Part 1 Slide 33)`.
-- **Pulling (`git pull`):** Transporting remote commits from the GitHub repository down to the local host and applying the diff to update the local working copy `(Part 1 Slides 35–37)`.
+> [!figure] Diagram: two files, each saved as a chain of renamed copies
+> `File1_` has three copies (v1, v2, v3) joined by arrows. `File2_` has six (v1, v2, v3, v4, FINAL, FINALfinal). This is the mess that version control replaces. ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=7|S1.7]])
 
-### Advanced Git Mechanics: Time Travel, Branching, and Merging
-- **Cryptographic Commit Hashes:** Each commit is stamped with a unique SHA-1 or SHA-256 identifier string (e.g., `377dfcd00dd057542b112cf13be6cf1380b292ad`). These hashes allow developers to "time travel" by checking out historical commit states without destroying subsequent work (future commits remain intact though temporarily invisible when viewing older states) `(Part 2 Slides 4–8)`.
-- **Branching (`git branch` & Checkout):**
-  - Linear development on the primary line (`main` or `master`) can be risky when testing experimental features. A **branch** creates an isolated parallel line of development (`try-something-cool`) where modifications can be tested safely `(Part 2 Slides 9–10)`.
-  - Branches can be easily abandoned and discarded if experiments fail, or integrated back into the main line if successful `(Part 2 Slides 10–11)`.
-- **Merging (`git merge`):** The operation of combining commits from an experimental branch back into the main production branch `(Part 2 Slide 12)`. When concurrent edits alter identical lines of code across branches, merge conflicts occur and must be resolved manually before the merge can finalize `(Part 1 Slide 31)`.
+With a version control system you keep **one copy of each file**, and the system tracks the changes made over time ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=8|S1.8]]). Each person edits their own copy and chooses when to share changes, so one person's temporary or partial edits do not interfere with anyone else's work ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=4|S1.4]]).
 
-### Social Coding, Forks, Pull Requests, and Issues
-- **Forking (`fork`):** Creating a personal server-side copy of someone else's public repository on your own GitHub account, enabling independent experimentation and contribution `(Part 2 Slides 13–14)`
-- **Pull Requests (PR):** The mechanism by which a developer who has forked and modified an external repository requests that the original repository author review their code, edits, bug fixes, or new features and merge them into the upstream project `(Part 2 Slides 15–16)`.
-- **Issues:** GitHub's built-in bug tracking and project management system. Issues function beyond simple bug reports, accommodating feature requests, to-do lists, assignment feedback, and team coordination tasks. They can be assigned to specific collaborators and closed once resolved `(Part 2 Slides 17–19)`.
+> [!definition] Repository (repo)
+> The set of files that version control manages is a repository, or repo. ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=9|S1.9]])
 
-### File Suitability & Best Practices for Version Control
-- **Optimal Git Use Cases:** Plain text files (`.py`, `.md`, `.txt`, `.R`), scripts, and source code under strict size constraints (< 100 MB per individual file limit; total repository size < 5 GB) `(Part 2 Slide 25)`.
-- **Problematic / Unsupported File Types:**
-  - **Large Binary & Data Files:** Large CSV files (e.g., 648 MB `.csv`), compiled binaries, images (`.jpg`), videos (`.mp4`), and databases (`.sql`) severely bloat repository size. Large files require specialized extensions like **Git LFS (Large File Storage)** `(Part 2 Slide 25)`.
-  - **Metadata-Rich & Complex Formats:** Word processor documents (`.docx`), JSON data blobs, and vast nested directory structures (e.g., > 36,000 small text files across 14 subdirectory levels) create maintenance friction `(Part 2 Slide 25)`.
-  - **Jupyter Notebooks (`.ipynb`):** Notebooks store execution outputs, rich metadata, and JSON structural elements alongside code, resulting in noisy, complex diffs that are notoriously difficult to version control cleanly. Tools like **NBDime** or ReviewNB diff renderers are recommended `(Part 2 Slides 25, 29, 33)`.
-
----
-
-## 2. Key Terminology & Comparative Taxonomy
-
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Repository (Repo)** | The complete collection of all project files, folders, and historical tracking metadata stored together for a given software or data science project `(Part 1 Slide 9)`. |
-| **Remote Host** | A geographically distant server hosting the central repository on the internet (e.g., GitHub, GitLab, Bitbucket) accessible to all project collaborators `(Part 1 Slide 20)`. |
-| **Local Host** | The working environment residing physically on an individual developer's computer or remote compute instance (e.g., Datahub or laptop) where local edits occur `(Part 1 Slide 38)`. |
-| **Clone** | The initial download operation (`git clone <url>`) that copies an entire remote repository to a local machine for the first time, establishing an identical local clone `(Part 1 Slide 21)`. |
-| **Stage (`git add`)** | The preparatory command that registers specific modified or new files into Git's staging area (`index`), signaling which changes will be bundled into the next snapshot `(Part 1 Slide 28)`. |
-| **Commit (`git commit`)** | An immutable snapshot of the staged repository files at a precise point in time, tagged with metadata (author, timestamp, and a custom `-m` message) and a unique hash `(Part 1 Slides 29–31, Part 2 Slide 6)`. |
-| **Push (`git push`)** | The network transmission operation that uploads local commits from the local host up to the remote repository on GitHub `(Part 1 Slide 33)`. |
-| **Pull (`git pull`)** | The network retrieval operation that fetches new commits from the remote GitHub repository down to the local host and applies the differential patch `(Part 1 Slides 35–37)`. |
-| **Commit Hash** | A unique cryptographic identifier string assigned to every commit, enabling developers to reference, inspect, or revert to exact historical states (`git checkout`) `(Part 2 Slide 6)`. |
-| **Branch** | An independent, isolated line of development diverging from the main production code, allowing risk-free experimentation without destabilizing the primary codebase `(Part 2 Slides 9–10)`. |
-| **Merge** | The integration procedure that combines historical commits from an experimental branch back into the main production branch `(Part 2 Slide 12)`. |
-| **Fork** | A server-side duplication of another user's repository hosted under your own personal GitHub account, enabling independent modification and contribution `(Part 2 Slides 13–14)`. |
-| **Pull Request (PR)** | A formal proposal submitted to a repository maintainer requesting that they review code changes made in a forked repo and merge them into their upstream project `(Part 2 Slides 15–16)`. |
-| **GitHub Issue** | A built-in GitHub bug tracker and project management tool utilized for tracking software bugs, feature requests, to-dos, team coordination, and grading feedback `(Part 2 Slides 18–19)`. |
-
----
-
-## 3. Structural Architecture & Systems Dynamics
+Git is by far the most used system in the survey chart. The shares ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=10|S1.10]]):
 
 ```mermaid
-graph TD
-    A["Remote GitHub Repository"] -->|"git clone (First time copy)"| B["Local Host Working Directory"]
-    B -->|"git add (Stage files)"| C["Staging Area (Index)"]
-    C -->|"git commit -m 'message' (Snapshot + Hash)"| D["Local Git History (.git database)"]
-    D -->|"git push"| A
-    A -->|"git pull"| B
-    
-    subgraph "Branching & Collaboration"
-        D -->|"git branch <name> / checkout"| E["Experimental Branch"]
-        E -->|"git merge"| D
-        F["Another User's Remote Repo"] -->|"Fork"| G["Your GitHub Account"]
-        G -->|"Clone & Commit"| H["Local Edits"]
-        H -->|"Pull Request (PR)"| F
-    end
+xychart-beta horizontal
+    title "Version control systems (percent)"
+    x-axis ["Git", "Subversion", "Team Foundation Server", "I don't use version control", "I use some other system", "Zip file back-ups", "Mercurial", "Copying and pasting files to network shares", "Visual Source Safe", "Rational ClearCase"]
+    y-axis "Percent" 0 --> 80
+    bar [69.2, 9.1, 7.3, 4.8, 3.0, 2.0, 1.9, 1.7, 0.6, 0.4]
 ```
 
----
+Source: a Stack Overflow survey ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=10|S1.10]]). The chart has no title or axis labels of its own.
 
-## 4. Quantitative & Statistical Formalism
-*(Note: As Lecture 01 covers software engineering tooling, version control workflows, and Git/GitHub mechanics rather than mathematical modeling or inferential statistics, no formal quantitative or statistical equations are present in the source slide decks).*
+### Git versus GitHub
 
----
+The two are different things ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=11|S1.11]]):
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+| | What it is | Analogy |
+| --- | --- | --- |
+| git | the version control system | Track Changes from Microsoft Word, "on steroids" ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=11\|S1.11]]) |
+| GitHub | the home where your git-based projects live on the Internet (Bitbucket and GitLab do the same job) | Dropbox plus social media for programmers ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=11\|S1.11]]) |
 
-> [!question] Drill 1: Staging vs. Committing Mechanics
-> You modify two files in your local data science repository: `analysis.py` and `data.csv`. You run `git add analysis.py` followed immediately by `git commit -m 'update script'`. 
-> 
-> What exact state is recorded in the newly created commit, and what happens to `data.csv`?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The new commit records a snapshot containing **only** the changes made to `analysis.py` because it was explicitly staged via `git add`. The file `data.csv` remains modified in your working directory but is **unstaged** (untracked in this specific commit snapshot) because it was never added to the staging area. To include `data.csv`, you must stage it separately before executing another commit.
+### Four reasons to use git and GitHub
 
----
+Four benefits ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=13|S1.13]]):
 
-> [!question] Drill 2: Resolving Collaboration Dynamics (Push vs. Pull)
-> Collaborator A and Collaborator B clone the exact same repository at 9:00 AM. Collaborator A makes local edits, commits them, and successfully executes `git push` at 10:00 AM. At 10:15 AM, Collaborator B attempts to run `git push` without having run any intermediate commands after editing their own local files. 
-> 
-> What will GitHub's remote server do, and what exact command must Collaborator B execute first to resolve the issue?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** GitHub will **reject** Collaborator B's push because the remote repository's history has advanced past the out-of-date base commit that Collaborator B originally cloned. Collaborator B must execute `git pull` first to fetch Collaborator A's remote commits, merge or reconcile any differential changes locally, and then successfully push their own updates.
+1. **Collaboration.** Everyone makes changes locally, on their own computer, while the project lives in a GitHub repository, much like working together in Google Docs ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=14|S1.14]]).
+2. **Returning to a safe state.** You are free to try things out locally and only send changes to the repo when you are at a stable point, because a stable copy always exists ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=15|S1.15]]).
+3. **Exposure for your work.** Public GitHub repos are "your coding social media" ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=16|S1.16]]). The reverse also works: you can search GitHub for code you need, which may help when thinking about class projects ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=17|S1.17]]).
+4. **Tracking others' work.** Because GitHub is a social platform, you can see other people's work too ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=19|S1.19]]).
 
----
+## The basic cycle: clone, add, commit, push, pull
 
-> [!question] Drill 3: File Suitability in Version Control
-> A student researcher attempts to commit a 700 MB raw telemetry CSV file, a `.docx` lab report, a `.ipynb` Jupyter notebook containing output cells, and a clean Python script (`model.py`) to a standard GitHub repository. 
-> 
-> According to Git best practices, which of these files will cause issues, and what specialized tools are required?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** 
-> > 1. **The 700 MB CSV file** exceeds the standard 100 MB per-file GitHub limit and will be rejected unless **Git LFS (Large File Storage)** is configured.
-> > 2. **The `.docx` file** is a binary word-processor format rich in hidden metadata that produces bloated, unreadable diffs.
-> > 3. **The `.ipynb` notebook** stores JSON structure and execution outputs that generate noisy diffs (mitigated by tools like **NBDime** or ReviewNB).
-> > 4. **`model.py`** is a plain text file and represents the ideal use case for Git.
+### Remote and local
+
+A GitHub repo holds all the files and folders for your project. GitHub is a **remote** host, so these files are geographically distant from the files on your computer ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=20|S1.20]]). The first time you copy the repo onto your own computer (your laptop), you **clone** it ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=21|S1.21]]). If a teammate clones at the same time, you both have identical copies ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=22|S1.22]]).
+
+### Without git, you rename files
+
+Suppose you change some text in the project. Without git you would likely save new files under new names, as here ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=26|S1.26]]):
+
+| Original file | Content | New file | Content |
+| --- | --- | --- | --- |
+| car.txt | Car goes fast. Car goes beep. | car_new.txt | Car goes real fast. Car goes beep. [[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=26\|S1.26]] |
+| prof.txt | Prof sleeps like a rock. | prof_new.txt | Prof sleeps like a rock. That's why she has so much energy in the AM.. [[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=26\|S1.26]] |
+
+Git removes the need for this ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=27|S1.27]]).
+
+### Staging and committing
+
+Instead of renaming, you tell git which files to keep track of using `add`. This process is called **staging** ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=28|S1.28]]). The forms of `git add` ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=28|S1.28]]):
+
+| Command | What it stages |
+| --- | --- |
+| `git add file` | the specified file (or folder) |
+| `git add .` | new and modified files |
+| `git add -u` | modified and deleted files |
+| `git add -A` | new, modified, and deleted files |
+| `git add *.csv` | any files with .csv extension |
+| `git add *` | everything; use with caution |
+
+Next you create a snapshot of your files at this point, called a **commit** ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=29|S1.29]]). A commit tracks who, what, and when ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=30|S1.30]]). You make a commit more informative with a commit message, as in `git commit -m 'fix typos in car and prof'` ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=31|S1.31]]).
+
+A commit is stored as a **diff**, the lines that changed. The diff for the example commit by Shannon Ellis (3/28/21 3:28pm, message "fix typos in car and prof") reads ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=32|S1.32]]):
+
+```
+diff --git a/car.txt b/car.txt
+index bfd4b76..152d982 100644
+--- a/car.txt
++++ b/car.txt
+@@ -1,2 +1,2 @@
+-Car goes fast
++Car goes real fast
+ Car goes beep
+diff --git a/prof.txt b/prof.txt
+index 1d5eb83..03a85e1 100644
+--- a/prof.txt
++++ b/prof.txt
+@@ -1 +1,2 @@
+ Prof sleeps like a rock
++That's why she has so much energy in the AM..
+```
+
+The `-` and `+` prefixes mark the old and new versions of each changed line ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=32|S1.32]]).
+
+### Push and pull
+
+Your teammates need your changes, so you **push** them back to the remote ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=33|S1.33]]). A teammate who cloned earlier is still working with an out-of-date copy, which lacks your commit ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=34|S1.34]]). To catch up, the teammate **pulls** the changes from GitHub ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=35|S1.35]]). A pull transports a diff and applies it to the teammate's repo, so their local files now have the updated text ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=36|S1.36]] [[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=37|S1.37]]).
+
+> [!warning] Common confusion: push and pull go opposite ways
+> Push sends your new commits to the remote. Pull brings new commits from the remote to your repo. Clone is only for the first time you get a repo ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=38|S1.38]]).
+
+### Recap of terms
+
+| Term | Meaning |
+| --- | --- |
+| repo | set of files and folders for a project |
+| remote | where the repo lives |
+| clone | get the repo from the remote for the first time |
+| add | specify which files you want to stage (add to repo) |
+| commit | snapshot of your files at a point in time |
+| pull | get new commits to the repo from the remote |
+| push | send your new commits to the remote |
+
+All from [[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=38\|S1.38]].
+
+```mermaid
+flowchart LR
+    R["remote host (repo)"] -- clone --> L["local host"]
+    L -- push --> R
+    R -- pull --> L
+```
+
+Cited: [[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=38|S1.38]].
+
+### What it looks like on the command line
+
+The whole workflow ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=40|S1.40]]):
+
+```
+$ git clone https://www.github.com/username/repo.git
+$ git pull
+[… edit some files, make changes …]
+$ git add -A
+$ git commit -m “informative commit message”
+$ git push
+```
+
+### In-class exercises
+
+**Exercise 1** ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=41|S1.41]]): log in to datahub.ucsd.edu and open a terminal; set your identity with `git config --global user.email “you@ucsd.edu”` and `git config --global user.name “Your Name”`; then run `git clone https://github.com/COGS108/Lectures-Wi26`. The fourth step asks how the command will look different when you want to update your lecture repo with next week's slides. The command workflow shows `git pull` as the command that follows `git clone` ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=40|S1.40]] [[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=41|S1.41]]).
+
+**Exercise 2, updating a repo** ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=42|S1.42]]):
+
+1. Change directory to the new repo `Lectures-Wi26`.
+2. `git status` shows what, if anything, is different from the last commit. ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=42|S1.42]])
+3. Create a brand new file with `touch 007-new-movie.mov`.
+4. Run `git status` again to see the difference.
+5. Stage it with `git add 007-new-movie.mov`.
+6. Commit it with `git commit -m “unreleased James Bond movie”`.
+7. Question posed: what happens if you push to GitHub, and why? Not explained in lecture. ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=42|S1.42]])
+8. Undo the unwanted change with `git reset --hard HEAD~1`.
+
+## Commit history and time travel
+
+Each commit records its author, date and message automatically ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=4|S2.4]]). An example history:
+
+```mermaid
+flowchart LR
+    A["Kevin Malone, 3/26/18 9:10am, Initial commit"] --> B["Angela Martin, 3/26/21 11:11am, Included analysis files"]
+    B --> C["Shannon Ellis, 3/28/21 3:28pm, fix typos in car and prof"]
+    C --> D["Shannon Ellis, 3/28/21 5:08pm, edited to include survival analysis"]
+```
+
+Cited: [[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=4|S2.4]].
+
+Because you commit each time you make changes, git lets you "time travel" ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=5|S2.5]]). Each commit has a unique id called a **hash** ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=6|S2.6]]). You can return to the state of the repository at any commit. Future commits do not disappear; they just are not visible when you check out an older commit ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=7|S2.7]]).
+
+Use `git log` to find the hash of the commit you want ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=8|S2.8]]).
+
+> [!figure] Terminal output: `git log` and `git log --oneline`
+> The long form lists each commit as a hash, an author, a date and a message, newest first, with `HEAD -> main, origin/main, origin/HEAD` marking the latest. The `--oneline` form shows a shortened hash (for example `08a2877`) and the message for each commit, ending with `Initial commit`. ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=8|S2.8]])
+
+## Branches and merges
+
+History is not always linear. When you want to try something and are not sure it will work, use a **branch** ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=9|S2.9]]). A branch is a good way to experiment, and it is easy to get rid of one later if you do not want its commits ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=10|S2.10]]). If you do want the changes, a **merge** combines the commits from the branch back into the main branch ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=11|S2.11]] [[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=12|S2.12]]).
+
+> [!figure] Diagram: a branch leaves main and merges back
+> A green line labelled `main` has commits on it. A pink line labelled `try-something-cool` splits off from `main`, carries two commits, then rejoins `main`. A dashed callout reads "A merge allows you to combine the commits from a branch back into the main." ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=12|S2.12]])
+
+## Working with other people's repos
+
+| Action | When to use it | What happens |
+| --- | --- | --- |
+| fork | you want to play with someone else's repo | copies their repo onto your GitHub ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=13\|S2.13]]) |
+| pull request (PR) | you found a bug or typo, or want to add a feature to their software | you submit your edits; the author reviews them and decides whether to merge ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=15\|S2.15]] [[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=16\|S2.16]]) |
+| issue | you find a bug or want to make a suggestion without submitting it in a PR | you file it on GitHub ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=17\|S2.17]]) |
+
+After you fork, you can work however you want using the same workflow of clone, commit, push and pull ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=14|S2.14]]). Your pull request goes from your fork back to the original repo, where the author reviews your code and edits and decides whether to merge it ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=15|S2.15]] [[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=16|S2.16]]).
+
+Issues are bug trackers. They can hold bugs, but also feature requests, to-dos, "whatever you want", can be assigned to people, and can be closed once addressed or if the maintainer does not like the suggestion ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=18|S2.18]]). Issues can also coordinate a team, and this course uses them for grade feedback ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=19|S2.19]]).
+
+> [!figure] Screenshot: a GitHub issue used for grade feedback
+> A private group repo with the Issues tab open. The issue is titled Project Proposal Feedback, opened by the course's grader account. It shows a score and a Feedback table with columns Quality and Reasons, with rows such as Research question and Background, each rated Proficient. ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=19|S2.19]])
+
+### Second recap
+
+A final recap ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=20|S2.20]] [[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=21|S2.21]] [[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=22|S2.22]] [[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=23|S2.23]]):
+
+- Commits let you time travel because each one is assigned a unique hash ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=20|S2.20]]).
+- Branches let you experiment; they can be abandoned or merged ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=21|S2.21]]).
+- You can work on others' repos by first forking them onto your GitHub ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=22|S2.22]]).
+- Pull requests make specific edits to others' repos; issues make general suggestions to your own or others' repos ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=23|S2.23]]).
+
+> [!warning] Common confusion: pull request versus issue
+> A pull request carries specific edits. An issue is a general suggestion ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=23|S2.23]]).
+
+## What git is good for
+
+| Category | Fits | Examples |
+| --- | --- | --- |
+| Good to Git | plain text files; under 100MB per file; total repository size under 5 GB [[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=25\|S2.25]] | |
+| Careful (easy to mess up) | metadata-rich text files that change over time | Jupyter Notebook `.ipynb`, word processor formats like `.docx`, JSON data [[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=25\|S2.25]] |
+| Don't Git | large text files; vast directory structures; binary files | a 648MB `.csv` file; 36,142,087 small text files in a nested subdirectory tree up to 14 levels deep; `.jpg`, `.mp4`, `.sql` [[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=25\|S2.25]] |
+
+All from [[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=25\|S2.25]]. Git LFS can help with the "Don't Git" cases ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=25|S2.25]]).
+
+Jupyter notebooks are awkward to version control ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=29|S2.29]]). ReviewNB is a GitHub app that offers visual diffing with an interface similar to the traditional Jupyter IDE. Because the outputs are visualized, the problems of committing binary blobs disappear ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=29|S2.29]]). NBDime gives ReviewNB-style diffs in your laptop's Jupyter notebook ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=33|S2.33]]).
+
+> [!figure] Screenshots: ReviewNB visual diff of a notebook cell
+> Two versions of the same cell side by side. The code differs in a few values (for example a different `alpha` value), and below each is its scatterplot output, a faint small plot on the left and a bold larger one on the right. The point is that changed code and changed output are both visible in one view. ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=29|S2.29]])
+
+> [!figure] Screenshot: git inside Datahub (JupyterLab at UCSD)
+> The Git panel on the left shows the current repository and branch (`main`) and lists changes under Staged, Changed and Untracked, with a Summary box for the commit message. The main pane compares `HEAD` with `WORKING` for `Project.ipynb`, highlighting a changed `title=` line and an added plot output. ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=30|S2.30]])
+
+## Version control in this course
+
+- Get a GitHub username; it is needed for many things in the class ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=26|S2.26]]).
+- You practice git and GitHub in Discussion Lab 1 and Assignment 1, and you are expected to understand what you are doing in the assignment, even if that means googling, asking others and spending time on it ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=26|S2.26]]).
+- Git and GitHub are how you get the course lectures and materials. Assignment 1 has you fork the Lectures and Project repos, and you can keep the lectures up to date through the quarter ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=26|S2.26]]).
+- You will use GitHub for your final projects, and the username must be filled in on the quiz before the end of week 2 so that project repos can be created ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=26|S2.26]]).
+- Reminder dates on the opening slides: Quiz 1 on Mon Jan 12th, pre-course survey on Wed Jan 14th, Discussion Lab 1 on Fri Jan 16th, plus a FinAid quiz on Canvas ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=1|S1.1]]). This week's discussion section is a tour of Datahub and an ungraded Python review notebook ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=1|S1.1]]).
+
+### SSH authentication
+
+You cannot write to or access private repos without authentication. The method is SSH: add a new SSH key to your GitHub account, following GitHub's instructions. You must do this on each local computer you use, for example on Datahub and again on your laptop ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=27|S2.27]]).
+
+### A practice sequence with a merge conflict
+
+The practice list covers branching, a clean merge and a conflict ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=31|S2.31]]):
+
+1. Create a repo and a `file.md`.
+2. Create a branch `my_work`.
+3. On `my_work`, add a new file `prog.py` and change `file.md` by adding newlines. ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=31|S2.31]])
+4. Switch to `master` and merge `my_work` into `master` (problem free).
+5. On `master`, change the `file.md` header.
+6. On `my_work`, change the `file.md` header in a way that conflicts with `master`. ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=31|S2.31]])
+7. Switch to `master` and merge `my_work`.
+8. Resolve the conflicts and finish the merge.
+
+The first merge is described as problem free. The last is set up so that both branches change the file.md header ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=31|S2.31]]). How to resolve a conflict is not explained in lecture.
+
+### Skills and further practice
+
+The "Skills you can use" list names checking for difference from the last commit, branching patterns for keeping track of different projects, and "Rebasing?" with a blank fourth bullet; none is explained ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=28|S2.28]]). For more practice, a free 16-hour Coursera course by Google on common git usage patterns and the git-katas exercises are suggested as beginner to intermediate practice ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=32|S2.32]]). On a laptop you may want Git, NBDime, optionally a GUI such as GitHub Desktop or Sourcetree, VSCode with GitHub extensions, and Python and Jupyter via Anaconda ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=33|S2.33]]).
+
+## Know for the exam
+
+- [ ] Define version control and repository, and explain why one copy of each file plus tracked changes beats renamed copies ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=8|S1.8]] [[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=9|S1.9]] [[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=26|S1.26]] [[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=27|S1.27]])
+- [ ] Distinguish git (the version control system) from GitHub (the online home for git projects) ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=11|S1.11]])
+- [ ] Name the four reasons for git and GitHub: collaboration, returning to a safe state, exposure for your work, tracking others' work ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=13|S1.13]])
+- [ ] Define repo, remote, clone, add, commit, pull and push, and say which direction each moves changes ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=38|S1.38]])
+- [ ] Explain staging and the variants of `git add` ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=28|S1.28]])
+- [ ] Explain what a commit records and how it is stored (who, what, when; a diff) ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=30|S1.30]] [[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=32|S1.32]])
+- [ ] Write the basic command sequence: clone, pull, edit, add, commit, push ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 1.pdf#page=40|S1.40]])
+- [ ] Explain the commit hash and how it lets you return to an earlier state ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=6|S2.6]] [[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=7|S2.7]])
+- [ ] Explain branches and merges and when to use a branch ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=9|S2.9]] [[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=12|S2.12]])
+- [ ] Explain fork, pull request and issue, and choose between a PR and an issue ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=13|S2.13]] [[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=15|S2.15]] [[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=17|S2.17]] [[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=23|S2.23]])
+- [ ] Say which file types are good to git, which need care and which to avoid ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=25|S2.25]])
+- [ ] Know how git and GitHub are used in this course ([[COGS 108 Lecture 01 Slides - Git and GitHub Part 2.pdf#page=26|S2.26]])

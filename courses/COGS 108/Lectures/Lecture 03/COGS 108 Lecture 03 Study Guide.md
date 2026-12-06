@@ -1,133 +1,130 @@
-# COGS 108 — Lecture 03: Data Intuition
+# COGS 108 Lecture 03: Data Intuition
 
-> [!abstract] Executive Summary & Scope
-> This lecture explores **Data Intuition**, defining it as the synthesis of domain-specific knowledge, critical reasoning, and judgment applied across the data science lifecycle (Slides 1–2). Rather than relying solely on automated scripts or generic toolboxes, data intuition requires actively questioning outputs, recognizing impossible biological or physical values (e.g., $5774\text{ mg/dl}$ blood glucose), identifying when to stratify aggregate metrics into subgroups, and generating reasonable hypotheses regarding causal versus confounding variables (Slides 2, 19). The lecture integrates Fermi estimation techniques (back-of-the-envelope calculations), the mechanics of collective estimation (Francis Galton's *Vox Populi* and the four criteria for the wisdom of crowds), and structured methodologies for exploring the scientific literature or leveraging Large Language Models (LLMs) critically rather than passively (Slides 6–24).
+## What this lecture is about
 
----
+Data intuition is part judgement about the domain and part the habit of asking the right questions of the data ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=2|S2]]). Histograms show why that feel matters, a worked paint-coverage example teaches Fermi estimation, and the closing sections cover a workflow for using intuition, the wisdom of the crowd, and how to research a question ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=19|S19]], [[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=23|S23]], [[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=24|S24]]).
 
-## 1. Deep Theoretical Breakdown & Slide Analysis
+## What data intuition is
 
-### Foundations of Data Intuition & The Analytical Toolbox
-- **Knowledge and Judgment (Slides 1–2):** 
-  - Data science requires a balance between a generic analytical toolbox and domain-specific knowledge.
-  - Blind algorithmic execution is insufficient; analysts must constantly interrogate values. For example, mechanically looking for statistical outliers in a data column differs fundamentally from recognizing that a blood glucose reading of $5774\text{ mg/dl}$ is physiologically impossible for a living human (Slide 2).
-- **Formulating Questions and Stratification (Slide 2):**
-  - Analysts must develop the ability to ask the right questions of their data.
-  - After calculating summary statistics such as a mean or variance, data intuition dictates asking whether the dataset should be broken up into different subgroups (**stratified**) based on categorical variables present in the data.
-  - Analysts must evaluate whether a subgroup variable genuinely caused measured differences or if an unmeasured confounding variable is driving the effect.
+Intuition combines a generic toolbox with domain-specific knowledge ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=2|S2]]):
 
-### Fermi Calculations & Estimation Scenarios
-- **Fermi Problems and Back-of-the-Envelope Estimation (Slides 6–18):**
-  - Estimating real-world quantities without direct lookup requires structured guesswork and proportional reasoning (e.g., estimating the number of Chicago piano tuners or calculating whether humanity has produced enough paint to cover the entire land area of the Earth, drawing from *xkcd* #84 analyses) (Slides 6–18).
-  - These exercises train the brain to bound problems, make defensible assumptions, and test whether final computed outputs pass common-sense validity checks.
+- Always looking for outliers in a column and examining them is the toolbox. Knowing that a blood glucose of 5774 mg/dl is impossible for a living human is intuition. ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=2|S2]])
+- Intuition means being able to ask the right questions of the data: after calculating a mean or variance, ask whether the data should be broken into subgroups (stratified) by some category in the data. ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=2|S2]])
+- Intuition means being able to pick a reasonable hypothesis: did the subgroup variable cause the measured differences, or is something else going on? ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=2|S2]])
 
-### The 5-Step Data Intuition Workflow
-- **Systematic Data Intuition Process (Slide 19):**
-  1. **Think about your question and your expectations:** Formulate a mental model or hypothesis prior to looking at empirical data.
-  2. **Do some Fermi calculations:** Perform back-of-the-envelope approximations to establish expected orders of magnitude.
-  3. **Write code & look at outputs:** Execute data transformations and actively think about what the resulting numbers actually mean in context.
-  4. **Use your gut instinct / background knowledge:** Guide your analysis using domain expertise and intuitive sanity checks.
-  5. **Review code & fix bugs:** Ensure technical execution matches analytical intent.
+The toolbox tells you to inspect outliers. Only domain knowledge tells you the glucose value cannot be real. ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=2|S2]])
 
-### Vox Populi & The Wisdom of the Crowd
-- **Francis Galton's 1906 Plymouth County Fair Experiment (Slide 22):**
-  - At a country fair, 800 participants estimated the weight of a slaughtered and dressed ox.
-  - Statistician Francis Galton observed that the **median guess of 1207 pounds** was accurate within 1% of the true weight of 1198 pounds (*Galton, Nature, 1907*). This demonstrates that aggregated independent judgments can converge on extreme accuracy.
-- **Criteria for Validity in Collective Intelligence (Slide 23):**
-  - **Diversity of opinion:** Each person must possess private information, even if it is merely an eccentric interpretation of known facts.
-  - **Independence:** Individual opinions must not be determined or unduly influenced by the opinions of those surrounding them.
-  - **Decentralization:** Participants must be able to specialize and draw upon localized knowledge.
-  - **Aggregation:** A formal mechanism must exist for turning decentralized private judgments into a collective decision.
+## Why you need it: reading histograms
 
-### Literature Review & Advanced Reasoning Strategies
-- **Navigating Existing Knowledge and LLMs (Slide 24):**
-  - When investigating a novel question, researchers must first look up the topic in the scientific literature. If no exact match exists, they must read about the nearest adjacent domain.
-  - In the absence of existing useful knowledge, researchers can play "what-if" scenarios with reasoning LLMs or human teammates.
-  - **Critical LLM Interaction:** Analysts should avoid asking an LLM for a single definitive answer; instead, they must prompt the LLM to generate multiple distinct possibilities, explain the theoretical mechanisms behind each, and engage in iterative conversation and critical evaluation.
+Three histograms show how a distribution's shape gives you something to question.
 
----
+> [!figure] Hand-drawn histogram: heights in inches
+> A sketch with counts on the vertical axis and height in inches on the horizontal axis (ticks 50, 75, 100, 125, 150, 175). A large bump sits between about 50 and 100 and a much smaller bump sits near 175. The smaller bump is a second cluster far from the main one. ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=3|S3]])
 
-## 2. Key Terminology & Comparative Taxonomy
+A second cluster far from the main one, around 175 inches, stands out. The cause is not given. ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=3|S3]])
 
-| Term / Concept | Definition & Empirical Mechanics |
-| :--- | :--- |
-| **Data Intuition** | The synthesis of domain-specific knowledge, critical reasoning, and qualitative judgment used to guide data analysis, spot impossible values, formulate hypotheses, and evaluate outputs (Slides 2, 19). |
-| **Stratification** | The analytical process of breaking down an aggregate dataset into distinct subgroups based on categorical variables to test whether aggregate trends hold across subpopulations or if group-specific differences emerge (Slide 2). |
-| **Fermi Calculation** | A back-of-the-envelope estimation technique utilizing proportional reasoning, physical constraints, and order-of-magnitude approximations to bound unknown real-world quantities before empirical computation (Slide 19). |
-| **Vox Populi (Wisdom of the Crowds)** | The statistical phenomenon where the aggregated median or mean estimate of a diverse, independent group of individuals closely approximates or exceeds the accuracy of single experts (Slide 22). |
-| **Diversity of Opinion** | A core validity criterion for crowd wisdom requiring that each individual maintains private information or a unique, eccentric interpretation of known facts (Slide 23). |
-| **Independence** | A core validity criterion requiring that an individual's judgment is formed without being overtly determined or biased by the expressed opinions of peers (Slide 23). |
-| **Decentralization** | A core validity criterion allowing participants to specialize and draw upon localized, context-specific knowledge rather than relying on centralized directives (Slide 23). |
-| **Aggregation Mechanism** | A mathematical or social system (such as taking the median or mean) used to synthesize decentralized private judgments into a single collective decision (Slide 23). |
+> [!figure] Histograms: heights of NHL and NBA players
+> Left: one histogram of heights from 65 to 90 inches (axis also labelled 165 cm to 230 cm), with a tall peak between roughly 72 and 75 inches and a lower, flatter second shoulder from about 77 to 84 inches. Right: the same range split by league, NHL in blue and NBA in green. The NHL bars cluster at the lower heights and the NBA bars at the greater heights,. ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=4|S4]])
 
----
+A histogram with two humps invites the question of whether some category in the data splits it, and here the category is the league ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=2|S2]], [[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=4|S4]]). Calculating one overall mean and variance would hide that structure.
 
-## 3. Structural Architecture & Systems Dynamics
+> [!figure] Histogram: number of plays at each yard line
+> Horizontal axis: yards from own endzone (0 to 100). Vertical axis: number of plays at yard (up to 20000). The counts rise and fall smoothly except for one very tall spike at the 20-yard mark, far above its neighbours, and a smaller jump at 100. Smaller bumps appear at multiples of 5 such as 10, 25, 35 and 40. ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=5|S5]])
 
-```mermaid
-graph TD
-    A["Data Intuition Workflow"] --> B["1. Question & Expectations"]
-    B --> C["2. Fermi Calculations (Back-of-the-Envelope)"]
-    C --> D["3. Write Code & Inspect Outputs"]
-    D --> E["4. Apply Gut Instinct & Domain Knowledge"]
-    E --> F["5. Review Code & Debug"]
-    
-    style A fill:#f9f,stroke:#333,stroke-width:2px
-    style F fill:#bbf,stroke:#333,stroke-width:2px
-```
+A single spike like this stands out from its neighbours. The cause is not explained. ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=5|S5]])
 
-```mermaid
-graph TD
-    A["Crowd Wisdom Validity (Galton Vox Populi)"] --> B["Diversity of Opinion"]
-    A --> C["Independence"]
-    A --> D["Decentralization"]
-    A --> E["Aggregation"]
-    
-    B -->|"Maintains private info or eccentric interpretations"| F["Accurate Collective Estimation"]
-    C -->|"Opinions uncorrupted by peers"| F
-    D -->|"Draws on specialized local knowledge"| F
-    E -->|"Turns private judgments into collective output"| F
-    
-    style A fill:#bfb,stroke:#333,stroke-width:2px
-    style F fill:#ff9,stroke:#333,stroke-width:2px
-```
+## Fermi estimation
 
----
+Fermi estimation is a way of guessing an answer. All that matters is getting in the right ballpark, meaning about the right number of digits, so you may round all your answers to the nearest order of magnitude ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=11|S11]]). A cartoon of a stick figure listing its "facts" (age 10, height 10 feet, 1 arm, 1 leg, 10 limbs, 100 mph driving speed) shows rounding to powers of ten. ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=11|S11]])
 
-## 4. Quantitative & Statistical Formalism
+A poll question about Chicago piano tuners ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=6|S6]]). No working is given, only a form link.
 
-*(Note: While Lecture 03 focuses primarily on qualitative data intuition, estimation heuristics, and crowd aggregation principles rather than complex parametric formulas, the foundational statistical concept underlying Francis Galton's Vox Populi observation involves central tendency estimation across a distribution of independent errors.)*
+### Worked example: has humanity produced enough paint to cover all the land on Earth?
 
-Let $x_1, x_2, \dots, x_N$ represent the independent estimates of $N$ participants in a crowd estimation task, where each estimate contains an error component $\epsilon_i$:
-$$x_i = \mu + \epsilon_i$$
+The question comes from a reader (Josh, Bolton, MA) to xkcd's What If ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=8|S8]]). A first poll, "Paint the town red" is a poll with a form link ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=9|S9]]). There are two routes to an answer.
 
-Assuming individual errors are centered around zero ($\mathbb{E}[\epsilon_i] = 0$) and uncorrelated, the collective median or mean estimate $\tilde{x}$ converges toward the true population parameter $\mu$, minimizing individual bias through aggregation:
-$$\tilde{x} = \text{median}(x_1, x_2, \dots, x_N)$$
+**Route 1: look up the paint industry and extrapolate backward.** Find the size of the world's paint industry, extrapolate backward to get the total paint ever produced, and make assumptions about how the ground is painted ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=10|S10]]). It is carried out at the end of the example (below).
 
----
+**Route 2: Fermi guesses first.** Before looking anything up, make rough guesses and tally whether each says "not enough", "exactly enough" or "more than enough". The tally after each guess:
 
-## 5. Exam-Ready Active Recall & Scenario Drills
+| Step | Guess | Not enough | Exactly enough | More than enough |
+| --- | --- | --- | --- | --- |
+| Rooms ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=12\|S12]]) | Two painted rooms per person | 1 | 0 | 0 |
+| Painters ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=13\|S13]]) | One in a thousand people spends a working life painting | 1 | 1 | 0 |
+| Real estate ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=15\|S15]]) | US home cost, paint coverage and world real estate value | 2 | 1 | 0 |
 
-> [!question] Drill 1: Identifying Impossible Data Points
-> An analyst receives a new clinical dataset containing patient blood glucose measurements. During initial exploration, the analyst calculates basic summary statistics (mean and variance) and moves directly to modeling without examining individual column distributions. Why is this methodology flawed according to data intuition principles?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The analyst failed to exercise data intuition by blindly trusting summary statistics. Data intuition requires actively examining columns for impossible values (e.g., a blood glucose level of $5774\text{ mg/dl}$, which is physiologically impossible for a living human) before conducting downstream analyses (Slide 2).
+1. **Rooms.** Suppose everyone is responsible for two painted rooms. A living room has about 50 square meters of paintable area, so two rooms is 100 square meters. 7.15 billion people times 100 square meters is a little under a trillion square meters, an area smaller than Egypt. Verdict: not enough. ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=12|S12]])
+2. **Painters.** Guess that one person in every thousand spends a working life painting. If painting a room takes three hours, 100 billion people have ever lived, and each spent 30 years painting for 8 hours a day, the result is 150 trillion square meters, about exactly the land area of the Earth. Verdict: exactly enough. ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=13|S13]])
+3. **House.** To see how much paint a house takes, use another Fermi guess. Based on impressions from walking down the aisles, home improvement stores stock about as many light bulbs as cans of paint, and a normal house might have about 20 light bulbs, so assume a house needs about 20 gallons of paint. ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=14|S14]])
+4. **Real estate.** The average US home costs about $200,000. With each gallon covering about 300 square feet, that is a square meter of paint per $300 of real estate. World real estate is worth something like $100 trillion, which gives about 300 billion square meters of paint on the world's real estate, about one New Mexico. Verdict: not enough. ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=15|S15]])
 
-> [!question] Drill 2: Subgroup Stratification
-> After calculating the overall mean salary across an entire corporate dataset, an analyst observes a noticeable variance. According to the 5-step data intuition framework and slide guidance, what analytical step should be taken next?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** The analyst should ask whether the data should be broken up into different subgroups (**stratified**) by categorical variables present in the dataset (such as department, tenure, or role), and evaluate whether those subgroup variables caused the measured differences or if confounding variables are present (Slide 2).
+Both building-related guesses could be overestimates (lots of buildings are not painted) or underestimates (lots of things that are not buildings are painted). From the Fermi estimates the guess is that there probably is not enough paint. ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=16|S16]])
 
-> [!question] Drill 3: Criteria for Crowd Wisdom
-> A company attempts to predict product demand by asking all employees in the same room to shout out their estimates sequentially in an open meeting. According to Francis Galton's *Vox Populi* and validity criteria for crowd wisdom, why is this method likely to fail?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** This method violates the **independence** criterion of crowd wisdom. When employees state estimates openly in front of one another, individuals' opinions become determined or biased by the opinions of those around them, destroying the uncorrupted private information necessary for accurate crowd aggregation (Slide 23).
 
-> [!question] Drill 4: Interacting with Large Language Models
-> A researcher studying a novel cognitive phenomenon finds no existing literature and decides to query an LLM. Rather than asking the LLM for a single definitive answer, the researcher prompts the LLM to generate multiple distinct possibilities with underlying causal explanations, and then engages in critical conversation. Why is this the recommended approach?
->
-> > [!faq]- Click to reveal solution
-> > **Answer:** Relying on a single LLM output bypasses critical scientific reasoning. Prompting the LLM to generate diverse possibilities and explain their theoretical mechanisms enables the researcher to converse, criticize, and use the LLM as an active reasoning partner rather than accepting unverified assertions (Slide 24).
+### How Fermi did: checking against the data
+
+The world produced 34 billion liters of paints and coatings in 2012, according to the report *The State of the Global Coatings Industry* ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=17|S17]]).
+
+> [!definition] Total-so-far trick for a growing quantity
+> If a quantity has been growing for a while at an annual rate of n, the most recent year's share of the whole total so far is
+> $$1 - \frac{1}{1+n}$$
+> and the whole total so far is the most recent year's amount times
+> $$1 + \frac{1}{n}$$
+> Here n is the annual growth rate, for example 3% (0.03) for the world economy. ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=17|S17]])
+
+Applying it, with paint production assumed to grow about 3% per year like the economy ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=18|S18]]):
+
+1. The total paint ever produced is the current yearly production times 34. ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=18|S18]])
+2. That comes out to a little over a trillion liters. ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=18|S18]])
+3. At 30 square meters per gallon, that is enough to cover 9 trillion square meters, about the area of the United States. ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=18|S18]])
+
+So the answer is no: there is not enough paint to cover the Earth's land, and at this rate there probably will not be enough until the year 2100. ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=18|S18]])
+
+> [!warning] Common confusion
+> A Fermi estimate only needs the right ballpark, about the right number of digits. ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=11|S11]])
+
+## A workflow for using intuition
+
+Five steps ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=19|S19]]):
+
+1. Think about your question and your expectations.
+2. Do some Fermi calculations (back-of-the-envelope calculations).
+3. Write code and look at the outputs, and think about those outputs.
+4. Use your gut instinct and background knowledge to guide you.
+5. Review code and fix bugs.
+
+A 4 min think, 3 min pair, 3 min share activity follows, with a form link ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=20|S20]]). No question text is given.
+
+## Other kinds of guessing: the wisdom of the crowd
+
+At a 1906 country fair in Plymouth, 800 people entered a contest to estimate the weight of a slaughtered and dressed ox. The statistician Francis Galton observed that the median guess, 1207 pounds, was accurate within 1% of the true weight of 1198 pounds (Galton, *Nature*, 1907). ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=22|S22]])
+
+Crowds are not automatically wise. The criteria for validity are ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=23|S23]]):
+
+| Criterion | Meaning |
+| --- | --- |
+| Diversity of opinion | Each person should have private information, even if it is just an eccentric interpretation of the known facts |
+| Independence | People's opinions are not determined by the opinions of those around them |
+| Decentralization | People can specialize and draw on local knowledge |
+| Aggregation | Some mechanism exists for turning private judgements into a collective decision |
+
+Notice that the Galton example aggregates by taking the median of the guesses ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=22|S22]]). Crowd guesses that copy each other fail the independence criterion ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=23|S23]]).
+
+## Research when you don't know
+
+1. Look the topic up in the scientific literature.
+2. If nobody has asked your exact question, read about the nearest thing to it.
+3. If there is no existing useful knowledge, lay out a what-if with one of the "reasoning" LLMs or with your teammates.
+4. Do not just ask an LLM for the answer. Ask it to generate a few different possibilities and to explain why each might be true. Converse and criticize. ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=24|S24]])
+
+## Know for the exam
+
+- [ ] Explain what data intuition is and give the examples of knowledge, judgement and the right questions to ask ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=2|S2]]).
+- [ ] Explain stratifying by a category and why the NHL and NBA example needs it ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=2|S2]], [[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=4|S4]]).
+- [ ] Explain why a distant second cluster or a single spike in a histogram calls for investigation ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=3|S3]], [[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=5|S5]]).
+- [ ] Define Fermi estimation: round to the nearest order of magnitude and get the right ballpark ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=11|S11]]).
+- [ ] Walk through the paint example: the rooms, painters and real-estate estimates and the final answer of no ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=12|S12]], [[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=13|S13]], [[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=15|S15]], [[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=18|S18]]).
+- [ ] Use the growth trick: total so far equals the most recent year's amount times $1 + \frac{1}{n}$ ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=17|S17]]).
+- [ ] List the five steps of the data intuition workflow ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=19|S19]]).
+- [ ] State the four criteria for wise crowds and the Galton ox example ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=22|S22]], [[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=23|S23]]).
+- [ ] Describe how to research a question, including how to use an LLM ([[COGS 108 Lecture 03 Slides - Data Intuition.pdf#page=24|S24]]).
