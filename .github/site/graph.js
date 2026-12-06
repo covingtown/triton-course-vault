@@ -112,7 +112,7 @@
     var g = glow.getContext("2d");
     g.fillStyle = color; g.fillRect(0, 0, 64, 64);
     var fade = g.createRadialGradient(32, 32, 0, 32, 32, 32);
-    fade.addColorStop(0, "rgba(0,0,0,.6)"); fade.addColorStop(1, "rgba(0,0,0,0)");
+    fade.addColorStop(0, "rgba(0,0,0,.3)"); fade.addColorStop(1, "rgba(0,0,0,0)");
     g.globalCompositeOperation = "destination-in"; g.fillStyle = fade; g.fillRect(0, 0, 64, 64);
   }
   function stamp(x, y, r, alpha) {
