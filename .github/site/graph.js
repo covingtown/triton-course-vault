@@ -7,7 +7,7 @@
   var tip = document.getElementById("graph-tip");
   var ctx = canvas.getContext("2d");
   var calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var still = calm || matchMedia("(max-width: 700px), (pointer: coarse)").matches;
+  var still = calm;  // only reduced motion holds it still; phones turn like desktops
   var RADIUS = [9, 7, 5, 2.6], REST = [0, 120, 110, 75];  // by kind: school, department, course, lecture
   var nodes, edges, W = 0, H = 0, raf = 0, last = 0, hover = null;
   var HOME = { angle: .6, tilt: 0, zoom: 1, panX: 0, panY: 0 };
@@ -339,9 +339,12 @@
     var r = canvas.getBoundingClientRect();
     return [e.clientX - r.left - W / 2, e.clientY - r.top - H / 2];
   }
-  function spread() {
+  // Two fingers: how far apart they are and the point midway between them.
+  function pinch() {
     var p = Object.keys(touches).map(function (i) { return touches[i]; });
-    return p.length < 2 ? 0 : Math.hypot(p[0].clientX - p[1].clientX, p[0].clientY - p[1].clientY);
+    if (p.length < 2) return null;
+    var mid = fromMiddle({ clientX: (p[0].clientX + p[1].clientX) / 2, clientY: (p[0].clientY + p[1].clientY) / 2 });
+    return { apart: Math.hypot(p[0].clientX - p[1].clientX, p[0].clientY - p[1].clientY), x: mid[0], y: mid[1] };
   }
   var stage = canvas.parentNode;
   stage.addEventListener("pointerdown", function (e) {
@@ -355,12 +358,13 @@
   });
   addEventListener("pointermove", function (e) {
     if (!drag || !touches[e.pointerId]) return;
-    var before = spread();
+    var before = pinch();
     touches[e.pointerId] = e;
     if (before) {
       moved = true; held = null;
-      var at = fromMiddle(e);
-      zoomBy(spread() / before, at[0], at[1]);
+      var now = pinch();
+      panX += now.x - before.x; panY += now.y - before.y;  // the graph follows the fingers
+      zoomBy(now.apart / (before.apart || 1), now.x, now.y);
       return;
     }
     var dx = e.clientX - drag.x, dy = e.clientY - drag.y;
@@ -372,8 +376,8 @@
       wake("drag");
       return;
     }
-    angle -= dx * .006;
-    tilt = Math.max(-1.3, Math.min(1.3, tilt - dy * .006));
+    angle += dx * .006;  // the side facing the reader follows the pointer
+    tilt = Math.max(-1.3, Math.min(1.3, tilt + dy * .006));
     drag = { x: e.clientX, y: e.clientY };
     changed();
   });
@@ -385,6 +389,7 @@
       if (wasMoved) { setHover(null); wake("back"); }
     }
     delete touches[e.pointerId];
+    if (e.pointerType === "touch") setHover(null);  // no hover to leave behind, or it stops turning
     var left = Object.keys(touches)[0];
     drag = left ? { x: touches[left].clientX, y: touches[left].clientY } : null;
   }
