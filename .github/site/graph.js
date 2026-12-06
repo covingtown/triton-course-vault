@@ -116,6 +116,7 @@
     g.globalCompositeOperation = "destination-in"; g.fillStyle = fade; g.fillRect(0, 0, 64, 64);
   }
   function stamp(x, y, r, alpha) {
+    r /= 2;  // halo radius, halved at Eric's request
     ctx.globalAlpha = alpha; ctx.drawImage(glow, x - r, y - r, 2 * r, 2 * r);
   }
 
@@ -158,9 +159,9 @@
     });
     pulses.forEach(function (s) {
       var b = s.node, at = along(b.up, bend(b.link), b, 1 - s.u);
-      stamp(at[0], at[1], 11, .9);
+      stamp(at[0], at[1], 5.5, .9);
       ctx.globalAlpha = .95;
-      ctx.beginPath(); ctx.arc(at[0], at[1], 2.2, 0, 6.283); ctx.fill();
+      ctx.beginPath(); ctx.arc(at[0], at[1], 1.1, 0, 6.283); ctx.fill();
     });
     // Names along the lit route (the hovered node itself has the tooltip).
     ctx.font = "600 12px -apple-system, BlinkMacSystemFont, sans-serif";
