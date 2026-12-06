@@ -4,7 +4,9 @@
     python3 .github/site/build.py [output folder, default _site]
 
 Pages:
-  index.html                  home: how guides are sourced, course filter and cards
+  index.html                  home: stats and recently updated guides
+  courses.html                course filter and cards
+  about.html                  how the guides are sourced
                               by department, recently updated guides
   courses/<C>/index.html      one per course: the lecture list with a one-line preview each
   courses/<C>/.../*.html      one per study guide, rendered as Obsidian shows it
@@ -334,7 +336,7 @@ HEAD = """<!DOCTYPE html>
 <header class="top">
   <div class="top-left">
     <a class="brand" href="{root}index.html" aria-label="{site}">{logo}<span>{site}</span></a>
-    <a class="toplink" href="{root}index.html#courses">Courses</a>
+    <a class="toplink" href="{root}courses.html">Courses</a>
   </div>
   <div class="top-right">
     <button id="theme" type="button" aria-label="Switch light or dark theme" title="Switch light or dark theme">◐</button>
@@ -342,6 +344,7 @@ HEAD = """<!DOCTYPE html>
     <details class="menu">
       <summary aria-label="Menu" title="Menu"><span aria-hidden="true">☰</span></summary>
       <nav aria-label="Menu">
+        <a href="{root}about.html">About</a>
         <a href="{root}settings.html">Settings</a>
         <a href="{root}contribute.html">Contribute</a>
         <button type="button" id="print">Print</button>
@@ -416,8 +419,8 @@ def page(dest, title, content, kind, crumbs="", extra_head="", updated="", desc=
 
 # ------------------------------------------------------------------ pages
 def home(courses, texts, pages, dates):
-    """Home: what the guides are and how they're sourced, stats, course filter,
-    course cards by department, recently updated guides."""
+    """Home (stats and recently updated guides) and the Courses page (course filter,
+    course cards by department)."""
     guides = [g for c in courses.values() for g in c["guides"]]
     cs = sorted(courses.values(), key=lambda c: natural(c["code"]))
     depts = {c["dept"] for c in cs}
@@ -428,15 +431,6 @@ def home(courses, texts, pages, dates):
 <h1>{SITE}</h1>
 <p class="tagline">Lecture-by-lecture study guides for UC San Diego courses in {subjects}.</p>
 <div class="stats"><span><b>{len(schools)}</b> school{"s" * (len(schools) != 1)}</span><span><b>{len(depts)}</b> department{"s" * (len(depts) != 1)}</span><span><b>{len(cs)}</b> courses</span><span><b>{len(guides)}</b> study guides</span></div>
-<div class="sourcing">
-<p><b>How these guides are sourced.</b> Each guide is written from a single lecture's own slides and the readings assigned
-to that lecture, and nothing else. Points carry a citation to where they come from: <span class="cite" tabindex="0"
-data-tip="Slide 14 of that lecture's slide deck. Not included here: use your own course copy.">S14</span> means slide 14 of that
-lecture's deck, and a tag like <span class="cite" tabindex="0" data-tip="Page 87 of the assigned reading. Not included here.">ISLP p. 87</span>
-is a page in the assigned reading.</p>
-<p>The slides and readings themselves are not distributed here. To check a citation, open the slide or page in your own copy of the course materials.
-Each course page shows the quarter its guides were written in; content can change from one quarter to the next.</p>
-</div>
 </section>"""
     recent = sorted((g for g in guides if dates.get(g["rel"])), key=lambda g: (dates[g["rel"]], natural(g["rel"])), reverse=True)[:5]
     rec = ""
@@ -446,7 +440,7 @@ Each course page shows the quarter its guides were written in; content can chang
             f'{esc(g["label"])}: {esc(g["title"])}</a><span class="date">Updated {esc(dates[g["rel"]][:10])}</span></li>'
             for g in recent)
         rec = f'<section class="recent"><h2>Recently updated</h2><ul>{items}</ul></section>'
-    cards = ['<section id="courses"><div class="courses-head"><h2>Courses</h2>'
+    cards = ['<section id="courses"><div class="courses-head"><h1>Courses</h1>'
              '<input id="filter" type="search" placeholder="Filter courses, e.g. 109 or machine learning" '
              'aria-label="Filter courses"></div>']
     by_dept = collections.OrderedDict((n, []) for _, n in DEPTS)
@@ -466,8 +460,24 @@ Each course page shows the quarter its guides were written in; content can chang
                 f'<span class="cmeta">{n} guide{"s" * (n != 1)}{" · " + esc(c["quarter"]) if c["quarter"] else ""}</span></a>')
         cards.append("</div></div>")
     cards.append('<p id="nomatch" class="missing" hidden>No course matches that filter.</p></section>')
-    body = hero + "\n".join(cards) + rec
-    page("index.html", SITE, f'<main class="home">{body}</main>', "home")
+    page("index.html", SITE, f'<main class="home">{hero + rec}</main>', "home")
+    page("courses.html", "Courses", f'<main class="home">{"".join(cards)}</main>', "home")
+
+
+def about_page():
+    """What the guides are and how they're sourced; linked from the header menu."""
+    body = """<h1>About</h1>
+<div class="sourcing">
+<p><b>How these guides are sourced.</b> Each guide is written from a single lecture's own slides and the readings assigned
+to that lecture, and nothing else. Points carry a citation to where they come from: <span class="cite" tabindex="0"
+data-tip="Slide 14 of that lecture's slide deck. Not included here: use your own course copy.">S14</span> means slide 14 of that
+lecture's deck, and a tag like <span class="cite" tabindex="0" data-tip="Page 87 of the assigned reading. Not included here.">ISLP p. 87</span>
+is a page in the assigned reading.</p>
+<p>The slides and readings themselves are not distributed here. To check a citation, open the slide or page in your own copy of the course materials.
+Each course page shows the quarter its guides were written in; content can change from one quarter to the next.</p>
+</div>
+"""
+    page("about.html", "About", f'<main class="doc">{body}</main>', "doc")
 
 
 PAGEFIND_HEAD = ('<link href="{root}pagefind/pagefind-ui.css" rel="stylesheet">'
@@ -642,7 +652,7 @@ def course_page(c):
             '<li class="l2"><a href="#lectures">Lectures</a></li>'
             '<li class="l2"><a href="#readings">Assigned readings</a></li>'
             '<li class="l2"><a href="#glossary">Glossary</a></li></ol></details>')
-    crumbs = crumbs_html(dest, [("Courses", "index.html"), (c["code"], None)], "crumbs side-crumbs")
+    crumbs = crumbs_html(dest, [("Courses", "courses.html"), (c["code"], None)], "crumbs side-crumbs")
     page(dest, f'{c["code"]}: {c["title"]}',
          f'<div class="guide-wrap"><aside><div class="side">{crumbs}{side}</div></aside>'
          f'<main class="course">{"".join(out)}</main></div>', "course", "",
@@ -711,7 +721,7 @@ def guide_page(c, i, texts, pages, dates):
     head = (f'<header class="guide-head"><p class="eyebrow" data-pagefind-ignore><a href="{course_url}">{esc(c["code"])}</a>'
             f'<span class="sep" aria-hidden="true">·</span><span>{esc(g["label"])}</span></p>'
             f'<h1>{esc(g["title"] or strip_tags(g["h1"]))}</h1><p class="gmeta" data-pagefind-ignore>{meta}</p></header>')
-    crumbs = crumbs_html(dest, [("Courses", "index.html"), (c["code"], out_path(c["hub"])), (g["label"], None)],
+    crumbs = crumbs_html(dest, [("Courses", "courses.html"), (c["code"], out_path(c["hub"])), (g["label"], None)],
                          "crumbs side-crumbs")
     content = (f'<div class="progress" aria-hidden="true"><div id="bar"></div></div>'
                f'<div class="guide-wrap"><aside><div class="side">{crumbs}{toc(body)}</div></aside>'
@@ -819,9 +829,10 @@ def main():
     home(courses, texts, pages, dates)
     contribute_page(texts, pages)
     settings_page()
+    about_page()
     search_page()
     report_page()
-    count = 5
+    count = 7
     for c in courses.values():
         course_page(c)
         count += 1
