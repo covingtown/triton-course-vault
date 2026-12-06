@@ -4,7 +4,7 @@
     python3 .github/site/build.py [output folder, default _site]
 
 Pages:
-  index.html                  home: how guides are sourced, search, course filter and cards
+  index.html                  home: how guides are sourced, course filter and cards
                               by department, recently updated guides
   courses/<C>/index.html      one per course: the lecture list with a one-line preview each
   courses/<C>/.../*.html      one per study guide, rendered as Obsidian shows it
@@ -332,14 +332,23 @@ HEAD = """<!DOCTYPE html>
 </head>
 <body class="{kind}">
 <header class="top">
-  <a class="brand" href="{root}index.html">{logo}{site}</a>
-  <nav>
-    <a href="{root}index.html#courses">Courses</a>
-    <a href="{root}search.html">Search</a>
-    <a href="{root}contribute.html">Contribute</a>
-    <a href="{root}settings.html">Settings</a>
+  <div class="top-left">
+    <a class="brand" href="{root}index.html" aria-label="{site}">{logo}<span>{site}</span></a>
+    <a class="toplink" href="{root}index.html#courses">Courses</a>
+  </div>
+  <div class="top-right">
     <button id="theme" type="button" aria-label="Switch light or dark theme" title="Switch light or dark theme">◐</button>
-  </nav>
+    <form class="top-search" action="{root}search.html" role="search"><input name="q" type="search" placeholder="Search guides" aria-label="Search every study guide"></form>
+    <details class="menu">
+      <summary aria-label="Menu" title="Menu"><span aria-hidden="true">☰</span></summary>
+      <nav aria-label="Menu">
+        <a href="{root}settings.html">Settings</a>
+        <a href="{root}contribute.html">Contribute</a>
+        <button type="button" id="print">Print</button>
+        <a href="{report}">Report a problem</a>
+      </nav>
+    </details>
+  </div>
 </header>
 {crumbs}
 {content}
@@ -402,13 +411,13 @@ def page(dest, title, content, kind, crumbs="", extra_head="", updated="", desc=
     open(path, "w", encoding="utf-8").write(HEAD.format(
         title=html.escape(title), desc=html.escape(desc, quote=True), base=URL,
         url=URL + quote(dest[: -len("index.html")] if dest.endswith("index.html") else dest), root=root, extra_head=extra_head, kind=kind, site=SITE,
-        crumbs=nav, content=content, repo=REPO, logo=LOGO, updated=upd, ver=asset_version()))
+        crumbs=nav, content=content, report=report_href(dest, title), repo=REPO, logo=LOGO, updated=upd, ver=asset_version()))
 
 
 # ------------------------------------------------------------------ pages
 def home(courses, texts, pages, dates):
     """Home: what the guides are and how they're sourced, stats, course filter,
-    course cards by department, recently updated guides, search."""
+    course cards by department, recently updated guides."""
     guides = [g for c in courses.values() for g in c["guides"]]
     cs = sorted(courses.values(), key=lambda c: natural(c["code"]))
     depts = {c["dept"] for c in cs}
@@ -419,7 +428,6 @@ def home(courses, texts, pages, dates):
 <h1>{SITE}</h1>
 <p class="tagline">Lecture-by-lecture study guides for UC San Diego courses in {subjects}.</p>
 <div class="stats"><span><b>{len(schools)}</b> school{"s" * (len(schools) != 1)}</span><span><b>{len(depts)}</b> department{"s" * (len(depts) != 1)}</span><span><b>{len(cs)}</b> courses</span><span><b>{len(guides)}</b> study guides</span></div>
-<form class="home-search" action="search.html" role="search"><input name="q" type="search" placeholder="Search every study guide" aria-label="Search every study guide"><button type="submit">Search</button></form>
 <div class="sourcing">
 <p><b>How these guides are sourced.</b> Each guide is written from a single lecture's own slides and the readings assigned
 to that lecture, and nothing else. Points carry a citation to where they come from: <span class="cite" tabindex="0"
@@ -468,7 +476,7 @@ PAGEFIND_HEAD = ('<link href="{root}pagefind/pagefind-ui.css" rel="stylesheet">'
 
 def search_page():
     """Search every guide, with filters for school, department, course and term.
-    The home page's search box sends its query here (?q=)."""
+    The header's search box sends its query here (?q=)."""
     body = ('<h1>Search</h1><p class="meta">Every study guide. Narrow results with the filters for school, '
             'department, course and term.</p><div id="pagefind"></div><noscript>Search needs JavaScript.</noscript>')
     page("search.html", "Search", f'<main class="doc search-page">{body}</main>', "doc",
@@ -608,7 +616,6 @@ def course_page(c):
                    f'<span class="lbody"><span class="ltitle">{esc(g["title"])}</span>{pv}</span>'
                    f'<span class="rt">{g.get("minutes", "")} min</span></a></li>')
     out.append("</ol>")
-    out.append(f'<p class="report-line">{report_link(dest, c["code"] + ": " + c["title"])}</p>')
     out.append('<section class="readings"><h2 id="readings">Assigned readings</h2>')
     if c.get("readings"):
         out.append('<p class="hint">Not included here: use your own course copy.</p><ul>')
@@ -689,8 +696,7 @@ def guide_page(c, i, texts, pages, dates):
         nav.append(f'<a class="next" href="{rel_url(dest, out_path(q["rel"]))}"><small>Next →</small>{esc(q["label"])}: {esc(q["title"])}</a>')
     tools = ('<div class="tools">'
              '<button type="button" id="answers" hidden>Show all answers</button>'
-             '<button type="button" onclick="print()">Print</button>'
-             f'{report_link(dest, c["code"] + " " + g["label"] + ": " + (g["title"] or strip_tags(g["h1"])))}</div>')
+             '</div>')
     # The guide's own "# COGS X — Lecture N: Topic" heading is replaced by a designed header:
     # course and lecture as a small line above, the topic as the title, then course name and length.
     body = re.sub(r"<h1[^>]*>.*?</h1>", "", body, count=1, flags=re.S)
@@ -720,11 +726,12 @@ def guide_page(c, i, texts, pages, dates):
          desc=g.get("preview") or BLURB)
 
 
-def report_link(dest, title):
-    """The flag button on course and guide pages: opens the Report page about this page."""
+def report_href(dest, title):
+    """The header menu's "Report a problem": opens the Report page about the page at dest."""
+    if dest == "report.html":
+        return "report.html"
     q = urlencode({"page": URL + quote(dest), "title": title})
-    return (f'<a class="report" href="{rel_url(dest, "report.html")}?{html.escape(q)}" title="Report a problem with this page">'
-            '<span aria-hidden="true">⚑</span> Report a problem</a>')
+    return f'{rel_url(dest, "report.html")}?{html.escape(q)}'
 
 
 def report_page():

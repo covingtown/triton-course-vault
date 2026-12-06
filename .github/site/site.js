@@ -23,6 +23,20 @@
     if (document.querySelector("pre.mermaid")) location.reload();  // redraw diagrams in the new colours
   });
 
+  // Header menu: Print, and close on outside click, Escape or when focus leaves it.
+  var menu = document.querySelector("details.menu");
+  if (menu) {
+    var summary = menu.querySelector("summary");
+    document.getElementById("print").addEventListener("click", function () { menu.open = false; print(); });
+    document.addEventListener("click", function (e) { if (!menu.contains(e.target)) menu.open = false; });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && menu.open) { menu.open = false; summary.focus(); }
+    });
+    menu.addEventListener("focusout", function (e) {
+      if (e.relatedTarget && !menu.contains(e.relatedTarget)) menu.open = false;
+    });
+  }
+
   // Math: pandoc leaves TeX in .math spans; KaTeX typesets it.
   function typeset() {
     if (!window.katex) return setTimeout(typeset, 50);
