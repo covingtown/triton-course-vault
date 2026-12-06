@@ -501,7 +501,7 @@ def home(courses, texts, pages, dates):
     open(os.path.join(OUT, "graph.json"), "w", encoding="utf-8").write(data)
     graph = (f'<canvas id="graph" data-src="graph.json?v={hashlib.sha1(data.encode()).hexdigest()[:10]}" aria-hidden="true"></canvas>'
              '<div id="graph-tip" hidden></div>')
-    page("index.html", SITE, f'{graph}<main class="home">{hero + rec}</main>'
+    page("index.html", SITE, f'<main class="home stage">{graph}{hero}{rec}</main>'
          f'<script defer src="graph.js?v={asset_version()}"></script>', "home")
     page("courses.html", "Courses", f'<main class="home">{"".join(cards)}</main>', "home")
 

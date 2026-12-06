@@ -298,13 +298,26 @@ main.course h2#lectures { margin-top: 1.6rem; }
 .glossary .glec { display: block; margin-top: .2rem; font-size: .84rem; }
 .glossary .glec a { color: var(--muted); }
 
-/* ---------- home: graph behind the content ---------- */
-#graph { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; }
+/* ---------- home: one screen, the graph filling the space between header and footer ---------- */
+body:has(#graph) { display: flex; flex-direction: column; height: 100vh; height: 100dvh; min-height: 26rem; }
+main.stage { flex: 1; min-height: 0; position: relative; width: 100%; max-width: none; margin: 0; padding: 0; }
+#graph { position: absolute; inset: 0; width: 100%; height: 100%; }
 #graph-tip { position: fixed; z-index: 9; pointer-events: none; max-width: 20rem; font-size: .82rem; line-height: 1.4;
              padding: .3rem .55rem; border-radius: 6px; background: var(--fg); color: var(--bg); }
+.stage .hero { position: relative; padding: .8rem 1.25rem; pointer-events: none; }
+.stage .hero h1, .stage .hero .tagline, .stage .stats span { pointer-events: auto; width: fit-content; }
+.stage .hero h1 { font-size: 1.8rem; margin: 0 0 .2rem; }
+.stage .tagline { font-size: 1rem; margin: 0; }
+.stage .stats { margin: .6rem 0 0; gap: .4rem; }
+.stage .stats span { font-size: .82rem; padding: .2rem .65rem; }
 body:has(#graph) .hero h1, body:has(#graph) .tagline, body:has(#graph) footer { text-shadow: 0 0 6px var(--bg), 0 0 12px var(--bg); }
-body:has(#graph) .hero h1, body:has(#graph) .tagline { width: fit-content; }
-body:has(#graph) .recent { background: color-mix(in srgb, var(--bg) 84%, transparent); border: 1px solid var(--border);
-                           border-radius: 10px; padding: 0 1rem .4rem; }
-body:has(#graph) .recent h2 { margin-top: .8rem; }
-@media print { #graph, #graph-tip { display: none; } }
+.stage .recent { position: absolute; right: .75rem; bottom: .25rem; width: min(19rem, calc(100% - 1.5rem)); font-size: .76rem;
+                 line-height: 1.35; padding: .4rem .65rem; border: 1px solid var(--border); border-radius: 8px;
+                 background: color-mix(in srgb, var(--bg) 86%, transparent); }
+.stage .recent h2 { font-size: .68rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); border: 0;
+                    margin: 0 0 .15rem; padding: 0; }
+.stage .recent li { display: block; padding: .12rem 0; border: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.stage .recent .date { display: none; }
+@media (max-width: 640px) { .stage .recent { width: min(15rem, 75%); } .stage .recent li:nth-child(n+4) { display: none; } }
+body:has(#graph) footer { padding: .45rem 1rem; border-top: 1px solid var(--border); }
+@media print { #graph, #graph-tip { display: none; } body:has(#graph) { display: block; height: auto; } }

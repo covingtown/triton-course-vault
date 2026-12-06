@@ -9,7 +9,7 @@
   var still = calm || matchMedia("(max-width: 700px), (pointer: coarse)").matches;
   var RADIUS = [9, 7, 5, 2.6], REST = [0, 120, 110, 75];  // by kind: school, department, course, lecture
   var nodes, edges, W = 0, H = 0, raf = 0, last = 0, hover = null;
-  var angle = .6, born = 0, rxz = 1, ry = 1, grown = still;
+  var angle = .6, born = 0, rxz = 1, ex = 1, ey = 1, grown = still;
 
   fetch(canvas.dataset.src).then(function (r) { return r.json(); }).then(function (g) {
     nodes = g.nodes;
@@ -61,14 +61,21 @@
     nodes.forEach(function (n) { mid[0] += n.x / N; mid[1] += n.y / N; mid[2] += n.z / N; });
     nodes.forEach(function (n) {
       n.x -= mid[0]; n.y -= mid[1]; n.z -= mid[2];
-      rxz = Math.max(rxz, Math.sqrt(n.x * n.x + n.z * n.z)); ry = Math.max(ry, Math.abs(n.y));
+      rxz = Math.max(rxz, Math.sqrt(n.x * n.x + n.z * n.z));
+    });
+    // The furthest each node reaches on screen over a whole turn, so none ever leaves the frame.
+    var far = rxz * 4;
+    nodes.forEach(function (n) {
+      var r = Math.sqrt(n.x * n.x + n.z * n.z);
+      ex = Math.max(ex, r * far / Math.sqrt(far * far - r * r));
+      ey = Math.max(ey, Math.abs(n.y) * far / (far - r));
     });
   }
 
   // Turn around the vertical axis and project with a little perspective.
   function project(t) {
     var c = Math.cos(angle), s = Math.sin(angle);
-    var k = Math.min(W / (2 * rxz), H / (2 * ry)) * .82, far = rxz * 4;
+    var k = Math.min((W / 2 - 14) / ex, (H / 2 - 14) / ey), far = rxz * 4;
     nodes.forEach(function (n) {
       var x = n.x * c - n.z * s, z = n.x * s + n.z * c, p = far / (far + z);
       n.sx = W / 2 + x * k * p; n.sy = H / 2 + n.y * k * p; n.p = p;
@@ -140,7 +147,7 @@
     tip.hidden = !n;
     if (n) {
       tip.textContent = n.label;
-      tip.style.left = Math.max(8, Math.min(n.sx + 12, W - tip.offsetWidth - 8)) + "px";
+      tip.style.left = Math.max(8, Math.min(n.sx + canvas.getBoundingClientRect().left + 12, W - tip.offsetWidth - 8)) + "px";
       tip.style.top = (n.sy + canvas.getBoundingClientRect().top - 12) + "px";
     }
     if (still && nodes) draw(last);
