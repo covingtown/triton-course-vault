@@ -229,7 +229,7 @@
   function draw(t) {
     var style = getComputedStyle(document.documentElement);
     var color = style.getPropertyValue("--accent").trim();
-    var path = hover ? route(hover) : [];
+    var path = route(hover || focus);  // the node in focus stays lit
     halo(color);
     project(t);
     ctx.clearRect(0, 0, W, H);
