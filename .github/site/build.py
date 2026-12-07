@@ -372,8 +372,10 @@ LOGO = ('<svg class="logo" viewBox="0 0 64 64" width="26" height="26" aria-hidde
         'stroke-linecap="round" fill="none" opacity=".55"/>'
         '<path class="logo-ink" d="M36 27l3 3 6-7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>')
 
-MATH_HEAD = """<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
-<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+KATEX_HEAD = """<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>"""
+
+MATH_HEAD = KATEX_HEAD + """
 <script type="module">
 import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
 if (document.querySelector("pre.mermaid")) {
@@ -439,7 +441,8 @@ def graph_data(courses, texts, pages):
         for g in c["guides"]:
             index[g["rel"]] = len(nodes)
             edges.append([hub, len(nodes)])
-            nodes.append({"label": f'{c["code"]} {g["label"]}: {g["title"]}', "url": quote(out_path(g["rel"])), "kind": 3})
+            nodes.append({"label": f'{c["code"]} {g["label"]}: {g["title"]}', "url": quote(out_path(g["rel"])), "kind": 3,
+                          "about": preview_html(g["preview"]) if g.get("preview") else "", "min": g["minutes"]})
     seen = set()
     for rel, i in index.items():
         here = os.path.dirname(rel)
@@ -502,7 +505,8 @@ def home(courses, texts, pages, dates):
     graph = (f'<canvas id="graph" data-src="graph.json?v={hashlib.sha1(data.encode()).hexdigest()[:10]}" aria-hidden="true"></canvas>'
              '<div id="graph-tip" hidden></div>'
              '<div id="graph-card" class="graph-card" role="dialog" aria-label="Selected node" hidden>'
-             '<button type="button" aria-label="Close">×</button><p></p><a href="courses.html">Open</a></div>'
+             '<button type="button" aria-label="Close">×</button><p></p><div class="about"></div>'
+             '<div class="foot"><a href="courses.html">Open</a><span class="time"></span></div></div>'
              '<div id="graph-forces" class="graph-forces" role="group" aria-label="Graph forces" hidden>'
              '<label>Center force<input type="range" name="center" min="0.2" max="3" step="0.05" value="1"></label>'
              '<label>Link force<input type="range" name="link" min="0.2" max="3" step="0.05" value="1"></label>'
@@ -515,7 +519,7 @@ def home(courses, texts, pages, dates):
              '<button type="button" id="graph-out" aria-label="Zoom out" title="Zoom out">−</button>'
              '<button type="button" id="graph-reset" disabled>Reset view</button></div>')
     page("index.html", SITE, f'<main class="home stage">{graph}{hero}{rec}</main>'
-         f'<script defer src="graph.js?v={asset_version()}"></script>', "home")
+         f'<script defer src="graph.js?v={asset_version()}"></script>', "home", extra_head=KATEX_HEAD)
     page("courses.html", "Courses", f'<main class="home">{"".join(cards)}</main>', "home")
 
 

@@ -232,6 +232,7 @@
     var path = route(hover || focus);  // the node in focus stays lit
     halo(color);
     project(t);
+    follow();
     ctx.clearRect(0, 0, W, H);
     ctx.strokeStyle = ctx.fillStyle = color;
     edges.forEach(function (e) {
@@ -327,29 +328,45 @@
     card.style.top = (r.top + y) + "px";
   }
 
-  // Fly to a node: bring it to the middle, closer, and show its card. The turning pauses
-  // while the card is open.
+  // Fly to a node: bring it to the middle, closer, and show its card. The network keeps
+  // turning and the camera follows, so the node and its card stay where they are.
+  var gliding = 0, offX = 0, offY = 0;
   function open(n) {
+    setHover(null);
     focus = n;
     card.querySelector("p").textContent = n.label;
+    var about = card.querySelector(".about"), time = card.querySelector(".time");
+    about.innerHTML = n.about || "";  // written and escaped by build.py
+    about.hidden = !n.about;
+    time.textContent = n.min ? n.min + " min read" : "";
+    if (window.katex) about.querySelectorAll(".math").forEach(function (el) {
+      katex.render(el.textContent, el, { throwOnError: false });
+    });
     var link = card.querySelector("a");
     link.href = n.url;
     link.textContent = ["See courses", "See courses", "Open course", "Open guide"][n.kind];
+    card.classList.toggle("wide", !!n.about);
     card.hidden = false;
-    tip.hidden = true;
     reset.disabled = false;
+    offX = n.sx - W / 2; offY = n.sy - H / 2;
     gliding = Math.max(zoom, n.kind === 3 ? 2.2 : 1.8);
-    if (calm) { for (var i = 0; i < 40 && gliding; i++) { glide(); project(last); } redraw(); }
+    pulses = []; bursts = []; burstFrom = null;  // only this node pulses now
+    if (calm) { zoom = gliding; gliding = offX = offY = 0; redraw(); }
     else { burst(n); start(); }
   }
-  var gliding = 0;
+  // Called once the nodes are projected: shift the view so the focused node sits at the
+  // middle (or, while still flying there, a shrinking distance from it).
+  function follow() {
+    if (!focus || held === focus) return;
+    var dx = W / 2 + offX - focus.sx, dy = H / 2 + offY - focus.sy;
+    panX += dx; panY += dy;
+    nodes.forEach(function (n) { n.sx += dx; n.sy += dy; });
+  }
   function glide() {
-    if (!focus || !gliding) return;
-    var dx = focus.sx - W / 2, dy = focus.sy - H / 2;
-    var z = zoom + (gliding - zoom) * .15, f = z / zoom;
-    // Zoom about the middle, then move a part of the way to the node.
-    panX = panX * f - dx * f * .15; panY = panY * f - dy * f * .15; zoom = z;
-    if (Math.abs(dx) < 1 && Math.abs(dy) < 1 && Math.abs(gliding - zoom) < .01) gliding = 0;
+    offX *= .85; offY *= .85;
+    if (!gliding) return;
+    zoom += (gliding - zoom) * .15;
+    if (Math.abs(gliding - zoom) < .01) gliding = 0;
   }
   function close() {
     focus = null; gliding = 0; card.hidden = true;
@@ -384,9 +401,9 @@
     if (live) settle();
     glide();
     if (!still) {
-      if (!hover && !drag && !held && !focus) angle += dt * .00004;  // a full turn in about 2.5 minutes
+      if ((!hover || focus) && !drag && !held) angle += dt * .00004;  // a full turn in about 2.5 minutes
       if (t - born > 3000) grown = true;
-      signals(t, dt);
+      if (!focus) signals(t, dt);
       if (held && moved) burst(held);
       spreadBursts(t, dt);
     }
@@ -462,6 +479,7 @@
     moved = true;
     if (held) {
       pull(held, fromMiddle(e));
+      if (held === focus) { offX = fromMiddle(e)[0]; offY = fromMiddle(e)[1]; }  // ease back from here
       hover = held; tip.hidden = true;
       wake("drag");
       return;
@@ -539,7 +557,6 @@
   }
   function setHover(n) {
     hover = n;
-    if (n) burst(n);
     document.body.style.cursor = n ? "pointer" : "";
     tip.hidden = !n || n === focus;
     if (!tip.hidden) {
