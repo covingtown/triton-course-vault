@@ -233,6 +233,13 @@
     halo(color);
     project(t);
     follow();
+    // While the view follows a node, others move under a resting pointer: keep the label with
+    // its node, and drop it once the node has moved away.
+    if (focus && hover && pointer) {
+      var box = canvas.getBoundingClientRect();
+      if (Math.hypot(hover.sx + box.left - pointer.x, hover.sy + box.top - pointer.y) > 18) setHover(null, true);
+      else placeTip();
+    }
     ctx.clearRect(0, 0, W, H);
     ctx.strokeStyle = ctx.fillStyle = color;
     edges.forEach(function (e) {
@@ -331,6 +338,25 @@
   // Fly to a node: bring it to the middle, closer, and show its card. The network keeps
   // turning and the camera follows, so the node and its card stay where they are.
   var gliding = 0, offX = 0, offY = 0;
+  // The zoom at which every node linked to this one stays on screen through a whole turn,
+  // with this one held in the middle.
+  function around(n) {
+    var was = [angle, zoom, panX, panY], wide = 1, tall = 1;
+    zoom = 1; panX = panY = 0;
+    var others = n.adj.map(function (e) { return e[0] === n ? e[1] : e[0]; });
+    for (var i = 0; i < 36; i++) {
+      angle = i * Math.PI / 18;
+      project(last);
+      others.forEach(function (m) {
+        wide = Math.max(wide, Math.abs(m.sx - n.sx)); tall = Math.max(tall, Math.abs(m.sy - n.sy));
+      });
+    }
+    angle = was[0]; zoom = was[1]; panX = was[2]; panY = was[3];
+    project(last);
+    // Room is left at the edges for the title and the corner boxes.
+    var fits = Math.min((W / 2 - Math.min(50, W * .08)) / wide, (H / 2 - Math.min(90, H * .12)) / tall);
+    return Math.max(.3, Math.min(n.kind === 3 ? 2.2 : 2.8, fits));
+  }
   function open(n) {
     setHover(null);
     focus = n;
@@ -349,8 +375,8 @@
     card.hidden = false;
     reset.disabled = false;
     offX = n.sx - W / 2; offY = n.sy - H / 2;
-    gliding = Math.max(zoom, n.kind === 3 ? 2.2 : 1.8);
-    pulses = []; bursts = []; burstFrom = null;  // only this node pulses now
+    gliding = around(n);
+    bursts = []; burstFrom = null;
     if (calm) { zoom = gliding; gliding = offX = offY = 0; redraw(); }
     else { burst(n); start(); }
   }
@@ -403,7 +429,7 @@
     if (!still) {
       if ((!hover || focus) && !drag && !held) angle += dt * .00004;  // a full turn in about 2.5 minutes
       if (t - born > 3000) grown = true;
-      if (!focus) signals(t, dt);
+      signals(t, dt);
       if (held && moved) burst(held);
       spreadBursts(t, dt);
     }
@@ -437,7 +463,7 @@
   }
   function changed() { reset.disabled = false; gliding = 0; setHover(null); redraw(); }
   function zoomBy(f, x, y) {
-    var z = Math.max(.6, Math.min(5, zoom * f));
+    var z = Math.max(.3, Math.min(5, zoom * f));
     f = z / zoom; zoom = z;
     panX = x - (x - panX) * f; panY = y - (y - panY) * f;  // x, y: from the middle of the canvas
     changed();
@@ -555,18 +581,24 @@
     });
     return best;
   }
-  function setHover(n) {
+  var pointer = null;
+  function placeTip() {
+    var box = canvas.getBoundingClientRect();
+    tip.style.left = Math.max(8, Math.min(hover.sx + box.left + 12, W - tip.offsetWidth - 8)) + "px";
+    tip.style.top = (hover.sy + box.top + 14) + "px";
+  }
+  function setHover(n, quiet) {
     hover = n;
     document.body.style.cursor = n ? "pointer" : "";
     tip.hidden = !n || n === focus;
     if (!tip.hidden) {
       tip.textContent = n.label;
-      tip.style.left = Math.max(8, Math.min(n.sx + canvas.getBoundingClientRect().left + 12, W - tip.offsetWidth - 8)) + "px";
-      tip.style.top = (n.sy + canvas.getBoundingClientRect().top + 14) + "px";
+      placeTip();
     }
-    redraw();
+    if (!quiet) redraw();
   }
   document.addEventListener("pointermove", function (e) {
+    pointer = e.pointerType === "touch" ? null : { x: e.clientX, y: e.clientY };
     if (drag && moved) return;
     var n = nodeAt(e);
     if (n !== hover) setHover(n);
