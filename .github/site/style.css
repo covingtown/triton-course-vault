@@ -306,6 +306,13 @@ main.stage { touch-action: none; overflow: hidden; user-select: none; -webkit-us
 .graph-controls { position: absolute; left: .75rem; bottom: .5rem; display: flex; gap: .3rem; }
 .graph-controls button { min-width: 2rem; font-size: .8rem; padding: .2rem .55rem; }
 .graph-controls button:disabled { opacity: .45; cursor: default; }
+.graph-card { position: fixed; z-index: 9; width: 14rem; padding: .7rem .8rem .75rem; background: var(--bg);
+              border: 1px solid var(--border); border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,.18); }
+.stage .graph-card p { margin: 0 1.2rem .55rem 0; font-size: .86rem; font-weight: 600; line-height: 1.35; }
+.graph-card a { display: inline-block; font-size: .8rem; font-weight: 600; padding: .25rem .7rem; border-radius: 6px;
+                background: var(--accent); color: var(--bg); text-decoration: none; }
+.graph-card button { position: absolute; top: .25rem; right: .25rem; border: 0; background: none; font-size: 1rem;
+                     line-height: 1; padding: .2rem .4rem; color: var(--muted); }
 .graph-forces { position: absolute; left: .75rem; bottom: 3rem; z-index: 8; width: min(15rem, calc(100% - 1.5rem));
                 display: grid; gap: .55rem; padding: .7rem .8rem; font-size: .8rem; background: var(--bg);
                 border: 1px solid var(--border); border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,.18); }
@@ -331,4 +338,4 @@ body:has(#graph) .hero h1, body:has(#graph) .tagline, body:has(#graph) footer { 
 .stage .recent .date { display: none; }
 @media (max-width: 640px) { .stage .recent { width: min(15rem, 75%); } .stage .recent li:nth-child(n+4) { display: none; } }
 body:has(#graph) footer { padding: .45rem 1rem; border-top: 1px solid var(--border); }
-@media print { #graph, #graph-tip, .graph-controls, .graph-forces { display: none; } body:has(#graph) { display: block; height: auto; } }
+@media print { #graph, #graph-tip, .graph-card, .graph-controls, .graph-forces { display: none; } body:has(#graph) { display: block; height: auto; } }

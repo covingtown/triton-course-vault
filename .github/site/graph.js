@@ -1,5 +1,6 @@
 // Home page background: the vault as a slowly turning 3D network (school, departments,
-// courses, lectures). Signals travel up it, and it can be dragged and zoomed.
+// courses, lectures). Signals travel up it and burst out from a node you touch; it can be
+// dragged and zoomed, and a click flies to a node and offers its page.
 // Data comes from graph.json, written by build.py. No libraries.
 (function () {
   var canvas = document.getElementById("graph");
@@ -12,6 +13,8 @@
   var nodes, edges, W = 0, H = 0, raf = 0, last = 0, hover = null;
   var HOME = { angle: .6, tilt: 0, zoom: 1, panX: 0, panY: 0 };
   var tilt = 0, zoom = 1, panX = 0, panY = 0, pulses = [], fired = 0, glow = null, glowColor = "";
+  var focus = null, bursts = [], burstFrom = null, burstAt = 0;
+  var card = document.getElementById("graph-card");
   var drag = null, held = null, touches = {}, moved = false, reset = document.getElementById("graph-reset");
   var angle = HOME.angle, born = 0, rxz = 1, ex = 1, ey = 1, grown = still;
 
@@ -22,6 +25,8 @@
       if (e[0].kind < e[1].kind) { e[1].up = e[0]; e[1].link = e; }  // the parent: school, department or course
       e.bend = (i % 2 ? 1 : -1) * (.08 + (i % 5) * .02);
     });
+    nodes.forEach(function (n) { n.adj = []; });
+    edges.forEach(function (e) { e[0].adj.push(e); e[1].adj.push(e); });
     layout3d();
     size();
     draw(0);
@@ -257,16 +262,98 @@
       ctx.globalAlpha = .95;
       ctx.beginPath(); ctx.arc(at[0], at[1], 1.1, 0, 6.283); ctx.fill();
     });
+    bursts.forEach(function (s) {
+      var e = s.edge, at = along(e[0], bend(e), e[1], s.from === e[0] ? s.u : 1 - s.u);
+      var fade = 1 - .28 * (s.hop - 1);
+      stamp(at[0], at[1], 8, .9 * fade);
+      ctx.globalAlpha = fade;
+      ctx.beginPath(); ctx.arc(at[0], at[1], 1.6, 0, 6.283); ctx.fill();
+    });
     // Names along the lit route (the hovered node itself has the tooltip).
     ctx.font = "600 12px -apple-system, BlinkMacSystemFont, sans-serif";
     ctx.lineWidth = 3; ctx.lineJoin = "round";
-    path.slice(1).forEach(function (n) {
+    path.slice(1).filter(function (n) { return n !== focus; }).forEach(function (n) {
       var name = n.kind === 2 ? n.label.split(":")[0] : n.label, x = n.sx + 10, y = n.sy + 4;
       ctx.globalAlpha = 1;
       ctx.strokeStyle = style.getPropertyValue("--bg").trim(); ctx.strokeText(name, x, y);
       ctx.fillStyle = style.getPropertyValue("--fg").trim(); ctx.fillText(name, x, y);
     });
     ctx.globalAlpha = 1;
+    placeCard();
+  }
+
+  // A burst runs outward from a node along its links, three links deep, fading as it goes.
+  function burst(n, again) {
+    var now = performance.now();
+    if (still || !n || (n === burstFrom && now - burstAt < (again || 900))) return;
+    burstFrom = n; burstAt = now;
+    var seen = new Set([n]);
+    n.flash = last;
+    spreadFrom(n, 1, seen);
+  }
+  function spreadFrom(n, hop, seen) {
+    n.adj.forEach(function (e) {
+      var to = e[0] === n ? e[1] : e[0];
+      if (seen.has(to)) return;
+      seen.add(to);
+      bursts.push({ edge: e, from: n, to: to, u: 0, hop: hop, seen: seen });
+    });
+  }
+  function spreadBursts(t, dt) {
+    var arrived = [];
+    bursts = bursts.filter(function (s) {
+      s.u += dt / 350;
+      if (s.u < 1) return true;
+      arrived.push(s);
+      return false;
+    });
+    arrived.forEach(function (s) {
+      s.to.flash = t;
+      if (s.hop < 3) spreadFrom(s.to, s.hop + 1, s.seen);
+    });
+  }
+
+  // The card beside the node in focus.
+  function placeCard() {
+    if (!focus) return;
+    var r = canvas.getBoundingClientRect(), x = focus.sx + 18, y = focus.sy - 20;
+    if (x + card.offsetWidth > W - 8) x = focus.sx - card.offsetWidth - 18;
+    if (x < 8) {  // a narrow screen: under the node, not over it
+      x = Math.max(8, Math.min(focus.sx - card.offsetWidth / 2, W - card.offsetWidth - 8));
+      y = focus.sy + 22;
+    }
+    y = Math.max(8, Math.min(y, H - card.offsetHeight - 8));
+    card.style.left = (r.left + x) + "px";
+    card.style.top = (r.top + y) + "px";
+  }
+
+  // Fly to a node: bring it to the middle, closer, and show its card. The turning pauses
+  // while the card is open.
+  function open(n) {
+    focus = n;
+    card.querySelector("p").textContent = n.label;
+    var link = card.querySelector("a");
+    link.href = n.url;
+    link.textContent = ["See courses", "See courses", "Open course", "Open guide"][n.kind];
+    card.hidden = false;
+    tip.hidden = true;
+    reset.disabled = false;
+    gliding = Math.max(zoom, n.kind === 3 ? 2.2 : 1.8);
+    if (calm) { for (var i = 0; i < 40 && gliding; i++) { glide(); project(last); } redraw(); }
+    else { burst(n); start(); }
+  }
+  var gliding = 0;
+  function glide() {
+    if (!focus || !gliding) return;
+    var dx = focus.sx - W / 2, dy = focus.sy - H / 2;
+    var z = zoom + (gliding - zoom) * .15, f = z / zoom;
+    // Zoom about the middle, then move a part of the way to the node.
+    panX = panX * f - dx * f * .15; panY = panY * f - dy * f * .15; zoom = z;
+    if (Math.abs(dx) < 1 && Math.abs(dy) < 1 && Math.abs(gliding - zoom) < .01) gliding = 0;
+  }
+  function close() {
+    focus = null; gliding = 0; card.hidden = true;
+    redraw();
   }
 
   // Signals: now and then one starts at a lecture and climbs to the school.
@@ -295,10 +382,13 @@
     var dt = Math.min(t - last, 100);
     last = t;
     if (live) settle();
+    glide();
     if (!still) {
-      if (!hover && !drag && !held) angle += dt * .00004;  // a full turn in about 2.5 minutes
+      if (!hover && !drag && !held && !focus) angle += dt * .00004;  // a full turn in about 2.5 minutes
       if (t - born > 3000) grown = true;
       signals(t, dt);
+      if (held && moved) burst(held);
+      spreadBursts(t, dt);
     }
     draw(t);
     if (still && !live) stop();
@@ -328,7 +418,7 @@
     var z0 = n.cz * ct - y * st;
     n.y = y * ct + n.cz * st; n.x = x * c + z0 * s; n.z = z0 * c - x * s;
   }
-  function changed() { reset.disabled = false; setHover(null); redraw(); }
+  function changed() { reset.disabled = false; gliding = 0; setHover(null); redraw(); }
   function zoomBy(f, x, y) {
     var z = Math.max(.6, Math.min(5, zoom * f));
     f = z / zoom; zoom = z;
@@ -404,6 +494,7 @@
   document.getElementById("graph-in").addEventListener("click", function () { zoomBy(1.3, 0, 0); });
   document.getElementById("graph-out").addEventListener("click", function () { zoomBy(1 / 1.3, 0, 0); });
   reset.addEventListener("click", function () {
+    close();
     angle = HOME.angle; tilt = HOME.tilt; zoom = HOME.zoom; panX = HOME.panX; panY = HOME.panY;
     reset.disabled = true;
     if (nodes) fit();
@@ -434,7 +525,7 @@
 
   // The canvas sits behind the page, so pointer events are read from the document and
   // ignored over anything in front of it.
-  var FRONT = "a, button, input, summary, nav, header, footer, h1, h2, p, li, .stats span, .recent, .graph-controls, .graph-forces";
+  var FRONT = "a, button, input, summary, nav, header, footer, h1, h2, p, li, .stats span, .recent, .graph-controls, .graph-forces, .graph-card";
   function nodeAt(e) {
     if (!nodes || e.target.closest(FRONT)) return null;
     var r = canvas.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
@@ -448,9 +539,10 @@
   }
   function setHover(n) {
     hover = n;
+    if (n) burst(n);
     document.body.style.cursor = n ? "pointer" : "";
-    tip.hidden = !n;
-    if (n) {
+    tip.hidden = !n || n === focus;
+    if (!tip.hidden) {
       tip.textContent = n.label;
       tip.style.left = Math.max(8, Math.min(n.sx + canvas.getBoundingClientRect().left + 12, W - tip.offsetWidth - 8)) + "px";
       tip.style.top = (n.sy + canvas.getBoundingClientRect().top + 14) + "px";
@@ -463,8 +555,14 @@
     if (n !== hover) setHover(n);
   });
   document.addEventListener("click", function (e) {
-    var n = !moved && nodeAt(e);
-    if (!n) return;
-    if (e.metaKey || e.ctrlKey) window.open(n.url); else location.href = n.url;
+    if (moved) return;
+    var n = nodeAt(e);
+    if (!n) {  // a click elsewhere puts the card away
+      if (focus && !card.contains(e.target) && !e.target.closest(".graph-controls, .graph-forces")) close();
+      return;
+    }
+    if (e.metaKey || e.ctrlKey) window.open(n.url); else open(n);
   });
+  card.querySelector("button").addEventListener("click", close);
+  addEventListener("keydown", function (e) { if (e.key === "Escape" && focus) close(); });
 })();

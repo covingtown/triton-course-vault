@@ -501,6 +501,8 @@ def home(courses, texts, pages, dates):
     open(os.path.join(OUT, "graph.json"), "w", encoding="utf-8").write(data)
     graph = (f'<canvas id="graph" data-src="graph.json?v={hashlib.sha1(data.encode()).hexdigest()[:10]}" aria-hidden="true"></canvas>'
              '<div id="graph-tip" hidden></div>'
+             '<div id="graph-card" class="graph-card" role="dialog" aria-label="Selected node" hidden>'
+             '<button type="button" aria-label="Close">×</button><p></p><a href="courses.html">Open</a></div>'
              '<div id="graph-forces" class="graph-forces" role="group" aria-label="Graph forces" hidden>'
              '<label>Center force<input type="range" name="center" min="0.2" max="3" step="0.05" value="1"></label>'
              '<label>Link force<input type="range" name="link" min="0.2" max="3" step="0.05" value="1"></label>'
